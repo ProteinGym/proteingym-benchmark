@@ -58,7 +58,7 @@ Concretely:
 
 - All weights, tokenizers, and other assets must be fetched and baked into
   the Docker image at **build time** (e.g. in the `Dockerfile`, via `RUN`
-  steps, as in [esmc/Dockerfile](https://github.com/ProteinGym/proteingym-models/blob/main/esmc/Dockerfile)), never at
+  steps, as in [esmc/Dockerfile](https://github.com/ProteinGym/proteingym-models/blob/main/models/esmc/Dockerfile)), never at
   `train`/`embed` runtime.
 - No calls to external APIs, model hubs, license servers, telemetry/analytics
   endpoints, or any other network resource once the container is running.
@@ -135,7 +135,7 @@ python -m scripts.generate_models_list --only pls   # restrict to one folder
 
 ```shell
 git submodule update --init models
-docker build -t <model-folder>:latest models/<model-folder>
+docker build -t <model-folder>:latest models/models/<model-folder>
 python -m scripts.generate_models_list --only <model-folder>
 dvc repro benchmark/zero_shot/dvc.yaml --single-item
 ```
@@ -158,7 +158,7 @@ folder into `models/`.
 ```shell
 git submodule update --init models
 
-docker build -t <model-folder>:latest models/<model-folder>
+docker build -t <model-folder>:latest models/models/<model-folder>
 
 # generate models.json for just your model, then use the CI dataset
 python -m scripts.generate_models_list --only <model-folder>
@@ -172,7 +172,7 @@ Use `benchmark/supervised/` for a supervised model. Don't commit the modified
 #### Common failure scenarios
 
 **Docker build failures**
-- Run `docker build -t <model-folder>:latest models/<model-folder>` directly.
+- Run `docker build -t <model-folder>:latest models/models/<model-folder>` directly.
 - Check that every `COPY` path exists and that dependencies are pinned in `pyproject.toml`/`uv.lock`.
 
 **Model execution failures**
@@ -193,7 +193,7 @@ Use `benchmark/supervised/` for a supervised model. Don't commit the modified
 #### Checklist
 
 Before pushing:
-- [ ] The image builds: `docker build -t <model-folder>:latest models/<model-folder>`
+- [ ] The image builds: `docker build -t <model-folder>:latest models/models/<model-folder>`
 - [ ] The local pipeline completes: `dvc repro benchmark/<game>/dvc.yaml --single-item`
 - [ ] Metric files exist: `ls benchmark/<game>/metric/`
 - [ ] The model card has `name`, `model_class` and the right `tags` (`zero-shot` or `supervised`)
@@ -288,7 +288,7 @@ src/
 ```
 
 The site reads:
-- `models/*/README.md` – model cards (front matter + Markdown),
+- `models/models/*/README.md` – model cards (front matter + Markdown),
 - `benchmark/metrics.csv` – benchmark results,
 - `static/manifests.json` – dataset metadata, synced from Hugging Face by
   [sync-datasets.yml](.github/workflows/sync-datasets.yml),

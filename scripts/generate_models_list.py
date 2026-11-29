@@ -1,4 +1,4 @@
-"""Derive `benchmark/<setting>/models.json` from the model cards in `models/`.
+"""Derive `benchmark/<setting>/models.json` from the model cards in `models/models/`.
 
 The card is the single source of truth: its `name` is the model id used in
 results, its `tags` pick the setting, and the image is always `<folder>:latest`.
@@ -16,7 +16,8 @@ from proteingym.base.model import ModelCard
 from pydantic import ValidationError
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-MODELS_DIR = REPO_ROOT / "models"
+# the submodule mounts at models/ and keeps the zoo in its models/ subfolder
+MODELS_DIR = REPO_ROOT / "models" / "models"
 # card tag -> directory under benchmark/
 SETTINGS = {"zero-shot": "zero_shot", "supervised": "supervised"}
 

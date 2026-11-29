@@ -7,7 +7,8 @@ and the website that shows model cards, datasets and results.
 
 The model zoo lives in its own repository,
 [proteingym-models](https://github.com/ProteinGym/proteingym-models), mounted
-here as a git submodule at [models](models/):
+here as a git submodule at [models](models/), with the model folders under
+[models/models](models/models/):
 
 ```shell
 git submodule update --init models      # after cloning
@@ -91,7 +92,7 @@ jq '{datasets: [.datasets[] | select(.split == "random")]}' benchmark/supervised
 The pipelines run local Docker images, tagged `<model-folder>:latest`:
 
 ```shell
-docker build -t pls:latest models/pls
+docker build -t pls:latest models/models/pls
 ```
 
 #### Generate `models.json`
@@ -186,7 +187,7 @@ builds, runs and produces a scorable prediction set.
 
 The SvelteKit website in [src/](src/) is deployed to GitHub Pages on every push to
 `main` ([deploy.yml](.github/workflows/deploy.yml)). It reads the model cards in
-`models/*/README.md`, `benchmark/metrics.csv`, and the dataset metadata in
+`models/models/*/README.md`, `benchmark/metrics.csv`, and the dataset metadata in
 `static/manifests.json`, which
 [sync-datasets.yml](.github/workflows/sync-datasets.yml) pulls from Hugging Face
 every six hours. Dataset pages also read `static/histograms.json`, which nothing

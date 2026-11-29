@@ -13,7 +13,8 @@ ProteinGym2 benchmark: DVC pipelines that benchmark the model zoo, and a website
 
 - The model zoo is a **separate repository**,
   [proteingym-models](https://github.com/ProteinGym/proteingym-models), mounted here as a
-  git submodule at `models/`. Models are submitted there, never in this repository. Run
+  git submodule at `models/`, with the model folders under `models/models/`. Models are
+  submitted there, never in this repository. Run
   `git submodule update --init models` after cloning.
 - Models run through [evedesign](https://github.com/evedesignbio/evedesign) (read its
   `evedesign/model.py` and `evedesign/proteingym.py` for the model API and dataset
@@ -55,7 +56,7 @@ pip install -r requirements.txt                       # Python env (DVC, protein
 git submodule update --init models                    # fetch the model zoo
 python -m scripts.generate_models_list                # regenerate models.json from cards
 python -m scripts.generate_models_list --check        # fail if the lists have drifted
-cd models/<model> && uv run pytest                    # model unit tests
+cd models/models/<model> && uv run pytest             # model unit tests
 npm install && npm run dev                            # website
 npm run check && npm run lint                         # type check + lint (gated by CI)
 node scripts/normalize.test.ts && node scripts/stats.test.ts   # website stats tests
