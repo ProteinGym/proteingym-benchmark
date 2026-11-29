@@ -101,20 +101,20 @@ jobs:
             # reliably create origin/<branch>.
             git -C models fetch --no-tags origin "$BASE_REF"
             changed_files=$(git -C models diff --name-only FETCH_HEAD...HEAD)
-            # Keep only top-level directories that are really model folders, so
-            # a pull request touching .github/ or docs/ does not look like one.
-            # A model folder is a model card plus a Dockerfile: the card is what
-            # generate_models_list reads, the Dockerfile what we build. Anything
-            # with only one of the two cannot be validated, so skip it here
+            # Keep only folders under the zoo's models/ that are really model
+            # folders, so a pull request touching .github/ or docs/ does not look
+            # like one. A model folder is a model card plus a Dockerfile: the card
+            # is what generate_models_list reads, the Dockerfile what we build.
+            # Anything with only one of the two cannot be validated, so skip it
             #
-            # `|| true`: grep exits 1 for a pull request that touches only
-            # root-level files, and the filter exits 1 when its last candidate
-            # is not a model folder. Under `set -e -o pipefail` either would
-            # kill this step instead of yielding empty list
-            changed=$(echo "$changed_files" | grep -oE '^[^/]+/' | sed 's#/$##' \
+            # `|| true`: grep exits 1 for a pull request that touches no model
+            # folder at all, and the filter exits 1 when its last candidate is
+            # not a model folder. Under `set -e -o pipefail` either would kill
+            # this step instead of yielding empty list
+            changed=$(echo "$changed_files" | grep -oE '^models/[^/]+/' | cut -d/ -f2 \
                       | sort -u \
                       | while read -r d; do
-                          if [ -f "models/$d/Dockerfile" ] && [ -f "models/$d/README.md" ]; then
+                          if [ -f "models/models/$d/Dockerfile" ] && [ -f "models/models/$d/README.md" ]; then
                             echo "$d"
                           fi
                         done | paste -sd, - || true)
@@ -140,8 +140,8 @@ jobs:
           # validated nothing.
           if [ "$changed" != NONE ]; then
             for model_name in ${changed//,/ }; do
-              if [ ! -f "models/$model_name/Dockerfile" ] || [ ! -f "models/$model_name/README.md" ]; then
-                echo "::error::'$model_name' is not a model folder: models/$model_name needs a Dockerfile and a README.md"
+              if [ ! -f "models/models/$model_name/Dockerfile" ] || [ ! -f "models/models/$model_name/README.md" ]; then
+                echo "::error::'$model_name' is not a model folder: models/models/$model_name needs a Dockerfile and a README.md"
                 exit 1
               fi
             done
@@ -165,7 +165,7 @@ jobs:
           set -euo pipefail
           patterns=""
           for model_name in ${CHANGED_MODELS//,/ }; do
-            patterns="${patterns:+$patterns,}$model_name/**"
+            patterns="${patterns:+$patterns,}models/$model_name/**"
           done
           git -C models lfs pull --include="$patterns"
 
@@ -221,7 +221,7 @@ jobs:
           # One model at a time: build (or pull) it, run the pipeline, then
           # delete the image before moving on. Building every image up front and
           # only then running dvc exhausts the runner's disk.
-          for model_folder in models/*/; do
+          for model_folder in models/models/*/; do
             # Same pair as the scope step above: card + Dockerfile.
             [ -f "${model_folder}Dockerfile" ] && [ -f "${model_folder}README.md" ] \
               || continue
@@ -233,7 +233,7 @@ jobs:
             esac
 
             echo "::group::${model_name}"
-            hash=$(git -C models ls-files -s "$model_name" | git hash-object --stdin)
+            hash=$(git -C models ls-files -s "models/$model_name" | git hash-object --stdin)
             hash=${hash:0:12}
             remote="${REGISTRY}/${OWNER}/${model_name}:${hash}"
 

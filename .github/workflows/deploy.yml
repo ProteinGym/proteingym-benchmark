@@ -28,7 +28,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          # The website globs /models/*/README.md at build time, and the model
+          # The website globs /models/models/*/README.md at build time, and the
           # cards live in the proteingym-models submodule. Without this the site
           # builds with no models at all.
           submodules: recursive

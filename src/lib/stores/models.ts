@@ -2,7 +2,7 @@ import { writable } from "svelte/store";
 import type { Model, ModelFrontmatter } from "$lib/types/model";
 import matter from "front-matter";
 
-const modelFiles = import.meta.glob("/models/*/README.md", {
+const modelFiles = import.meta.glob("/models/models/*/README.md", {
   query: "?raw",
   import: "default",
 });
@@ -16,9 +16,9 @@ function createModelsStore() {
     const models = await Promise.all(
       modelEntries.map(async ([path, loader]) => {
         try {
-          // Example: Extract slug from path: '/models/esm/README.md' -> 'esm'
-          // The list is after path.split("/"): ['', 'models', 'esm', 'README.md']
-          const slug = path.split("/")[2];
+          // '/models/models/esm/README.md' -> 'esm': the submodule mounts at
+          // models/ and the zoo is its models/ subfolder
+          const slug = path.split("/")[3];
 
           const markdown = (await loader()) as string;
           const parsedMarkdown = matter<ModelFrontmatter>(markdown);
