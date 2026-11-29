@@ -7,6 +7,7 @@
   import {
     bestSizes,
     datasetMeta,
+    defaultMetric,
     FAMILIES,
     familyColor,
     lowerIsBetter,
@@ -39,7 +40,7 @@
   let byPaper = $state(saved.byPaper);
   let metric = $state(saved.metric);
   let metrics = $derived(metricColumns(rawData));
-  let activeMetric = $derived(metrics.includes(metric) ? metric : metrics.includes('spearman') ? 'spearman' : metrics[0] ?? '');
+  let activeMetric = $derived(metrics.includes(metric) ? metric : defaultMetric(metrics));
   let lowerBetter = $derived(lowerIsBetter(activeMetric));
   // +1 when higher scores are better; multiplying by it makes "larger" mean "better" for sorting
   let sign = $derived(lowerBetter ? -1 : 1);

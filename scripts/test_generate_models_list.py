@@ -6,12 +6,14 @@ import pytest
 
 from scripts.generate_models_list import ModelCardError, collect, main
 
-CARD = "---\nname: {name}\ntags: {tags}\n---\n\nbody\n"
+CARD = "---\nname: {name}\ntags: {tags}\n{extra}---\n\nbody\n"
 
 
-def card(tmp_path, folder, name, tags):
+def card(tmp_path, folder, name, tags, extra=""):
     (tmp_path / folder).mkdir()
-    (tmp_path / folder / "README.md").write_text(CARD.format(name=name, tags=tags))
+    (tmp_path / folder / "README.md").write_text(
+        CARD.format(name=name, tags=tags, extra=extra)
+    )
 
 
 def test_tags_pick_the_setting_and_the_id_comes_from_the_card(tmp_path):
@@ -104,3 +106,23 @@ def test_validate_cannot_be_combined_with_only(monkeypatch):
         main()
 
     assert exc.value.code == 2  # argparse usage error
+
+
+def test_a_card_may_omit_family(tmp_path):
+    card(tmp_path, "a", "a", '["zero-shot"]')
+
+    assert collect(None, tmp_path)["zero_shot"] == [{"name": "a", "image": "a:latest"}]
+
+
+def test_an_unknown_family_is_rejected(tmp_path):
+    # a typo would otherwise only show up as a grey dot on the leaderboard
+    card(tmp_path, "a", "a", '["zero-shot"]', extra="family: plm\n")
+
+    with pytest.raises(ModelCardError, match="family 'plm' is not one of"):
+        collect(None, tmp_path)
+
+
+def test_a_known_family_is_accepted(tmp_path):
+    card(tmp_path, "a", "a", '["zero-shot"]', extra="family: pLM\n")
+
+    assert collect(None, tmp_path)["zero_shot"] == [{"name": "a", "image": "a:latest"}]

@@ -20,6 +20,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 MODELS_DIR = REPO_ROOT / "models" / "models"
 # card tag -> directory under benchmark/
 SETTINGS = {"zero-shot": "zero_shot", "supervised": "supervised"}
+# Leaderboard groupings a card may claim; the colours live in src/lib/benchmark.ts.
+# A card without one plots grey.
+FAMILIES = {"Sequence-structure", "MSA", "pLM", "Structure", "Baseline"}
 
 
 class ModelCardError(Exception):
@@ -55,6 +58,12 @@ def collect(
                 f"{models_dir / claimed_by[card.name] / 'README.md'}"
             )
         claimed_by[card.name] = folder
+
+        family = getattr(card, "family", None)
+        if family is not None and family not in FAMILIES:
+            raise ModelCardError(
+                f"{path}: family {family!r} is not one of {sorted(FAMILIES)}"
+            )
 
         tags = getattr(card, "tags", None) or []
         settings = [setting for tag, setting in SETTINGS.items() if tag in tags]

@@ -7,6 +7,7 @@
   import {
     bestSizes,
     datasetMeta,
+    defaultMetric,
     FAMILIES,
     familyColor,
     lowerIsBetter,
@@ -48,7 +49,7 @@
   let metric = $state(saved.metric);
   $effect(() => benchmarkView.update((v) => ({ ...v, metric, byProtein, byPaper, sizes })));
   let metrics = $derived(metricColumns(rawData));
-  let activeMetric = $derived(metrics.includes(metric) ? metric : metrics.includes('spearman') ? 'spearman' : metrics[0] ?? '');
+  let activeMetric = $derived(metrics.includes(metric) ? metric : defaultMetric(metrics));
   let lowerBetter = $derived(lowerIsBetter(activeMetric));
   let sign = $derived(lowerBetter ? -1 : 1); // flips "higher mean first" for lower-is-better metrics
   let symbol = $derived(metricSymbol(activeMetric));
