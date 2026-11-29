@@ -50,14 +50,19 @@ export const normalizationKeys =
     paper: meta.get(dataset)?.paper ?? dataset,
   });
 
-const KEY_COLUMNS = ["game", "model", "dataset", "split"];
+const KEY_COLUMNS = ["game", "model", "dataset", "split", "target"];
 
-/** Every metrics.csv column besides the keys that holds numbers (text columns like `target` are skipped). */
+/** metrics.csv names a metric `<stage>_<metric>`, e.g. test_spearman. */
+const STAGE = /^(test|train_available|full_dataset)_/;
+
+/** Every metrics.csv column besides the keys that holds numbers. */
 export function metricColumns(rows: MetricRow[]): string[] {
   const columns = rows.length ? Object.keys(rows[0]) : [];
   return columns.filter(
     (c) =>
       !KEY_COLUMNS.includes(c) &&
+      // `_std` is the spread of another column, not something to rank by
+      !c.endsWith("_std") &&
       rows.some((r) => Number.isFinite(parseFloat(r[c]))),
   );
 }
@@ -65,11 +70,19 @@ export function metricColumns(rows: MetricRow[]): string[] {
 // shortcut: direction is guessed from the name; list metrics explicitly if one breaks the pattern.
 export const lowerIsBetter = (metric: string) =>
   /(^|_)(mse|rmse|mae|loss|error|std)(_|$)/i.test(metric);
-/** Short name for headers ("Mean ρ") and the full one for axes ("Spearman ρ"). */
+/** Short name for headers ("Mean ρ"), where the chosen metric is already known. */
 export const metricSymbol = (metric: string) =>
-  metric === "spearman" ? "ρ" : metric.replaceAll("_", " ");
-export const metricName = (metric: string) =>
-  metric === "spearman" ? "Spearman ρ" : metric.replaceAll("_", " ");
+  metric.replace(STAGE, "") === "spearman" ? "ρ" : metric.replaceAll("_", " ");
+/** Full name for axes and the metric picker, which must tell the stages apart. */
+export const metricName = (metric: string) => {
+  const stage = metric.match(STAGE)?.[1];
+  const bare = metric.replace(STAGE, "");
+  const name = bare === "spearman" ? "Spearman ρ" : bare.replaceAll("_", " ");
+  return stage ? `${name} (${stage.replaceAll("_", " ")})` : name;
+};
+/** Spearman under whichever stage prefix the CSV uses, else the first metric. */
+export const defaultMetric = (metrics: string[]) =>
+  metrics.find((m) => m.replace(STAGE, "") === "spearman") ?? metrics[0] ?? "";
 
 /** model -> dataset -> score for one setting/split/metric, skipping missing scores. */
 export function scoresByModel(
