@@ -10,8 +10,8 @@ model_class: "proteingym.models.poet.model:PoET"
 tags: ["zero-shot"]
 
 # NOTE: PoET is GPU-only. The wrapper calls .cuda()/.half() directly and takes
-# no \`device\` hyperparameter, so unlike every other model in this zoo it cannot
-# run on CPU and will fail in CPU-only CI. Run it with \`docker run --gpus all\`
+# no \`device\` hyperparameter, so it cannot run on CPU and will fail in CPU-only
+# CI (progen3 is the only other GPU-only model). Run it with \`docker run --gpus all\`
 # (or \`singularity run --nv\`).
 
 # Multi-target support flag
@@ -28,8 +28,8 @@ hyper_parameters:
 # Model Card for PoET (evedesign-wrapped)
 
 > [!IMPORTANT]
-> **PoET requires a GPU.** Unlike the other models in this zoo it takes no
-> \`device\` hyperparameter: the wrapper moves the model and its tensors with
+> **PoET requires a GPU.** It takes no \`device\` hyperparameter at all: the
+> wrapper moves the model and its tensors with
 > \`.cuda()\` and runs in half precision, so there is no CPU code path. Run it
 > with \`docker run --gpus all ...\` or \`singularity run --nv ...\`. It therefore
 > cannot pass the CPU-only CI validation run.
