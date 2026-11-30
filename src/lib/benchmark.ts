@@ -166,16 +166,11 @@ export function summarize(
   };
 }
 
-// Size family: ESM2_8M_UR50D and ESM2_3B_UR50D both belong to ESM2_UR50D.
-/** Families whose variants differ in capacity but carry no `_<num>M/B` suffix to strip. */
-const PREFIX_FAMILIES: [RegExp, string][] = [
-  [/^SaProt/i, "SaProt"], // also differ in structure source (AF2 / PDB / AFDB)
-  [/^ProSST/i, "ProSST"], // _20 .. _4096 are structure-token vocabulary sizes, not parameter counts
-  [/^Tranception/i, "Tranception"], // Small / Medium / Large
-];
-export const sizeFamily = (model: string) =>
-  PREFIX_FAMILIES.find(([re]) => re.test(model))?.[1] ??
-  model.replace(/_\d+(\.\d+)?[MB](?=_|$)/i, "");
+/** The model card a metrics.csv name belongs to: `esm2 (650M)` -> `esm2`. */
+export const modelSlug = (model: string) => model.replace(/\s*\(.*\)$/, "");
+
+/** Variant group: every `<card> (variant)` row belongs to that card. */
+export const sizeFamily = modelSlug;
 
 /** Keep the first (best, given best-first input) member of each size family. */
 export const bestSizes = <T extends { model: string }>(ordered: T[]) =>

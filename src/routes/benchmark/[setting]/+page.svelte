@@ -4,6 +4,7 @@
   import HelpTip from '$lib/components/HelpTip.svelte';
   import { benchmarkStore } from '$lib/stores/benchmark';
   import { datasetsStore } from '$lib/stores/datasets';
+  import { modelsStore } from '$lib/stores/models';
   import {
     bestSizes,
     datasetMeta,
@@ -14,6 +15,7 @@
     metricColumns,
     metricName,
     metricSymbol,
+    modelSlug,
     normalizationKeys,
     scoresByModel,
     SETTINGS,
@@ -50,6 +52,8 @@
   let activeSplit = $derived(split || splits[0] || '');
 
   let metaOf = $derived(datasetMeta($datasetsStore));
+  // only link a name whose card is actually in the models submodule
+  let cardSlugs = $derived(new Set($modelsStore.map((m) => m.slug)));
   const phenotype = (dataset: string) => metaOf.get(dataset)?.phenotype ?? 'unknown';
   let byModel = $derived(scoresByModel(rawData, setting, activeSplit, activeMetric));
   let keys = $derived(normalizationKeys(metaOf));
@@ -305,7 +309,13 @@ Each model is tested against the best separately, with no correction for compari
               <tr class="hover:bg-gray-50">
                 <td class="pl-6 pr-2 py-2.5 whitespace-nowrap">
                   <span class="inline-block w-2.5 h-2.5 mr-2 rounded-sm border border-gray-500 align-[-1px]" style="background: {familyColor(r.model)}"></span>
-                  <span class="font-medium text-gray-900">{r.model}</span>
+                  {#if cardSlugs.has(modelSlug(r.model))}
+                    <a
+                      href="{base}/model/{modelSlug(r.model)}"
+                      class="font-medium text-gray-900 hover:text-blue-700 hover:underline">{r.model}</a>
+                  {:else}
+                    <span class="font-medium text-gray-900">{r.model}</span>
+                  {/if}
                 </td>
                 <td class="px-2 py-2.5 text-right font-mono tabular-nums {r.mean === best.mean ? 'font-bold text-gray-900' : 'text-gray-700'}">{fmt(r.mean)}</td>
                 {@render deltaCell(r.delta)}
