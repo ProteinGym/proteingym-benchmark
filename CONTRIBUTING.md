@@ -44,8 +44,8 @@ produces one, so that reviewers and CI can run an end-to-end sanity
 check without depending on the contributor's original training run or
 infrastructure. Large pretrained backbones (ESM, MSA Transformer,
 etc.) are fine to depend on, but the *model-specific* weights (the
-part you trained) should be small enough to check into the repo (via
-[DVC](https://dvc.org/)) or to reproduce quickly during the build.
+part you trained) should be small enough to check into your model folder
+or to reproduce quickly during the build.
 
 ### 3. No external network access
 
@@ -127,7 +127,7 @@ Relative paths are resolved from the setting folder.
 You never write this by hand: it is generated from the model cards.
 
 ```shell
-python -m scripts.generate_models_list              # every model, both games
+python -m scripts.generate_models_list              # every model, both settings
 python -m scripts.generate_models_list --only pls   # restrict to one folder
 ```
 
@@ -201,7 +201,7 @@ Before pushing:
 - [ ] `ENTRYPOINT` is `["uv", "run", "evedesign-proteingym"]`; no `__main__.py` is vendored
 
 You do **not** need to touch `benchmark/<setting>/models.json`; CI derives it from
-your model card.
+your model card. The committed list is only the pipelines' demo.
 
 ## Static website
 

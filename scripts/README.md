@@ -15,12 +15,15 @@ from the model cards in `models/models/`. The card is the single source of truth
 or `supervised`), and the image is always `<model-folder>:latest`.
 
 ```shell
-python -m scripts.generate_models_list                   # both games, every model
-python -m scripts.generate_models_list --only esm2,pls   # restrict to these folders
-python -m scripts.generate_models_list --check           # non-zero if lists have drifted
+python -m scripts.generate_models_list                      # both settings, every model
+python -m scripts.generate_models_list --only esm2,pls      # restrict to these folders
+python -m scripts.generate_models_list --check --only a,b   # non-zero if those drifted
+python -m scripts.generate_models_list --validate           # parse every card, write nothing
 ```
 
-Regenerate after bumping the `models` submodule. `--only` is what
+The committed lists are the demo the pipelines ship with (`blosum62` zero-shot,
+`pls` supervised), not the published set — regenerate them with the `--only` you
+want to benchmark. `--only` is what
 [validate-model.yml](../.github/workflows/validate-model.yml) uses to synthesise
 an ephemeral list covering just the models a pull request touched -- which is why
 submitting a model to
@@ -34,19 +37,19 @@ covers the derivation.
 ## generate_datasets_list.py
 
 Builds `benchmark/supervised/datasets.json` and `benchmark/zero_shot/datasets.json`
-with one entry per dataset, split and target found in `datasets/splits/*.splits.pgdata`.
-Run it from the repository root:
+from `datasets/splits/*.splits.pgdata`, with paths relative to the setting folder.
+Supervised gets one entry per dataset, split and target; zero-shot gets one per
+dataset and target, because its scores ignore the split. Run it from the
+repository root:
 
 ```shell
 python scripts/generate_datasets_list.py
 ```
 
 > [!NOTE]
-> It also writes `static/datasets-list.json` and `static/datasets/*.lock`. The
-> website no longer reads those files; dataset pages use `static/manifests.json`,
-> which the [sync-datasets](../.github/workflows/sync-datasets.yml) workflow
-> pulls from Hugging Face, and `static/histograms.json`, which nothing generates
-> yet (see [CONTRIBUTING.md](../CONTRIBUTING.md#static-website)).
+> An unreadable archive is skipped with a warning, and the run then exits
+> non-zero: the lists are still written, but a dataset silently vanishing from
+> the benchmark matrix is worse than a loud failure.
 
 ## histograms.py
 
@@ -63,12 +66,13 @@ Typer CLI used by the DVC pipelines after metrics are calculated (see
 - `aggregate` – combines the per-fold metric JSON files of one dataset/model/split/target
   into a single `*_aggregated.json` (mean and standard deviation per score mode).
 - `generate-csv` – merges all `*_aggregated.json` files into
-  [benchmark/metrics.csv](../benchmark/metrics.csv).
+  `benchmark/<setting>/metrics.csv`. Not the published
+  [benchmark/metrics.csv](../benchmark/metrics.csv) the website reads.
 
 ```shell
 PYTHONPATH=. python -m scripts.utils generate-csv \
   --metric-dir benchmark/zero_shot/metric \
-  --output-path benchmark/metrics.csv \
+  --output-path benchmark/zero_shot/metrics.csv \
   --setting zero_shot
 ```
 

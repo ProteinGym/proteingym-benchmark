@@ -28,9 +28,10 @@ ProteinGym2 benchmark: DVC pipelines that benchmark the model zoo, and a website
   `datasets.json` and `models.json`. Run with `dvc repro benchmark/<setting>/dvc.yaml --single-item`.
 - `models.json` is **generated from the model cards** by
   `scripts/generate_models_list.py` — don't hand-edit it. A card's `name` is the model id
-  and its `tags` pick the setting. Regenerate after bumping the `models` submodule; CI
-  synthesises an ephemeral list limited to the models a pull request touched, which is why
-  a model submission needs no change here.
+  and its `tags` pick the setting. The committed lists are the pipelines' demo
+  (`blosum62` / `pls`), not the published set: regenerate with your own `--only` to
+  benchmark what you want. CI synthesises an ephemeral list limited to the models a
+  pull request touched, which is why a model submission needs no change here.
 - CI is `.github/workflows/validate-model.yml`, a reusable workflow. proteingym-models
   calls it on its own pull requests (scoped to the model folders that PR changed); on
   pull requests here it validates a representative pair (`blosum62` + `pls`), and a
@@ -40,7 +41,7 @@ ProteinGym2 benchmark: DVC pipelines that benchmark the model zoo, and a website
   summary — a fork's pull request cannot be commented on.
 - The `models` pin is an exact commit (a submodule cannot hold a branch).
   `.github/workflows/bump-models-pin.yml` fast-forwards it to proteingym-models' `main`,
-  regenerates `models.json` and opens a pull request — never a push to `main`, so the new
+  validates every card and opens a pull request — never a push to `main`, so the new
   zoo is validated before the website is rebuilt from it. `.gitmodules` carries
   `branch = main` for `git submodule update --remote`.
 - Images are tagged `<model-folder>:latest`; the model card is baked into the image at
@@ -54,8 +55,9 @@ ProteinGym2 benchmark: DVC pipelines that benchmark the model zoo, and a website
 ```shell
 pip install -r requirements.txt                       # Python env (DVC, proteingym-base)
 git submodule update --init models                    # fetch the model zoo
-python -m scripts.generate_models_list                # regenerate models.json from cards
-python -m scripts.generate_models_list --check        # fail if the lists have drifted
+python -m scripts.generate_models_list --only blosum62,pls   # rewrite the committed demo
+python -m scripts.generate_models_list                       # every card, for a full run
+python -m scripts.generate_models_list --validate            # parse every card, write nothing
 cd models/models/<model> && uv run pytest             # model unit tests
 npm install && npm run dev                            # website
 npm run check && npm run lint                         # type check + lint (gated by CI)

@@ -1,22 +1,10 @@
 {
   "datasets": [
     {
-      "name": "A0A1I9GEU1_NEIME_Kennouche_2019",
-      "input_filename": "../../datasets/splits/A0A1I9GEU1_NEIME_Kennouche_2019.splits.pgdata",
-      "split": "modulo",
-      "target": "Activity"
-    },
-    {
-      "name": "A0A1I9GEU1_NEIME_Kennouche_2019",
-      "input_filename": "../../datasets/splits/A0A1I9GEU1_NEIME_Kennouche_2019.splits.pgdata",
-      "split": "contiguous",
-      "target": "Activity"
-    },
-    {
-      "name": "A0A1I9GEU1_NEIME_Kennouche_2019",
-      "input_filename": "../../datasets/splits/A0A1I9GEU1_NEIME_Kennouche_2019.splits.pgdata",
+      "name": "Dummy_test_P0DX94",
+      "input_filename": "../../datasets/splits/Dummy_test_P0DX94.splits.pgdata",
       "split": "random",
-      "target": "Activity"
+      "target": "charge"
     }
   ]
 }

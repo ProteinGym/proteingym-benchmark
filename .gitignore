@@ -8,6 +8,11 @@ __pycache__/
 # Node
 node_modules
 
+# DVC: a pipeline run is local
+benchmark/*/dvc.lock
+benchmark/*/metrics.csv
+benchmark/*/metric/
+
 # Output
 .output
 .vercel

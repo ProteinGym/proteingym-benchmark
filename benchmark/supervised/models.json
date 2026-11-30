@@ -1,28 +1,8 @@
 {
   "models": [
     {
-      "name": "ritaregressor",
-      "image": "huggingface-regressor:latest"
-    },
-    {
-      "name": "kermut",
-      "image": "kermut:latest"
-    },
-    {
-      "name": "pkermut",
-      "image": "pkermut:latest"
-    },
-    {
       "name": "pls",
       "image": "pls:latest"
-    },
-    {
-      "name": "proteinnpt",
-      "image": "proteinnpt:latest"
-    },
-    {
-      "name": "prott5",
-      "image": "prott5:latest"
     }
   ]
 }

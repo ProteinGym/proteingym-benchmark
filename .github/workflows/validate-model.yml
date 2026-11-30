@@ -192,8 +192,8 @@ jobs:
         run: |
           cp .github/workflows/ci_datasets.json benchmark/supervised/datasets.json
           cp .github/workflows/ci_datasets.json benchmark/zero_shot/datasets.json
-          # Start from an empty metrics.csv so the report covers only this run.
-          rm -f benchmark/metrics.csv
+          # Start from empty metric CSVs so the report covers only this run.
+          rm -f benchmark/*/metrics.csv
 
       - name: Log in to GitHub Container Registry
         if: steps.scope.outputs.changed_models != 'NONE'
@@ -301,13 +301,14 @@ jobs:
 
           import polars as pl
 
-          path = Path("benchmark/metrics.csv")
-          # A run that failed before scoring leaves no file.
-          if not path.exists() or path.stat().st_size == 0:
+          # A run that failed before scoring leaves no file. The two settings
+          # report different score modes, hence diagonal.
+          paths = [p for p in sorted(Path("benchmark").glob("*/metrics.csv")) if p.stat().st_size]
+          if not paths:
               print("_No metrics were produced._")
               raise SystemExit
 
-          df = pl.read_csv(path)
+          df = pl.concat([pl.read_csv(p) for p in paths], how="diagonal_relaxed")
           if df.height == 0:
               print("_No metrics were produced._")
               raise SystemExit

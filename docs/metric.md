@@ -61,4 +61,6 @@ Each `calculate_metric` stage writes a JSON file under
 `aggregate_metrics` then combines the folds into
 `<dataset>_<model>_<split>_<target>_aggregated.json` (mean and `_std` per metric
 and score mode), and `generate_metrics_csv` merges those into
-[benchmark/metrics.csv](../benchmark/metrics.csv), which the website reads.
+`benchmark/<setting>/metrics.csv`, which is git-ignored. The published
+[benchmark/metrics.csv](../benchmark/metrics.csv) that the website reads is
+committed separately; no run overwrites it.

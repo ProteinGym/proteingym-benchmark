@@ -27,7 +27,7 @@ it also runs on pull requests here. It:
    card** with [scripts/generate_models_list.py](scripts/generate_models_list.py),
    runs `dvc repro`, and deletes the image before the next model. Building every
    image before running anything exhausts the runner's disk,
-5. writes `benchmark/metrics.csv` to the job summary and, when the token can
+5. writes the run's `benchmark/<setting>/metrics.csv` to the job summary and, when the token can
    write (so not for a fork's pull request), also posts it as a PR comment.
    It reports either way, and fails the run if any model failed.
 
@@ -47,7 +47,7 @@ therefore never reaches this repository on its own.
 
 [bump-models-pin.yml](.github/workflows/bump-models-pin.yml) closes that gap. It
 fast-forwards the pin to proteingym-models' `main`, regenerates
-`benchmark/*/models.json` from the new cards, and opens (or updates) a single
+checks every card in the new zoo still parses, and opens (or updates) a single
 pull request on `__ci_bump_models_pin__` — a deliberately unlovely name, so
 nobody mistakes the branch for someone's work. It deliberately does **not**
 push to `main`: as a pull request the bump touches the submodule path, which makes
@@ -84,9 +84,9 @@ in one place and the other stops listening.
 To bump by hand instead, from a checkout of this repository:
 
 ```shell
-git submodule update --remote models      # follows submodule.models.branch
-python -m scripts.generate_models_list    # the lists come from the new cards
-git add models benchmark/*/models.json
+git submodule update --remote models                 # follows submodule.models.branch
+python -m scripts.generate_models_list --validate    # every new card still parses
+git add models
 ```
 
 > [!NOTE]

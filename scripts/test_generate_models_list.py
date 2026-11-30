@@ -1,5 +1,6 @@
 """Checks the model card -> models.json derivation."""
 
+import json
 import sys
 
 import pytest
@@ -76,13 +77,12 @@ def test_an_unchecked_out_submodule_fails_loudly(tmp_path):
         collect(None, tmp_path)
 
 
-def test_check_cannot_be_combined_with_only(monkeypatch):
-    monkeypatch.setattr(sys, "argv", ["generate_models_list", "--check", "--only", "a"])
-
-    with pytest.raises(SystemExit) as exc:
-        main()
-
-    assert exc.value.code == 2  # argparse usage error
+def test_the_committed_demo_is_one_model_per_setting():
+    # the default `dvc repro` has to run on a laptop, not pull 28 images
+    for setting, expected in (("zero_shot", "blosum62"), ("supervised", "pls")):
+        path = REPO_ROOT / "benchmark" / setting / "models.json"
+        models = json.loads(path.read_text())["models"]
+        assert [m["image"] for m in models] == [f"{expected}:latest"], models
 
 
 def test_only_cannot_see_a_clash_in_a_folder_it_skips(tmp_path):
@@ -133,3 +133,26 @@ def test_metrics_csv_carries_the_columns_the_website_filters_on():
     header = (REPO_ROOT / "benchmark" / "metrics.csv").read_text().splitlines()[0]
     columns = header.lstrip("\ufeff").split(",")
     assert {"setting", "model", "dataset", "split"} <= set(columns), columns
+
+
+def _datasets(setting):
+    path = REPO_ROOT / "benchmark" / setting / "datasets.json"
+    return json.loads(path.read_text())["datasets"], path.parent
+
+
+@pytest.mark.parametrize("setting", ["supervised", "zero_shot"])
+def test_committed_dataset_paths_resolve_from_the_setting_folder(setting):
+    # an absolute path here runs on the author's machine and nowhere else
+    datasets, setting_dir = _datasets(setting)
+    assert datasets
+    for entry in datasets:
+        name = entry["input_filename"]
+        assert not name.startswith("/"), name
+        assert (setting_dir / name).resolve().exists(), name
+
+
+def test_zero_shot_scores_each_dataset_target_once():
+    # the split is ignored zero-shot, so a split dimension is three identical runs
+    datasets, _ = _datasets("zero_shot")
+    keys = [(entry["name"], entry["target"]) for entry in datasets]
+    assert len(keys) == len(set(keys)), keys

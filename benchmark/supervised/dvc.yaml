@@ -83,7 +83,7 @@ stages:
     cmd: >
       PYTHONPATH=$(dvc root) python -m scripts.utils generate-csv
       --metric-dir ${output.metric}
-      --output-path $(dvc root)/benchmark/metrics.csv
+      --output-path metrics.csv
       --setting supervised
     deps:
       - ../../scripts/utils.py
