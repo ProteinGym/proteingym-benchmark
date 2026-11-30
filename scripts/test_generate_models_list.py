@@ -1,6 +1,7 @@
 """Checks the model card -> models.json derivation."""
 
 import json
+import subprocess
 import sys
 
 import pytest
@@ -156,3 +157,14 @@ def test_zero_shot_scores_each_dataset_target_once():
     datasets, _ = _datasets("zero_shot")
     keys = [(entry["name"], entry["target"]) for entry in datasets]
     assert len(keys) == len(set(keys)), keys
+
+
+@pytest.mark.parametrize("setting", ["supervised", "zero_shot"])
+def test_the_lockfile_is_not_git_ignored(setting):
+    # dvc.lock is dvc's own, but dvc refuses a git-ignored one even before
+    # creating it (dvc/dvcfile.py, Lockfile._load), so `dvc repro` would fail
+    path = f"benchmark/{setting}/dvc.lock"
+    ignored = subprocess.run(
+        ["git", "check-ignore", "-q", path], cwd=REPO_ROOT, check=False
+    )
+    assert ignored.returncode == 1, f"{path} is git-ignored; dvc repro cannot run"
