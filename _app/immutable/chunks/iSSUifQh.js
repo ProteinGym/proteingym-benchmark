@@ -1,0 +1,9818 @@
+const _=`game,model,dataset,split,spearman,kendall,top10_recall,top1_recall\r
+zero_shot,esm2 (150M),ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,esm2 (150M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.063582,0.043609,0.104478,0.018519\r
+zero_shot,esm2 (150M),AICDA_HUMAN_Gajula_2014_3cycles,random,0.183192,0.124331,0.142857,0.000000\r
+zero_shot,esm2 (150M),A0A1I9GEU1_NEIME_Kennouche_2019,random,-0.015083,-0.011003,0.118280,0.000000\r
+zero_shot,esm2 (150M),CASP7_HUMAN_Roychowdhury_2020,random,0.632240,0.442687,0.273810,0.000000\r
+zero_shot,esm2 (150M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.234727,0.159754,0.115556,0.000000\r
+zero_shot,esm2 (150M),OXDA_RHOTO_Vanella_2023_activity,random,0.326106,0.221099,0.156250,0.000000\r
+zero_shot,esm2 (150M),KKA2_KLEPN_Melnikov_2014,random,0.484628,0.330601,0.169355,0.020000\r
+zero_shot,esm2 (150M),BLAT_ECOLX_Stiffler_2015,random,0.660517,0.470934,0.274000,0.020000\r
+zero_shot,esm2 (150M),RASK_HUMAN_Weng_2022_abundance,random,0.334120,0.228123,0.197156,0.022989\r
+zero_shot,esm2 (150M),LYAM1_HUMAN_Elazar_2016,random,0.336245,0.228881,0.222222,0.000000\r
+zero_shot,esm2 (150M),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,esm2 (150M),NUD15_HUMAN_Suiter_2020,random,0.459806,0.312577,0.140351,0.000000\r
+zero_shot,esm2 (150M),HXK4_HUMAN_Gersing_2022_activity,random,0.509515,0.346473,0.171529,0.069767\r
+zero_shot,esm2 (150M),F7YBW8_MESOW_Ding_2023,random,0.632528,0.443165,0.388398,0.150000\r
+zero_shot,esm2 (150M),RPC1_LAMBD_Li_2019_low-expression,random,0.363425,0.243663,0.194444,0.000000\r
+zero_shot,esm2 (150M),AMIE_PSEAE_Wrenbeck_2017,random,0.424407,0.293477,0.197432,0.015873\r
+zero_shot,esm2 (150M),S22A1_HUMAN_Yee_2023_abundance,random,0.558275,0.391451,0.237513,0.050505\r
+zero_shot,esm2 (150M),GLPA_HUMAN_Elazar_2016,random,0.453175,0.315222,0.320000,0.000000\r
+zero_shot,esm2 (150M),BLAT_ECOLX_Jacquier_2013,random,0.631871,0.463779,0.202020,0.000000\r
+zero_shot,esm2 (150M),DYR_ECOLI_Nguyen_2023,random,0.563047,0.372876,0.188356,0.000000\r
+zero_shot,esm2 (150M),RPC1_LAMBD_Li_2019_high-expression,random,0.400988,0.273065,0.194444,0.000000\r
+zero_shot,esm2 (150M),TPK1_HUMAN_Weile_2017,random,0.253043,0.168732,0.131661,0.000000\r
+zero_shot,esm2 (150M),CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,esm2 (150M),MK01_HUMAN_Brenan_2016,random,0.195177,0.129858,0.089574,0.000000\r
+zero_shot,esm2 (150M),A0A247D711_LISMN_Stadelmann_2021,random,0.096108,0.063199,0.114458,0.000000\r
+zero_shot,esm2 (150M),CALM1_HUMAN_Weile_2017,random,0.194604,0.130081,0.076923,0.052632\r
+zero_shot,esm2 (150M),CAPSD_AAV2S_Sinai_2021,random,0.203307,0.136052,0.133948,0.004717\r
+zero_shot,esm2 (150M),CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,esm2 (150M),KCNE1_HUMAN_Muhammad_2023_function,random,0.598813,0.423174,0.245690,0.041667\r
+zero_shot,esm2 (150M),F7YBW8_MESOW_Aakre_2015,random,0.047388,0.032338,0.112078,0.000000\r
+zero_shot,esm2 (150M),HSP82_YEAST_Flynn_2019,random,0.175115,0.117266,0.111278,0.000000\r
+zero_shot,esm2 (150M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.430810,0.303454,0.133333,0.000000\r
+zero_shot,esm2 (150M),SC6A4_HUMAN_Young_2021,random,0.502469,0.344312,0.177029,0.008621\r
+zero_shot,esm2 (150M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.392849,0.261764,0.104396,0.000000\r
+zero_shot,esm2 (150M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.378905,0.254403,0.166428,0.042857\r
+zero_shot,esm2 (150M),LGK_LIPST_Klesmith_2015,random,0.390135,0.259916,0.226869,0.012658\r
+zero_shot,esm2 (150M),D7PM05_CLYGR_Somermeyer_2022,random,0.038137,0.025172,0.087684,0.004065\r
+zero_shot,esm2 (150M),SHOC2_HUMAN_Kwon_2022,random,0.267072,0.180614,0.117593,0.036364\r
+zero_shot,esm2 (150M),SUMO1_HUMAN_Weile_2017,random,0.532510,0.362410,0.152941,0.000000\r
+zero_shot,esm2 (150M),AACC1_PSEAI_Dandage_2018,random,0.256396,0.172041,0.165746,0.000000\r
+zero_shot,esm2 (150M),CBS_HUMAN_Sun_2020,random,0.338183,0.231276,0.127424,0.027397\r
+zero_shot,esm2 (150M),HSP82_YEAST_Mishra_2016,random,0.371902,0.254630,0.110855,0.000000\r
+zero_shot,esm2 (150M),A4_HUMAN_Seuma_2022,random,0.367633,0.247725,0.075574,0.000000\r
+zero_shot,esm2 (150M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.151349,0.101009,0.235294,0.000000\r
+zero_shot,esm2 (150M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.289743,0.192618,0.112450,0.000000\r
+zero_shot,esm2 (150M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.314369,0.207708,0.107095,0.000000\r
+zero_shot,esm2 (150M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.620802,0.434056,0.285887,0.040161\r
+zero_shot,esm2 (150M),OPSD_HUMAN_Wan_2019,random,0.518158,0.354619,0.235294,0.000000\r
+zero_shot,esm2 (150M),PTEN_HUMAN_Mighell_2018,random,0.545598,0.383666,0.187328,0.041096\r
+zero_shot,esm2 (150M),CASP3_HUMAN_Roychowdhury_2020,random,0.638751,0.445785,0.165605,0.000000\r
+zero_shot,esm2 (150M),ADRB2_HUMAN_Jones_2020,random,0.474241,0.324115,0.157692,0.012821\r
+zero_shot,esm2 (150M),SPIKE_SARS2_Starr_2020_binding,random,,,,\r
+zero_shot,esm2 (150M),SRC_HUMAN_Nguyen_2022,random,0.387382,0.258294,0.103858,0.029412\r
+zero_shot,esm2 (150M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.362072,0.242619,0.111111,0.000000\r
+zero_shot,esm2 (150M),Q59976_STRSQ_Romero_2015,random,0.518609,0.356195,0.200000,0.000000\r
+zero_shot,esm2 (150M),RL40A_YEAST_Roscoe_2014,random,0.529202,0.366584,0.115942,0.000000\r
+zero_shot,esm2 (150M),SPIKE_SARS2_Starr_2020_expression,random,,,,\r
+zero_shot,esm2 (150M),CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,esm2 (150M),MET_HUMAN_Estevam_2023,random,0.542148,0.365412,0.172222,0.037037\r
+zero_shot,esm2 (150M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.678683,0.489607,0.377236,0.048387\r
+zero_shot,esm2 (150M),CCDB_ECOLI_Adkar_2012,random,0.427174,0.279104,0.084746,0.000000\r
+zero_shot,esm2 (150M),DYR_ECOLI_Thompson_2019,random,0.455039,0.313862,0.160338,0.000000\r
+zero_shot,esm2 (150M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.369804,0.251961,0.208092,0.014286\r
+zero_shot,esm2 (150M),UBC9_HUMAN_Weile_2017,random,0.402572,0.273289,0.143969,0.038462\r
+zero_shot,esm2 (150M),PPM1D_HUMAN_Miller_2022,random,0.463613,0.319867,0.159696,0.025316\r
+zero_shot,esm2 (150M),NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (150M),BLAT_ECOLX_Deng_2012,random,0.469066,0.316077,0.268000,0.100000\r
+zero_shot,esm2 (150M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.370733,0.252594,0.157143,0.000000\r
+zero_shot,esm2 (150M),PRKN_HUMAN_Clausen_2023,random,0.363121,0.253462,0.224886,0.125000\r
+zero_shot,esm2 (150M),RASH_HUMAN_Bandaru_2017,random,0.486894,0.338553,0.156051,0.000000\r
+zero_shot,esm2 (150M),DLG4_HUMAN_Faure_2021,random,0.724443,0.517443,0.369628,0.085714\r
+zero_shot,esm2 (150M),HEM3_HUMAN_Loggerenberg_2023,random,0.403005,0.285438,0.182777,0.052632\r
+zero_shot,esm2 (150M),TADBP_HUMAN_Bolognesi_2019,random,0.020586,0.014680,0.100000,0.083333\r
+zero_shot,esm2 (150M),MTH3_HAEAE_RockahShmuel_2015,random,0.402187,0.285747,0.140449,0.000000\r
+zero_shot,esm2 (150M),PTEN_HUMAN_Matreyek_2021,random,0.461936,0.318965,0.157171,0.019608\r
+zero_shot,esm2 (150M),CCDB_ECOLI_Tripathi_2016,random,0.431321,0.367589,0.149701,0.000000\r
+zero_shot,esm2 (150M),ESTA_BACSU_Nutschel_2020,random,0.262689,0.180032,0.220183,0.181818\r
+zero_shot,esm2 (150M),PAI1_HUMAN_Huttinger_2021,random,0.438692,0.297614,0.209346,0.000000\r
+zero_shot,esm2 (150M),UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,esm2 (150M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.073100,0.049034,0.140426,0.000000\r
+zero_shot,esm2 (150M),HIS7_YEAST_Pokusaeva_2019,random,0.424190,0.310458,0.179244,0.016324\r
+zero_shot,esm2 (150M),PPARG_HUMAN_Majithia_2016,random,0.470715,0.312408,0.137787,0.010417\r
+zero_shot,esm2 (150M),OXDA_RHOTO_Vanella_2023_expression,random,0.297518,0.204248,0.150665,0.029412\r
+zero_shot,esm2 (150M),P53_HUMAN_Kotler_2018,random,0.628442,0.440820,0.238095,0.090909\r
+zero_shot,esm2 (150M),R1AB_SARS2_Flynn_2022,random,0.078501,0.051873,0.073298,0.017241\r
+zero_shot,esm2 (150M),ACE2_HUMAN_Chan_2020,random,0.215581,0.146037,0.107623,0.000000\r
+zero_shot,esm2 (150M),BLAT_ECOLX_Firnberg_2014,random,0.648544,0.470197,0.323591,0.041667\r
+zero_shot,esm2 (150M),P84126_THETH_Chan_2017,random,0.558459,0.392075,0.355263,0.187500\r
+zero_shot,esm2 (150M),Q6WV12_9MAXI_Somermeyer_2022,random,0.010792,0.006604,0.072293,0.000000\r
+zero_shot,esm2 (150M),SERC_HUMAN_Xie_2023,random,0.529460,0.365148,0.140625,0.050000\r
+zero_shot,esm2 (150M),NCAP_I34A1_Doud_2015,random,0.020403,0.014046,0.096093,0.010526\r
+zero_shot,esm2 (150M),TRPC_SACS2_Chan_2017,random,0.618188,0.432133,0.401316,0.062500\r
+zero_shot,esm2 (150M),PABP_YEAST_Melamed_2013,random,0.634028,0.457008,0.210024,0.007937\r
+zero_shot,esm2 (150M),GFP_AEQVI_Sarkisyan_2016,random,0.103590,0.069445,0.078886,0.003861\r
+zero_shot,esm2 (150M),CCR5_HUMAN_Gill_2023,random,0.376656,0.246746,0.149837,0.016129\r
+zero_shot,esm2 (150M),GDIA_HUMAN_Silverstein_2021,random,0.447326,0.306353,0.120690,0.000000\r
+zero_shot,esm2 (150M),RL40A_YEAST_Mavor_2016,random,0.481679,0.328594,0.190476,0.000000\r
+zero_shot,esm2 (150M),OTC_HUMAN_Lo_2023,random,0.497939,0.356712,0.343949,0.000000\r
+zero_shot,esm2 (150M),TAT_HV1BR_Fernandes_2016,random,-0.005330,-0.003282,0.082278,0.062500\r
+zero_shot,esm2 (150M),IF1_ECOLI_Kelsic_2016,random,0.576281,0.388923,0.262774,0.000000\r
+zero_shot,esm2 (150M),RNC_ECOLI_Weeks_2023,random,0.587959,0.406171,0.135514,0.046512\r
+zero_shot,esm2 (150M),HMDH_HUMAN_Jiang_2019,random,0.317079,0.214169,0.136418,0.005917\r
+zero_shot,esm2 (150M),KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,esm2 (150M),A4GRB6_PSEAI_Chen_2020,random,0.654998,0.458790,0.263473,0.098039\r
+zero_shot,esm2 (150M),BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,esm2 (150M),Q53Z42_HUMAN_McShan_2019_expression,random,0.485762,0.340000,0.259701,0.029412\r
+zero_shot,esm2 (150M),GCN4_YEAST_Staller_2018,random,0.266462,0.178577,0.185606,0.111111\r
+zero_shot,esm2 (150M),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esm2 (150M),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esm2 (150M),DLG4_RAT_McLaughlin_2012,random,0.580793,0.407267,0.177215,0.000000\r
+zero_shot,esm2 (150M),GRB2_HUMAN_Faure_2021,random,0.627250,0.441516,0.424807,0.141956\r
+zero_shot,esm2 (150M),MLAC_ECOLI_MacRae_2023,random,0.272756,0.183822,0.112219,0.000000\r
+zero_shot,esm2 (150M),SRC_HUMAN_Ahler_2019,random,0.489979,0.333773,0.130178,0.000000\r
+zero_shot,esm2 (150M),YAP1_HUMAN_Araya_2012,random,0.452013,0.308278,0.225198,0.009901\r
+zero_shot,esm2 (150M),TPMT_HUMAN_Matreyek_2018,random,0.531407,0.370525,0.205479,0.000000\r
+zero_shot,esm2 (150M),MSH2_HUMAN_Jia_2020,random,0.461113,0.271740,0.152836,0.023810\r
+zero_shot,esm2 (150M),SPG1_STRSG_Olson_2014,random,0.243167,0.182269,0.204369,0.052142\r
+zero_shot,esm2 (150M),HXK4_HUMAN_Gersing_2023_abundance,random,0.328253,0.223983,0.147619,0.011905\r
+zero_shot,esm2 (150M),NRAM_I33A0_Jiang_2016,random,0.005014,0.004000,0.066667,0.000000\r
+zero_shot,esm2 (150M),C6KNH7_9INFA_Lee_2018,random,-0.007229,-0.004677,0.096654,0.000000\r
+zero_shot,esm2 (150M),GAL4_YEAST_Kitzman_2015,random,0.527722,0.347101,0.158333,0.000000\r
+zero_shot,esm2 (150M),RL40A_YEAST_Roscoe_2013,random,0.533449,0.366180,0.208333,0.000000\r
+zero_shot,esm2 (150M),I6TAH8_I68A0_Doud_2015,random,0.010253,0.006901,0.087645,0.021053\r
+zero_shot,esm2 (150M),S22A1_HUMAN_Yee_2023_activity,random,0.476832,0.327583,0.171287,0.009901\r
+zero_shot,esm2 (150M),MTHR_HUMAN_Weile_2021,random,0.520915,0.329391,0.135525,0.024000\r
+zero_shot,esm2 (150M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.624728,0.443779,0.274725,0.015625\r
+zero_shot,esm2 (150M),TRPC_THEMA_Chan_2017,random,0.503331,0.340483,0.335526,0.062500\r
+zero_shot,esm2 (150M),REV_HV1H2_Fernandes_2016,random,0.172684,0.114084,0.065116,0.000000\r
+zero_shot,esm2 (150M),SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,esm2 (150M),ENVZ_ECOLI_Ghose_2023,random,0.194434,0.128194,0.079646,0.000000\r
+zero_shot,esm2 (150M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.500115,0.346306,0.240741,0.037037\r
+zero_shot,esm2 (150M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.129155,0.094700,0.047009,0.000000\r
+zero_shot,esm2 (150M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.091008,0.038098,0.175066,0.052632\r
+zero_shot,esm2 (150M),SYUA_HUMAN_Newberry_2020,random,0.150401,0.096581,0.044000,0.000000\r
+zero_shot,esm2 (150M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.372072,0.247707,0.176119,0.029412\r
+zero_shot,esm2 (150M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.023214,-0.014832,0.104446,0.008929\r
+zero_shot,esm2 (150M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esm2 (150M),A0A192B1T2_9HIV1_Haddox_2018,random,0.035138,0.023271,0.094595,0.000000\r
+zero_shot,esm2 (150M),A4D664_9INFA_Soh_2019,random,0.026922,0.018107,0.103950,0.020690\r
+zero_shot,esm2 (150M),ANCSZ_Hobbs_2022,random,0.598096,0.424094,0.250535,0.085106\r
+zero_shot,esm2 (150M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (150M),ENV_HV1B9_DuenasDecamp_2016,random,0.018518,0.023258,0.052632,0.000000\r
+zero_shot,esm2 (150M),ENV_HV1BR_Haddox_2016,random,0.004171,0.003333,0.098756,0.007752\r
+zero_shot,esm2 (150M),PA_I34A1_Wu_2015,random,0.025134,0.016037,0.104396,0.000000\r
+zero_shot,esm2 (150M),POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,esm2 (150M),POLG_DEN26_Suphatrakul_2023,random,0.076938,0.051298,0.108876,0.017751\r
+zero_shot,esm2 (150M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esm2 (150M),Q2N0S5_9HIV1_Haddox_2018,random,-0.002080,-0.001058,0.086410,0.007812\r
+zero_shot,esm2 (150M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esm2 (150M),Q837P5_ENTFA_Meier_2023,random,0.334112,0.229117,0.120000,0.000000\r
+zero_shot,esm2 (150M),RDRP_I33A0_Li_2023,random,0.128035,0.085515,0.108243,0.000000\r
+zero_shot,esm2 (150M),TPOR_HUMAN_Bridgford_2020,random,0.294450,0.203913,0.263158,0.000000\r
+zero_shot,esm2 (150M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.821411,0.608915,0.357843,0.000000\r
+zero_shot,esm2 (150M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.141942,0.101744,0.219298,0.083333\r
+zero_shot,esm2 (150M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.510051,0.357437,0.191667,0.000000\r
+zero_shot,esm2 (150M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.601175,0.431524,0.191781,0.125000\r
+zero_shot,esm2 (150M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.652490,0.470404,0.463035,0.115385\r
+zero_shot,esm2 (150M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.322049,0.219729,0.409396,0.200000\r
+zero_shot,esm2 (150M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.491475,0.351243,0.350746,0.000000\r
+zero_shot,esm2 (150M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.147376,0.101153,0.072581,0.000000\r
+zero_shot,esm2 (150M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.536347,0.373735,0.328042,0.157895\r
+zero_shot,esm2 (150M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.404891,0.273118,0.083744,0.000000\r
+zero_shot,esm2 (150M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.449850,0.311231,0.451282,0.400000\r
+zero_shot,esm2 (150M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.784374,0.569230,0.283019,0.090909\r
+zero_shot,esm2 (150M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.496841,0.341375,0.412371,0.300000\r
+zero_shot,esm2 (150M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.030806,0.020533,0.116732,0.038462\r
+zero_shot,esm2 (150M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.702691,0.500559,0.371069,0.312500\r
+zero_shot,esm2 (150M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.471690,0.321683,0.377622,0.000000\r
+zero_shot,esm2 (150M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.510294,0.352637,0.251799,0.000000\r
+zero_shot,esm2 (150M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.158398,0.104866,0.205479,0.133333\r
+zero_shot,esm2 (150M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.423683,0.290336,0.304348,0.047619\r
+zero_shot,esm2 (150M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.736232,0.526974,0.251208,0.000000\r
+zero_shot,esm2 (150M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.589815,0.413011,0.290541,0.066667\r
+zero_shot,esm2 (150M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.485989,0.327962,0.232877,0.166667\r
+zero_shot,esm2 (150M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.434668,0.297483,0.075188,0.000000\r
+zero_shot,esm2 (150M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.451825,0.310302,0.311404,0.217391\r
+zero_shot,esm2 (150M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.518533,0.352787,0.396970,0.030303\r
+zero_shot,esm2 (150M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.534168,0.365910,0.274510,0.090909\r
+zero_shot,esm2 (150M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.490115,0.337769,0.509642,0.135135\r
+zero_shot,esm2 (150M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.816863,0.606658,0.436123,0.130435\r
+zero_shot,esm2 (150M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.254512,0.171663,0.198020,0.000000\r
+zero_shot,esm2 (150M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.665397,0.484018,0.395062,0.111111\r
+zero_shot,esm2 (150M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.506783,0.351424,0.190476,0.090909\r
+zero_shot,esm2 (150M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.473977,0.328565,0.610018,0.000000\r
+zero_shot,esm2 (150M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.626974,0.440011,0.436137,0.090909\r
+zero_shot,esm2 (150M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.752199,0.544941,0.321918,0.200000\r
+zero_shot,esm2 (150M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.650312,0.459776,0.441558,0.041667\r
+zero_shot,esm2 (150M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.819575,0.620124,0.493750,0.093750\r
+zero_shot,esm2 (150M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.574005,0.407666,0.298077,0.090909\r
+zero_shot,esm2 (150M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.548656,0.367494,0.335938,0.153846\r
+zero_shot,esm2 (150M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.608011,0.421187,0.525180,0.142857\r
+zero_shot,esm2 (150M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.699600,0.506379,0.537118,0.086957\r
+zero_shot,esm2 (150M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.731425,0.527119,0.301282,0.000000\r
+zero_shot,esm2 (150M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.583631,0.401821,0.354545,0.212121\r
+zero_shot,esm2 (150M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.301304,0.204017,0.227848,0.187500\r
+zero_shot,esm2 (150M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.498415,0.344439,0.251969,0.000000\r
+zero_shot,esm2 (150M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.332640,0.241237,0.207921,0.000000\r
+zero_shot,esm2 (150M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.674214,0.492667,0.477912,0.080000\r
+zero_shot,esm2 (150M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.478055,0.339276,0.264151,0.000000\r
+zero_shot,esm2 (150M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.587882,0.418376,0.328125,0.142857\r
+zero_shot,esm2 (150M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.675033,0.473462,0.415301,0.263158\r
+zero_shot,esm2 (150M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.463560,0.337497,0.190840,0.071429\r
+zero_shot,esm2 (150M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.528565,0.368765,0.281690,0.000000\r
+zero_shot,esm2 (150M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.803018,0.580432,0.345178,0.000000\r
+zero_shot,esm2 (150M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.278729,0.190288,0.278689,0.153846\r
+zero_shot,esm2 (150M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.742286,0.523552,0.264151,0.045455\r
+zero_shot,esm2 (150M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.678178,0.475473,0.265823,0.062500\r
+zero_shot,esm2 (150M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.451334,0.295053,0.191781,0.000000\r
+zero_shot,esm2 (150M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.511129,0.360595,0.286822,0.076923\r
+zero_shot,esm2 (150M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.704001,0.507427,0.260870,0.000000\r
+zero_shot,esm2 (150M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.487104,0.335640,0.190476,0.200000\r
+zero_shot,esm2 (150M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.376191,0.267168,0.223301,0.000000\r
+zero_shot,esm2 (150M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.055870,0.036293,0.210526,0.285714\r
+zero_shot,esm2 (150M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.572656,0.398591,0.347368,0.157895\r
+zero_shot,esm2 (35M),ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,esm2 (35M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.012791,0.009715,0.104478,0.018519\r
+zero_shot,esm2 (35M),AICDA_HUMAN_Gajula_2014_3cycles,random,-0.267150,-0.177550,0.000000,0.000000\r
+zero_shot,esm2 (35M),A0A1I9GEU1_NEIME_Kennouche_2019,random,-0.046479,-0.031218,0.096774,0.100000\r
+zero_shot,esm2 (35M),CASP7_HUMAN_Roychowdhury_2020,random,0.597771,0.414526,0.208333,0.058824\r
+zero_shot,esm2 (35M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.070314,0.046719,0.066667,0.000000\r
+zero_shot,esm2 (35M),OXDA_RHOTO_Vanella_2023_activity,random,0.219335,0.147444,0.114062,0.000000\r
+zero_shot,esm2 (35M),KKA2_KLEPN_Melnikov_2014,random,0.257759,0.173559,0.122984,0.020000\r
+zero_shot,esm2 (35M),BLAT_ECOLX_Stiffler_2015,random,0.556712,0.386924,0.216000,0.000000\r
+zero_shot,esm2 (35M),RASK_HUMAN_Weng_2022_abundance,random,0.366308,0.250858,0.186779,0.022989\r
+zero_shot,esm2 (35M),LYAM1_HUMAN_Elazar_2016,random,0.363410,0.246154,0.277778,0.000000\r
+zero_shot,esm2 (35M),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,esm2 (35M),NUD15_HUMAN_Suiter_2020,random,0.419290,0.282660,0.126316,0.000000\r
+zero_shot,esm2 (35M),HXK4_HUMAN_Gersing_2022_activity,random,0.292471,0.196329,0.127188,0.034884\r
+zero_shot,esm2 (35M),F7YBW8_MESOW_Ding_2023,random,0.627283,0.440425,0.419924,0.137500\r
+zero_shot,esm2 (35M),RPC1_LAMBD_Li_2019_low-expression,random,0.262852,0.173952,0.194444,0.000000\r
+zero_shot,esm2 (35M),AMIE_PSEAE_Wrenbeck_2017,random,0.404793,0.280118,0.166934,0.015873\r
+zero_shot,esm2 (35M),S22A1_HUMAN_Yee_2023_abundance,random,0.537293,0.377248,0.203874,0.080808\r
+zero_shot,esm2 (35M),GLPA_HUMAN_Elazar_2016,random,0.391681,0.267581,0.280000,0.000000\r
+zero_shot,esm2 (35M),BLAT_ECOLX_Jacquier_2013,random,0.537098,0.377785,0.191919,0.000000\r
+zero_shot,esm2 (35M),DYR_ECOLI_Nguyen_2023,random,0.539825,0.352324,0.208904,0.000000\r
+zero_shot,esm2 (35M),RPC1_LAMBD_Li_2019_high-expression,random,0.289119,0.193130,0.166667,0.000000\r
+zero_shot,esm2 (35M),TPK1_HUMAN_Weile_2017,random,0.198668,0.133072,0.128527,0.000000\r
+zero_shot,esm2 (35M),CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,esm2 (35M),MK01_HUMAN_Brenan_2016,random,0.198709,0.134228,0.102790,0.000000\r
+zero_shot,esm2 (35M),A0A247D711_LISMN_Stadelmann_2021,random,0.083799,0.054874,0.090361,0.000000\r
+zero_shot,esm2 (35M),CALM1_HUMAN_Weile_2017,random,0.198594,0.132569,0.093407,0.000000\r
+zero_shot,esm2 (35M),CAPSD_AAV2S_Sinai_2021,random,0.286498,0.192552,0.147177,0.004717\r
+zero_shot,esm2 (35M),CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,esm2 (35M),KCNE1_HUMAN_Muhammad_2023_function,random,0.162197,0.109670,0.193966,0.000000\r
+zero_shot,esm2 (35M),F7YBW8_MESOW_Aakre_2015,random,-0.003331,-0.000270,0.067465,0.000000\r
+zero_shot,esm2 (35M),HSP82_YEAST_Flynn_2019,random,0.094690,0.063197,0.114286,0.000000\r
+zero_shot,esm2 (35M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.233097,0.162557,0.166667,0.000000\r
+zero_shot,esm2 (35M),SC6A4_HUMAN_Young_2021,random,0.326622,0.220751,0.134715,0.000000\r
+zero_shot,esm2 (35M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.390098,0.258683,0.131868,0.000000\r
+zero_shot,esm2 (35M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.288811,0.194250,0.149211,0.042857\r
+zero_shot,esm2 (35M),LGK_LIPST_Klesmith_2015,random,0.336226,0.221883,0.173638,0.025316\r
+zero_shot,esm2 (35M),D7PM05_CLYGR_Somermeyer_2022,random,0.055223,0.037186,0.091762,0.004065\r
+zero_shot,esm2 (35M),SHOC2_HUMAN_Kwon_2022,random,0.249108,0.167922,0.120328,0.036364\r
+zero_shot,esm2 (35M),SUMO1_HUMAN_Weile_2017,random,0.496151,0.336304,0.141176,0.000000\r
+zero_shot,esm2 (35M),AACC1_PSEAI_Dandage_2018,random,0.247739,0.166708,0.154696,0.000000\r
+zero_shot,esm2 (35M),CBS_HUMAN_Sun_2020,random,0.226097,0.154923,0.127424,0.027397\r
+zero_shot,esm2 (35M),HSP82_YEAST_Mishra_2016,random,0.290724,0.194366,0.087760,0.000000\r
+zero_shot,esm2 (35M),A4_HUMAN_Seuma_2022,random,0.361717,0.243850,0.068151,0.000000\r
+zero_shot,esm2 (35M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.122680,0.086530,0.235294,0.000000\r
+zero_shot,esm2 (35M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,-0.144931,-0.096275,0.091031,0.000000\r
+zero_shot,esm2 (35M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,-0.146082,-0.096814,0.082999,0.000000\r
+zero_shot,esm2 (35M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.604950,0.424944,0.282670,0.004016\r
+zero_shot,esm2 (35M),OPSD_HUMAN_Wan_2019,random,0.507566,0.345602,0.235294,0.000000\r
+zero_shot,esm2 (35M),PTEN_HUMAN_Mighell_2018,random,0.406808,0.279463,0.169421,0.027397\r
+zero_shot,esm2 (35M),CASP3_HUMAN_Roychowdhury_2020,random,0.573520,0.394480,0.146497,0.062500\r
+zero_shot,esm2 (35M),ADRB2_HUMAN_Jones_2020,random,0.444406,0.301511,0.150000,0.012821\r
+zero_shot,esm2 (35M),SPIKE_SARS2_Starr_2020_binding,random,,,,\r
+zero_shot,esm2 (35M),SRC_HUMAN_Nguyen_2022,random,0.378063,0.251043,0.130564,0.000000\r
+zero_shot,esm2 (35M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,-0.174366,-0.116840,0.125837,0.013333\r
+zero_shot,esm2 (35M),Q59976_STRSQ_Romero_2015,random,0.455600,0.307634,0.180000,0.033333\r
+zero_shot,esm2 (35M),RL40A_YEAST_Roscoe_2014,random,0.521321,0.360719,0.217391,0.000000\r
+zero_shot,esm2 (35M),SPIKE_SARS2_Starr_2020_expression,random,,,,\r
+zero_shot,esm2 (35M),CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,esm2 (35M),MET_HUMAN_Estevam_2023,random,0.515205,0.346027,0.148148,0.018519\r
+zero_shot,esm2 (35M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.654761,0.471645,0.364228,0.064516\r
+zero_shot,esm2 (35M),CCDB_ECOLI_Adkar_2012,random,-0.013754,-0.012808,0.127119,0.000000\r
+zero_shot,esm2 (35M),DYR_ECOLI_Thompson_2019,random,0.349178,0.236412,0.139241,0.000000\r
+zero_shot,esm2 (35M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.360128,0.244715,0.187861,0.014286\r
+zero_shot,esm2 (35M),UBC9_HUMAN_Weile_2017,random,0.003624,0.003310,0.093385,0.076923\r
+zero_shot,esm2 (35M),PPM1D_HUMAN_Miller_2022,random,0.381019,0.261437,0.139417,0.012658\r
+zero_shot,esm2 (35M),NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (35M),BLAT_ECOLX_Deng_2012,random,0.365409,0.241010,0.250000,0.060000\r
+zero_shot,esm2 (35M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.300062,0.201728,0.114286,0.000000\r
+zero_shot,esm2 (35M),PRKN_HUMAN_Clausen_2023,random,0.292332,0.202454,0.184932,0.045455\r
+zero_shot,esm2 (35M),RASH_HUMAN_Bandaru_2017,random,0.513514,0.358736,0.181529,0.000000\r
+zero_shot,esm2 (35M),DLG4_HUMAN_Faure_2021,random,0.761250,0.551729,0.422636,0.100000\r
+zero_shot,esm2 (35M),HEM3_HUMAN_Loggerenberg_2023,random,0.383648,0.269529,0.172232,0.000000\r
+zero_shot,esm2 (35M),TADBP_HUMAN_Bolognesi_2019,random,0.046923,0.031916,0.133333,0.083333\r
+zero_shot,esm2 (35M),MTH3_HAEAE_RockahShmuel_2015,random,0.346879,0.246649,0.123596,0.000000\r
+zero_shot,esm2 (35M),PTEN_HUMAN_Matreyek_2021,random,0.273676,0.184576,0.135560,0.019608\r
+zero_shot,esm2 (35M),CCDB_ECOLI_Tripathi_2016,random,0.000408,-0.001072,0.119760,0.000000\r
+zero_shot,esm2 (35M),ESTA_BACSU_Nutschel_2020,random,0.271355,0.182031,0.243119,0.181818\r
+zero_shot,esm2 (35M),PAI1_HUMAN_Huttinger_2021,random,0.395453,0.266679,0.196262,0.037037\r
+zero_shot,esm2 (35M),UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,esm2 (35M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.072670,0.049185,0.136170,0.000000\r
+zero_shot,esm2 (35M),HIS7_YEAST_Pokusaeva_2019,random,0.105353,0.077761,0.130084,0.007054\r
+zero_shot,esm2 (35M),PPARG_HUMAN_Majithia_2016,random,0.138025,0.084140,0.134656,0.031250\r
+zero_shot,esm2 (35M),OXDA_RHOTO_Vanella_2023_expression,random,0.257007,0.174638,0.119645,0.014706\r
+zero_shot,esm2 (35M),P53_HUMAN_Kotler_2018,random,0.108170,0.073853,0.133333,0.000000\r
+zero_shot,esm2 (35M),R1AB_SARS2_Flynn_2022,random,-0.026407,-0.018002,0.069808,0.034483\r
+zero_shot,esm2 (35M),ACE2_HUMAN_Chan_2020,random,0.061608,0.041327,0.089686,0.043478\r
+zero_shot,esm2 (35M),BLAT_ECOLX_Firnberg_2014,random,0.542189,0.390267,0.263048,0.000000\r
+zero_shot,esm2 (35M),P84126_THETH_Chan_2017,random,0.550876,0.384103,0.401316,0.062500\r
+zero_shot,esm2 (35M),Q6WV12_9MAXI_Somermeyer_2022,random,0.045700,0.029997,0.078001,0.000000\r
+zero_shot,esm2 (35M),SERC_HUMAN_Xie_2023,random,0.407288,0.276608,0.119792,0.000000\r
+zero_shot,esm2 (35M),NCAP_I34A1_Doud_2015,random,0.026238,0.017803,0.092925,0.010526\r
+zero_shot,esm2 (35M),TRPC_SACS2_Chan_2017,random,0.539061,0.377730,0.328947,0.062500\r
+zero_shot,esm2 (35M),PABP_YEAST_Melamed_2013,random,0.551945,0.391494,0.191461,0.005291\r
+zero_shot,esm2 (35M),GFP_AEQVI_Sarkisyan_2016,random,0.131463,0.087933,0.091841,0.001931\r
+zero_shot,esm2 (35M),CCR5_HUMAN_Gill_2023,random,0.374152,0.244141,0.135179,0.000000\r
+zero_shot,esm2 (35M),GDIA_HUMAN_Silverstein_2021,random,0.246738,0.166058,0.086207,0.083333\r
+zero_shot,esm2 (35M),RL40A_YEAST_Mavor_2016,random,0.394814,0.266060,0.142857,0.000000\r
+zero_shot,esm2 (35M),OTC_HUMAN_Lo_2023,random,0.403359,0.284966,0.292994,0.000000\r
+zero_shot,esm2 (35M),TAT_HV1BR_Fernandes_2016,random,-0.007650,-0.005554,0.126582,0.000000\r
+zero_shot,esm2 (35M),IF1_ECOLI_Kelsic_2016,random,0.499712,0.332535,0.189781,0.000000\r
+zero_shot,esm2 (35M),RNC_ECOLI_Weeks_2023,random,0.557078,0.382182,0.147196,0.000000\r
+zero_shot,esm2 (35M),HMDH_HUMAN_Jiang_2019,random,0.010499,0.006622,0.123369,0.011834\r
+zero_shot,esm2 (35M),KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,esm2 (35M),A4GRB6_PSEAI_Chen_2020,random,0.527936,0.363440,0.215569,0.039216\r
+zero_shot,esm2 (35M),BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,esm2 (35M),Q53Z42_HUMAN_McShan_2019_expression,random,0.108583,0.071230,0.158209,0.058824\r
+zero_shot,esm2 (35M),GCN4_YEAST_Staller_2018,random,0.278002,0.186217,0.140152,0.037037\r
+zero_shot,esm2 (35M),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esm2 (35M),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esm2 (35M),DLG4_RAT_McLaughlin_2012,random,0.542225,0.378092,0.139241,0.000000\r
+zero_shot,esm2 (35M),GRB2_HUMAN_Faure_2021,random,0.598855,0.418011,0.383778,0.104101\r
+zero_shot,esm2 (35M),MLAC_ECOLI_MacRae_2023,random,0.235720,0.157312,0.112219,0.000000\r
+zero_shot,esm2 (35M),SRC_HUMAN_Ahler_2019,random,0.486388,0.330201,0.183432,0.000000\r
+zero_shot,esm2 (35M),YAP1_HUMAN_Araya_2012,random,0.458327,0.311596,0.202381,0.029703\r
+zero_shot,esm2 (35M),TPMT_HUMAN_Matreyek_2018,random,0.433284,0.298902,0.156164,0.000000\r
+zero_shot,esm2 (35M),MSH2_HUMAN_Jia_2020,random,0.412594,0.237086,0.131343,0.041667\r
+zero_shot,esm2 (35M),SPG1_STRSG_Olson_2014,random,0.218485,0.159891,0.212302,0.043017\r
+zero_shot,esm2 (35M),HXK4_HUMAN_Gersing_2023_abundance,random,0.184915,0.124221,0.113095,0.000000\r
+zero_shot,esm2 (35M),NRAM_I33A0_Jiang_2016,random,-0.098109,-0.063928,0.000000,0.000000\r
+zero_shot,esm2 (35M),C6KNH7_9INFA_Lee_2018,random,-0.021709,-0.014218,0.092007,0.000000\r
+zero_shot,esm2 (35M),GAL4_YEAST_Kitzman_2015,random,0.395082,0.257361,0.166667,0.000000\r
+zero_shot,esm2 (35M),RL40A_YEAST_Roscoe_2013,random,0.423242,0.283655,0.141667,0.000000\r
+zero_shot,esm2 (35M),I6TAH8_I68A0_Doud_2015,random,0.024794,0.016840,0.077086,0.000000\r
+zero_shot,esm2 (35M),S22A1_HUMAN_Yee_2023_activity,random,0.479809,0.330595,0.152475,0.009901\r
+zero_shot,esm2 (35M),MTHR_HUMAN_Weile_2021,random,0.451033,0.281119,0.124298,0.008000\r
+zero_shot,esm2 (35M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.604650,0.428715,0.284144,0.031250\r
+zero_shot,esm2 (35M),TRPC_THEMA_Chan_2017,random,0.470027,0.319267,0.315789,0.062500\r
+zero_shot,esm2 (35M),REV_HV1H2_Fernandes_2016,random,0.045937,0.029622,0.093023,0.000000\r
+zero_shot,esm2 (35M),SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,esm2 (35M),ENVZ_ECOLI_Ghose_2023,random,0.206211,0.136683,0.123894,0.000000\r
+zero_shot,esm2 (35M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.443323,0.306810,0.214815,0.037037\r
+zero_shot,esm2 (35M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.176933,0.120177,0.076923,0.000000\r
+zero_shot,esm2 (35M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.131754,0.063624,0.228117,0.026316\r
+zero_shot,esm2 (35M),SYUA_HUMAN_Newberry_2020,random,0.142325,0.092385,0.060000,0.000000\r
+zero_shot,esm2 (35M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.184612,0.126457,0.173134,0.029412\r
+zero_shot,esm2 (35M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.035270,-0.022947,0.101164,0.005952\r
+zero_shot,esm2 (35M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esm2 (35M),A0A192B1T2_9HIV1_Haddox_2018,random,0.015378,0.010111,0.093800,0.000000\r
+zero_shot,esm2 (35M),A4D664_9INFA_Soh_2019,random,0.020125,0.013470,0.108801,0.013793\r
+zero_shot,esm2 (35M),ANCSZ_Hobbs_2022,random,0.592412,0.419322,0.231263,0.085106\r
+zero_shot,esm2 (35M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (35M),ENV_HV1B9_DuenasDecamp_2016,random,0.042845,0.037080,0.026316,0.000000\r
+zero_shot,esm2 (35M),ENV_HV1BR_Haddox_2016,random,-0.005958,-0.003630,0.103421,0.007752\r
+zero_shot,esm2 (35M),PA_I34A1_Wu_2015,random,0.028709,0.018397,0.093407,0.000000\r
+zero_shot,esm2 (35M),POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,esm2 (35M),POLG_DEN26_Suphatrakul_2023,random,0.007038,0.004824,0.086391,0.000000\r
+zero_shot,esm2 (35M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esm2 (35M),Q2N0S5_9HIV1_Haddox_2018,random,-0.003192,-0.001695,0.081697,0.000000\r
+zero_shot,esm2 (35M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esm2 (35M),Q837P5_ENTFA_Meier_2023,random,0.239560,0.161723,0.120000,0.000000\r
+zero_shot,esm2 (35M),RDRP_I33A0_Li_2023,random,0.040725,0.027014,0.095754,0.000000\r
+zero_shot,esm2 (35M),TPOR_HUMAN_Bridgford_2020,random,0.377893,0.257718,0.263158,0.500000\r
+zero_shot,esm2 (35M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.535556,0.368342,0.225490,0.000000\r
+zero_shot,esm2 (35M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.148926,-0.100914,0.157895,0.500000\r
+zero_shot,esm2 (35M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.326106,0.222783,0.208333,0.000000\r
+zero_shot,esm2 (35M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.513881,0.357065,0.219178,0.000000\r
+zero_shot,esm2 (35M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.316149,0.212678,0.116732,0.000000\r
+zero_shot,esm2 (35M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.286690,0.191238,0.124161,0.000000\r
+zero_shot,esm2 (35M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.394118,0.276605,0.343284,0.000000\r
+zero_shot,esm2 (35M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.163410,0.110872,0.056452,0.000000\r
+zero_shot,esm2 (35M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.449293,0.311197,0.285714,0.052632\r
+zero_shot,esm2 (35M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.389671,0.264835,0.103448,0.000000\r
+zero_shot,esm2 (35M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.394311,0.270975,0.369231,0.250000\r
+zero_shot,esm2 (35M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.707644,0.493798,0.169811,0.090909\r
+zero_shot,esm2 (35M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.496433,0.349849,0.422680,0.300000\r
+zero_shot,esm2 (35M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.140158,0.092771,0.122568,0.076923\r
+zero_shot,esm2 (35M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.662053,0.468954,0.339623,0.250000\r
+zero_shot,esm2 (35M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.429619,0.295643,0.377622,0.066667\r
+zero_shot,esm2 (35M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.561711,0.390666,0.258993,0.000000\r
+zero_shot,esm2 (35M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.226177,0.149202,0.191781,0.066667\r
+zero_shot,esm2 (35M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.422079,0.286957,0.280193,0.047619\r
+zero_shot,esm2 (35M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.687965,0.483882,0.246377,0.000000\r
+zero_shot,esm2 (35M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.547392,0.380853,0.270270,0.066667\r
+zero_shot,esm2 (35M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.458237,0.306182,0.191781,0.100000\r
+zero_shot,esm2 (35M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.324397,0.219227,0.052632,0.000000\r
+zero_shot,esm2 (35M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.422310,0.288895,0.307018,0.260870\r
+zero_shot,esm2 (35M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.686339,0.495688,0.460606,0.121212\r
+zero_shot,esm2 (35M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.674990,0.488330,0.382353,0.181818\r
+zero_shot,esm2 (35M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.420642,0.283359,0.426997,0.162162\r
+zero_shot,esm2 (35M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.816095,0.607513,0.484581,0.130435\r
+zero_shot,esm2 (35M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.209308,0.141104,0.178218,0.000000\r
+zero_shot,esm2 (35M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.646356,0.465307,0.358025,0.222222\r
+zero_shot,esm2 (35M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.410252,0.273781,0.133333,0.090909\r
+zero_shot,esm2 (35M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.206565,0.135696,0.152057,0.089286\r
+zero_shot,esm2 (35M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.619680,0.437644,0.417445,0.060606\r
+zero_shot,esm2 (35M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.741284,0.537719,0.308219,0.133333\r
+zero_shot,esm2 (35M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.621730,0.438492,0.476190,0.250000\r
+zero_shot,esm2 (35M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.778957,0.580253,0.453125,0.062500\r
+zero_shot,esm2 (35M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.416322,0.289613,0.269231,0.090909\r
+zero_shot,esm2 (35M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.557436,0.378039,0.351562,0.153846\r
+zero_shot,esm2 (35M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.274421,0.181678,0.262590,0.142857\r
+zero_shot,esm2 (35M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.734900,0.536169,0.537118,0.130435\r
+zero_shot,esm2 (35M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.713075,0.511566,0.333333,0.000000\r
+zero_shot,esm2 (35M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.411515,0.277040,0.230303,0.151515\r
+zero_shot,esm2 (35M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.182732,0.121642,0.158228,0.125000\r
+zero_shot,esm2 (35M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.392684,0.268560,0.307087,0.000000\r
+zero_shot,esm2 (35M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.395820,0.273167,0.148515,0.000000\r
+zero_shot,esm2 (35M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.638190,0.461393,0.389558,0.000000\r
+zero_shot,esm2 (35M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.428157,0.299024,0.188679,0.000000\r
+zero_shot,esm2 (35M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.563329,0.395663,0.281250,0.142857\r
+zero_shot,esm2 (35M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.652219,0.452742,0.382514,0.105263\r
+zero_shot,esm2 (35M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.346763,0.241989,0.160305,0.071429\r
+zero_shot,esm2 (35M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.442260,0.300504,0.253521,0.000000\r
+zero_shot,esm2 (35M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.768199,0.545442,0.329949,0.000000\r
+zero_shot,esm2 (35M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.305335,0.208871,0.245902,0.076923\r
+zero_shot,esm2 (35M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.025742,0.025315,0.028302,0.000000\r
+zero_shot,esm2 (35M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.570721,0.389205,0.189873,0.000000\r
+zero_shot,esm2 (35M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.432361,0.286245,0.219178,0.000000\r
+zero_shot,esm2 (35M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.296763,0.206360,0.232558,0.076923\r
+zero_shot,esm2 (35M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.686810,0.496681,0.315217,0.000000\r
+zero_shot,esm2 (35M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.421109,0.288528,0.183673,0.000000\r
+zero_shot,esm2 (35M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.266064,0.183924,0.174757,0.000000\r
+zero_shot,esm2 (35M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.078181,0.051633,0.157895,0.214286\r
+zero_shot,esm2 (35M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.173489,0.115361,0.094737,0.000000\r
+zero_shot,esm2 (3B),ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,esm2 (3B),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.497648,0.340647,0.301306,0.083333\r
+zero_shot,esm2 (3B),AICDA_HUMAN_Gajula_2014_3cycles,random,0.336930,0.228914,0.142857,0.333333\r
+zero_shot,esm2 (3B),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.028531,0.018630,0.086022,0.100000\r
+zero_shot,esm2 (3B),CASP7_HUMAN_Roychowdhury_2020,random,0.572364,0.395867,0.196429,0.000000\r
+zero_shot,esm2 (3B),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.308406,0.206961,0.151111,0.043478\r
+zero_shot,esm2 (3B),OXDA_RHOTO_Vanella_2023_activity,random,0.390712,0.266226,0.209375,0.031250\r
+zero_shot,esm2 (3B),KKA2_KLEPN_Melnikov_2014,random,0.642818,0.450156,0.239919,0.080000\r
+zero_shot,esm2 (3B),BLAT_ECOLX_Stiffler_2015,random,0.589339,0.409735,0.292000,0.020000\r
+zero_shot,esm2 (3B),RASK_HUMAN_Weng_2022_abundance,random,0.230167,0.156130,0.169485,0.022989\r
+zero_shot,esm2 (3B),LYAM1_HUMAN_Elazar_2016,random,0.425436,0.287953,0.166667,0.000000\r
+zero_shot,esm2 (3B),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,esm2 (3B),NUD15_HUMAN_Suiter_2020,random,0.583492,0.401729,0.238596,0.000000\r
+zero_shot,esm2 (3B),HXK4_HUMAN_Gersing_2022_activity,random,0.507902,0.344577,0.150525,0.034884\r
+zero_shot,esm2 (3B),F7YBW8_MESOW_Ding_2023,random,0.455310,0.314535,0.229508,0.000000\r
+zero_shot,esm2 (3B),RPC1_LAMBD_Li_2019_low-expression,random,0.579159,0.398844,0.222222,0.000000\r
+zero_shot,esm2 (3B),AMIE_PSEAE_Wrenbeck_2017,random,0.670083,0.480243,0.232745,0.015873\r
+zero_shot,esm2 (3B),S22A1_HUMAN_Yee_2023_abundance,random,0.598888,0.417062,0.269113,0.050505\r
+zero_shot,esm2 (3B),GLPA_HUMAN_Elazar_2016,random,0.380361,0.261024,0.320000,0.000000\r
+zero_shot,esm2 (3B),BLAT_ECOLX_Jacquier_2013,random,0.587531,0.431417,0.191919,0.100000\r
+zero_shot,esm2 (3B),DYR_ECOLI_Nguyen_2023,random,0.569945,0.373706,0.181507,0.000000\r
+zero_shot,esm2 (3B),RPC1_LAMBD_Li_2019_high-expression,random,0.519595,0.351534,0.083333,0.000000\r
+zero_shot,esm2 (3B),TPK1_HUMAN_Weile_2017,random,0.327716,0.221107,0.128527,0.000000\r
+zero_shot,esm2 (3B),CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,esm2 (3B),MK01_HUMAN_Brenan_2016,random,0.189147,0.126081,0.085169,0.014493\r
+zero_shot,esm2 (3B),A0A247D711_LISMN_Stadelmann_2021,random,0.083210,0.055376,0.120482,0.000000\r
+zero_shot,esm2 (3B),CALM1_HUMAN_Weile_2017,random,0.217632,0.144883,0.038462,0.000000\r
+zero_shot,esm2 (3B),CAPSD_AAV2S_Sinai_2021,random,0.185914,0.125798,0.147649,0.009434\r
+zero_shot,esm2 (3B),CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,esm2 (3B),KCNE1_HUMAN_Muhammad_2023_function,random,0.465220,0.317521,0.219828,0.000000\r
+zero_shot,esm2 (3B),F7YBW8_MESOW_Aakre_2015,random,0.373077,0.249565,0.399347,0.228261\r
+zero_shot,esm2 (3B),HSP82_YEAST_Flynn_2019,random,0.360136,0.245771,0.149624,0.015038\r
+zero_shot,esm2 (3B),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.423060,0.294845,0.166667,0.000000\r
+zero_shot,esm2 (3B),SC6A4_HUMAN_Young_2021,random,0.547641,0.378508,0.213299,0.008621\r
+zero_shot,esm2 (3B),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.426006,0.284698,0.098901,0.000000\r
+zero_shot,esm2 (3B),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.385164,0.257953,0.163558,0.042857\r
+zero_shot,esm2 (3B),LGK_LIPST_Klesmith_2015,random,0.590310,0.404760,0.404309,0.050633\r
+zero_shot,esm2 (3B),D7PM05_CLYGR_Somermeyer_2022,random,0.076151,0.050654,0.097064,0.008130\r
+zero_shot,esm2 (3B),SHOC2_HUMAN_Kwon_2022,random,0.388170,0.259777,0.126709,0.009091\r
+zero_shot,esm2 (3B),SUMO1_HUMAN_Weile_2017,random,0.380421,0.256716,0.152941,0.000000\r
+zero_shot,esm2 (3B),AACC1_PSEAI_Dandage_2018,random,0.510849,0.355638,0.209945,0.000000\r
+zero_shot,esm2 (3B),CBS_HUMAN_Sun_2020,random,0.330201,0.227694,0.145429,0.013699\r
+zero_shot,esm2 (3B),HSP82_YEAST_Mishra_2016,random,0.472976,0.328651,0.159353,0.000000\r
+zero_shot,esm2 (3B),A4_HUMAN_Seuma_2022,random,0.474277,0.324254,0.125506,0.000000\r
+zero_shot,esm2 (3B),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.366885,0.246502,0.294118,0.000000\r
+zero_shot,esm2 (3B),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.430866,0.294205,0.127175,0.000000\r
+zero_shot,esm2 (3B),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.468661,0.320169,0.135207,0.000000\r
+zero_shot,esm2 (3B),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.563431,0.394696,0.266988,0.012048\r
+zero_shot,esm2 (3B),OPSD_HUMAN_Wan_2019,random,0.449339,0.291648,0.411765,0.000000\r
+zero_shot,esm2 (3B),PTEN_HUMAN_Mighell_2018,random,0.307118,0.208961,0.161157,0.013699\r
+zero_shot,esm2 (3B),CASP3_HUMAN_Roychowdhury_2020,random,0.554122,0.378420,0.146497,0.000000\r
+zero_shot,esm2 (3B),ADRB2_HUMAN_Jones_2020,random,0.505137,0.345375,0.166667,0.012821\r
+zero_shot,esm2 (3B),SPIKE_SARS2_Starr_2020_binding,random,,,,\r
+zero_shot,esm2 (3B),SRC_HUMAN_Nguyen_2022,random,0.442609,0.298327,0.106825,0.029412\r
+zero_shot,esm2 (3B),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.446370,0.304553,0.099063,0.000000\r
+zero_shot,esm2 (3B),Q59976_STRSQ_Romero_2015,random,0.565133,0.389206,0.233333,0.033333\r
+zero_shot,esm2 (3B),RL40A_YEAST_Roscoe_2014,random,0.427327,0.296144,0.137681,0.000000\r
+zero_shot,esm2 (3B),SPIKE_SARS2_Starr_2020_expression,random,,,,\r
+zero_shot,esm2 (3B),CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,esm2 (3B),MET_HUMAN_Estevam_2023,random,0.596193,0.403382,0.172222,0.018519\r
+zero_shot,esm2 (3B),CP2C9_HUMAN_Amorosi_2021_activity,random,0.678362,0.489096,0.375610,0.096774\r
+zero_shot,esm2 (3B),CCDB_ECOLI_Adkar_2012,random,0.482854,0.320156,0.135593,0.000000\r
+zero_shot,esm2 (3B),DYR_ECOLI_Thompson_2019,random,0.506610,0.352234,0.168776,0.000000\r
+zero_shot,esm2 (3B),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.342905,0.232633,0.158960,0.000000\r
+zero_shot,esm2 (3B),UBC9_HUMAN_Weile_2017,random,0.518151,0.352513,0.159533,0.115385\r
+zero_shot,esm2 (3B),PPM1D_HUMAN_Miller_2022,random,0.625179,0.435722,0.186312,0.025316\r
+zero_shot,esm2 (3B),NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (3B),BLAT_ECOLX_Deng_2012,random,0.465141,0.316220,0.268000,0.080000\r
+zero_shot,esm2 (3B),VKOR1_HUMAN_Chiasson_2020_activity,random,0.447772,0.306231,0.142857,0.000000\r
+zero_shot,esm2 (3B),PRKN_HUMAN_Clausen_2023,random,0.657554,0.474091,0.293379,0.022727\r
+zero_shot,esm2 (3B),RASH_HUMAN_Bandaru_2017,random,0.439748,0.301431,0.098726,0.000000\r
+zero_shot,esm2 (3B),DLG4_HUMAN_Faure_2021,random,0.490971,0.334740,0.318052,0.057143\r
+zero_shot,esm2 (3B),HEM3_HUMAN_Loggerenberg_2023,random,0.413124,0.290681,0.168717,0.000000\r
+zero_shot,esm2 (3B),TADBP_HUMAN_Bolognesi_2019,random,-0.027784,-0.018655,0.016667,0.000000\r
+zero_shot,esm2 (3B),MTH3_HAEAE_RockahShmuel_2015,random,0.604624,0.437756,0.174157,0.000000\r
+zero_shot,esm2 (3B),PTEN_HUMAN_Matreyek_2021,random,0.265262,0.177980,0.147348,0.000000\r
+zero_shot,esm2 (3B),CCDB_ECOLI_Tripathi_2016,random,0.495629,0.412947,0.023952,0.000000\r
+zero_shot,esm2 (3B),ESTA_BACSU_Nutschel_2020,random,0.275852,0.189664,0.197248,0.090909\r
+zero_shot,esm2 (3B),PAI1_HUMAN_Huttinger_2021,random,0.339578,0.228193,0.192523,0.037037\r
+zero_shot,esm2 (3B),UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,esm2 (3B),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.482322,0.328369,0.200000,0.041667\r
+zero_shot,esm2 (3B),HIS7_YEAST_Pokusaeva_2019,random,0.462372,0.333073,0.201516,0.013704\r
+zero_shot,esm2 (3B),PPARG_HUMAN_Majithia_2016,random,0.738109,0.532103,0.220251,0.000000\r
+zero_shot,esm2 (3B),OXDA_RHOTO_Vanella_2023_expression,random,0.350914,0.242062,0.172821,0.000000\r
+zero_shot,esm2 (3B),P53_HUMAN_Kotler_2018,random,0.698369,0.495137,0.276190,0.090909\r
+zero_shot,esm2 (3B),R1AB_SARS2_Flynn_2022,random,0.498161,0.338089,0.146597,0.017241\r
+zero_shot,esm2 (3B),ACE2_HUMAN_Chan_2020,random,0.174900,0.114782,0.121076,0.086957\r
+zero_shot,esm2 (3B),BLAT_ECOLX_Firnberg_2014,random,0.575080,0.396269,0.321503,0.020833\r
+zero_shot,esm2 (3B),P84126_THETH_Chan_2017,random,0.595018,0.415833,0.368421,0.250000\r
+zero_shot,esm2 (3B),Q6WV12_9MAXI_Somermeyer_2022,random,0.010103,0.006303,0.071633,0.000000\r
+zero_shot,esm2 (3B),SERC_HUMAN_Xie_2023,random,0.577382,0.403761,0.145833,0.050000\r
+zero_shot,esm2 (3B),NCAP_I34A1_Doud_2015,random,0.031456,0.021269,0.102429,0.010526\r
+zero_shot,esm2 (3B),TRPC_SACS2_Chan_2017,random,0.631793,0.447909,0.500000,0.062500\r
+zero_shot,esm2 (3B),PABP_YEAST_Melamed_2013,random,0.670243,0.485398,0.245028,0.023810\r
+zero_shot,esm2 (3B),GFP_AEQVI_Sarkisyan_2016,random,0.148645,0.099076,0.090101,0.001931\r
+zero_shot,esm2 (3B),CCR5_HUMAN_Gill_2023,random,0.353827,0.231564,0.151466,0.016129\r
+zero_shot,esm2 (3B),GDIA_HUMAN_Silverstein_2021,random,0.356105,0.240230,0.137931,0.000000\r
+zero_shot,esm2 (3B),RL40A_YEAST_Mavor_2016,random,0.448850,0.303719,0.150794,0.000000\r
+zero_shot,esm2 (3B),OTC_HUMAN_Lo_2023,random,0.493738,0.355012,0.299363,0.000000\r
+zero_shot,esm2 (3B),TAT_HV1BR_Fernandes_2016,random,-0.056592,-0.038893,0.107595,0.062500\r
+zero_shot,esm2 (3B),IF1_ECOLI_Kelsic_2016,random,0.580154,0.387509,0.189781,0.000000\r
+zero_shot,esm2 (3B),RNC_ECOLI_Weeks_2023,random,0.595494,0.414620,0.170561,0.046512\r
+zero_shot,esm2 (3B),HMDH_HUMAN_Jiang_2019,random,0.374623,0.253177,0.129893,0.005917\r
+zero_shot,esm2 (3B),KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,esm2 (3B),A4GRB6_PSEAI_Chen_2020,random,0.711702,0.507390,0.261477,0.078431\r
+zero_shot,esm2 (3B),BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,esm2 (3B),Q53Z42_HUMAN_McShan_2019_expression,random,0.549044,0.384412,0.298507,0.176471\r
+zero_shot,esm2 (3B),GCN4_YEAST_Staller_2018,random,0.261160,0.173581,0.219697,0.000000\r
+zero_shot,esm2 (3B),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esm2 (3B),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esm2 (3B),DLG4_RAT_McLaughlin_2012,random,0.477257,0.323804,0.126582,0.000000\r
+zero_shot,esm2 (3B),GRB2_HUMAN_Faure_2021,random,0.535350,0.369631,0.345589,0.047319\r
+zero_shot,esm2 (3B),MLAC_ECOLI_MacRae_2023,random,0.382358,0.259144,0.152120,0.000000\r
+zero_shot,esm2 (3B),SRC_HUMAN_Ahler_2019,random,0.514980,0.351751,0.124260,0.000000\r
+zero_shot,esm2 (3B),YAP1_HUMAN_Araya_2012,random,0.382889,0.257458,0.191468,0.000000\r
+zero_shot,esm2 (3B),TPMT_HUMAN_Matreyek_2018,random,0.476300,0.326874,0.200000,0.000000\r
+zero_shot,esm2 (3B),MSH2_HUMAN_Jia_2020,random,0.350302,0.200181,0.159403,0.041667\r
+zero_shot,esm2 (3B),SPG1_STRSG_Olson_2014,random,0.228175,0.173821,0.203289,0.039106\r
+zero_shot,esm2 (3B),HXK4_HUMAN_Gersing_2023_abundance,random,0.375552,0.257693,0.166667,0.035714\r
+zero_shot,esm2 (3B),NRAM_I33A0_Jiang_2016,random,0.540537,0.367049,0.566667,0.000000\r
+zero_shot,esm2 (3B),C6KNH7_9INFA_Lee_2018,random,0.404845,0.274762,0.271375,0.037037\r
+zero_shot,esm2 (3B),GAL4_YEAST_Kitzman_2015,random,0.664688,0.459149,0.258333,0.000000\r
+zero_shot,esm2 (3B),RL40A_YEAST_Roscoe_2013,random,0.479846,0.325774,0.183333,0.000000\r
+zero_shot,esm2 (3B),I6TAH8_I68A0_Doud_2015,random,0.013386,0.008994,0.090813,0.021053\r
+zero_shot,esm2 (3B),S22A1_HUMAN_Yee_2023_activity,random,0.547101,0.375903,0.207921,0.019802\r
+zero_shot,esm2 (3B),MTHR_HUMAN_Weile_2021,random,0.299745,0.185162,0.130714,0.008000\r
+zero_shot,esm2 (3B),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.626464,0.444798,0.284144,0.015625\r
+zero_shot,esm2 (3B),TRPC_THEMA_Chan_2017,random,0.470028,0.317926,0.348684,0.000000\r
+zero_shot,esm2 (3B),REV_HV1H2_Fernandes_2016,random,0.280737,0.188762,0.106977,0.045455\r
+zero_shot,esm2 (3B),SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,esm2 (3B),ENVZ_ECOLI_Ghose_2023,random,0.153744,0.099655,0.088496,0.000000\r
+zero_shot,esm2 (3B),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.484403,0.331877,0.222222,0.000000\r
+zero_shot,esm2 (3B),KCNE1_HUMAN_Muhammad_2023_expression,random,0.062315,0.042626,0.042735,0.000000\r
+zero_shot,esm2 (3B),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.131550,0.083132,0.183024,0.052632\r
+zero_shot,esm2 (3B),SYUA_HUMAN_Newberry_2020,random,0.206032,0.132377,0.032000,0.000000\r
+zero_shot,esm2 (3B),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.301667,0.194843,0.185075,0.058824\r
+zero_shot,esm2 (3B),Q8WTC7_9CNID_Somermeyer_2022,random,-0.007021,-0.003916,0.114593,0.017857\r
+zero_shot,esm2 (3B),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esm2 (3B),A0A192B1T2_9HIV1_Haddox_2018,random,0.131582,0.088226,0.110493,0.015873\r
+zero_shot,esm2 (3B),A4D664_9INFA_Soh_2019,random,0.210956,0.142089,0.146223,0.020690\r
+zero_shot,esm2 (3B),ANCSZ_Hobbs_2022,random,0.597994,0.424423,0.224839,0.106383\r
+zero_shot,esm2 (3B),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (3B),ENV_HV1B9_DuenasDecamp_2016,random,0.044307,0.030616,0.052632,0.000000\r
+zero_shot,esm2 (3B),ENV_HV1BR_Haddox_2016,random,0.069249,0.046820,0.112753,0.007752\r
+zero_shot,esm2 (3B),PA_I34A1_Wu_2015,random,0.041056,0.026188,0.098901,0.000000\r
+zero_shot,esm2 (3B),POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,esm2 (3B),POLG_DEN26_Suphatrakul_2023,random,0.275355,0.184344,0.139645,0.041420\r
+zero_shot,esm2 (3B),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esm2 (3B),Q2N0S5_9HIV1_Haddox_2018,random,0.093077,0.062405,0.104478,0.000000\r
+zero_shot,esm2 (3B),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esm2 (3B),Q837P5_ENTFA_Meier_2023,random,0.436029,0.300494,0.266667,0.125000\r
+zero_shot,esm2 (3B),RDRP_I33A0_Li_2023,random,0.389503,0.263567,0.301415,0.082645\r
+zero_shot,esm2 (3B),TPOR_HUMAN_Bridgford_2020,random,0.422073,0.288129,0.228070,0.000000\r
+zero_shot,esm2 (3B),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.740148,0.521958,0.401961,0.000000\r
+zero_shot,esm2 (3B),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.090373,0.061526,0.184211,0.166667\r
+zero_shot,esm2 (3B),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.371868,0.256259,0.125000,0.000000\r
+zero_shot,esm2 (3B),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.611260,0.431608,0.178082,0.000000\r
+zero_shot,esm2 (3B),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.589103,0.417167,0.498054,0.153846\r
+zero_shot,esm2 (3B),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.297735,0.202005,0.409396,0.000000\r
+zero_shot,esm2 (3B),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.328535,0.219251,0.156716,0.000000\r
+zero_shot,esm2 (3B),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.264755,0.179438,0.088710,0.000000\r
+zero_shot,esm2 (3B),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.480845,0.324165,0.248677,0.000000\r
+zero_shot,esm2 (3B),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.532482,0.359686,0.167488,0.000000\r
+zero_shot,esm2 (3B),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.479004,0.333162,0.420513,0.200000\r
+zero_shot,esm2 (3B),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.707418,0.486454,0.160377,0.090909\r
+zero_shot,esm2 (3B),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.521156,0.357981,0.268041,0.200000\r
+zero_shot,esm2 (3B),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.114678,0.076053,0.151751,0.076923\r
+zero_shot,esm2 (3B),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.698348,0.496754,0.408805,0.250000\r
+zero_shot,esm2 (3B),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.551509,0.375225,0.454545,0.133333\r
+zero_shot,esm2 (3B),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.525958,0.355840,0.215827,0.000000\r
+zero_shot,esm2 (3B),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.591617,0.408155,0.205479,0.000000\r
+zero_shot,esm2 (3B),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.458226,0.314634,0.333333,0.047619\r
+zero_shot,esm2 (3B),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.727414,0.523111,0.227053,0.000000\r
+zero_shot,esm2 (3B),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.529865,0.348762,0.256757,0.133333\r
+zero_shot,esm2 (3B),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.508291,0.347663,0.304795,0.233333\r
+zero_shot,esm2 (3B),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.282407,0.190138,0.165414,0.000000\r
+zero_shot,esm2 (3B),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.573215,0.381167,0.276316,0.000000\r
+zero_shot,esm2 (3B),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.423483,0.275500,0.336364,0.000000\r
+zero_shot,esm2 (3B),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.464765,0.310889,0.196078,0.090909\r
+zero_shot,esm2 (3B),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.467832,0.320206,0.476584,0.081081\r
+zero_shot,esm2 (3B),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.752918,0.536160,0.392070,0.086957\r
+zero_shot,esm2 (3B),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.337448,0.236712,0.267327,0.090909\r
+zero_shot,esm2 (3B),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.520462,0.369877,0.296296,0.000000\r
+zero_shot,esm2 (3B),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.611679,0.435981,0.257143,0.090909\r
+zero_shot,esm2 (3B),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.340525,0.231021,0.604651,0.107143\r
+zero_shot,esm2 (3B),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.726711,0.526237,0.514019,0.151515\r
+zero_shot,esm2 (3B),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.687650,0.489412,0.260274,0.266667\r
+zero_shot,esm2 (3B),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.631649,0.443809,0.471861,0.041667\r
+zero_shot,esm2 (3B),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.786233,0.585930,0.518750,0.093750\r
+zero_shot,esm2 (3B),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.587895,0.418779,0.230769,0.090909\r
+zero_shot,esm2 (3B),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.532778,0.351642,0.328125,0.230769\r
+zero_shot,esm2 (3B),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.598027,0.419809,0.568345,0.142857\r
+zero_shot,esm2 (3B),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.609888,0.428268,0.445415,0.043478\r
+zero_shot,esm2 (3B),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.672833,0.482982,0.282051,0.000000\r
+zero_shot,esm2 (3B),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.507759,0.347529,0.318182,0.090909\r
+zero_shot,esm2 (3B),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.521104,0.359568,0.265823,0.125000\r
+zero_shot,esm2 (3B),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.482276,0.328732,0.149606,0.000000\r
+zero_shot,esm2 (3B),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.262160,0.191275,0.178218,0.000000\r
+zero_shot,esm2 (3B),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.582734,0.414261,0.485944,0.080000\r
+zero_shot,esm2 (3B),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.498557,0.352366,0.301887,0.125000\r
+zero_shot,esm2 (3B),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.362165,0.248466,0.171875,0.000000\r
+zero_shot,esm2 (3B),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.586832,0.399000,0.360656,0.263158\r
+zero_shot,esm2 (3B),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.235626,0.157940,0.045802,0.000000\r
+zero_shot,esm2 (3B),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.640058,0.450866,0.323944,0.000000\r
+zero_shot,esm2 (3B),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.769315,0.556526,0.385787,0.050000\r
+zero_shot,esm2 (3B),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.405804,0.280746,0.262295,0.000000\r
+zero_shot,esm2 (3B),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.685238,0.484493,0.259434,0.045455\r
+zero_shot,esm2 (3B),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.627794,0.429742,0.215190,0.000000\r
+zero_shot,esm2 (3B),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.505023,0.337692,0.267123,0.000000\r
+zero_shot,esm2 (3B),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.499456,0.363157,0.240310,0.076923\r
+zero_shot,esm2 (3B),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.467729,0.327727,0.228261,0.100000\r
+zero_shot,esm2 (3B),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.680463,0.487906,0.129252,0.000000\r
+zero_shot,esm2 (3B),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.658321,0.470793,0.271845,0.000000\r
+zero_shot,esm2 (3B),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.261862,0.169776,0.120301,0.142857\r
+zero_shot,esm2 (3B),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.684284,0.488789,0.489474,0.105263\r
+zero_shot,esm2 (650M),ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,esm2 (650M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.506694,0.346372,0.271455,0.074074\r
+zero_shot,esm2 (650M),AICDA_HUMAN_Gajula_2014_3cycles,random,0.319284,0.217789,0.190476,0.333333\r
+zero_shot,esm2 (650M),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.030484,0.019633,0.075269,0.000000\r
+zero_shot,esm2 (650M),CASP7_HUMAN_Roychowdhury_2020,random,0.622145,0.433373,0.208333,0.000000\r
+zero_shot,esm2 (650M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.256349,0.173131,0.124444,0.000000\r
+zero_shot,esm2 (650M),OXDA_RHOTO_Vanella_2023_activity,random,0.370549,0.252793,0.179688,0.015625\r
+zero_shot,esm2 (650M),KKA2_KLEPN_Melnikov_2014,random,0.599030,0.415948,0.225806,0.000000\r
+zero_shot,esm2 (650M),BLAT_ECOLX_Stiffler_2015,random,0.731491,0.536189,0.306000,0.040000\r
+zero_shot,esm2 (650M),RASK_HUMAN_Weng_2022_abundance,random,0.270333,0.184183,0.174097,0.015326\r
+zero_shot,esm2 (650M),LYAM1_HUMAN_Elazar_2016,random,0.310176,0.209055,0.194444,0.000000\r
+zero_shot,esm2 (650M),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,esm2 (650M),NUD15_HUMAN_Suiter_2020,random,0.525590,0.358968,0.192982,0.000000\r
+zero_shot,esm2 (650M),HXK4_HUMAN_Gersing_2022_activity,random,0.516605,0.351447,0.173862,0.069767\r
+zero_shot,esm2 (650M),F7YBW8_MESOW_Ding_2023,random,0.445333,0.306687,0.219420,0.012500\r
+zero_shot,esm2 (650M),RPC1_LAMBD_Li_2019_low-expression,random,0.523122,0.353260,0.277778,0.000000\r
+zero_shot,esm2 (650M),AMIE_PSEAE_Wrenbeck_2017,random,0.551986,0.386671,0.192616,0.015873\r
+zero_shot,esm2 (650M),S22A1_HUMAN_Yee_2023_abundance,random,0.626469,0.441682,0.289501,0.070707\r
+zero_shot,esm2 (650M),GLPA_HUMAN_Elazar_2016,random,0.425307,0.298561,0.360000,0.000000\r
+zero_shot,esm2 (650M),BLAT_ECOLX_Jacquier_2013,random,0.710504,0.537824,0.232323,0.000000\r
+zero_shot,esm2 (650M),DYR_ECOLI_Nguyen_2023,random,0.577004,0.387134,0.198630,0.033333\r
+zero_shot,esm2 (650M),RPC1_LAMBD_Li_2019_high-expression,random,0.549415,0.375759,0.166667,0.000000\r
+zero_shot,esm2 (650M),TPK1_HUMAN_Weile_2017,random,0.338537,0.228255,0.125392,0.000000\r
+zero_shot,esm2 (650M),CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,esm2 (650M),MK01_HUMAN_Brenan_2016,random,0.178175,0.118322,0.071953,0.000000\r
+zero_shot,esm2 (650M),A0A247D711_LISMN_Stadelmann_2021,random,0.065626,0.043361,0.132530,0.000000\r
+zero_shot,esm2 (650M),CALM1_HUMAN_Weile_2017,random,0.211232,0.140784,0.054945,0.000000\r
+zero_shot,esm2 (650M),CAPSD_AAV2S_Sinai_2021,random,0.277294,0.186417,0.165131,0.009434\r
+zero_shot,esm2 (650M),CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,esm2 (650M),KCNE1_HUMAN_Muhammad_2023_function,random,0.524652,0.362785,0.206897,0.000000\r
+zero_shot,esm2 (650M),F7YBW8_MESOW_Aakre_2015,random,0.390774,0.261418,0.479869,0.228261\r
+zero_shot,esm2 (650M),HSP82_YEAST_Flynn_2019,random,0.284304,0.193387,0.156391,0.007519\r
+zero_shot,esm2 (650M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.466202,0.324243,0.133333,0.000000\r
+zero_shot,esm2 (650M),SC6A4_HUMAN_Young_2021,random,0.542625,0.374224,0.196028,0.017241\r
+zero_shot,esm2 (650M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.464587,0.307923,0.087912,0.000000\r
+zero_shot,esm2 (650M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.382030,0.255522,0.167862,0.014286\r
+zero_shot,esm2 (650M),LGK_LIPST_Klesmith_2015,random,0.523149,0.354700,0.324461,0.012658\r
+zero_shot,esm2 (650M),D7PM05_CLYGR_Somermeyer_2022,random,0.052210,0.034994,0.085237,0.004065\r
+zero_shot,esm2 (650M),SHOC2_HUMAN_Kwon_2022,random,0.425667,0.288153,0.137648,0.000000\r
+zero_shot,esm2 (650M),SUMO1_HUMAN_Weile_2017,random,0.509308,0.345270,0.182353,0.000000\r
+zero_shot,esm2 (650M),AACC1_PSEAI_Dandage_2018,random,0.490457,0.336188,0.215470,0.000000\r
+zero_shot,esm2 (650M),CBS_HUMAN_Sun_2020,random,0.343308,0.237996,0.131579,0.000000\r
+zero_shot,esm2 (650M),HSP82_YEAST_Mishra_2016,random,0.461290,0.319226,0.161663,0.000000\r
+zero_shot,esm2 (650M),A4_HUMAN_Seuma_2022,random,0.425448,0.285703,0.078273,0.000000\r
+zero_shot,esm2 (650M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.269633,0.190533,0.352941,0.000000\r
+zero_shot,esm2 (650M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.404297,0.272743,0.113788,0.000000\r
+zero_shot,esm2 (650M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.432310,0.291553,0.111111,0.000000\r
+zero_shot,esm2 (650M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.652474,0.461415,0.293124,0.012048\r
+zero_shot,esm2 (650M),OPSD_HUMAN_Wan_2019,random,0.552042,0.389505,0.294118,0.000000\r
+zero_shot,esm2 (650M),PTEN_HUMAN_Mighell_2018,random,0.517874,0.359000,0.159780,0.013699\r
+zero_shot,esm2 (650M),CASP3_HUMAN_Roychowdhury_2020,random,0.637520,0.444113,0.178344,0.000000\r
+zero_shot,esm2 (650M),ADRB2_HUMAN_Jones_2020,random,0.492605,0.336894,0.157692,0.012821\r
+zero_shot,esm2 (650M),SPIKE_SARS2_Starr_2020_binding,random,,,,\r
+zero_shot,esm2 (650M),SRC_HUMAN_Nguyen_2022,random,0.470776,0.316985,0.100890,0.029412\r
+zero_shot,esm2 (650M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.400080,0.271751,0.080321,0.000000\r
+zero_shot,esm2 (650M),Q59976_STRSQ_Romero_2015,random,0.576189,0.399806,0.226667,0.066667\r
+zero_shot,esm2 (650M),RL40A_YEAST_Roscoe_2014,random,0.530017,0.364541,0.152174,0.000000\r
+zero_shot,esm2 (650M),SPIKE_SARS2_Starr_2020_expression,random,,,,\r
+zero_shot,esm2 (650M),CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,esm2 (650M),MET_HUMAN_Estevam_2023,random,0.589932,0.397916,0.183333,0.018519\r
+zero_shot,esm2 (650M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.678900,0.491205,0.396748,0.129032\r
+zero_shot,esm2 (650M),CCDB_ECOLI_Adkar_2012,random,0.473137,0.327630,0.152542,0.083333\r
+zero_shot,esm2 (650M),DYR_ECOLI_Thompson_2019,random,0.480137,0.333363,0.164557,0.000000\r
+zero_shot,esm2 (650M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.351561,0.239277,0.184971,0.014286\r
+zero_shot,esm2 (650M),UBC9_HUMAN_Weile_2017,random,0.472574,0.320748,0.151751,0.000000\r
+zero_shot,esm2 (650M),PPM1D_HUMAN_Miller_2022,random,0.598658,0.416688,0.172370,0.000000\r
+zero_shot,esm2 (650M),NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (650M),BLAT_ECOLX_Deng_2012,random,0.535156,0.366559,0.294000,0.100000\r
+zero_shot,esm2 (650M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.432117,0.294092,0.171429,0.000000\r
+zero_shot,esm2 (650M),PRKN_HUMAN_Clausen_2023,random,0.501211,0.352311,0.255708,0.045455\r
+zero_shot,esm2 (650M),RASH_HUMAN_Bandaru_2017,random,0.497578,0.343462,0.111465,0.031250\r
+zero_shot,esm2 (650M),DLG4_HUMAN_Faure_2021,random,0.583768,0.404566,0.315186,0.057143\r
+zero_shot,esm2 (650M),HEM3_HUMAN_Loggerenberg_2023,random,0.387795,0.274058,0.154657,0.017544\r
+zero_shot,esm2 (650M),TADBP_HUMAN_Bolognesi_2019,random,-0.119881,-0.081600,0.050000,0.000000\r
+zero_shot,esm2 (650M),MTH3_HAEAE_RockahShmuel_2015,random,0.525098,0.375634,0.168539,0.055556\r
+zero_shot,esm2 (650M),PTEN_HUMAN_Matreyek_2021,random,0.465041,0.320525,0.182711,0.098039\r
+zero_shot,esm2 (650M),CCDB_ECOLI_Tripathi_2016,random,0.479150,0.405659,0.071856,0.000000\r
+zero_shot,esm2 (650M),ESTA_BACSU_Nutschel_2020,random,0.294911,0.201998,0.224771,0.045455\r
+zero_shot,esm2 (650M),PAI1_HUMAN_Huttinger_2021,random,0.453242,0.307998,0.200000,0.018519\r
+zero_shot,esm2 (650M),UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,esm2 (650M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.465387,0.318954,0.212766,0.000000\r
+zero_shot,esm2 (650M),HIS7_YEAST_Pokusaeva_2019,random,0.399990,0.286677,0.199641,0.011890\r
+zero_shot,esm2 (650M),PPARG_HUMAN_Majithia_2016,random,0.604357,0.416488,0.158664,0.000000\r
+zero_shot,esm2 (650M),OXDA_RHOTO_Vanella_2023_expression,random,0.314888,0.216284,0.162482,0.000000\r
+zero_shot,esm2 (650M),P53_HUMAN_Kotler_2018,random,0.678126,0.475914,0.266667,0.000000\r
+zero_shot,esm2 (650M),R1AB_SARS2_Flynn_2022,random,0.104757,0.068939,0.083770,0.017241\r
+zero_shot,esm2 (650M),ACE2_HUMAN_Chan_2020,random,0.224544,0.153219,0.139013,0.043478\r
+zero_shot,esm2 (650M),BLAT_ECOLX_Firnberg_2014,random,0.732888,0.543167,0.350731,0.062500\r
+zero_shot,esm2 (650M),P84126_THETH_Chan_2017,random,0.604170,0.424639,0.401316,0.312500\r
+zero_shot,esm2 (650M),Q6WV12_9MAXI_Somermeyer_2022,random,0.009633,0.005929,0.070360,0.000000\r
+zero_shot,esm2 (650M),SERC_HUMAN_Xie_2023,random,0.557546,0.388609,0.119792,0.100000\r
+zero_shot,esm2 (650M),NCAP_I34A1_Doud_2015,random,0.027789,0.018828,0.099261,0.010526\r
+zero_shot,esm2 (650M),TRPC_SACS2_Chan_2017,random,0.652327,0.459516,0.480263,0.187500\r
+zero_shot,esm2 (650M),PABP_YEAST_Melamed_2013,random,0.702543,0.512001,0.241846,0.023810\r
+zero_shot,esm2 (650M),GFP_AEQVI_Sarkisyan_2016,random,0.107901,0.071869,0.078306,0.001931\r
+zero_shot,esm2 (650M),CCR5_HUMAN_Gill_2023,random,0.360765,0.237194,0.140065,0.016129\r
+zero_shot,esm2 (650M),GDIA_HUMAN_Silverstein_2021,random,0.396854,0.267063,0.137931,0.000000\r
+zero_shot,esm2 (650M),RL40A_YEAST_Mavor_2016,random,0.517301,0.356610,0.150794,0.000000\r
+zero_shot,esm2 (650M),OTC_HUMAN_Lo_2023,random,0.516028,0.375094,0.337580,0.000000\r
+zero_shot,esm2 (650M),TAT_HV1BR_Fernandes_2016,random,0.017458,0.011383,0.088608,0.062500\r
+zero_shot,esm2 (650M),IF1_ECOLI_Kelsic_2016,random,0.617556,0.420585,0.240876,0.000000\r
+zero_shot,esm2 (650M),RNC_ECOLI_Weeks_2023,random,0.596173,0.414210,0.151869,0.023256\r
+zero_shot,esm2 (650M),HMDH_HUMAN_Jiang_2019,random,0.508357,0.347565,0.148873,0.011834\r
+zero_shot,esm2 (650M),KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,esm2 (650M),A4GRB6_PSEAI_Chen_2020,random,0.738151,0.531106,0.309381,0.098039\r
+zero_shot,esm2 (650M),BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,esm2 (650M),Q53Z42_HUMAN_McShan_2019_expression,random,0.549820,0.387575,0.280597,0.088235\r
+zero_shot,esm2 (650M),GCN4_YEAST_Staller_2018,random,0.281136,0.186941,0.227273,0.037037\r
+zero_shot,esm2 (650M),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esm2 (650M),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esm2 (650M),DLG4_RAT_McLaughlin_2012,random,0.542192,0.368628,0.101266,0.000000\r
+zero_shot,esm2 (650M),GRB2_HUMAN_Faure_2021,random,0.649278,0.459473,0.442323,0.126183\r
+zero_shot,esm2 (650M),MLAC_ECOLI_MacRae_2023,random,0.382078,0.259820,0.137157,0.000000\r
+zero_shot,esm2 (650M),SRC_HUMAN_Ahler_2019,random,0.555180,0.379923,0.115385,0.000000\r
+zero_shot,esm2 (650M),YAP1_HUMAN_Araya_2012,random,0.466862,0.317238,0.209325,0.029703\r
+zero_shot,esm2 (650M),TPMT_HUMAN_Matreyek_2018,random,0.538658,0.374629,0.202740,0.000000\r
+zero_shot,esm2 (650M),MSH2_HUMAN_Jia_2020,random,0.397446,0.229351,0.152239,0.047619\r
+zero_shot,esm2 (650M),SPG1_STRSG_Olson_2014,random,0.271037,0.208441,0.205281,0.040223\r
+zero_shot,esm2 (650M),HXK4_HUMAN_Gersing_2023_abundance,random,0.367309,0.251562,0.172619,0.011905\r
+zero_shot,esm2 (650M),NRAM_I33A0_Jiang_2016,random,0.160791,0.141753,0.233333,0.000000\r
+zero_shot,esm2 (650M),C6KNH7_9INFA_Lee_2018,random,0.483021,0.332014,0.250000,0.018519\r
+zero_shot,esm2 (650M),GAL4_YEAST_Kitzman_2015,random,0.662997,0.456928,0.241667,0.000000\r
+zero_shot,esm2 (650M),RL40A_YEAST_Roscoe_2013,random,0.598734,0.411525,0.183333,0.000000\r
+zero_shot,esm2 (650M),I6TAH8_I68A0_Doud_2015,random,0.020425,0.013778,0.100317,0.021053\r
+zero_shot,esm2 (650M),S22A1_HUMAN_Yee_2023_activity,random,0.575295,0.399446,0.203960,0.019802\r
+zero_shot,esm2 (650M),MTHR_HUMAN_Weile_2021,random,0.378305,0.232858,0.115477,0.008000\r
+zero_shot,esm2 (650M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.634524,0.451912,0.288854,0.000000\r
+zero_shot,esm2 (650M),TRPC_THEMA_Chan_2017,random,0.463475,0.314250,0.368421,0.062500\r
+zero_shot,esm2 (650M),REV_HV1H2_Fernandes_2016,random,0.240355,0.161616,0.130233,0.000000\r
+zero_shot,esm2 (650M),SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,esm2 (650M),ENVZ_ECOLI_Ghose_2023,random,0.171092,0.109597,0.070796,0.000000\r
+zero_shot,esm2 (650M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.493299,0.337463,0.203704,0.074074\r
+zero_shot,esm2 (650M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.106038,0.075117,0.072650,0.000000\r
+zero_shot,esm2 (650M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.082657,0.035342,0.167109,0.052632\r
+zero_shot,esm2 (650M),SYUA_HUMAN_Newberry_2020,random,0.137257,0.087033,0.032000,0.000000\r
+zero_shot,esm2 (650M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.337847,0.223310,0.164179,0.058824\r
+zero_shot,esm2 (650M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.024714,-0.015952,0.094897,0.005952\r
+zero_shot,esm2 (650M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esm2 (650M),A0A192B1T2_9HIV1_Haddox_2018,random,0.079849,0.053951,0.103339,0.007937\r
+zero_shot,esm2 (650M),A4D664_9INFA_Soh_2019,random,0.148787,0.099685,0.135135,0.020690\r
+zero_shot,esm2 (650M),ANCSZ_Hobbs_2022,random,0.609391,0.434487,0.244111,0.085106\r
+zero_shot,esm2 (650M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (650M),ENV_HV1B9_DuenasDecamp_2016,random,-0.017378,0.010359,0.078947,0.000000\r
+zero_shot,esm2 (650M),ENV_HV1BR_Haddox_2016,random,0.045898,0.031195,0.108087,0.000000\r
+zero_shot,esm2 (650M),PA_I34A1_Wu_2015,random,0.038093,0.024683,0.104396,0.000000\r
+zero_shot,esm2 (650M),POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,esm2 (650M),POLG_DEN26_Suphatrakul_2023,random,0.153238,0.102503,0.133728,0.035503\r
+zero_shot,esm2 (650M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esm2 (650M),Q2N0S5_9HIV1_Haddox_2018,random,0.044252,0.030077,0.109976,0.015625\r
+zero_shot,esm2 (650M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esm2 (650M),Q837P5_ENTFA_Meier_2023,random,0.373760,0.257563,0.186667,0.000000\r
+zero_shot,esm2 (650M),RDRP_I33A0_Li_2023,random,0.322799,0.218188,0.213988,0.033058\r
+zero_shot,esm2 (650M),TPOR_HUMAN_Bridgford_2020,random,0.289898,0.197138,0.192982,0.166667\r
+zero_shot,esm2 (650M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.804832,0.589920,0.387255,0.000000\r
+zero_shot,esm2 (650M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.222588,0.157613,0.184211,0.333333\r
+zero_shot,esm2 (650M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.408721,0.279194,0.091667,0.000000\r
+zero_shot,esm2 (650M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.655170,0.472535,0.246575,0.000000\r
+zero_shot,esm2 (650M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.662085,0.484552,0.556420,0.192308\r
+zero_shot,esm2 (650M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.261600,0.172851,0.385906,0.066667\r
+zero_shot,esm2 (650M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.552472,0.401627,0.365672,0.000000\r
+zero_shot,esm2 (650M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.187823,0.127794,0.104839,0.000000\r
+zero_shot,esm2 (650M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.524168,0.356166,0.296296,0.000000\r
+zero_shot,esm2 (650M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.494381,0.334319,0.147783,0.000000\r
+zero_shot,esm2 (650M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.429706,0.297130,0.374359,0.150000\r
+zero_shot,esm2 (650M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.769583,0.552465,0.367925,0.181818\r
+zero_shot,esm2 (650M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.512837,0.355977,0.247423,0.000000\r
+zero_shot,esm2 (650M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.160110,0.106206,0.155642,0.076923\r
+zero_shot,esm2 (650M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.675248,0.476188,0.377358,0.250000\r
+zero_shot,esm2 (650M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.481073,0.327381,0.412587,0.133333\r
+zero_shot,esm2 (650M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.519012,0.354301,0.230216,0.000000\r
+zero_shot,esm2 (650M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.197319,0.133856,0.095890,0.000000\r
+zero_shot,esm2 (650M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.479815,0.328155,0.371981,0.095238\r
+zero_shot,esm2 (650M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.701796,0.504251,0.222222,0.000000\r
+zero_shot,esm2 (650M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.525878,0.345456,0.263514,0.066667\r
+zero_shot,esm2 (650M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.531783,0.363665,0.304795,0.200000\r
+zero_shot,esm2 (650M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.317902,0.213561,0.082707,0.000000\r
+zero_shot,esm2 (650M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.596181,0.408355,0.289474,0.217391\r
+zero_shot,esm2 (650M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.484118,0.323727,0.248485,0.000000\r
+zero_shot,esm2 (650M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.513412,0.347330,0.225490,0.000000\r
+zero_shot,esm2 (650M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.460334,0.316552,0.501377,0.081081\r
+zero_shot,esm2 (650M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.803115,0.590437,0.453744,0.130435\r
+zero_shot,esm2 (650M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.337065,0.234348,0.247525,0.090909\r
+zero_shot,esm2 (650M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.669862,0.488706,0.419753,0.000000\r
+zero_shot,esm2 (650M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.587490,0.415480,0.228571,0.090909\r
+zero_shot,esm2 (650M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.387061,0.263593,0.618962,0.071429\r
+zero_shot,esm2 (650M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.637094,0.448702,0.383178,0.090909\r
+zero_shot,esm2 (650M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.708583,0.505368,0.267123,0.200000\r
+zero_shot,esm2 (650M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.658841,0.469467,0.484848,0.041667\r
+zero_shot,esm2 (650M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.797253,0.597618,0.568750,0.062500\r
+zero_shot,esm2 (650M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.685900,0.502499,0.336538,0.090909\r
+zero_shot,esm2 (650M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.513524,0.336357,0.335938,0.153846\r
+zero_shot,esm2 (650M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.594703,0.413496,0.539568,0.071429\r
+zero_shot,esm2 (650M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.681869,0.490851,0.480349,0.086957\r
+zero_shot,esm2 (650M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.734084,0.527565,0.262821,0.000000\r
+zero_shot,esm2 (650M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.588329,0.409243,0.421212,0.242424\r
+zero_shot,esm2 (650M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.510246,0.348368,0.329114,0.125000\r
+zero_shot,esm2 (650M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.505175,0.347923,0.204724,0.000000\r
+zero_shot,esm2 (650M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.321621,0.231232,0.188119,0.000000\r
+zero_shot,esm2 (650M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.651368,0.472655,0.506024,0.080000\r
+zero_shot,esm2 (650M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.547162,0.395195,0.289308,0.000000\r
+zero_shot,esm2 (650M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.319475,0.220676,0.156250,0.000000\r
+zero_shot,esm2 (650M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.626501,0.434072,0.393443,0.210526\r
+zero_shot,esm2 (650M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.297670,0.203155,0.091603,0.000000\r
+zero_shot,esm2 (650M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.617976,0.435896,0.352113,0.000000\r
+zero_shot,esm2 (650M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.810611,0.592971,0.370558,0.050000\r
+zero_shot,esm2 (650M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.345917,0.237550,0.327869,0.076923\r
+zero_shot,esm2 (650M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.698895,0.487914,0.259434,0.045455\r
+zero_shot,esm2 (650M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.707883,0.499746,0.284810,0.000000\r
+zero_shot,esm2 (650M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.500544,0.332219,0.226027,0.000000\r
+zero_shot,esm2 (650M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.496494,0.355969,0.263566,0.076923\r
+zero_shot,esm2 (650M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.493133,0.343950,0.217391,0.100000\r
+zero_shot,esm2 (650M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.699054,0.509833,0.190476,0.000000\r
+zero_shot,esm2 (650M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.572569,0.411098,0.320388,0.000000\r
+zero_shot,esm2 (650M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.299793,0.204822,0.240602,0.285714\r
+zero_shot,esm2 (650M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.625019,0.432283,0.394737,0.052632\r
+zero_shot,esm2 (8M),ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,esm2 (8M),A0A2Z5U3Z0_9INFA_Doud_2016,random,-0.003567,-0.000847,0.102612,0.009259\r
+zero_shot,esm2 (8M),AICDA_HUMAN_Gajula_2014_3cycles,random,-0.251424,-0.163272,0.095238,0.000000\r
+zero_shot,esm2 (8M),A0A1I9GEU1_NEIME_Kennouche_2019,random,-0.035888,-0.024514,0.086022,0.000000\r
+zero_shot,esm2 (8M),CASP7_HUMAN_Roychowdhury_2020,random,0.305775,0.208244,0.107143,0.058824\r
+zero_shot,esm2 (8M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,-0.074305,-0.048803,0.080000,0.000000\r
+zero_shot,esm2 (8M),OXDA_RHOTO_Vanella_2023_activity,random,0.121771,0.080840,0.112500,0.015625\r
+zero_shot,esm2 (8M),KKA2_KLEPN_Melnikov_2014,random,0.208434,0.139921,0.112903,0.000000\r
+zero_shot,esm2 (8M),BLAT_ECOLX_Stiffler_2015,random,0.399279,0.271743,0.182000,0.000000\r
+zero_shot,esm2 (8M),RASK_HUMAN_Weng_2022_abundance,random,0.335560,0.229751,0.215219,0.076628\r
+zero_shot,esm2 (8M),LYAM1_HUMAN_Elazar_2016,random,0.306974,0.207593,0.250000,0.000000\r
+zero_shot,esm2 (8M),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,esm2 (8M),NUD15_HUMAN_Suiter_2020,random,0.298838,0.198991,0.105263,0.000000\r
+zero_shot,esm2 (8M),HXK4_HUMAN_Gersing_2022_activity,random,0.183044,0.122261,0.116686,0.000000\r
+zero_shot,esm2 (8M),F7YBW8_MESOW_Ding_2023,random,0.485954,0.331193,0.226986,0.012500\r
+zero_shot,esm2 (8M),RPC1_LAMBD_Li_2019_low-expression,random,0.252504,0.168970,0.222222,0.000000\r
+zero_shot,esm2 (8M),AMIE_PSEAE_Wrenbeck_2017,random,0.323313,0.221698,0.152488,0.031746\r
+zero_shot,esm2 (8M),S22A1_HUMAN_Yee_2023_abundance,random,0.484482,0.334893,0.192661,0.030303\r
+zero_shot,esm2 (8M),GLPA_HUMAN_Elazar_2016,random,0.338934,0.228036,0.280000,0.000000\r
+zero_shot,esm2 (8M),BLAT_ECOLX_Jacquier_2013,random,0.376489,0.258543,0.171717,0.000000\r
+zero_shot,esm2 (8M),DYR_ECOLI_Nguyen_2023,random,0.139702,0.089728,0.147260,0.100000\r
+zero_shot,esm2 (8M),RPC1_LAMBD_Li_2019_high-expression,random,0.289586,0.191534,0.194444,0.000000\r
+zero_shot,esm2 (8M),TPK1_HUMAN_Weile_2017,random,0.108096,0.072495,0.090909,0.000000\r
+zero_shot,esm2 (8M),CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,esm2 (8M),MK01_HUMAN_Brenan_2016,random,0.169700,0.114136,0.104258,0.000000\r
+zero_shot,esm2 (8M),A0A247D711_LISMN_Stadelmann_2021,random,0.063555,0.041896,0.090361,0.000000\r
+zero_shot,esm2 (8M),CALM1_HUMAN_Weile_2017,random,0.160798,0.107377,0.109890,0.000000\r
+zero_shot,esm2 (8M),CAPSD_AAV2S_Sinai_2021,random,0.254718,0.170689,0.130640,0.002358\r
+zero_shot,esm2 (8M),CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,esm2 (8M),KCNE1_HUMAN_Muhammad_2023_function,random,0.208578,0.143562,0.189655,0.125000\r
+zero_shot,esm2 (8M),F7YBW8_MESOW_Aakre_2015,random,-0.096278,-0.058228,0.063112,0.000000\r
+zero_shot,esm2 (8M),HSP82_YEAST_Flynn_2019,random,0.017779,0.011658,0.093985,0.000000\r
+zero_shot,esm2 (8M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.021775,0.023399,0.100000,0.000000\r
+zero_shot,esm2 (8M),SC6A4_HUMAN_Young_2021,random,0.158696,0.106482,0.106218,0.008621\r
+zero_shot,esm2 (8M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.357646,0.239221,0.137363,0.027027\r
+zero_shot,esm2 (8M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.057575,0.038378,0.106169,0.028571\r
+zero_shot,esm2 (8M),LGK_LIPST_Klesmith_2015,random,0.183851,0.120380,0.119138,0.000000\r
+zero_shot,esm2 (8M),D7PM05_CLYGR_Somermeyer_2022,random,0.070114,0.047551,0.097471,0.000000\r
+zero_shot,esm2 (8M),SHOC2_HUMAN_Kwon_2022,random,0.242340,0.162827,0.123974,0.018182\r
+zero_shot,esm2 (8M),SUMO1_HUMAN_Weile_2017,random,0.249791,0.167762,0.070588,0.000000\r
+zero_shot,esm2 (8M),AACC1_PSEAI_Dandage_2018,random,0.196441,0.131715,0.132597,0.000000\r
+zero_shot,esm2 (8M),CBS_HUMAN_Sun_2020,random,0.084198,0.058231,0.098338,0.000000\r
+zero_shot,esm2 (8M),HSP82_YEAST_Mishra_2016,random,0.178122,0.118777,0.073903,0.000000\r
+zero_shot,esm2 (8M),A4_HUMAN_Seuma_2022,random,0.376995,0.253190,0.068826,0.000000\r
+zero_shot,esm2 (8M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.173569,0.119805,0.235294,0.000000\r
+zero_shot,esm2 (8M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,-0.157832,-0.104350,0.108434,0.013333\r
+zero_shot,esm2 (8M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,-0.153534,-0.100877,0.100402,0.000000\r
+zero_shot,esm2 (8M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.573363,0.399877,0.279453,0.060241\r
+zero_shot,esm2 (8M),OPSD_HUMAN_Wan_2019,random,0.290332,0.204730,0.294118,0.000000\r
+zero_shot,esm2 (8M),PTEN_HUMAN_Mighell_2018,random,0.205159,0.137887,0.122590,0.000000\r
+zero_shot,esm2 (8M),CASP3_HUMAN_Roychowdhury_2020,random,0.264015,0.176984,0.089172,0.000000\r
+zero_shot,esm2 (8M),ADRB2_HUMAN_Jones_2020,random,0.407804,0.277001,0.146154,0.025641\r
+zero_shot,esm2 (8M),SPIKE_SARS2_Starr_2020_binding,random,,,,\r
+zero_shot,esm2 (8M),SRC_HUMAN_Nguyen_2022,random,0.342005,0.227178,0.130564,0.000000\r
+zero_shot,esm2 (8M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,-0.193869,-0.129056,0.112450,0.040000\r
+zero_shot,esm2 (8M),Q59976_STRSQ_Romero_2015,random,0.146435,0.097203,0.143333,0.000000\r
+zero_shot,esm2 (8M),RL40A_YEAST_Roscoe_2014,random,0.226847,0.154733,0.123188,0.000000\r
+zero_shot,esm2 (8M),SPIKE_SARS2_Starr_2020_expression,random,,,,\r
+zero_shot,esm2 (8M),CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,esm2 (8M),MET_HUMAN_Estevam_2023,random,0.452127,0.301889,0.142593,0.018519\r
+zero_shot,esm2 (8M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.569830,0.401845,0.284553,0.016129\r
+zero_shot,esm2 (8M),CCDB_ECOLI_Adkar_2012,random,-0.008132,-0.004633,0.101695,0.000000\r
+zero_shot,esm2 (8M),DYR_ECOLI_Thompson_2019,random,0.054917,0.037335,0.105485,0.041667\r
+zero_shot,esm2 (8M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.175708,0.119029,0.151734,0.000000\r
+zero_shot,esm2 (8M),UBC9_HUMAN_Weile_2017,random,0.000937,0.001112,0.073930,0.076923\r
+zero_shot,esm2 (8M),PPM1D_HUMAN_Miller_2022,random,0.276253,0.188743,0.131812,0.012658\r
+zero_shot,esm2 (8M),NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (8M),BLAT_ECOLX_Deng_2012,random,0.254360,0.164397,0.172000,0.020000\r
+zero_shot,esm2 (8M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.017814,0.009843,0.071429,0.000000\r
+zero_shot,esm2 (8M),PRKN_HUMAN_Clausen_2023,random,0.232735,0.159085,0.170091,0.090909\r
+zero_shot,esm2 (8M),RASH_HUMAN_Bandaru_2017,random,0.456744,0.319498,0.162420,0.000000\r
+zero_shot,esm2 (8M),DLG4_HUMAN_Faure_2021,random,0.741234,0.531399,0.378223,0.057143\r
+zero_shot,esm2 (8M),HEM3_HUMAN_Loggerenberg_2023,random,0.140899,0.095603,0.089631,0.000000\r
+zero_shot,esm2 (8M),TADBP_HUMAN_Bolognesi_2019,random,0.121011,0.079714,0.125000,0.083333\r
+zero_shot,esm2 (8M),MTH3_HAEAE_RockahShmuel_2015,random,0.180582,0.129094,0.106742,0.000000\r
+zero_shot,esm2 (8M),PTEN_HUMAN_Matreyek_2021,random,0.165223,0.111634,0.104126,0.000000\r
+zero_shot,esm2 (8M),CCDB_ECOLI_Tripathi_2016,random,0.001946,-0.005537,0.113772,0.000000\r
+zero_shot,esm2 (8M),ESTA_BACSU_Nutschel_2020,random,0.165391,0.113818,0.229358,0.181818\r
+zero_shot,esm2 (8M),PAI1_HUMAN_Huttinger_2021,random,0.082555,0.055766,0.121495,0.018519\r
+zero_shot,esm2 (8M),UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,esm2 (8M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.048128,0.032885,0.136170,0.000000\r
+zero_shot,esm2 (8M),HIS7_YEAST_Pokusaeva_2019,random,0.052485,0.039280,0.099833,0.005038\r
+zero_shot,esm2 (8M),PPARG_HUMAN_Majithia_2016,random,0.033199,0.018723,0.124217,0.020833\r
+zero_shot,esm2 (8M),OXDA_RHOTO_Vanella_2023_expression,random,0.220953,0.147959,0.097489,0.000000\r
+zero_shot,esm2 (8M),P53_HUMAN_Kotler_2018,random,0.095130,0.064040,0.142857,0.000000\r
+zero_shot,esm2 (8M),R1AB_SARS2_Flynn_2022,random,-0.008643,-0.006461,0.068063,0.017241\r
+zero_shot,esm2 (8M),ACE2_HUMAN_Chan_2020,random,-0.052819,-0.035568,0.058296,0.000000\r
+zero_shot,esm2 (8M),BLAT_ECOLX_Firnberg_2014,random,0.399379,0.281984,0.200418,0.000000\r
+zero_shot,esm2 (8M),P84126_THETH_Chan_2017,random,0.318911,0.216075,0.203947,0.000000\r
+zero_shot,esm2 (8M),Q6WV12_9MAXI_Somermeyer_2022,random,0.014154,0.008859,0.073862,0.000000\r
+zero_shot,esm2 (8M),SERC_HUMAN_Xie_2023,random,0.182809,0.121992,0.072917,0.000000\r
+zero_shot,esm2 (8M),NCAP_I34A1_Doud_2015,random,0.023092,0.015673,0.101373,0.010526\r
+zero_shot,esm2 (8M),TRPC_SACS2_Chan_2017,random,0.325388,0.220640,0.190789,0.000000\r
+zero_shot,esm2 (8M),PABP_YEAST_Melamed_2013,random,0.460687,0.323170,0.171838,0.015873\r
+zero_shot,esm2 (8M),GFP_AEQVI_Sarkisyan_2016,random,0.078335,0.052268,0.085073,0.003861\r
+zero_shot,esm2 (8M),CCR5_HUMAN_Gill_2023,random,0.343785,0.220644,0.125407,0.016129\r
+zero_shot,esm2 (8M),GDIA_HUMAN_Silverstein_2021,random,0.158387,0.106201,0.068966,0.000000\r
+zero_shot,esm2 (8M),RL40A_YEAST_Mavor_2016,random,0.108070,0.070567,0.095238,0.000000\r
+zero_shot,esm2 (8M),OTC_HUMAN_Lo_2023,random,0.145375,0.096816,0.159236,0.000000\r
+zero_shot,esm2 (8M),TAT_HV1BR_Fernandes_2016,random,-0.033999,-0.022851,0.113924,0.062500\r
+zero_shot,esm2 (8M),IF1_ECOLI_Kelsic_2016,random,0.214431,0.130217,0.102190,0.000000\r
+zero_shot,esm2 (8M),RNC_ECOLI_Weeks_2023,random,0.063888,0.042922,0.102804,0.000000\r
+zero_shot,esm2 (8M),HMDH_HUMAN_Jiang_2019,random,0.046281,0.030604,0.121590,0.017751\r
+zero_shot,esm2 (8M),KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,esm2 (8M),A4GRB6_PSEAI_Chen_2020,random,0.430514,0.292942,0.145709,0.000000\r
+zero_shot,esm2 (8M),BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,esm2 (8M),Q53Z42_HUMAN_McShan_2019_expression,random,0.090930,0.058780,0.140299,0.088235\r
+zero_shot,esm2 (8M),GCN4_YEAST_Staller_2018,random,0.317862,0.213871,0.174242,0.074074\r
+zero_shot,esm2 (8M),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esm2 (8M),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esm2 (8M),DLG4_RAT_McLaughlin_2012,random,0.410131,0.280506,0.107595,0.000000\r
+zero_shot,esm2 (8M),GRB2_HUMAN_Faure_2021,random,0.528204,0.364288,0.321445,0.063091\r
+zero_shot,esm2 (8M),MLAC_ECOLI_MacRae_2023,random,-0.011184,-0.007449,0.119701,0.024390\r
+zero_shot,esm2 (8M),SRC_HUMAN_Ahler_2019,random,0.446720,0.303666,0.150888,0.029412\r
+zero_shot,esm2 (8M),YAP1_HUMAN_Araya_2012,random,0.411552,0.277525,0.180556,0.019802\r
+zero_shot,esm2 (8M),TPMT_HUMAN_Matreyek_2018,random,0.308430,0.209315,0.131507,0.000000\r
+zero_shot,esm2 (8M),MSH2_HUMAN_Jia_2020,random,0.246547,0.142944,0.105075,0.023810\r
+zero_shot,esm2 (8M),SPG1_STRSG_Olson_2014,random,0.266287,0.193697,0.236736,0.040037\r
+zero_shot,esm2 (8M),HXK4_HUMAN_Gersing_2023_abundance,random,0.136132,0.090931,0.090476,0.000000\r
+zero_shot,esm2 (8M),NRAM_I33A0_Jiang_2016,random,-0.074596,-0.048336,0.000000,0.000000\r
+zero_shot,esm2 (8M),C6KNH7_9INFA_Lee_2018,random,-0.014340,-0.009379,0.089219,0.000000\r
+zero_shot,esm2 (8M),GAL4_YEAST_Kitzman_2015,random,0.342612,0.220821,0.108333,0.000000\r
+zero_shot,esm2 (8M),RL40A_YEAST_Roscoe_2013,random,0.122685,0.082276,0.058333,0.000000\r
+zero_shot,esm2 (8M),I6TAH8_I68A0_Doud_2015,random,0.017642,0.012010,0.082365,0.000000\r
+zero_shot,esm2 (8M),S22A1_HUMAN_Yee_2023_activity,random,0.448118,0.305960,0.168317,0.009901\r
+zero_shot,esm2 (8M),MTHR_HUMAN_Weile_2021,random,0.182687,0.113053,0.117883,0.016000\r
+zero_shot,esm2 (8M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.531340,0.369409,0.216641,0.015625\r
+zero_shot,esm2 (8M),TRPC_THEMA_Chan_2017,random,0.327195,0.218103,0.210526,0.125000\r
+zero_shot,esm2 (8M),REV_HV1H2_Fernandes_2016,random,0.045629,0.029959,0.106977,0.000000\r
+zero_shot,esm2 (8M),SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,esm2 (8M),ENVZ_ECOLI_Ghose_2023,random,0.193759,0.129026,0.097345,0.000000\r
+zero_shot,esm2 (8M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.250814,0.170157,0.125926,0.037037\r
+zero_shot,esm2 (8M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.162803,0.112129,0.072650,0.000000\r
+zero_shot,esm2 (8M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.120859,0.060987,0.185676,0.000000\r
+zero_shot,esm2 (8M),SYUA_HUMAN_Newberry_2020,random,0.105451,0.069469,0.036000,0.000000\r
+zero_shot,esm2 (8M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.189868,0.130265,0.146269,0.058824\r
+zero_shot,esm2 (8M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.026997,-0.017604,0.094002,0.005952\r
+zero_shot,esm2 (8M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esm2 (8M),A0A192B1T2_9HIV1_Haddox_2018,random,-0.002956,-0.001998,0.103339,0.000000\r
+zero_shot,esm2 (8M),A4D664_9INFA_Soh_2019,random,0.021557,0.014351,0.105336,0.020690\r
+zero_shot,esm2 (8M),ANCSZ_Hobbs_2022,random,0.535299,0.375244,0.194861,0.063830\r
+zero_shot,esm2 (8M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm2 (8M),ENV_HV1B9_DuenasDecamp_2016,random,0.075317,0.076007,0.026316,0.000000\r
+zero_shot,esm2 (8M),ENV_HV1BR_Haddox_2016,random,-0.009047,-0.005601,0.099533,0.000000\r
+zero_shot,esm2 (8M),PA_I34A1_Wu_2015,random,0.024383,0.015266,0.104396,0.000000\r
+zero_shot,esm2 (8M),POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,esm2 (8M),POLG_DEN26_Suphatrakul_2023,random,-0.044196,-0.029475,0.080473,0.005917\r
+zero_shot,esm2 (8M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esm2 (8M),Q2N0S5_9HIV1_Haddox_2018,random,-0.005123,-0.003066,0.087981,0.039062\r
+zero_shot,esm2 (8M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esm2 (8M),Q837P5_ENTFA_Meier_2023,random,0.129325,0.087015,0.066667,0.000000\r
+zero_shot,esm2 (8M),RDRP_I33A0_Li_2023,random,0.033387,0.021927,0.101582,0.008264\r
+zero_shot,esm2 (8M),TPOR_HUMAN_Bridgford_2020,random,0.278619,0.191606,0.210526,0.333333\r
+zero_shot,esm2 (8M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.540722,0.371314,0.220588,0.000000\r
+zero_shot,esm2 (8M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.066785,-0.044117,0.175439,0.166667\r
+zero_shot,esm2 (8M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.288757,0.196400,0.150000,0.000000\r
+zero_shot,esm2 (8M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.360231,0.246392,0.273973,0.000000\r
+zero_shot,esm2 (8M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.371761,0.246295,0.171206,0.000000\r
+zero_shot,esm2 (8M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.208601,-0.139938,0.057047,0.000000\r
+zero_shot,esm2 (8M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.321664,0.223786,0.328358,0.000000\r
+zero_shot,esm2 (8M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.171985,0.117237,0.056452,0.000000\r
+zero_shot,esm2 (8M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.059875,0.040086,0.116402,0.000000\r
+zero_shot,esm2 (8M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.322027,0.217582,0.103448,0.000000\r
+zero_shot,esm2 (8M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.377362,0.256311,0.343590,0.200000\r
+zero_shot,esm2 (8M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.724339,0.511370,0.367925,0.181818\r
+zero_shot,esm2 (8M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.238089,0.158552,0.195876,0.100000\r
+zero_shot,esm2 (8M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.132343,0.088525,0.099222,0.057692\r
+zero_shot,esm2 (8M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,-0.266574,-0.178497,0.037736,0.062500\r
+zero_shot,esm2 (8M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.453612,0.311082,0.384615,0.000000\r
+zero_shot,esm2 (8M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.389697,0.266616,0.122302,0.071429\r
+zero_shot,esm2 (8M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.226408,0.151215,0.191781,0.066667\r
+zero_shot,esm2 (8M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.331148,0.220873,0.125604,0.000000\r
+zero_shot,esm2 (8M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.529003,0.366641,0.227053,0.000000\r
+zero_shot,esm2 (8M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.043804,0.031526,0.060811,0.000000\r
+zero_shot,esm2 (8M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.224136,0.142956,0.027397,0.000000\r
+zero_shot,esm2 (8M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.191822,0.124158,0.052632,0.000000\r
+zero_shot,esm2 (8M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.227041,0.153577,0.250000,0.260870\r
+zero_shot,esm2 (8M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.448971,0.310447,0.269697,0.030303\r
+zero_shot,esm2 (8M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.254724,0.173553,0.274510,0.090909\r
+zero_shot,esm2 (8M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.347337,0.235143,0.228650,0.000000\r
+zero_shot,esm2 (8M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.826876,0.622506,0.387665,0.173913\r
+zero_shot,esm2 (8M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.074045,0.049475,0.089109,0.000000\r
+zero_shot,esm2 (8M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.660394,0.470263,0.370370,0.111111\r
+zero_shot,esm2 (8M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.252010,0.165033,0.114286,0.090909\r
+zero_shot,esm2 (8M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.133833,0.078304,0.143113,0.053571\r
+zero_shot,esm2 (8M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,-0.132224,-0.083611,0.065421,0.000000\r
+zero_shot,esm2 (8M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.722304,0.524627,0.301370,0.200000\r
+zero_shot,esm2 (8M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.584647,0.409393,0.463203,0.291667\r
+zero_shot,esm2 (8M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.392588,0.266309,0.131250,0.031250\r
+zero_shot,esm2 (8M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.285491,0.194747,0.221154,0.000000\r
+zero_shot,esm2 (8M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.186665,0.127822,0.101562,0.076923\r
+zero_shot,esm2 (8M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.249437,0.165546,0.208633,0.142857\r
+zero_shot,esm2 (8M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,-0.270757,-0.178951,0.021834,0.000000\r
+zero_shot,esm2 (8M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.498105,0.341998,0.179487,0.000000\r
+zero_shot,esm2 (8M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.171363,0.112805,0.109091,0.060606\r
+zero_shot,esm2 (8M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.166859,0.111544,0.132911,0.125000\r
+zero_shot,esm2 (8M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.368180,0.252353,0.251969,0.000000\r
+zero_shot,esm2 (8M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.298478,0.205605,0.178218,0.000000\r
+zero_shot,esm2 (8M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.627503,0.446111,0.401606,0.080000\r
+zero_shot,esm2 (8M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.153990,0.103291,0.144654,0.062500\r
+zero_shot,esm2 (8M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.205102,0.140535,0.109375,0.000000\r
+zero_shot,esm2 (8M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.557407,0.385959,0.415301,0.157895\r
+zero_shot,esm2 (8M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.314158,0.217811,0.183206,0.000000\r
+zero_shot,esm2 (8M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.185664,0.128569,0.154930,0.000000\r
+zero_shot,esm2 (8M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,-0.378002,-0.245056,0.015228,0.000000\r
+zero_shot,esm2 (8M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.208479,0.140595,0.172131,0.000000\r
+zero_shot,esm2 (8M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,-0.145536,-0.098415,0.028302,0.000000\r
+zero_shot,esm2 (8M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.498483,0.334057,0.120253,0.000000\r
+zero_shot,esm2 (8M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.366776,0.239717,0.171233,0.000000\r
+zero_shot,esm2 (8M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.331589,0.227151,0.193798,0.076923\r
+zero_shot,esm2 (8M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.458520,0.319981,0.282609,0.000000\r
+zero_shot,esm2 (8M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.235409,0.159255,0.190476,0.133333\r
+zero_shot,esm2 (8M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.230234,0.159874,0.155340,0.000000\r
+zero_shot,esm2 (8M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,-0.031579,-0.019827,0.180451,0.214286\r
+zero_shot,esm2 (8M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,-0.106845,-0.068273,0.078947,0.000000\r
+zero_shot,proteinmpnn,ERBB2_HUMAN_Elazar_2016,random,0.375461,0.263878,0.151515,0.000000\r
+zero_shot,proteinmpnn,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.424675,0.288463,0.206157,0.055556\r
+zero_shot,proteinmpnn,AICDA_HUMAN_Gajula_2014_3cycles,random,0.300251,0.202120,0.238095,0.000000\r
+zero_shot,proteinmpnn,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.078615,0.052417,0.118280,0.000000\r
+zero_shot,proteinmpnn,CASP7_HUMAN_Roychowdhury_2020,random,0.511756,0.353395,0.214286,0.000000\r
+zero_shot,proteinmpnn,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.028373,0.019163,0.115556,0.000000\r
+zero_shot,proteinmpnn,OXDA_RHOTO_Vanella_2023_activity,random,0.278946,0.188220,0.204687,0.015625\r
+zero_shot,proteinmpnn,KKA2_KLEPN_Melnikov_2014,random,0.454199,0.307642,0.213710,0.040000\r
+zero_shot,proteinmpnn,BLAT_ECOLX_Stiffler_2015,random,0.598894,0.418014,0.310000,0.000000\r
+zero_shot,proteinmpnn,RASK_HUMAN_Weng_2022_abundance,random,0.418367,0.285319,0.201384,0.053640\r
+zero_shot,proteinmpnn,LYAM1_HUMAN_Elazar_2016,random,0.267927,0.184564,0.333333,0.000000\r
+zero_shot,proteinmpnn,NPC1_HUMAN_Erwood_2022_RPE1,random,0.299683,0.232975,0.285714,0.000000\r
+zero_shot,proteinmpnn,NUD15_HUMAN_Suiter_2020,random,0.495753,0.341924,0.189474,0.103448\r
+zero_shot,proteinmpnn,HXK4_HUMAN_Gersing_2022_activity,random,0.347056,0.232742,0.173862,0.046512\r
+zero_shot,proteinmpnn,F7YBW8_MESOW_Ding_2023,random,0.488448,0.333749,0.281211,0.062500\r
+zero_shot,proteinmpnn,RPC1_LAMBD_Li_2019_low-expression,random,0.265315,0.176983,0.138889,0.000000\r
+zero_shot,proteinmpnn,AMIE_PSEAE_Wrenbeck_2017,random,0.419565,0.288068,0.237560,0.015873\r
+zero_shot,proteinmpnn,S22A1_HUMAN_Yee_2023_abundance,random,0.467849,0.320102,0.254842,0.040404\r
+zero_shot,proteinmpnn,GLPA_HUMAN_Elazar_2016,random,0.415362,0.285255,0.280000,0.000000\r
+zero_shot,proteinmpnn,BLAT_ECOLX_Jacquier_2013,random,0.568136,0.410588,0.242424,0.000000\r
+zero_shot,proteinmpnn,DYR_ECOLI_Nguyen_2023,random,0.212860,0.179246,0.212329,0.000000\r
+zero_shot,proteinmpnn,RPC1_LAMBD_Li_2019_high-expression,random,0.311341,0.212177,0.277778,0.000000\r
+zero_shot,proteinmpnn,TPK1_HUMAN_Weile_2017,random,0.178471,0.119904,0.125392,0.031250\r
+zero_shot,proteinmpnn,CAR11_HUMAN_Meitlis_2020_lof,random,0.415776,0.279535,0.112500,0.000000\r
+zero_shot,proteinmpnn,MK01_HUMAN_Brenan_2016,random,0.044934,0.030759,0.067548,0.000000\r
+zero_shot,proteinmpnn,A0A247D711_LISMN_Stadelmann_2021,random,0.400068,0.275283,0.156627,0.000000\r
+zero_shot,proteinmpnn,CALM1_HUMAN_Weile_2017,random,0.109767,0.072992,0.109890,0.000000\r
+zero_shot,proteinmpnn,CAPSD_AAV2S_Sinai_2021,random,0.404711,0.274484,0.198441,0.016509\r
+zero_shot,proteinmpnn,CAR11_HUMAN_Meitlis_2020_gof,random,0.330940,0.225222,0.096639,0.000000\r
+zero_shot,proteinmpnn,KCNE1_HUMAN_Muhammad_2023_function,random,0.168916,0.114623,0.206897,0.083333\r
+zero_shot,proteinmpnn,F7YBW8_MESOW_Aakre_2015,random,-0.025426,-0.014456,0.058760,0.000000\r
+zero_shot,proteinmpnn,HSP82_YEAST_Flynn_2019,random,0.151235,0.101551,0.123308,0.000000\r
+zero_shot,proteinmpnn,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.232496,0.161253,0.100000,0.000000\r
+zero_shot,proteinmpnn,SC6A4_HUMAN_Young_2021,random,0.499002,0.341213,0.208117,0.017241\r
+zero_shot,proteinmpnn,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.193740,0.126389,0.082418,0.000000\r
+zero_shot,proteinmpnn,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.174565,0.116533,0.130560,0.042857\r
+zero_shot,proteinmpnn,LGK_LIPST_Klesmith_2015,random,0.349502,0.230159,0.220532,0.025316\r
+zero_shot,proteinmpnn,D7PM05_CLYGR_Somermeyer_2022,random,0.479666,0.338395,0.277732,0.060976\r
+zero_shot,proteinmpnn,SHOC2_HUMAN_Kwon_2022,random,0.267510,0.180324,0.135825,0.009091\r
+zero_shot,proteinmpnn,SUMO1_HUMAN_Weile_2017,random,0.477031,0.319746,0.111765,0.000000\r
+zero_shot,proteinmpnn,AACC1_PSEAI_Dandage_2018,random,0.295684,0.200978,0.187845,0.000000\r
+zero_shot,proteinmpnn,CBS_HUMAN_Sun_2020,random,0.204382,0.140505,0.139889,0.013699\r
+zero_shot,proteinmpnn,HSP82_YEAST_Mishra_2016,random,0.077134,0.051252,0.078522,0.000000\r
+zero_shot,proteinmpnn,A4_HUMAN_Seuma_2022,random,0.240226,0.157125,0.089069,0.000000\r
+zero_shot,proteinmpnn,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.123684,0.093073,0.235294,0.000000\r
+zero_shot,proteinmpnn,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.393704,0.264465,0.127175,0.000000\r
+zero_shot,proteinmpnn,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.363673,0.243291,0.107095,0.000000\r
+zero_shot,proteinmpnn,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.359052,0.244058,0.199035,0.060241\r
+zero_shot,proteinmpnn,OPSD_HUMAN_Wan_2019,random,0.577146,0.388174,0.411765,0.000000\r
+zero_shot,proteinmpnn,PTEN_HUMAN_Mighell_2018,random,0.399770,0.270907,0.172176,0.013699\r
+zero_shot,proteinmpnn,CASP3_HUMAN_Roychowdhury_2020,random,0.412025,0.281155,0.140127,0.000000\r
+zero_shot,proteinmpnn,ADRB2_HUMAN_Jones_2020,random,0.428996,0.289112,0.148718,0.012821\r
+zero_shot,proteinmpnn,SPIKE_SARS2_Starr_2020_binding,random,0.405037,0.296761,0.217848,0.000000\r
+zero_shot,proteinmpnn,SRC_HUMAN_Nguyen_2022,random,0.167076,0.108059,0.080119,0.000000\r
+zero_shot,proteinmpnn,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.447742,0.301085,0.107095,0.000000\r
+zero_shot,proteinmpnn,Q59976_STRSQ_Romero_2015,random,0.383556,0.274208,0.240000,0.033333\r
+zero_shot,proteinmpnn,RL40A_YEAST_Roscoe_2014,random,0.285077,0.197086,0.123188,0.071429\r
+zero_shot,proteinmpnn,SPIKE_SARS2_Starr_2020_expression,random,0.546853,0.381250,0.313158,0.052632\r
+zero_shot,proteinmpnn,CAS9_STRP1_Spencer_2017_positive,random,0.145180,0.097317,0.123153,0.000000\r
+zero_shot,proteinmpnn,MET_HUMAN_Estevam_2023,random,0.326880,0.218974,0.146296,0.018519\r
+zero_shot,proteinmpnn,CP2C9_HUMAN_Amorosi_2021_activity,random,0.595004,0.419322,0.323577,0.032258\r
+zero_shot,proteinmpnn,CCDB_ECOLI_Adkar_2012,random,0.279661,0.192669,0.050847,0.000000\r
+zero_shot,proteinmpnn,DYR_ECOLI_Thompson_2019,random,0.196533,0.130577,0.118143,0.041667\r
+zero_shot,proteinmpnn,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.278760,0.184881,0.143064,0.000000\r
+zero_shot,proteinmpnn,UBC9_HUMAN_Weile_2017,random,0.357708,0.244918,0.155642,0.000000\r
+zero_shot,proteinmpnn,PPM1D_HUMAN_Miller_2022,random,0.449277,0.307507,0.159696,0.025316\r
+zero_shot,proteinmpnn,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.589048,0.418572,0.359375,0.000000\r
+zero_shot,proteinmpnn,BLAT_ECOLX_Deng_2012,random,0.460773,0.309874,0.332000,0.120000\r
+zero_shot,proteinmpnn,VKOR1_HUMAN_Chiasson_2020_activity,random,0.209839,0.139804,0.128571,0.000000\r
+zero_shot,proteinmpnn,PRKN_HUMAN_Clausen_2023,random,0.658220,0.472526,0.319635,0.068182\r
+zero_shot,proteinmpnn,RASH_HUMAN_Bandaru_2017,random,0.370205,0.254792,0.175159,0.000000\r
+zero_shot,proteinmpnn,DLG4_HUMAN_Faure_2021,random,0.528712,0.362940,0.346705,0.085714\r
+zero_shot,proteinmpnn,HEM3_HUMAN_Loggerenberg_2023,random,0.262257,0.181417,0.173989,0.052632\r
+zero_shot,proteinmpnn,TADBP_HUMAN_Bolognesi_2019,random,0.214674,0.145568,0.191667,0.000000\r
+zero_shot,proteinmpnn,MTH3_HAEAE_RockahShmuel_2015,random,0.432080,0.300985,0.196629,0.055556\r
+zero_shot,proteinmpnn,PTEN_HUMAN_Matreyek_2021,random,0.486666,0.334617,0.166994,0.019608\r
+zero_shot,proteinmpnn,CCDB_ECOLI_Tripathi_2016,random,0.261789,0.232332,0.125749,0.000000\r
+zero_shot,proteinmpnn,ESTA_BACSU_Nutschel_2020,random,0.544260,0.389786,0.412844,0.045455\r
+zero_shot,proteinmpnn,PAI1_HUMAN_Huttinger_2021,random,0.445625,0.307912,0.278505,0.074074\r
+zero_shot,proteinmpnn,UBE4B_MOUSE_Starita_2013,random,0.303266,0.204690,0.122222,0.000000\r
+zero_shot,proteinmpnn,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.341066,0.227991,0.157447,0.000000\r
+zero_shot,proteinmpnn,HIS7_YEAST_Pokusaeva_2019,random,0.393120,0.280660,0.172149,0.012092\r
+zero_shot,proteinmpnn,PPARG_HUMAN_Majithia_2016,random,0.575905,0.398902,0.201461,0.031250\r
+zero_shot,proteinmpnn,OXDA_RHOTO_Vanella_2023_expression,random,0.372687,0.253343,0.192024,0.029412\r
+zero_shot,proteinmpnn,P53_HUMAN_Kotler_2018,random,0.464572,0.313037,0.219048,0.090909\r
+zero_shot,proteinmpnn,R1AB_SARS2_Flynn_2022,random,0.414441,0.278877,0.141361,0.017241\r
+zero_shot,proteinmpnn,ACE2_HUMAN_Chan_2020,random,0.300856,0.198800,0.094170,0.086957\r
+zero_shot,proteinmpnn,BLAT_ECOLX_Firnberg_2014,random,0.623517,0.440755,0.361169,0.020833\r
+zero_shot,proteinmpnn,P84126_THETH_Chan_2017,random,0.270203,0.185814,0.243421,0.187500\r
+zero_shot,proteinmpnn,Q6WV12_9MAXI_Somermeyer_2022,random,0.213740,0.145240,0.164279,0.019048\r
+zero_shot,proteinmpnn,SERC_HUMAN_Xie_2023,random,0.332439,0.221852,0.145833,0.000000\r
+zero_shot,proteinmpnn,NCAP_I34A1_Doud_2015,random,0.278666,0.187856,0.185850,0.031579\r
+zero_shot,proteinmpnn,TRPC_SACS2_Chan_2017,random,0.235525,0.158801,0.210526,0.000000\r
+zero_shot,proteinmpnn,PABP_YEAST_Melamed_2013,random,0.312708,0.212972,0.145054,0.010582\r
+zero_shot,proteinmpnn,GFP_AEQVI_Sarkisyan_2016,random,0.671522,0.470726,0.310712,0.055985\r
+zero_shot,proteinmpnn,CCR5_HUMAN_Gill_2023,random,0.324938,0.213987,0.148208,0.032258\r
+zero_shot,proteinmpnn,GDIA_HUMAN_Silverstein_2021,random,0.356519,0.241697,0.112069,0.000000\r
+zero_shot,proteinmpnn,RL40A_YEAST_Mavor_2016,random,0.076150,0.047872,0.119048,0.153846\r
+zero_shot,proteinmpnn,OTC_HUMAN_Lo_2023,random,0.605756,0.427446,0.382166,0.062500\r
+zero_shot,proteinmpnn,TAT_HV1BR_Fernandes_2016,random,0.251713,0.171509,0.113924,0.062500\r
+zero_shot,proteinmpnn,IF1_ECOLI_Kelsic_2016,random,0.271885,0.168708,0.153285,0.000000\r
+zero_shot,proteinmpnn,RNC_ECOLI_Weeks_2023,random,0.255873,0.171958,0.100467,0.023256\r
+zero_shot,proteinmpnn,HMDH_HUMAN_Jiang_2019,random,0.304466,0.203648,0.123962,0.023669\r
+zero_shot,proteinmpnn,KCNH2_HUMAN_Kozek_2020,random,0.372956,0.249001,0.000000,0.000000\r
+zero_shot,proteinmpnn,A4GRB6_PSEAI_Chen_2020,random,0.646878,0.455377,0.275449,0.039216\r
+zero_shot,proteinmpnn,BRCA1_HUMAN_Findlay_2018,random,0.436888,0.295179,0.157609,0.000000\r
+zero_shot,proteinmpnn,Q53Z42_HUMAN_McShan_2019_expression,random,0.428089,0.298306,0.256716,0.029412\r
+zero_shot,proteinmpnn,GCN4_YEAST_Staller_2018,random,0.215786,0.141142,0.189394,0.000000\r
+zero_shot,proteinmpnn,SPG1_STRSG_Wu_2016,random,0.156424,0.078743,0.292582,0.064257\r
+zero_shot,proteinmpnn,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,proteinmpnn,DLG4_RAT_McLaughlin_2012,random,0.345779,0.233490,0.139241,0.000000\r
+zero_shot,proteinmpnn,GRB2_HUMAN_Faure_2021,random,0.679264,0.485099,0.480196,0.102524\r
+zero_shot,proteinmpnn,MLAC_ECOLI_MacRae_2023,random,-0.014483,-0.008616,0.087282,0.024390\r
+zero_shot,proteinmpnn,SRC_HUMAN_Ahler_2019,random,0.259734,0.170509,0.073964,0.000000\r
+zero_shot,proteinmpnn,YAP1_HUMAN_Araya_2012,random,0.394483,0.264800,0.170635,0.019802\r
+zero_shot,proteinmpnn,TPMT_HUMAN_Matreyek_2018,random,0.466693,0.320291,0.216438,0.027027\r
+zero_shot,proteinmpnn,MSH2_HUMAN_Jia_2020,random,0.309451,0.167933,0.127164,0.041667\r
+zero_shot,proteinmpnn,SPG1_STRSG_Olson_2014,random,0.234859,0.157461,0.198763,0.016201\r
+zero_shot,proteinmpnn,HXK4_HUMAN_Gersing_2023_abundance,random,0.385369,0.261494,0.180952,0.023810\r
+zero_shot,proteinmpnn,NRAM_I33A0_Jiang_2016,random,0.486042,0.337627,0.366667,0.000000\r
+zero_shot,proteinmpnn,C6KNH7_9INFA_Lee_2018,random,0.523863,0.363284,0.249071,0.111111\r
+zero_shot,proteinmpnn,GAL4_YEAST_Kitzman_2015,random,0.349477,0.227187,0.133333,0.000000\r
+zero_shot,proteinmpnn,RL40A_YEAST_Roscoe_2013,random,0.080783,0.057272,0.050000,0.000000\r
+zero_shot,proteinmpnn,I6TAH8_I68A0_Doud_2015,random,0.203667,0.137372,0.185850,0.010526\r
+zero_shot,proteinmpnn,S22A1_HUMAN_Yee_2023_activity,random,0.410969,0.280685,0.195050,0.019802\r
+zero_shot,proteinmpnn,MTHR_HUMAN_Weile_2021,random,0.254284,0.153705,0.110666,0.008000\r
+zero_shot,proteinmpnn,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.553771,0.386919,0.281005,0.031250\r
+zero_shot,proteinmpnn,TRPC_THEMA_Chan_2017,random,0.154874,0.104659,0.243421,0.000000\r
+zero_shot,proteinmpnn,REV_HV1H2_Fernandes_2016,random,0.257210,0.173811,0.088372,0.000000\r
+zero_shot,proteinmpnn,SCN5A_HUMAN_Glazer_2019,random,0.033901,0.017945,0.086957,0.000000\r
+zero_shot,proteinmpnn,ENVZ_ECOLI_Ghose_2023,random,0.006867,0.005339,0.079646,0.000000\r
+zero_shot,proteinmpnn,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.479396,0.325583,0.177778,0.000000\r
+zero_shot,proteinmpnn,KCNE1_HUMAN_Muhammad_2023_expression,random,0.166256,0.113760,0.106838,0.000000\r
+zero_shot,proteinmpnn,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.352570,0.220340,0.305040,0.131579\r
+zero_shot,proteinmpnn,SYUA_HUMAN_Newberry_2020,random,-0.090759,-0.060501,0.048000,0.000000\r
+zero_shot,proteinmpnn,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.352169,0.235111,0.161194,0.029412\r
+zero_shot,proteinmpnn,Q8WTC7_9CNID_Somermeyer_2022,random,0.249198,0.168908,0.205610,0.023810\r
+zero_shot,proteinmpnn,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,proteinmpnn,A0A192B1T2_9HIV1_Haddox_2018,random,0.340595,0.231589,0.187599,0.031746\r
+zero_shot,proteinmpnn,A4D664_9INFA_Soh_2019,random,0.252985,0.169347,0.119889,0.020690\r
+zero_shot,proteinmpnn,ANCSZ_Hobbs_2022,random,0.413461,0.283929,0.205567,0.170213\r
+zero_shot,proteinmpnn,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,proteinmpnn,ENV_HV1B9_DuenasDecamp_2016,random,0.371282,0.221572,0.263158,0.000000\r
+zero_shot,proteinmpnn,ENV_HV1BR_Haddox_2016,random,0.206468,0.138065,0.141524,0.046512\r
+zero_shot,proteinmpnn,PA_I34A1_Wu_2015,random,0.228058,0.153386,0.159341,0.000000\r
+zero_shot,proteinmpnn,POLG_CXB3N_Mattenberger_2021,random,0.232212,0.157034,0.179389,0.044304\r
+zero_shot,proteinmpnn,POLG_DEN26_Suphatrakul_2023,random,0.329926,0.223739,0.198817,0.017751\r
+zero_shot,proteinmpnn,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,proteinmpnn,Q2N0S5_9HIV1_Haddox_2018,random,0.388969,0.266140,0.182247,0.023438\r
+zero_shot,proteinmpnn,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,proteinmpnn,Q837P5_ENTFA_Meier_2023,random,0.300810,0.201196,0.120000,0.000000\r
+zero_shot,proteinmpnn,RDRP_I33A0_Li_2023,random,0.205911,0.137143,0.144047,0.008264\r
+zero_shot,proteinmpnn,TPOR_HUMAN_Bridgford_2020,random,0.273733,0.186695,0.280702,0.166667\r
+zero_shot,proteinmpnn,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.836788,0.632386,0.372549,0.000000\r
+zero_shot,proteinmpnn,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.390877,0.277305,0.342105,0.583333\r
+zero_shot,proteinmpnn,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.617511,0.441158,0.325000,0.166667\r
+zero_shot,proteinmpnn,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.519973,0.361115,0.205479,0.000000\r
+zero_shot,proteinmpnn,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.745710,0.539098,0.478599,0.153846\r
+zero_shot,proteinmpnn,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.363485,0.246458,0.453020,0.133333\r
+zero_shot,proteinmpnn,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.512156,0.361060,0.328358,0.000000\r
+zero_shot,proteinmpnn,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.683341,0.487755,0.266129,0.153846\r
+zero_shot,proteinmpnn,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.616962,0.426175,0.354497,0.210526\r
+zero_shot,proteinmpnn,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.727051,0.529006,0.413793,0.047619\r
+zero_shot,proteinmpnn,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.557173,0.385435,0.312821,0.100000\r
+zero_shot,proteinmpnn,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.777265,0.565777,0.330189,0.000000\r
+zero_shot,proteinmpnn,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.605413,0.428857,0.525773,0.400000\r
+zero_shot,proteinmpnn,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.643352,0.463699,0.640078,0.230769\r
+zero_shot,proteinmpnn,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.739567,0.537047,0.433962,0.187500\r
+zero_shot,proteinmpnn,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.647518,0.450340,0.412587,0.133333\r
+zero_shot,proteinmpnn,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.720305,0.512207,0.266187,0.000000\r
+zero_shot,proteinmpnn,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.665848,0.475353,0.239726,0.000000\r
+zero_shot,proteinmpnn,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.596549,0.408611,0.333333,0.142857\r
+zero_shot,proteinmpnn,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.816803,0.603886,0.333333,0.095238\r
+zero_shot,proteinmpnn,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.682918,0.489120,0.466216,0.333333\r
+zero_shot,proteinmpnn,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.401001,0.273634,0.462329,0.333333\r
+zero_shot,proteinmpnn,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.405022,0.273266,0.075188,0.000000\r
+zero_shot,proteinmpnn,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.766122,0.569481,0.504386,0.130435\r
+zero_shot,proteinmpnn,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.695051,0.500847,0.475758,0.181818\r
+zero_shot,proteinmpnn,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.521804,0.359132,0.441176,0.181818\r
+zero_shot,proteinmpnn,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.523142,0.357311,0.471074,0.162162\r
+zero_shot,proteinmpnn,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.790883,0.584556,0.466960,0.130435\r
+zero_shot,proteinmpnn,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.594814,0.419207,0.346535,0.181818\r
+zero_shot,proteinmpnn,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.709353,0.512735,0.320988,0.111111\r
+zero_shot,proteinmpnn,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.662151,0.470400,0.333333,0.181818\r
+zero_shot,proteinmpnn,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.403950,0.271824,0.475850,0.214286\r
+zero_shot,proteinmpnn,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.675421,0.490152,0.641745,0.151515\r
+zero_shot,proteinmpnn,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.765261,0.562367,0.383562,0.200000\r
+zero_shot,proteinmpnn,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.665256,0.477483,0.506494,0.166667\r
+zero_shot,proteinmpnn,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.788387,0.596777,0.643750,0.281250\r
+zero_shot,proteinmpnn,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.661473,0.470925,0.250000,0.090909\r
+zero_shot,proteinmpnn,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.580488,0.402250,0.484375,0.230769\r
+zero_shot,proteinmpnn,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.615906,0.439405,0.618705,0.250000\r
+zero_shot,proteinmpnn,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.593437,0.423678,0.524017,0.304348\r
+zero_shot,proteinmpnn,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.764613,0.563664,0.378205,0.000000\r
+zero_shot,proteinmpnn,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.401934,0.272360,0.306061,0.060606\r
+zero_shot,proteinmpnn,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.655271,0.466011,0.348101,0.250000\r
+zero_shot,proteinmpnn,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.551536,0.384442,0.307087,0.000000\r
+zero_shot,proteinmpnn,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.553377,0.382374,0.247525,0.090909\r
+zero_shot,proteinmpnn,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.699560,0.506652,0.437751,0.120000\r
+zero_shot,proteinmpnn,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.565230,0.405695,0.408805,0.250000\r
+zero_shot,proteinmpnn,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.634575,0.450250,0.375000,0.142857\r
+zero_shot,proteinmpnn,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.716950,0.512552,0.459016,0.263158\r
+zero_shot,proteinmpnn,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.507607,0.353168,0.229008,0.071429\r
+zero_shot,proteinmpnn,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.650059,0.461981,0.366197,0.000000\r
+zero_shot,proteinmpnn,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.828277,0.622062,0.527919,0.100000\r
+zero_shot,proteinmpnn,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.539309,0.379523,0.303279,0.076923\r
+zero_shot,proteinmpnn,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.660791,0.469953,0.268868,0.045455\r
+zero_shot,proteinmpnn,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.654565,0.462543,0.310127,0.062500\r
+zero_shot,proteinmpnn,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.612080,0.417816,0.246575,0.066667\r
+zero_shot,proteinmpnn,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.745375,0.542318,0.372093,0.153846\r
+zero_shot,proteinmpnn,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.677568,0.492785,0.336957,0.000000\r
+zero_shot,proteinmpnn,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.768519,0.563347,0.326531,0.133333\r
+zero_shot,proteinmpnn,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.695803,0.501617,0.349515,0.000000\r
+zero_shot,proteinmpnn,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.361207,0.246769,0.293233,0.214286\r
+zero_shot,proteinmpnn,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.632178,0.451442,0.484211,0.157895\r
+zero_shot,"saprot (35M, AF2)",ERBB2_HUMAN_Elazar_2016,random,0.531110,0.376211,0.212121,0.250000\r
+zero_shot,"saprot (35M, AF2)",A0A2Z5U3Z0_9INFA_Doud_2016,random,0.179999,0.121634,0.162313,0.018519\r
+zero_shot,"saprot (35M, AF2)",AICDA_HUMAN_Gajula_2014_3cycles,random,0.011203,0.010662,0.047619,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A1I9GEU1_NEIME_Kennouche_2019,random,-0.020475,-0.013320,0.064516,0.000000\r
+zero_shot,"saprot (35M, AF2)",CASP7_HUMAN_Roychowdhury_2020,random,0.529868,0.365043,0.220238,0.058824\r
+zero_shot,"saprot (35M, AF2)",HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.295228,0.200130,0.151111,0.000000\r
+zero_shot,"saprot (35M, AF2)",OXDA_RHOTO_Vanella_2023_activity,random,0.232903,0.156117,0.162500,0.015625\r
+zero_shot,"saprot (35M, AF2)",KKA2_KLEPN_Melnikov_2014,random,0.315232,0.212803,0.167339,0.040000\r
+zero_shot,"saprot (35M, AF2)",BLAT_ECOLX_Stiffler_2015,random,0.600655,0.418366,0.236000,0.020000\r
+zero_shot,"saprot (35M, AF2)",RASK_HUMAN_Weng_2022_abundance,random,0.336116,0.228034,0.182936,0.019157\r
+zero_shot,"saprot (35M, AF2)",LYAM1_HUMAN_Elazar_2016,random,0.329614,0.223652,0.361111,0.000000\r
+zero_shot,"saprot (35M, AF2)",NPC1_HUMAN_Erwood_2022_RPE1,random,0.364967,0.263697,0.142857,0.000000\r
+zero_shot,"saprot (35M, AF2)",NUD15_HUMAN_Suiter_2020,random,0.552543,0.379155,0.185965,0.000000\r
+zero_shot,"saprot (35M, AF2)",HXK4_HUMAN_Gersing_2022_activity,random,0.474497,0.320001,0.157526,0.046512\r
+zero_shot,"saprot (35M, AF2)",F7YBW8_MESOW_Ding_2023,random,0.483221,0.331519,0.279950,0.100000\r
+zero_shot,"saprot (35M, AF2)",RPC1_LAMBD_Li_2019_low-expression,random,0.355471,0.232918,0.138889,0.000000\r
+zero_shot,"saprot (35M, AF2)",AMIE_PSEAE_Wrenbeck_2017,random,0.403896,0.278579,0.162119,0.015873\r
+zero_shot,"saprot (35M, AF2)",S22A1_HUMAN_Yee_2023_abundance,random,0.577789,0.405169,0.236493,0.080808\r
+zero_shot,"saprot (35M, AF2)",GLPA_HUMAN_Elazar_2016,random,0.360301,0.246169,0.440000,0.000000\r
+zero_shot,"saprot (35M, AF2)",BLAT_ECOLX_Jacquier_2013,random,0.579673,0.411164,0.202020,0.000000\r
+zero_shot,"saprot (35M, AF2)",DYR_ECOLI_Nguyen_2023,random,0.520312,0.366881,0.215753,0.033333\r
+zero_shot,"saprot (35M, AF2)",RPC1_LAMBD_Li_2019_high-expression,random,0.384209,0.259259,0.222222,0.000000\r
+zero_shot,"saprot (35M, AF2)",TPK1_HUMAN_Weile_2017,random,0.203553,0.136396,0.106583,0.000000\r
+zero_shot,"saprot (35M, AF2)",CAR11_HUMAN_Meitlis_2020_lof,random,0.385735,0.260808,0.141667,0.000000\r
+zero_shot,"saprot (35M, AF2)",MK01_HUMAN_Brenan_2016,random,0.174929,0.117051,0.096916,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A247D711_LISMN_Stadelmann_2021,random,0.231294,0.155217,0.120482,0.000000\r
+zero_shot,"saprot (35M, AF2)",CALM1_HUMAN_Weile_2017,random,0.215179,0.144215,0.060440,0.000000\r
+zero_shot,"saprot (35M, AF2)",CAPSD_AAV2S_Sinai_2021,random,0.238200,0.162587,0.116702,0.004717\r
+zero_shot,"saprot (35M, AF2)",CAR11_HUMAN_Meitlis_2020_gof,random,0.284503,0.191104,0.092437,0.000000\r
+zero_shot,"saprot (35M, AF2)",KCNE1_HUMAN_Muhammad_2023_function,random,0.228071,0.154865,0.193966,0.125000\r
+zero_shot,"saprot (35M, AF2)",F7YBW8_MESOW_Aakre_2015,random,-0.104214,-0.065342,0.035909,0.000000\r
+zero_shot,"saprot (35M, AF2)",HSP82_YEAST_Flynn_2019,random,0.339125,0.229238,0.136090,0.022556\r
+zero_shot,"saprot (35M, AF2)",RAF1_HUMAN_Zinkus-Boltz_2019,random,0.162919,0.110309,0.066667,0.000000\r
+zero_shot,"saprot (35M, AF2)",SC6A4_HUMAN_Young_2021,random,0.532465,0.366409,0.203800,0.000000\r
+zero_shot,"saprot (35M, AF2)",SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.410285,0.273317,0.126374,0.000000\r
+zero_shot,"saprot (35M, AF2)",KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.274440,0.183157,0.144907,0.028571\r
+zero_shot,"saprot (35M, AF2)",LGK_LIPST_Klesmith_2015,random,0.345427,0.227983,0.186312,0.012658\r
+zero_shot,"saprot (35M, AF2)",D7PM05_CLYGR_Somermeyer_2022,random,0.217616,0.148559,0.147635,0.012195\r
+zero_shot,"saprot (35M, AF2)",SHOC2_HUMAN_Kwon_2022,random,0.302896,0.205576,0.132179,0.036364\r
+zero_shot,"saprot (35M, AF2)",SUMO1_HUMAN_Weile_2017,random,0.517015,0.347234,0.129412,0.000000\r
+zero_shot,"saprot (35M, AF2)",AACC1_PSEAI_Dandage_2018,random,0.278775,0.188104,0.209945,0.210526\r
+zero_shot,"saprot (35M, AF2)",CBS_HUMAN_Sun_2020,random,0.295964,0.201894,0.123269,0.041096\r
+zero_shot,"saprot (35M, AF2)",HSP82_YEAST_Mishra_2016,random,0.429877,0.296132,0.138568,0.022727\r
+zero_shot,"saprot (35M, AF2)",A4_HUMAN_Seuma_2022,random,0.255448,0.170916,0.054656,0.000000\r
+zero_shot,"saprot (35M, AF2)",B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.173500,0.124260,0.294118,0.000000\r
+zero_shot,"saprot (35M, AF2)",P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.223150,0.149386,0.103079,0.000000\r
+zero_shot,"saprot (35M, AF2)",P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.226531,0.151144,0.103079,0.026667\r
+zero_shot,"saprot (35M, AF2)",RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.547063,0.378057,0.242863,0.028112\r
+zero_shot,"saprot (35M, AF2)",OPSD_HUMAN_Wan_2019,random,0.482219,0.328751,0.411765,0.000000\r
+zero_shot,"saprot (35M, AF2)",PTEN_HUMAN_Mighell_2018,random,0.503135,0.349572,0.192837,0.027397\r
+zero_shot,"saprot (35M, AF2)",CASP3_HUMAN_Roychowdhury_2020,random,0.515008,0.352022,0.101911,0.000000\r
+zero_shot,"saprot (35M, AF2)",ADRB2_HUMAN_Jones_2020,random,0.523415,0.361629,0.175641,0.025641\r
+zero_shot,"saprot (35M, AF2)",SPIKE_SARS2_Starr_2020_binding,random,0.215516,0.187468,0.152231,0.000000\r
+zero_shot,"saprot (35M, AF2)",SRC_HUMAN_Nguyen_2022,random,0.399777,0.266973,0.124629,0.029412\r
+zero_shot,"saprot (35M, AF2)",P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.243364,0.162919,0.093708,0.000000\r
+zero_shot,"saprot (35M, AF2)",Q59976_STRSQ_Romero_2015,random,0.542414,0.374887,0.230000,0.100000\r
+zero_shot,"saprot (35M, AF2)",RL40A_YEAST_Roscoe_2014,random,0.398818,0.273559,0.123188,0.000000\r
+zero_shot,"saprot (35M, AF2)",SPIKE_SARS2_Starr_2020_expression,random,0.352989,0.263247,0.228947,0.052632\r
+zero_shot,"saprot (35M, AF2)",CAS9_STRP1_Spencer_2017_positive,random,0.110406,0.073651,0.121921,0.024390\r
+zero_shot,"saprot (35M, AF2)",MET_HUMAN_Estevam_2023,random,0.508760,0.340303,0.150000,0.018519\r
+zero_shot,"saprot (35M, AF2)",CP2C9_HUMAN_Amorosi_2021_activity,random,0.651754,0.466646,0.364228,0.048387\r
+zero_shot,"saprot (35M, AF2)",CCDB_ECOLI_Adkar_2012,random,0.190658,0.113455,0.093220,0.000000\r
+zero_shot,"saprot (35M, AF2)",DYR_ECOLI_Thompson_2019,random,0.430832,0.295214,0.206751,0.000000\r
+zero_shot,"saprot (35M, AF2)",KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.325165,0.219784,0.158960,0.014286\r
+zero_shot,"saprot (35M, AF2)",UBC9_HUMAN_Weile_2017,random,0.411632,0.282428,0.128405,0.000000\r
+zero_shot,"saprot (35M, AF2)",PPM1D_HUMAN_Miller_2022,random,0.503471,0.347507,0.169835,0.037975\r
+zero_shot,"saprot (35M, AF2)",NPC1_HUMAN_Erwood_2022_HEK293T,random,0.395619,0.275002,0.265625,0.000000\r
+zero_shot,"saprot (35M, AF2)",BLAT_ECOLX_Deng_2012,random,0.419391,0.276890,0.264000,0.100000\r
+zero_shot,"saprot (35M, AF2)",VKOR1_HUMAN_Chiasson_2020_activity,random,0.320446,0.215327,0.142857,0.000000\r
+zero_shot,"saprot (35M, AF2)",PRKN_HUMAN_Clausen_2023,random,0.513620,0.361566,0.226027,0.011364\r
+zero_shot,"saprot (35M, AF2)",RASH_HUMAN_Bandaru_2017,random,0.492997,0.336832,0.133758,0.000000\r
+zero_shot,"saprot (35M, AF2)",DLG4_HUMAN_Faure_2021,random,0.749185,0.543732,0.416905,0.085714\r
+zero_shot,"saprot (35M, AF2)",HEM3_HUMAN_Loggerenberg_2023,random,0.394668,0.279272,0.182777,0.052632\r
+zero_shot,"saprot (35M, AF2)",TADBP_HUMAN_Bolognesi_2019,random,0.156173,0.109137,0.233333,0.000000\r
+zero_shot,"saprot (35M, AF2)",MTH3_HAEAE_RockahShmuel_2015,random,0.371427,0.263616,0.140449,0.000000\r
+zero_shot,"saprot (35M, AF2)",PTEN_HUMAN_Matreyek_2021,random,0.443911,0.305758,0.165029,0.039216\r
+zero_shot,"saprot (35M, AF2)",CCDB_ECOLI_Tripathi_2016,random,0.292107,0.242003,0.131737,0.000000\r
+zero_shot,"saprot (35M, AF2)",ESTA_BACSU_Nutschel_2020,random,0.210937,0.145211,0.261468,0.227273\r
+zero_shot,"saprot (35M, AF2)",PAI1_HUMAN_Huttinger_2021,random,0.438611,0.297824,0.226168,0.018519\r
+zero_shot,"saprot (35M, AF2)",UBE4B_MOUSE_Starita_2013,random,0.392284,0.274157,0.144444,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A2Z5U3Z0_9INFA_Wu_2014,random,0.191496,0.128730,0.131915,0.041667\r
+zero_shot,"saprot (35M, AF2)",HIS7_YEAST_Pokusaeva_2019,random,0.301380,0.226392,0.143125,0.006449\r
+zero_shot,"saprot (35M, AF2)",PPARG_HUMAN_Majithia_2016,random,0.488141,0.328752,0.150313,0.000000\r
+zero_shot,"saprot (35M, AF2)",OXDA_RHOTO_Vanella_2023_expression,random,0.300660,0.205158,0.155096,0.014706\r
+zero_shot,"saprot (35M, AF2)",P53_HUMAN_Kotler_2018,random,0.384611,0.261624,0.228571,0.090909\r
+zero_shot,"saprot (35M, AF2)",R1AB_SARS2_Flynn_2022,random,0.125840,0.083702,0.069808,0.017241\r
+zero_shot,"saprot (35M, AF2)",ACE2_HUMAN_Chan_2020,random,0.163835,0.109077,0.085202,0.000000\r
+zero_shot,"saprot (35M, AF2)",BLAT_ECOLX_Firnberg_2014,random,0.601559,0.433284,0.283925,0.000000\r
+zero_shot,"saprot (35M, AF2)",P84126_THETH_Chan_2017,random,0.599784,0.420051,0.401316,0.125000\r
+zero_shot,"saprot (35M, AF2)",Q6WV12_9MAXI_Somermeyer_2022,random,0.011230,0.007810,0.103470,0.019048\r
+zero_shot,"saprot (35M, AF2)",SERC_HUMAN_Xie_2023,random,0.469236,0.321969,0.140625,0.050000\r
+zero_shot,"saprot (35M, AF2)",NCAP_I34A1_Doud_2015,random,0.079576,0.053243,0.122492,0.010526\r
+zero_shot,"saprot (35M, AF2)",TRPC_SACS2_Chan_2017,random,0.573952,0.393479,0.296053,0.062500\r
+zero_shot,"saprot (35M, AF2)",PABP_YEAST_Melamed_2013,random,0.613226,0.438765,0.211085,0.018519\r
+zero_shot,"saprot (35M, AF2)",GFP_AEQVI_Sarkisyan_2016,random,0.430813,0.291937,0.181748,0.034749\r
+zero_shot,"saprot (35M, AF2)",CCR5_HUMAN_Gill_2023,random,0.370320,0.243600,0.162866,0.000000\r
+zero_shot,"saprot (35M, AF2)",GDIA_HUMAN_Silverstein_2021,random,0.335925,0.229553,0.155172,0.083333\r
+zero_shot,"saprot (35M, AF2)",RL40A_YEAST_Mavor_2016,random,0.358412,0.241732,0.158730,0.000000\r
+zero_shot,"saprot (35M, AF2)",OTC_HUMAN_Lo_2023,random,0.482407,0.344345,0.350318,0.000000\r
+zero_shot,"saprot (35M, AF2)",TAT_HV1BR_Fernandes_2016,random,0.169739,0.115374,0.126582,0.000000\r
+zero_shot,"saprot (35M, AF2)",IF1_ECOLI_Kelsic_2016,random,0.497339,0.338004,0.262774,0.000000\r
+zero_shot,"saprot (35M, AF2)",RNC_ECOLI_Weeks_2023,random,0.521621,0.355266,0.123832,0.046512\r
+zero_shot,"saprot (35M, AF2)",HMDH_HUMAN_Jiang_2019,random,0.431334,0.293575,0.152432,0.011834\r
+zero_shot,"saprot (35M, AF2)",KCNH2_HUMAN_Kozek_2020,random,0.380539,0.254673,0.050000,0.000000\r
+zero_shot,"saprot (35M, AF2)",A4GRB6_PSEAI_Chen_2020,random,0.562932,0.388332,0.255489,0.019608\r
+zero_shot,"saprot (35M, AF2)",BRCA1_HUMAN_Findlay_2018,random,0.422115,0.288565,0.168478,0.000000\r
+zero_shot,"saprot (35M, AF2)",Q53Z42_HUMAN_McShan_2019_expression,random,0.616989,0.435971,0.349254,0.176471\r
+zero_shot,"saprot (35M, AF2)",GCN4_YEAST_Staller_2018,random,0.237049,0.156728,0.204545,0.000000\r
+zero_shot,"saprot (35M, AF2)",SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,"saprot (35M, AF2)",PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,"saprot (35M, AF2)",DLG4_RAT_McLaughlin_2012,random,0.535123,0.370318,0.145570,0.000000\r
+zero_shot,"saprot (35M, AF2)",GRB2_HUMAN_Faure_2021,random,0.624392,0.438952,0.412182,0.145110\r
+zero_shot,"saprot (35M, AF2)",MLAC_ECOLI_MacRae_2023,random,0.125385,0.084541,0.067332,0.000000\r
+zero_shot,"saprot (35M, AF2)",SRC_HUMAN_Ahler_2019,random,0.495523,0.336536,0.147929,0.000000\r
+zero_shot,"saprot (35M, AF2)",YAP1_HUMAN_Araya_2012,random,0.440540,0.298009,0.216270,0.009901\r
+zero_shot,"saprot (35M, AF2)",TPMT_HUMAN_Matreyek_2018,random,0.468941,0.322360,0.167123,0.000000\r
+zero_shot,"saprot (35M, AF2)",MSH2_HUMAN_Jia_2020,random,0.430783,0.244324,0.133134,0.023810\r
+zero_shot,"saprot (35M, AF2)",SPG1_STRSG_Olson_2014,random,0.337004,0.245834,0.217945,0.054562\r
+zero_shot,"saprot (35M, AF2)",HXK4_HUMAN_Gersing_2023_abundance,random,0.315196,0.213590,0.150000,0.011905\r
+zero_shot,"saprot (35M, AF2)",NRAM_I33A0_Jiang_2016,random,0.154148,0.108490,0.033333,0.000000\r
+zero_shot,"saprot (35M, AF2)",C6KNH7_9INFA_Lee_2018,random,0.176030,0.120068,0.149628,0.055556\r
+zero_shot,"saprot (35M, AF2)",GAL4_YEAST_Kitzman_2015,random,0.402634,0.263051,0.150000,0.000000\r
+zero_shot,"saprot (35M, AF2)",RL40A_YEAST_Roscoe_2013,random,0.397506,0.269238,0.175000,0.000000\r
+zero_shot,"saprot (35M, AF2)",I6TAH8_I68A0_Doud_2015,random,-0.004436,-0.002679,0.102429,0.010526\r
+zero_shot,"saprot (35M, AF2)",S22A1_HUMAN_Yee_2023_activity,random,0.501834,0.346512,0.187129,0.009901\r
+zero_shot,"saprot (35M, AF2)",MTHR_HUMAN_Weile_2021,random,0.411301,0.254449,0.125100,0.016000\r
+zero_shot,"saprot (35M, AF2)",CP2C9_HUMAN_Amorosi_2021_abundance,random,0.600741,0.423168,0.273155,0.000000\r
+zero_shot,"saprot (35M, AF2)",TRPC_THEMA_Chan_2017,random,0.496902,0.339853,0.381579,0.062500\r
+zero_shot,"saprot (35M, AF2)",REV_HV1H2_Fernandes_2016,random,0.220396,0.146560,0.125581,0.000000\r
+zero_shot,"saprot (35M, AF2)",SCN5A_HUMAN_Glazer_2019,random,0.075033,0.047385,0.130435,0.000000\r
+zero_shot,"saprot (35M, AF2)",ENVZ_ECOLI_Ghose_2023,random,0.221337,0.148413,0.079646,0.000000\r
+zero_shot,"saprot (35M, AF2)",VKOR1_HUMAN_Chiasson_2020_abundance,random,0.475883,0.330965,0.233333,0.037037\r
+zero_shot,"saprot (35M, AF2)",KCNE1_HUMAN_Muhammad_2023_expression,random,0.114564,0.075807,0.042735,0.000000\r
+zero_shot,"saprot (35M, AF2)",CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.261295,0.153642,0.297082,0.105263\r
+zero_shot,"saprot (35M, AF2)",SYUA_HUMAN_Newberry_2020,random,-0.084067,-0.053855,0.040000,0.000000\r
+zero_shot,"saprot (35M, AF2)",Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.483699,0.323166,0.185075,0.088235\r
+zero_shot,"saprot (35M, AF2)",Q8WTC7_9CNID_Somermeyer_2022,random,-0.009552,-0.005041,0.113996,0.014881\r
+zero_shot,"saprot (35M, AF2)",A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,"saprot (35M, AF2)",A0A192B1T2_9HIV1_Haddox_2018,random,0.089209,0.059778,0.120032,0.007937\r
+zero_shot,"saprot (35M, AF2)",A4D664_9INFA_Soh_2019,random,0.090161,0.060673,0.108108,0.013793\r
+zero_shot,"saprot (35M, AF2)",ANCSZ_Hobbs_2022,random,0.605537,0.430752,0.246253,0.042553\r
+zero_shot,"saprot (35M, AF2)",BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,"saprot (35M, AF2)",ENV_HV1B9_DuenasDecamp_2016,random,0.121030,0.052172,0.131579,0.000000\r
+zero_shot,"saprot (35M, AF2)",ENV_HV1BR_Haddox_2016,random,0.086349,0.058502,0.114308,0.000000\r
+zero_shot,"saprot (35M, AF2)",PA_I34A1_Wu_2015,random,0.108694,0.073629,0.076923,0.000000\r
+zero_shot,"saprot (35M, AF2)",POLG_CXB3N_Mattenberger_2021,random,0.082920,0.056862,0.099237,0.025316\r
+zero_shot,"saprot (35M, AF2)",POLG_DEN26_Suphatrakul_2023,random,0.032386,0.021871,0.110059,0.011834\r
+zero_shot,"saprot (35M, AF2)",POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,"saprot (35M, AF2)",Q2N0S5_9HIV1_Haddox_2018,random,0.132655,0.089893,0.103692,0.007812\r
+zero_shot,"saprot (35M, AF2)",Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,"saprot (35M, AF2)",Q837P5_ENTFA_Meier_2023,random,0.326248,0.225628,0.240000,0.125000\r
+zero_shot,"saprot (35M, AF2)",RDRP_I33A0_Li_2023,random,0.100904,0.066919,0.110741,0.016529\r
+zero_shot,"saprot (35M, AF2)",TPOR_HUMAN_Bridgford_2020,random,0.368234,0.250893,0.350877,0.500000\r
+zero_shot,"saprot (35M, AF2)",A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.804853,0.601028,0.421569,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.148198,0.105011,0.175439,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.658536,0.473510,0.300000,0.166667\r
+zero_shot,"saprot (35M, AF2)",A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.627350,0.445232,0.232877,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.798965,0.605073,0.463035,0.269231\r
+zero_shot,"saprot (35M, AF2)",A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.355227,0.242387,0.298658,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.526218,0.379825,0.350746,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.361536,0.250912,0.169355,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.575590,0.397378,0.296296,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.581815,0.400434,0.162562,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.492727,0.342164,0.292308,0.050000\r
+zero_shot,"saprot (35M, AF2)",A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.786908,0.577152,0.264151,0.090909\r
+zero_shot,"saprot (35M, AF2)",A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.607741,0.423414,0.381443,0.300000\r
+zero_shot,"saprot (35M, AF2)",A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.647457,0.453412,0.291829,0.115385\r
+zero_shot,"saprot (35M, AF2)",A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.733361,0.528859,0.396226,0.062500\r
+zero_shot,"saprot (35M, AF2)",A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.716430,0.501311,0.433566,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.595732,0.412169,0.266187,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.592250,0.408632,0.232877,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.564577,0.390927,0.314010,0.047619\r
+zero_shot,"saprot (35M, AF2)",A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.835616,0.630183,0.347826,0.047619\r
+zero_shot,"saprot (35M, AF2)",A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.601121,0.429072,0.304054,0.066667\r
+zero_shot,"saprot (35M, AF2)",A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.548151,0.383858,0.376712,0.233333\r
+zero_shot,"saprot (35M, AF2)",A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.354113,0.243738,0.082707,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.530355,0.366370,0.135965,0.043478\r
+zero_shot,"saprot (35M, AF2)",A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.717933,0.529509,0.460606,0.121212\r
+zero_shot,"saprot (35M, AF2)",A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.641595,0.460151,0.411765,0.181818\r
+zero_shot,"saprot (35M, AF2)",A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.381196,0.250700,0.363636,0.081081\r
+zero_shot,"saprot (35M, AF2)",A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.798502,0.585460,0.396476,0.130435\r
+zero_shot,"saprot (35M, AF2)",A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.475558,0.330492,0.277228,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.759310,0.566820,0.333333,0.000000\r
+zero_shot,"saprot (35M, AF2)",A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.580390,0.405867,0.200000,0.090909\r
+zero_shot,"saprot (35M, AF2)",A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.246093,0.162612,0.271914,0.017857\r
+zero_shot,"saprot (35M, AF2)",A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.522094,0.353439,0.355140,0.060606\r
+zero_shot,"saprot (35M, AF2)",A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.769498,0.565905,0.315068,0.133333\r
+zero_shot,"saprot (35M, AF2)",A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.736103,0.543373,0.588745,0.291667\r
+zero_shot,"saprot (35M, AF2)",A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.759157,0.560654,0.503125,0.125000\r
+zero_shot,"saprot (35M, AF2)",A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.614009,0.436970,0.365385,0.181818\r
+zero_shot,"saprot (35M, AF2)",A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.396469,0.275498,0.343750,0.153846\r
+zero_shot,"saprot (35M, AF2)",A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.653382,0.473166,0.597122,0.250000\r
+zero_shot,"saprot (35M, AF2)",A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.735592,0.534422,0.502183,0.000000\r
+zero_shot,"saprot (35M, AF2)",B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.708349,0.506726,0.307692,0.000000\r
+zero_shot,"saprot (35M, AF2)",B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.473102,0.326025,0.318182,0.181818\r
+zero_shot,"saprot (35M, AF2)",BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.276791,0.196040,0.183544,0.125000\r
+zero_shot,"saprot (35M, AF2)",F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.522979,0.362378,0.283465,0.000000\r
+zero_shot,"saprot (35M, AF2)",G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.415392,0.290916,0.128713,0.000000\r
+zero_shot,"saprot (35M, AF2)",G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.589047,0.405593,0.389558,0.040000\r
+zero_shot,"saprot (35M, AF2)",H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.576505,0.408226,0.320755,0.062500\r
+zero_shot,"saprot (35M, AF2)",H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.647988,0.465411,0.343750,0.000000\r
+zero_shot,"saprot (35M, AF2)",H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.592091,0.404564,0.327869,0.105263\r
+zero_shot,"saprot (35M, AF2)",K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.430107,0.302073,0.160305,0.000000\r
+zero_shot,"saprot (35M, AF2)",L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.515634,0.358876,0.309859,0.000000\r
+zero_shot,"saprot (35M, AF2)",M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.805088,0.594523,0.416244,0.000000\r
+zero_shot,"saprot (35M, AF2)",M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.506134,0.356185,0.409836,0.153846\r
+zero_shot,"saprot (35M, AF2)",MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.733023,0.522393,0.240566,0.090909\r
+zero_shot,"saprot (35M, AF2)",PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.686921,0.480293,0.253165,0.000000\r
+zero_shot,"saprot (35M, AF2)",Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.578146,0.401004,0.260274,0.133333\r
+zero_shot,"saprot (35M, AF2)",Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.489628,0.346268,0.325581,0.076923\r
+zero_shot,"saprot (35M, AF2)",RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.568548,0.402971,0.239130,0.200000\r
+zero_shot,"saprot (35M, AF2)",RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.687476,0.501003,0.265306,0.200000\r
+zero_shot,"saprot (35M, AF2)",SBI_STAA1_ROCKLIN_2023_substitutions,random,0.564822,0.406825,0.310680,0.090909\r
+zero_shot,"saprot (35M, AF2)",W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.228158,0.153672,0.180451,0.285714\r
+zero_shot,"saprot (35M, AF2)",YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.487916,0.335526,0.221053,0.000000\r
+zero_shot,"saprot (650M, AF2)",ERBB2_HUMAN_Elazar_2016,random,0.529942,0.376475,0.121212,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A2Z5U3Z0_9INFA_Doud_2016,random,0.247340,0.167636,0.169776,0.027778\r
+zero_shot,"saprot (650M, AF2)",AICDA_HUMAN_Gajula_2014_3cycles,random,0.305203,0.208702,0.285714,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A1I9GEU1_NEIME_Kennouche_2019,random,0.051976,0.034445,0.139785,0.000000\r
+zero_shot,"saprot (650M, AF2)",CASP7_HUMAN_Roychowdhury_2020,random,0.634097,0.441141,0.267857,0.058824\r
+zero_shot,"saprot (650M, AF2)",HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.369616,0.250168,0.142222,0.000000\r
+zero_shot,"saprot (650M, AF2)",OXDA_RHOTO_Vanella_2023_activity,random,0.391698,0.268071,0.239063,0.031250\r
+zero_shot,"saprot (650M, AF2)",KKA2_KLEPN_Melnikov_2014,random,0.630971,0.440870,0.231855,0.020000\r
+zero_shot,"saprot (650M, AF2)",BLAT_ECOLX_Stiffler_2015,random,0.759309,0.552635,0.346000,0.040000\r
+zero_shot,"saprot (650M, AF2)",RASK_HUMAN_Weng_2022_abundance,random,0.331005,0.225159,0.181399,0.015326\r
+zero_shot,"saprot (650M, AF2)",LYAM1_HUMAN_Elazar_2016,random,0.276385,0.187829,0.305556,0.000000\r
+zero_shot,"saprot (650M, AF2)",NPC1_HUMAN_Erwood_2022_RPE1,random,0.630952,0.465438,0.142857,0.000000\r
+zero_shot,"saprot (650M, AF2)",NUD15_HUMAN_Suiter_2020,random,0.681438,0.482485,0.322807,0.034483\r
+zero_shot,"saprot (650M, AF2)",HXK4_HUMAN_Gersing_2022_activity,random,0.520712,0.352415,0.163361,0.093023\r
+zero_shot,"saprot (650M, AF2)",F7YBW8_MESOW_Ding_2023,random,0.640902,0.451443,0.421185,0.162500\r
+zero_shot,"saprot (650M, AF2)",RPC1_LAMBD_Li_2019_low-expression,random,0.508352,0.345706,0.222222,0.000000\r
+zero_shot,"saprot (650M, AF2)",AMIE_PSEAE_Wrenbeck_2017,random,0.599269,0.423427,0.231140,0.000000\r
+zero_shot,"saprot (650M, AF2)",S22A1_HUMAN_Yee_2023_abundance,random,0.617398,0.434073,0.273191,0.030303\r
+zero_shot,"saprot (650M, AF2)",GLPA_HUMAN_Elazar_2016,random,0.363274,0.253396,0.360000,0.000000\r
+zero_shot,"saprot (650M, AF2)",BLAT_ECOLX_Jacquier_2013,random,0.717827,0.537469,0.252525,0.000000\r
+zero_shot,"saprot (650M, AF2)",DYR_ECOLI_Nguyen_2023,random,0.563159,0.371944,0.222603,0.033333\r
+zero_shot,"saprot (650M, AF2)",RPC1_LAMBD_Li_2019_high-expression,random,0.518893,0.353097,0.277778,0.000000\r
+zero_shot,"saprot (650M, AF2)",TPK1_HUMAN_Weile_2017,random,0.265997,0.178766,0.141066,0.031250\r
+zero_shot,"saprot (650M, AF2)",CAR11_HUMAN_Meitlis_2020_lof,random,0.537732,0.366591,0.154167,0.000000\r
+zero_shot,"saprot (650M, AF2)",MK01_HUMAN_Brenan_2016,random,0.146628,0.097489,0.101322,0.014493\r
+zero_shot,"saprot (650M, AF2)",A0A247D711_LISMN_Stadelmann_2021,random,0.401151,0.274180,0.102410,0.000000\r
+zero_shot,"saprot (650M, AF2)",CALM1_HUMAN_Weile_2017,random,0.282445,0.191545,0.071429,0.000000\r
+zero_shot,"saprot (650M, AF2)",CAPSD_AAV2S_Sinai_2021,random,0.321564,0.218771,0.159698,0.011792\r
+zero_shot,"saprot (650M, AF2)",CAR11_HUMAN_Meitlis_2020_gof,random,0.363853,0.243958,0.109244,0.000000\r
+zero_shot,"saprot (650M, AF2)",KCNE1_HUMAN_Muhammad_2023_function,random,0.373510,0.258627,0.215517,0.125000\r
+zero_shot,"saprot (650M, AF2)",F7YBW8_MESOW_Aakre_2015,random,0.298569,0.198641,0.350381,0.173913\r
+zero_shot,"saprot (650M, AF2)",HSP82_YEAST_Flynn_2019,random,0.385783,0.260351,0.102256,0.015038\r
+zero_shot,"saprot (650M, AF2)",RAF1_HUMAN_Zinkus-Boltz_2019,random,0.403981,0.281200,0.200000,0.000000\r
+zero_shot,"saprot (650M, AF2)",SC6A4_HUMAN_Young_2021,random,0.583296,0.405651,0.256477,0.025862\r
+zero_shot,"saprot (650M, AF2)",SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.418720,0.280602,0.071429,0.000000\r
+zero_shot,"saprot (650M, AF2)",KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.372633,0.249304,0.162123,0.057143\r
+zero_shot,"saprot (650M, AF2)",LGK_LIPST_Klesmith_2015,random,0.429094,0.287752,0.283904,0.037975\r
+zero_shot,"saprot (650M, AF2)",D7PM05_CLYGR_Somermeyer_2022,random,0.362320,0.251312,0.211256,0.056911\r
+zero_shot,"saprot (650M, AF2)",SHOC2_HUMAN_Kwon_2022,random,0.338749,0.230740,0.136737,0.009091\r
+zero_shot,"saprot (650M, AF2)",SUMO1_HUMAN_Weile_2017,random,0.488138,0.329952,0.182353,0.000000\r
+zero_shot,"saprot (650M, AF2)",AACC1_PSEAI_Dandage_2018,random,0.452909,0.312200,0.193370,0.052632\r
+zero_shot,"saprot (650M, AF2)",CBS_HUMAN_Sun_2020,random,0.380499,0.263755,0.126039,0.000000\r
+zero_shot,"saprot (650M, AF2)",HSP82_YEAST_Mishra_2016,random,0.443848,0.303653,0.154734,0.000000\r
+zero_shot,"saprot (650M, AF2)",A4_HUMAN_Seuma_2022,random,0.210571,0.140332,0.051282,0.000000\r
+zero_shot,"saprot (650M, AF2)",B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.142145,0.105882,0.411765,0.000000\r
+zero_shot,"saprot (650M, AF2)",P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.495363,0.343123,0.145917,0.013333\r
+zero_shot,"saprot (650M, AF2)",P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.508322,0.352617,0.140562,0.013333\r
+zero_shot,"saprot (650M, AF2)",RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.566311,0.391462,0.267793,0.008032\r
+zero_shot,"saprot (650M, AF2)",OPSD_HUMAN_Wan_2019,random,0.579446,0.396157,0.352941,0.000000\r
+zero_shot,"saprot (650M, AF2)",PTEN_HUMAN_Mighell_2018,random,0.538434,0.376922,0.201102,0.054795\r
+zero_shot,"saprot (650M, AF2)",CASP3_HUMAN_Roychowdhury_2020,random,0.640812,0.443811,0.133758,0.000000\r
+zero_shot,"saprot (650M, AF2)",ADRB2_HUMAN_Jones_2020,random,0.567233,0.393218,0.193590,0.012821\r
+zero_shot,"saprot (650M, AF2)",SPIKE_SARS2_Starr_2020_binding,random,0.348798,0.290241,0.215223,0.000000\r
+zero_shot,"saprot (650M, AF2)",SRC_HUMAN_Nguyen_2022,random,0.418053,0.281134,0.080119,0.000000\r
+zero_shot,"saprot (650M, AF2)",P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.631207,0.443720,0.147256,0.000000\r
+zero_shot,"saprot (650M, AF2)",Q59976_STRSQ_Romero_2015,random,0.625011,0.438127,0.230000,0.100000\r
+zero_shot,"saprot (650M, AF2)",RL40A_YEAST_Roscoe_2014,random,0.304384,0.203865,0.137681,0.000000\r
+zero_shot,"saprot (650M, AF2)",SPIKE_SARS2_Starr_2020_expression,random,0.509013,0.375224,0.300000,0.026316\r
+zero_shot,"saprot (650M, AF2)",CAS9_STRP1_Spencer_2017_positive,random,0.174746,0.116856,0.124384,0.012195\r
+zero_shot,"saprot (650M, AF2)",MET_HUMAN_Estevam_2023,random,0.559920,0.376982,0.161111,0.037037\r
+zero_shot,"saprot (650M, AF2)",CP2C9_HUMAN_Amorosi_2021_activity,random,0.661003,0.473917,0.378862,0.080645\r
+zero_shot,"saprot (650M, AF2)",CCDB_ECOLI_Adkar_2012,random,0.445430,0.300271,0.127119,0.000000\r
+zero_shot,"saprot (650M, AF2)",DYR_ECOLI_Thompson_2019,random,0.502389,0.348169,0.151899,0.000000\r
+zero_shot,"saprot (650M, AF2)",KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.331190,0.223323,0.154624,0.000000\r
+zero_shot,"saprot (650M, AF2)",UBC9_HUMAN_Weile_2017,random,0.366698,0.246826,0.140078,0.076923\r
+zero_shot,"saprot (650M, AF2)",PPM1D_HUMAN_Miller_2022,random,0.631994,0.441163,0.207858,0.025316\r
+zero_shot,"saprot (650M, AF2)",NPC1_HUMAN_Erwood_2022_HEK293T,random,0.678927,0.478985,0.406250,0.000000\r
+zero_shot,"saprot (650M, AF2)",BLAT_ECOLX_Deng_2012,random,0.553756,0.382051,0.330000,0.140000\r
+zero_shot,"saprot (650M, AF2)",VKOR1_HUMAN_Chiasson_2020_activity,random,0.435802,0.297877,0.128571,0.000000\r
+zero_shot,"saprot (650M, AF2)",PRKN_HUMAN_Clausen_2023,random,0.662562,0.474753,0.244292,0.034091\r
+zero_shot,"saprot (650M, AF2)",RASH_HUMAN_Bandaru_2017,random,0.323023,0.218247,0.079618,0.031250\r
+zero_shot,"saprot (650M, AF2)",DLG4_HUMAN_Faure_2021,random,0.555041,0.384625,0.316619,0.071429\r
+zero_shot,"saprot (650M, AF2)",HEM3_HUMAN_Loggerenberg_2023,random,0.422337,0.300032,0.170475,0.035088\r
+zero_shot,"saprot (650M, AF2)",TADBP_HUMAN_Bolognesi_2019,random,0.008913,0.007753,0.150000,0.000000\r
+zero_shot,"saprot (650M, AF2)",MTH3_HAEAE_RockahShmuel_2015,random,0.575606,0.414591,0.191011,0.000000\r
+zero_shot,"saprot (650M, AF2)",PTEN_HUMAN_Matreyek_2021,random,0.492883,0.343768,0.182711,0.000000\r
+zero_shot,"saprot (650M, AF2)",CCDB_ECOLI_Tripathi_2016,random,0.457476,0.386815,0.149701,0.000000\r
+zero_shot,"saprot (650M, AF2)",ESTA_BACSU_Nutschel_2020,random,0.380160,0.261557,0.220183,0.045455\r
+zero_shot,"saprot (650M, AF2)",PAI1_HUMAN_Huttinger_2021,random,0.496500,0.341904,0.248598,0.092593\r
+zero_shot,"saprot (650M, AF2)",UBE4B_MOUSE_Starita_2013,random,0.434458,0.304543,0.122222,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A2Z5U3Z0_9INFA_Wu_2014,random,0.259535,0.173017,0.157447,0.000000\r
+zero_shot,"saprot (650M, AF2)",HIS7_YEAST_Pokusaeva_2019,random,0.525517,0.389950,0.216794,0.031237\r
+zero_shot,"saprot (650M, AF2)",PPARG_HUMAN_Majithia_2016,random,0.687049,0.489943,0.241127,0.000000\r
+zero_shot,"saprot (650M, AF2)",OXDA_RHOTO_Vanella_2023_expression,random,0.395687,0.274385,0.172821,0.000000\r
+zero_shot,"saprot (650M, AF2)",P53_HUMAN_Kotler_2018,random,0.691214,0.490504,0.304762,0.090909\r
+zero_shot,"saprot (650M, AF2)",R1AB_SARS2_Flynn_2022,random,0.222517,0.149548,0.090750,0.017241\r
+zero_shot,"saprot (650M, AF2)",ACE2_HUMAN_Chan_2020,random,0.290412,0.200684,0.116592,0.000000\r
+zero_shot,"saprot (650M, AF2)",BLAT_ECOLX_Firnberg_2014,random,0.761816,0.558828,0.394572,0.041667\r
+zero_shot,"saprot (650M, AF2)",P84126_THETH_Chan_2017,random,0.628330,0.441037,0.407895,0.250000\r
+zero_shot,"saprot (650M, AF2)",Q6WV12_9MAXI_Somermeyer_2022,random,0.058957,0.039681,0.101560,0.009524\r
+zero_shot,"saprot (650M, AF2)",SERC_HUMAN_Xie_2023,random,0.557933,0.388787,0.145833,0.100000\r
+zero_shot,"saprot (650M, AF2)",NCAP_I34A1_Doud_2015,random,0.123170,0.082844,0.148891,0.010526\r
+zero_shot,"saprot (650M, AF2)",TRPC_SACS2_Chan_2017,random,0.638314,0.449628,0.500000,0.125000\r
+zero_shot,"saprot (650M, AF2)",PABP_YEAST_Melamed_2013,random,0.702651,0.513953,0.276054,0.031746\r
+zero_shot,"saprot (650M, AF2)",GFP_AEQVI_Sarkisyan_2016,random,0.604242,0.417402,0.250967,0.054054\r
+zero_shot,"saprot (650M, AF2)",CCR5_HUMAN_Gill_2023,random,0.354601,0.235343,0.167752,0.032258\r
+zero_shot,"saprot (650M, AF2)",GDIA_HUMAN_Silverstein_2021,random,0.450785,0.309399,0.129310,0.000000\r
+zero_shot,"saprot (650M, AF2)",RL40A_YEAST_Mavor_2016,random,0.327692,0.223176,0.142857,0.000000\r
+zero_shot,"saprot (650M, AF2)",OTC_HUMAN_Lo_2023,random,0.596343,0.439229,0.394904,0.000000\r
+zero_shot,"saprot (650M, AF2)",TAT_HV1BR_Fernandes_2016,random,0.199453,0.137218,0.094937,0.000000\r
+zero_shot,"saprot (650M, AF2)",IF1_ECOLI_Kelsic_2016,random,0.623402,0.421776,0.175182,0.000000\r
+zero_shot,"saprot (650M, AF2)",RNC_ECOLI_Weeks_2023,random,0.611590,0.427146,0.163551,0.000000\r
+zero_shot,"saprot (650M, AF2)",HMDH_HUMAN_Jiang_2019,random,0.522299,0.358994,0.165480,0.029586\r
+zero_shot,"saprot (650M, AF2)",KCNH2_HUMAN_Kozek_2020,random,0.233053,0.159497,0.000000,0.000000\r
+zero_shot,"saprot (650M, AF2)",A4GRB6_PSEAI_Chen_2020,random,0.735846,0.527156,0.277445,0.000000\r
+zero_shot,"saprot (650M, AF2)",BRCA1_HUMAN_Findlay_2018,random,0.522310,0.363016,0.141304,0.052632\r
+zero_shot,"saprot (650M, AF2)",Q53Z42_HUMAN_McShan_2019_expression,random,0.518283,0.360611,0.289552,0.058824\r
+zero_shot,"saprot (650M, AF2)",GCN4_YEAST_Staller_2018,random,0.228299,0.150585,0.178030,0.000000\r
+zero_shot,"saprot (650M, AF2)",SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,"saprot (650M, AF2)",PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,"saprot (650M, AF2)",DLG4_RAT_McLaughlin_2012,random,0.538047,0.366918,0.132911,0.000000\r
+zero_shot,"saprot (650M, AF2)",GRB2_HUMAN_Faure_2021,random,0.587620,0.410625,0.390406,0.118297\r
+zero_shot,"saprot (650M, AF2)",MLAC_ECOLI_MacRae_2023,random,0.184735,0.123066,0.109726,0.000000\r
+zero_shot,"saprot (650M, AF2)",SRC_HUMAN_Ahler_2019,random,0.495125,0.336859,0.079882,0.000000\r
+zero_shot,"saprot (650M, AF2)",YAP1_HUMAN_Araya_2012,random,0.472751,0.321459,0.244048,0.039604\r
+zero_shot,"saprot (650M, AF2)",TPMT_HUMAN_Matreyek_2018,random,0.563996,0.395266,0.210959,0.027027\r
+zero_shot,"saprot (650M, AF2)",MSH2_HUMAN_Jia_2020,random,0.460785,0.266885,0.135522,0.017857\r
+zero_shot,"saprot (650M, AF2)",SPG1_STRSG_Olson_2014,random,0.383746,0.281767,0.215487,0.044693\r
+zero_shot,"saprot (650M, AF2)",HXK4_HUMAN_Gersing_2023_abundance,random,0.413701,0.285391,0.169048,0.035714\r
+zero_shot,"saprot (650M, AF2)",NRAM_I33A0_Jiang_2016,random,0.303451,0.210313,0.233333,0.000000\r
+zero_shot,"saprot (650M, AF2)",C6KNH7_9INFA_Lee_2018,random,0.262340,0.179119,0.177509,0.046296\r
+zero_shot,"saprot (650M, AF2)",GAL4_YEAST_Kitzman_2015,random,0.530688,0.349706,0.125000,0.000000\r
+zero_shot,"saprot (650M, AF2)",RL40A_YEAST_Roscoe_2013,random,0.365747,0.246790,0.200000,0.000000\r
+zero_shot,"saprot (650M, AF2)",I6TAH8_I68A0_Doud_2015,random,0.044791,0.030000,0.117212,0.021053\r
+zero_shot,"saprot (650M, AF2)",S22A1_HUMAN_Yee_2023_activity,random,0.529012,0.366134,0.207921,0.029703\r
+zero_shot,"saprot (650M, AF2)",MTHR_HUMAN_Weile_2021,random,0.365119,0.222838,0.129110,0.000000\r
+zero_shot,"saprot (650M, AF2)",CP2C9_HUMAN_Amorosi_2021_abundance,random,0.622145,0.442907,0.295133,0.015625\r
+zero_shot,"saprot (650M, AF2)",TRPC_THEMA_Chan_2017,random,0.505660,0.347278,0.388158,0.125000\r
+zero_shot,"saprot (650M, AF2)",REV_HV1H2_Fernandes_2016,random,0.265456,0.175153,0.120930,0.000000\r
+zero_shot,"saprot (650M, AF2)",SCN5A_HUMAN_Glazer_2019,random,0.184815,0.124051,0.130435,0.000000\r
+zero_shot,"saprot (650M, AF2)",ENVZ_ECOLI_Ghose_2023,random,0.149733,0.097794,0.088496,0.000000\r
+zero_shot,"saprot (650M, AF2)",VKOR1_HUMAN_Chiasson_2020_abundance,random,0.502229,0.343068,0.162963,0.037037\r
+zero_shot,"saprot (650M, AF2)",KCNE1_HUMAN_Muhammad_2023_expression,random,0.048075,0.032239,0.064103,0.000000\r
+zero_shot,"saprot (650M, AF2)",CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.308110,0.187066,0.342175,0.184211\r
+zero_shot,"saprot (650M, AF2)",SYUA_HUMAN_Newberry_2020,random,-0.023971,-0.013991,0.044000,0.000000\r
+zero_shot,"saprot (650M, AF2)",Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.349856,0.227330,0.185075,0.058824\r
+zero_shot,"saprot (650M, AF2)",Q8WTC7_9CNID_Somermeyer_2022,random,0.131276,0.089178,0.139660,0.011905\r
+zero_shot,"saprot (650M, AF2)",A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,"saprot (650M, AF2)",A0A192B1T2_9HIV1_Haddox_2018,random,0.136390,0.091548,0.134340,0.015873\r
+zero_shot,"saprot (650M, AF2)",A4D664_9INFA_Soh_2019,random,0.154055,0.103955,0.131670,0.013793\r
+zero_shot,"saprot (650M, AF2)",ANCSZ_Hobbs_2022,random,0.593304,0.419860,0.218415,0.127660\r
+zero_shot,"saprot (650M, AF2)",BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,"saprot (650M, AF2)",ENV_HV1B9_DuenasDecamp_2016,random,0.196816,0.118079,0.105263,0.000000\r
+zero_shot,"saprot (650M, AF2)",ENV_HV1BR_Haddox_2016,random,0.134609,0.090766,0.115086,0.000000\r
+zero_shot,"saprot (650M, AF2)",PA_I34A1_Wu_2015,random,0.193606,0.131099,0.115385,0.000000\r
+zero_shot,"saprot (650M, AF2)",POLG_CXB3N_Mattenberger_2021,random,0.148374,0.101298,0.118957,0.037975\r
+zero_shot,"saprot (650M, AF2)",POLG_DEN26_Suphatrakul_2023,random,0.161028,0.107655,0.125444,0.017751\r
+zero_shot,"saprot (650M, AF2)",POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,"saprot (650M, AF2)",Q2N0S5_9HIV1_Haddox_2018,random,0.194690,0.131977,0.146112,0.007812\r
+zero_shot,"saprot (650M, AF2)",Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,"saprot (650M, AF2)",Q837P5_ENTFA_Meier_2023,random,0.348735,0.242841,0.240000,0.000000\r
+zero_shot,"saprot (650M, AF2)",RDRP_I33A0_Li_2023,random,0.136025,0.090672,0.119900,0.016529\r
+zero_shot,"saprot (650M, AF2)",TPOR_HUMAN_Bridgford_2020,random,0.366230,0.248622,0.245614,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.795311,0.581732,0.411765,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.271966,0.190969,0.210526,0.083333\r
+zero_shot,"saprot (650M, AF2)",A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.446308,0.308523,0.141667,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.636526,0.454903,0.205479,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.686775,0.504456,0.564202,0.076923\r
+zero_shot,"saprot (650M, AF2)",A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.342748,0.233879,0.412752,0.066667\r
+zero_shot,"saprot (650M, AF2)",A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.558109,0.403466,0.373134,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.539620,0.386861,0.209677,0.076923\r
+zero_shot,"saprot (650M, AF2)",A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.595893,0.412418,0.301587,0.105263\r
+zero_shot,"saprot (650M, AF2)",A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.636283,0.439789,0.231527,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.555347,0.394153,0.364103,0.050000\r
+zero_shot,"saprot (650M, AF2)",A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.794756,0.580187,0.311321,0.090909\r
+zero_shot,"saprot (650M, AF2)",A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.567816,0.396059,0.175258,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.690128,0.489788,0.521401,0.269231\r
+zero_shot,"saprot (650M, AF2)",A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.792380,0.587436,0.440252,0.125000\r
+zero_shot,"saprot (650M, AF2)",A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.662746,0.466357,0.398601,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.429514,0.278597,0.194245,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.659872,0.483480,0.212329,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.529914,0.364778,0.314010,0.047619\r
+zero_shot,"saprot (650M, AF2)",A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.712611,0.512352,0.251208,0.047619\r
+zero_shot,"saprot (650M, AF2)",A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.612405,0.409312,0.344595,0.066667\r
+zero_shot,"saprot (650M, AF2)",A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.568716,0.394640,0.383562,0.166667\r
+zero_shot,"saprot (650M, AF2)",A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.337292,0.231357,0.142857,0.071429\r
+zero_shot,"saprot (650M, AF2)",A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.740279,0.539040,0.473684,0.260870\r
+zero_shot,"saprot (650M, AF2)",A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.521454,0.352894,0.333333,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.484968,0.325448,0.235294,0.090909\r
+zero_shot,"saprot (650M, AF2)",A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.472055,0.320957,0.501377,0.189189\r
+zero_shot,"saprot (650M, AF2)",A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.731587,0.519817,0.312775,0.086957\r
+zero_shot,"saprot (650M, AF2)",A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.524572,0.366738,0.247525,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.734587,0.543376,0.333333,0.000000\r
+zero_shot,"saprot (650M, AF2)",A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.698974,0.503029,0.323810,0.090909\r
+zero_shot,"saprot (650M, AF2)",A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.438416,0.304368,0.677996,0.125000\r
+zero_shot,"saprot (650M, AF2)",A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.660079,0.470808,0.517134,0.151515\r
+zero_shot,"saprot (650M, AF2)",A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.764298,0.557684,0.315068,0.200000\r
+zero_shot,"saprot (650M, AF2)",A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.649441,0.460845,0.458874,0.041667\r
+zero_shot,"saprot (650M, AF2)",A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.820876,0.625111,0.634375,0.281250\r
+zero_shot,"saprot (650M, AF2)",A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.754844,0.564774,0.413462,0.090909\r
+zero_shot,"saprot (650M, AF2)",A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.506806,0.343904,0.429688,0.153846\r
+zero_shot,"saprot (650M, AF2)",A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.658644,0.475357,0.589928,0.142857\r
+zero_shot,"saprot (650M, AF2)",A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.613576,0.431439,0.445415,0.130435\r
+zero_shot,"saprot (650M, AF2)",B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.722604,0.513658,0.230769,0.000000\r
+zero_shot,"saprot (650M, AF2)",B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.561004,0.381337,0.300000,0.060606\r
+zero_shot,"saprot (650M, AF2)",BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.490773,0.340195,0.341772,0.125000\r
+zero_shot,"saprot (650M, AF2)",F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.505727,0.344494,0.188976,0.000000\r
+zero_shot,"saprot (650M, AF2)",G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.284059,0.207815,0.168317,0.000000\r
+zero_shot,"saprot (650M, AF2)",G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.554861,0.375362,0.365462,0.040000\r
+zero_shot,"saprot (650M, AF2)",H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.598390,0.429814,0.396226,0.125000\r
+zero_shot,"saprot (650M, AF2)",H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.654149,0.465372,0.375000,0.142857\r
+zero_shot,"saprot (650M, AF2)",H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.474083,0.312633,0.169399,0.052632\r
+zero_shot,"saprot (650M, AF2)",K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.308288,0.213407,0.198473,0.071429\r
+zero_shot,"saprot (650M, AF2)",L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.686800,0.486030,0.281690,0.000000\r
+zero_shot,"saprot (650M, AF2)",M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.801174,0.586710,0.436548,0.050000\r
+zero_shot,"saprot (650M, AF2)",M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.593742,0.425059,0.352459,0.230769\r
+zero_shot,"saprot (650M, AF2)",MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.795550,0.584677,0.353774,0.090909\r
+zero_shot,"saprot (650M, AF2)",PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.693105,0.479264,0.183544,0.000000\r
+zero_shot,"saprot (650M, AF2)",Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.598417,0.404328,0.260274,0.066667\r
+zero_shot,"saprot (650M, AF2)",Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.581466,0.423071,0.286822,0.230769\r
+zero_shot,"saprot (650M, AF2)",RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.406484,0.283363,0.086957,0.100000\r
+zero_shot,"saprot (650M, AF2)",RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.736724,0.542781,0.190476,0.000000\r
+zero_shot,"saprot (650M, AF2)",SBI_STAA1_ROCKLIN_2023_substitutions,random,0.671393,0.487500,0.320388,0.000000\r
+zero_shot,"saprot (650M, AF2)",W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.249541,0.169503,0.187970,0.285714\r
+zero_shot,"saprot (650M, AF2)",YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.594978,0.414459,0.410526,0.157895\r
+zero_shot,"saprot (650M, PDB)",ERBB2_HUMAN_Elazar_2016,random,0.478356,0.328224,0.151515,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A2Z5U3Z0_9INFA_Doud_2016,random,0.560588,0.386199,0.253731,0.046296\r
+zero_shot,"saprot (650M, PDB)",AICDA_HUMAN_Gajula_2014_3cycles,random,0.414216,0.282226,0.333333,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A1I9GEU1_NEIME_Kennouche_2019,random,0.059898,0.038878,0.129032,0.000000\r
+zero_shot,"saprot (650M, PDB)",CASP7_HUMAN_Roychowdhury_2020,random,0.614077,0.425494,0.244048,0.000000\r
+zero_shot,"saprot (650M, PDB)",HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.313495,0.211284,0.133333,0.000000\r
+zero_shot,"saprot (650M, PDB)",OXDA_RHOTO_Vanella_2023_activity,random,0.412299,0.282748,0.218750,0.031250\r
+zero_shot,"saprot (650M, PDB)",KKA2_KLEPN_Melnikov_2014,random,0.640099,0.448975,0.254032,0.040000\r
+zero_shot,"saprot (650M, PDB)",BLAT_ECOLX_Stiffler_2015,random,0.719306,0.515176,0.356000,0.060000\r
+zero_shot,"saprot (650M, PDB)",RASK_HUMAN_Weng_2022_abundance,random,0.330350,0.224215,0.162567,0.019157\r
+zero_shot,"saprot (650M, PDB)",LYAM1_HUMAN_Elazar_2016,random,0.364063,0.251010,0.194444,0.000000\r
+zero_shot,"saprot (650M, PDB)",NPC1_HUMAN_Erwood_2022_RPE1,random,0.487951,0.342550,0.000000,0.000000\r
+zero_shot,"saprot (650M, PDB)",NUD15_HUMAN_Suiter_2020,random,0.683553,0.483101,0.308772,0.034483\r
+zero_shot,"saprot (650M, PDB)",HXK4_HUMAN_Gersing_2022_activity,random,0.483185,0.324676,0.155193,0.058140\r
+zero_shot,"saprot (650M, PDB)",F7YBW8_MESOW_Ding_2023,random,0.650856,0.456880,0.368222,0.087500\r
+zero_shot,"saprot (650M, PDB)",RPC1_LAMBD_Li_2019_low-expression,random,0.529468,0.356451,0.138889,0.000000\r
+zero_shot,"saprot (650M, PDB)",AMIE_PSEAE_Wrenbeck_2017,random,0.614355,0.432817,0.237560,0.000000\r
+zero_shot,"saprot (650M, PDB)",S22A1_HUMAN_Yee_2023_abundance,random,0.626723,0.439437,0.268094,0.080808\r
+zero_shot,"saprot (650M, PDB)",GLPA_HUMAN_Elazar_2016,random,0.451059,0.316293,0.440000,0.000000\r
+zero_shot,"saprot (650M, PDB)",BLAT_ECOLX_Jacquier_2013,random,0.710779,0.535810,0.252525,0.000000\r
+zero_shot,"saprot (650M, PDB)",DYR_ECOLI_Nguyen_2023,random,0.507633,0.333154,0.184932,0.033333\r
+zero_shot,"saprot (650M, PDB)",RPC1_LAMBD_Li_2019_high-expression,random,0.532188,0.357200,0.277778,0.250000\r
+zero_shot,"saprot (650M, PDB)",TPK1_HUMAN_Weile_2017,random,0.303367,0.203030,0.112853,0.000000\r
+zero_shot,"saprot (650M, PDB)",CAR11_HUMAN_Meitlis_2020_lof,random,0.526942,0.360581,0.170833,0.083333\r
+zero_shot,"saprot (650M, PDB)",MK01_HUMAN_Brenan_2016,random,0.115685,0.077025,0.096916,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A247D711_LISMN_Stadelmann_2021,random,0.412249,0.283468,0.090361,0.000000\r
+zero_shot,"saprot (650M, PDB)",CALM1_HUMAN_Weile_2017,random,0.261726,0.177379,0.076923,0.000000\r
+zero_shot,"saprot (650M, PDB)",CAPSD_AAV2S_Sinai_2021,random,0.519390,0.358756,0.210961,0.021226\r
+zero_shot,"saprot (650M, PDB)",CAR11_HUMAN_Meitlis_2020_gof,random,0.350811,0.236115,0.134454,0.000000\r
+zero_shot,"saprot (650M, PDB)",KCNE1_HUMAN_Muhammad_2023_function,random,0.574239,0.404402,0.254310,0.000000\r
+zero_shot,"saprot (650M, PDB)",F7YBW8_MESOW_Aakre_2015,random,0.332012,0.221326,0.392818,0.217391\r
+zero_shot,"saprot (650M, PDB)",HSP82_YEAST_Flynn_2019,random,0.364836,0.246014,0.103008,0.015038\r
+zero_shot,"saprot (650M, PDB)",RAF1_HUMAN_Zinkus-Boltz_2019,random,0.407562,0.283902,0.233333,0.000000\r
+zero_shot,"saprot (650M, PDB)",SC6A4_HUMAN_Young_2021,random,0.588217,0.409564,0.239206,0.025862\r
+zero_shot,"saprot (650M, PDB)",SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.350996,0.233766,0.085165,0.000000\r
+zero_shot,"saprot (650M, PDB)",KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.338494,0.225990,0.144907,0.028571\r
+zero_shot,"saprot (650M, PDB)",LGK_LIPST_Klesmith_2015,random,0.444759,0.298957,0.288973,0.050633\r
+zero_shot,"saprot (650M, PDB)",D7PM05_CLYGR_Somermeyer_2022,random,0.586727,0.419790,0.333197,0.060976\r
+zero_shot,"saprot (650M, PDB)",SHOC2_HUMAN_Kwon_2022,random,0.311181,0.211487,0.114859,0.018182\r
+zero_shot,"saprot (650M, PDB)",SUMO1_HUMAN_Weile_2017,random,0.504086,0.341949,0.176471,0.000000\r
+zero_shot,"saprot (650M, PDB)",AACC1_PSEAI_Dandage_2018,random,0.526586,0.363866,0.204420,0.000000\r
+zero_shot,"saprot (650M, PDB)",CBS_HUMAN_Sun_2020,random,0.374931,0.258995,0.139889,0.000000\r
+zero_shot,"saprot (650M, PDB)",HSP82_YEAST_Mishra_2016,random,0.428576,0.291763,0.154734,0.022727\r
+zero_shot,"saprot (650M, PDB)",A4_HUMAN_Seuma_2022,random,0.379576,0.254079,0.062120,0.000000\r
+zero_shot,"saprot (650M, PDB)",B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.218187,0.162269,0.352941,0.000000\r
+zero_shot,"saprot (650M, PDB)",P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.538371,0.375716,0.191432,0.000000\r
+zero_shot,"saprot (650M, PDB)",P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.524086,0.364657,0.171352,0.000000\r
+zero_shot,"saprot (650M, PDB)",RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.552298,0.378450,0.243265,0.016064\r
+zero_shot,"saprot (650M, PDB)",OPSD_HUMAN_Wan_2019,random,0.564115,0.381670,0.352941,0.000000\r
+zero_shot,"saprot (650M, PDB)",PTEN_HUMAN_Mighell_2018,random,0.496910,0.341615,0.148760,0.027397\r
+zero_shot,"saprot (650M, PDB)",CASP3_HUMAN_Roychowdhury_2020,random,0.575899,0.395146,0.140127,0.000000\r
+zero_shot,"saprot (650M, PDB)",ADRB2_HUMAN_Jones_2020,random,0.553966,0.381641,0.175641,0.000000\r
+zero_shot,"saprot (650M, PDB)",SPIKE_SARS2_Starr_2020_binding,random,0.447144,0.360773,0.267717,0.000000\r
+zero_shot,"saprot (650M, PDB)",SRC_HUMAN_Nguyen_2022,random,0.341793,0.229042,0.080119,0.000000\r
+zero_shot,"saprot (650M, PDB)",P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.638634,0.445677,0.116466,0.000000\r
+zero_shot,"saprot (650M, PDB)",Q59976_STRSQ_Romero_2015,random,0.589559,0.409235,0.240000,0.066667\r
+zero_shot,"saprot (650M, PDB)",RL40A_YEAST_Roscoe_2014,random,0.316386,0.213513,0.144928,0.000000\r
+zero_shot,"saprot (650M, PDB)",SPIKE_SARS2_Starr_2020_expression,random,0.579632,0.430992,0.305263,0.131579\r
+zero_shot,"saprot (650M, PDB)",CAS9_STRP1_Spencer_2017_positive,random,0.171181,0.114336,0.125616,0.000000\r
+zero_shot,"saprot (650M, PDB)",MET_HUMAN_Estevam_2023,random,0.574490,0.387969,0.161111,0.037037\r
+zero_shot,"saprot (650M, PDB)",CP2C9_HUMAN_Amorosi_2021_activity,random,0.663166,0.473241,0.372358,0.129032\r
+zero_shot,"saprot (650M, PDB)",CCDB_ECOLI_Adkar_2012,random,0.453263,0.308126,0.135593,0.000000\r
+zero_shot,"saprot (650M, PDB)",DYR_ECOLI_Thompson_2019,random,0.456580,0.310807,0.118143,0.000000\r
+zero_shot,"saprot (650M, PDB)",KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.324560,0.219315,0.121387,0.000000\r
+zero_shot,"saprot (650M, PDB)",UBC9_HUMAN_Weile_2017,random,0.393291,0.266744,0.105058,0.038462\r
+zero_shot,"saprot (650M, PDB)",PPM1D_HUMAN_Miller_2022,random,0.624149,0.436007,0.206591,0.012658\r
+zero_shot,"saprot (650M, PDB)",NPC1_HUMAN_Erwood_2022_HEK293T,random,0.651635,0.457165,0.375000,0.000000\r
+zero_shot,"saprot (650M, PDB)",BLAT_ECOLX_Deng_2012,random,0.542721,0.372610,0.326000,0.180000\r
+zero_shot,"saprot (650M, PDB)",VKOR1_HUMAN_Chiasson_2020_activity,random,0.383143,0.258573,0.157143,0.000000\r
+zero_shot,"saprot (650M, PDB)",PRKN_HUMAN_Clausen_2023,random,0.575057,0.399219,0.239726,0.011364\r
+zero_shot,"saprot (650M, PDB)",RASH_HUMAN_Bandaru_2017,random,0.364062,0.242923,0.108280,0.000000\r
+zero_shot,"saprot (650M, PDB)",DLG4_HUMAN_Faure_2021,random,0.441588,0.297829,0.299427,0.028571\r
+zero_shot,"saprot (650M, PDB)",HEM3_HUMAN_Loggerenberg_2023,random,0.414966,0.293953,0.158172,0.000000\r
+zero_shot,"saprot (650M, PDB)",TADBP_HUMAN_Bolognesi_2019,random,-0.241409,-0.165910,0.000000,0.000000\r
+zero_shot,"saprot (650M, PDB)",MTH3_HAEAE_RockahShmuel_2015,random,0.583207,0.420256,0.247191,0.000000\r
+zero_shot,"saprot (650M, PDB)",PTEN_HUMAN_Matreyek_2021,random,0.487736,0.337094,0.188605,0.019608\r
+zero_shot,"saprot (650M, PDB)",CCDB_ECOLI_Tripathi_2016,random,0.447359,0.382595,0.161677,0.000000\r
+zero_shot,"saprot (650M, PDB)",ESTA_BACSU_Nutschel_2020,random,0.408405,0.284958,0.261468,0.045455\r
+zero_shot,"saprot (650M, PDB)",PAI1_HUMAN_Huttinger_2021,random,0.450020,0.305717,0.203738,0.074074\r
+zero_shot,"saprot (650M, PDB)",UBE4B_MOUSE_Starita_2013,random,0.447001,0.314979,0.122222,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A2Z5U3Z0_9INFA_Wu_2014,random,0.476373,0.326515,0.238298,0.000000\r
+zero_shot,"saprot (650M, PDB)",HIS7_YEAST_Pokusaeva_2019,random,0.489166,0.364787,0.188656,0.019347\r
+zero_shot,"saprot (650M, PDB)",PPARG_HUMAN_Majithia_2016,random,0.723097,0.524474,0.289144,0.000000\r
+zero_shot,"saprot (650M, PDB)",OXDA_RHOTO_Vanella_2023_expression,random,0.401277,0.278297,0.186115,0.014706\r
+zero_shot,"saprot (650M, PDB)",P53_HUMAN_Kotler_2018,random,0.637394,0.444017,0.257143,0.000000\r
+zero_shot,"saprot (650M, PDB)",R1AB_SARS2_Flynn_2022,random,0.460243,0.319409,0.136126,0.000000\r
+zero_shot,"saprot (650M, PDB)",ACE2_HUMAN_Chan_2020,random,0.242684,0.166424,0.201794,0.086957\r
+zero_shot,"saprot (650M, PDB)",BLAT_ECOLX_Firnberg_2014,random,0.726981,0.524854,0.396660,0.041667\r
+zero_shot,"saprot (650M, PDB)",P84126_THETH_Chan_2017,random,0.556047,0.385635,0.394737,0.187500\r
+zero_shot,"saprot (650M, PDB)",Q6WV12_9MAXI_Somermeyer_2022,random,0.184550,0.125099,0.126711,0.006349\r
+zero_shot,"saprot (650M, PDB)",SERC_HUMAN_Xie_2023,random,0.551349,0.380279,0.125000,0.100000\r
+zero_shot,"saprot (650M, PDB)",NCAP_I34A1_Doud_2015,random,0.159410,0.107300,0.158395,0.042105\r
+zero_shot,"saprot (650M, PDB)",TRPC_SACS2_Chan_2017,random,0.574208,0.396158,0.440789,0.062500\r
+zero_shot,"saprot (650M, PDB)",PABP_YEAST_Melamed_2013,random,0.694525,0.506353,0.284275,0.044974\r
+zero_shot,"saprot (650M, PDB)",GFP_AEQVI_Sarkisyan_2016,random,0.613706,0.424144,0.266048,0.032819\r
+zero_shot,"saprot (650M, PDB)",CCR5_HUMAN_Gill_2023,random,0.379879,0.254010,0.177524,0.000000\r
+zero_shot,"saprot (650M, PDB)",GDIA_HUMAN_Silverstein_2021,random,0.426837,0.292669,0.129310,0.000000\r
+zero_shot,"saprot (650M, PDB)",RL40A_YEAST_Mavor_2016,random,0.328226,0.221055,0.166667,0.000000\r
+zero_shot,"saprot (650M, PDB)",OTC_HUMAN_Lo_2023,random,0.619620,0.449761,0.375796,0.062500\r
+zero_shot,"saprot (650M, PDB)",TAT_HV1BR_Fernandes_2016,random,0.215983,0.148225,0.082278,0.000000\r
+zero_shot,"saprot (650M, PDB)",IF1_ECOLI_Kelsic_2016,random,0.573717,0.387170,0.175182,0.000000\r
+zero_shot,"saprot (650M, PDB)",RNC_ECOLI_Weeks_2023,random,0.582406,0.402885,0.165888,0.023256\r
+zero_shot,"saprot (650M, PDB)",HMDH_HUMAN_Jiang_2019,random,0.521243,0.358145,0.169039,0.023669\r
+zero_shot,"saprot (650M, PDB)",KCNH2_HUMAN_Kozek_2020,random,0.287305,0.188040,0.050000,0.000000\r
+zero_shot,"saprot (650M, PDB)",A4GRB6_PSEAI_Chen_2020,random,0.746211,0.534579,0.261477,0.000000\r
+zero_shot,"saprot (650M, PDB)",BRCA1_HUMAN_Findlay_2018,random,0.521277,0.362543,0.173913,0.000000\r
+zero_shot,"saprot (650M, PDB)",Q53Z42_HUMAN_McShan_2019_expression,random,0.507595,0.350104,0.289552,0.029412\r
+zero_shot,"saprot (650M, PDB)",GCN4_YEAST_Staller_2018,random,0.141958,0.094002,0.147727,0.000000\r
+zero_shot,"saprot (650M, PDB)",SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,"saprot (650M, PDB)",PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,"saprot (650M, PDB)",DLG4_RAT_McLaughlin_2012,random,0.426055,0.288417,0.088608,0.000000\r
+zero_shot,"saprot (650M, PDB)",GRB2_HUMAN_Faure_2021,random,0.600850,0.420597,0.392773,0.096215\r
+zero_shot,"saprot (650M, PDB)",MLAC_ECOLI_MacRae_2023,random,0.249835,0.166202,0.154613,0.000000\r
+zero_shot,"saprot (650M, PDB)",SRC_HUMAN_Ahler_2019,random,0.414512,0.281386,0.085799,0.000000\r
+zero_shot,"saprot (650M, PDB)",YAP1_HUMAN_Araya_2012,random,0.360193,0.243538,0.225198,0.009901\r
+zero_shot,"saprot (650M, PDB)",TPMT_HUMAN_Matreyek_2018,random,0.559027,0.389600,0.224658,0.000000\r
+zero_shot,"saprot (650M, PDB)",MSH2_HUMAN_Jia_2020,random,0.455153,0.263711,0.133731,0.023810\r
+zero_shot,"saprot (650M, PDB)",SPG1_STRSG_Olson_2014,random,0.379389,0.269376,0.237499,0.042644\r
+zero_shot,"saprot (650M, PDB)",HXK4_HUMAN_Gersing_2023_abundance,random,0.431545,0.296723,0.171429,0.011905\r
+zero_shot,"saprot (650M, PDB)",NRAM_I33A0_Jiang_2016,random,0.578614,0.414096,0.400000,0.000000\r
+zero_shot,"saprot (650M, PDB)",C6KNH7_9INFA_Lee_2018,random,0.576056,0.401309,0.310409,0.120370\r
+zero_shot,"saprot (650M, PDB)",GAL4_YEAST_Kitzman_2015,random,0.575299,0.383249,0.141667,0.000000\r
+zero_shot,"saprot (650M, PDB)",RL40A_YEAST_Roscoe_2013,random,0.369284,0.250191,0.250000,0.000000\r
+zero_shot,"saprot (650M, PDB)",I6TAH8_I68A0_Doud_2015,random,0.088498,0.059407,0.159451,0.042105\r
+zero_shot,"saprot (650M, PDB)",S22A1_HUMAN_Yee_2023_activity,random,0.551084,0.381453,0.211881,0.039604\r
+zero_shot,"saprot (650M, PDB)",MTHR_HUMAN_Weile_2021,random,0.346290,0.210608,0.129912,0.016000\r
+zero_shot,"saprot (650M, PDB)",CP2C9_HUMAN_Amorosi_2021_abundance,random,0.608593,0.429795,0.274725,0.015625\r
+zero_shot,"saprot (650M, PDB)",TRPC_THEMA_Chan_2017,random,0.471900,0.324567,0.361842,0.062500\r
+zero_shot,"saprot (650M, PDB)",REV_HV1H2_Fernandes_2016,random,0.298068,0.199330,0.083721,0.000000\r
+zero_shot,"saprot (650M, PDB)",SCN5A_HUMAN_Glazer_2019,random,0.090308,0.062526,0.130435,0.000000\r
+zero_shot,"saprot (650M, PDB)",ENVZ_ECOLI_Ghose_2023,random,0.146296,0.095191,0.061947,0.000000\r
+zero_shot,"saprot (650M, PDB)",VKOR1_HUMAN_Chiasson_2020_abundance,random,0.500564,0.338984,0.129630,0.000000\r
+zero_shot,"saprot (650M, PDB)",KCNE1_HUMAN_Muhammad_2023_expression,random,0.088949,0.064163,0.034188,0.000000\r
+zero_shot,"saprot (650M, PDB)",CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.346888,0.210622,0.358090,0.263158\r
+zero_shot,"saprot (650M, PDB)",SYUA_HUMAN_Newberry_2020,random,0.176863,0.116511,0.036000,0.000000\r
+zero_shot,"saprot (650M, PDB)",Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.325340,0.208193,0.161194,0.000000\r
+zero_shot,"saprot (650M, PDB)",Q8WTC7_9CNID_Somermeyer_2022,random,0.267843,0.182845,0.194270,0.023810\r
+zero_shot,"saprot (650M, PDB)",A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,"saprot (650M, PDB)",A0A192B1T2_9HIV1_Haddox_2018,random,0.448168,0.305743,0.210652,0.023810\r
+zero_shot,"saprot (650M, PDB)",A4D664_9INFA_Soh_2019,random,0.186156,0.125110,0.130284,0.020690\r
+zero_shot,"saprot (650M, PDB)",ANCSZ_Hobbs_2022,random,0.564272,0.394220,0.203426,0.106383\r
+zero_shot,"saprot (650M, PDB)",BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,"saprot (650M, PDB)",ENV_HV1B9_DuenasDecamp_2016,random,0.324098,0.220171,0.236842,0.000000\r
+zero_shot,"saprot (650M, PDB)",ENV_HV1BR_Haddox_2016,random,0.304346,0.203219,0.160964,0.023256\r
+zero_shot,"saprot (650M, PDB)",PA_I34A1_Wu_2015,random,0.287416,0.195867,0.131868,0.000000\r
+zero_shot,"saprot (650M, PDB)",POLG_CXB3N_Mattenberger_2021,random,0.377300,0.256631,0.220738,0.044304\r
+zero_shot,"saprot (650M, PDB)",POLG_DEN26_Suphatrakul_2023,random,0.495676,0.337735,0.259763,0.065089\r
+zero_shot,"saprot (650M, PDB)",POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,"saprot (650M, PDB)",Q2N0S5_9HIV1_Haddox_2018,random,0.469492,0.322194,0.183032,0.015625\r
+zero_shot,"saprot (650M, PDB)",Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,"saprot (650M, PDB)",Q837P5_ENTFA_Meier_2023,random,0.322237,0.218321,0.200000,0.000000\r
+zero_shot,"saprot (650M, PDB)",RDRP_I33A0_Li_2023,random,0.210761,0.141246,0.144047,0.024793\r
+zero_shot,"saprot (650M, PDB)",TPOR_HUMAN_Bridgford_2020,random,0.399477,0.271928,0.368421,0.333333\r
+zero_shot,"saprot (650M, PDB)",A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.766343,0.558298,0.387255,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.256258,0.182304,0.254386,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.480581,0.332246,0.091667,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.760989,0.572480,0.301370,0.125000\r
+zero_shot,"saprot (650M, PDB)",A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.710114,0.526010,0.571984,0.192308\r
+zero_shot,"saprot (650M, PDB)",A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.319075,0.214814,0.355705,0.033333\r
+zero_shot,"saprot (650M, PDB)",A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.507500,0.358065,0.246269,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.554064,0.395895,0.193548,0.076923\r
+zero_shot,"saprot (650M, PDB)",A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.489540,0.331582,0.243386,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.660185,0.458164,0.261084,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.601713,0.428891,0.333333,0.050000\r
+zero_shot,"saprot (650M, PDB)",A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.802189,0.586963,0.311321,0.090909\r
+zero_shot,"saprot (650M, PDB)",A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.405304,0.272505,0.278351,0.100000\r
+zero_shot,"saprot (650M, PDB)",A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.667574,0.470990,0.568093,0.230769\r
+zero_shot,"saprot (650M, PDB)",A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.771155,0.563074,0.364780,0.125000\r
+zero_shot,"saprot (650M, PDB)",A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.704037,0.493814,0.398601,0.133333\r
+zero_shot,"saprot (650M, PDB)",A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.446617,0.289016,0.172662,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.640001,0.447635,0.219178,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.486373,0.330075,0.246377,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.692181,0.494377,0.246377,0.047619\r
+zero_shot,"saprot (650M, PDB)",A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.503944,0.318770,0.290541,0.066667\r
+zero_shot,"saprot (650M, PDB)",A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.485842,0.334965,0.345890,0.133333\r
+zero_shot,"saprot (650M, PDB)",A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.426874,0.293424,0.187970,0.071429\r
+zero_shot,"saprot (650M, PDB)",A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.766194,0.563945,0.495614,0.043478\r
+zero_shot,"saprot (650M, PDB)",A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.565137,0.387663,0.403030,0.121212\r
+zero_shot,"saprot (650M, PDB)",A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.476383,0.321896,0.333333,0.272727\r
+zero_shot,"saprot (650M, PDB)",A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.484729,0.330848,0.471074,0.081081\r
+zero_shot,"saprot (650M, PDB)",A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.746278,0.539157,0.339207,0.043478\r
+zero_shot,"saprot (650M, PDB)",A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.530000,0.370482,0.287129,0.090909\r
+zero_shot,"saprot (650M, PDB)",A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.728726,0.538146,0.358025,0.111111\r
+zero_shot,"saprot (650M, PDB)",A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.736660,0.536839,0.323810,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.428949,0.297345,0.677996,0.160714\r
+zero_shot,"saprot (650M, PDB)",A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.680012,0.489812,0.532710,0.030303\r
+zero_shot,"saprot (650M, PDB)",A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.730445,0.521810,0.273973,0.200000\r
+zero_shot,"saprot (650M, PDB)",A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.682435,0.489073,0.463203,0.041667\r
+zero_shot,"saprot (650M, PDB)",A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.818579,0.622033,0.612500,0.218750\r
+zero_shot,"saprot (650M, PDB)",A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.779014,0.590342,0.432692,0.000000\r
+zero_shot,"saprot (650M, PDB)",A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.528912,0.361833,0.367188,0.153846\r
+zero_shot,"saprot (650M, PDB)",A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.626044,0.445954,0.568345,0.178571\r
+zero_shot,"saprot (650M, PDB)",A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.670145,0.474847,0.371179,0.130435\r
+zero_shot,"saprot (650M, PDB)",B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.728746,0.517903,0.301282,0.000000\r
+zero_shot,"saprot (650M, PDB)",B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.604809,0.419102,0.381818,0.030303\r
+zero_shot,"saprot (650M, PDB)",BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.474737,0.334928,0.297468,0.125000\r
+zero_shot,"saprot (650M, PDB)",F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.477319,0.325432,0.133858,0.000000\r
+zero_shot,"saprot (650M, PDB)",G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.326609,0.233485,0.128713,0.000000\r
+zero_shot,"saprot (650M, PDB)",G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.582854,0.399599,0.389558,0.080000\r
+zero_shot,"saprot (650M, PDB)",H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.650875,0.473555,0.433962,0.187500\r
+zero_shot,"saprot (650M, PDB)",H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.685109,0.491334,0.406250,0.285714\r
+zero_shot,"saprot (650M, PDB)",H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.513692,0.342126,0.174863,0.052632\r
+zero_shot,"saprot (650M, PDB)",K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.321417,0.220167,0.190840,0.000000\r
+zero_shot,"saprot (650M, PDB)",L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.652520,0.459657,0.309859,0.000000\r
+zero_shot,"saprot (650M, PDB)",M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.799562,0.583239,0.395939,0.000000\r
+zero_shot,"saprot (650M, PDB)",M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.566371,0.404804,0.303279,0.153846\r
+zero_shot,"saprot (650M, PDB)",MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.825583,0.617444,0.424528,0.136364\r
+zero_shot,"saprot (650M, PDB)",PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.622373,0.420202,0.139241,0.000000\r
+zero_shot,"saprot (650M, PDB)",Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.628693,0.433230,0.280822,0.066667\r
+zero_shot,"saprot (650M, PDB)",Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.558499,0.411800,0.279070,0.153846\r
+zero_shot,"saprot (650M, PDB)",RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.466868,0.322818,0.076087,0.100000\r
+zero_shot,"saprot (650M, PDB)",RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.693981,0.503076,0.176871,0.000000\r
+zero_shot,"saprot (650M, PDB)",SBI_STAA1_ROCKLIN_2023_substitutions,random,0.665390,0.477096,0.281553,0.000000\r
+zero_shot,"saprot (650M, PDB)",W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.329175,0.225409,0.315789,0.357143\r
+zero_shot,"saprot (650M, PDB)",YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.756518,0.548124,0.510526,0.263158\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ERBB2_HUMAN_Elazar_2016,random,0.510060,0.357182,0.121212,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A2Z5U3Z0_9INFA_Doud_2016,random,0.291448,0.197878,0.184701,0.027778\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",AICDA_HUMAN_Gajula_2014_3cycles,random,0.342729,0.233365,0.190476,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A1I9GEU1_NEIME_Kennouche_2019,random,0.031948,0.020655,0.118280,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CASP7_HUMAN_Roychowdhury_2020,random,0.645489,0.448439,0.255952,0.058824\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.361341,0.244040,0.115556,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",OXDA_RHOTO_Vanella_2023_activity,random,0.382687,0.261391,0.228125,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",KKA2_KLEPN_Melnikov_2014,random,0.633790,0.443014,0.245968,0.020000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",BLAT_ECOLX_Stiffler_2015,random,0.762304,0.560070,0.348000,0.060000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RASK_HUMAN_Weng_2022_abundance,random,0.348520,0.237134,0.171407,0.019157\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",LYAM1_HUMAN_Elazar_2016,random,0.365193,0.251383,0.333333,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",NPC1_HUMAN_Erwood_2022_RPE1,random,0.595574,0.433692,0.285714,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",NUD15_HUMAN_Suiter_2020,random,0.689846,0.487609,0.301754,0.034483\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HXK4_HUMAN_Gersing_2022_activity,random,0.505456,0.341609,0.170362,0.081395\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",F7YBW8_MESOW_Ding_2023,random,0.582823,0.404473,0.315259,0.075000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RPC1_LAMBD_Li_2019_low-expression,random,0.505971,0.345739,0.250000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",AMIE_PSEAE_Wrenbeck_2017,random,0.658034,0.469555,0.247191,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",S22A1_HUMAN_Yee_2023_abundance,random,0.620563,0.436360,0.267074,0.040404\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",GLPA_HUMAN_Elazar_2016,random,0.387132,0.266243,0.400000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",BLAT_ECOLX_Jacquier_2013,random,0.738183,0.563985,0.303030,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",DYR_ECOLI_Nguyen_2023,random,0.571101,0.374684,0.202055,0.033333\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RPC1_LAMBD_Li_2019_high-expression,random,0.528926,0.360814,0.166667,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",TPK1_HUMAN_Weile_2017,random,0.272067,0.182700,0.159875,0.031250\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CAR11_HUMAN_Meitlis_2020_lof,random,0.495695,0.335654,0.150000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",MK01_HUMAN_Brenan_2016,random,0.159307,0.105781,0.079295,0.014493\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A247D711_LISMN_Stadelmann_2021,random,0.372997,0.254174,0.120482,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CALM1_HUMAN_Weile_2017,random,0.241082,0.163608,0.049451,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CAPSD_AAV2S_Sinai_2021,random,0.285150,0.193931,0.133475,0.007075\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CAR11_HUMAN_Meitlis_2020_gof,random,0.339052,0.228153,0.100840,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",KCNE1_HUMAN_Muhammad_2023_function,random,0.387258,0.266620,0.189655,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",F7YBW8_MESOW_Aakre_2015,random,0.244955,0.161721,0.305767,0.152174\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HSP82_YEAST_Flynn_2019,random,0.362312,0.244856,0.103759,0.015038\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RAF1_HUMAN_Zinkus-Boltz_2019,random,0.437682,0.308125,0.100000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SC6A4_HUMAN_Young_2021,random,0.581718,0.404100,0.228843,0.017241\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.438333,0.296608,0.076923,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.370688,0.247958,0.154950,0.042857\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",LGK_LIPST_Klesmith_2015,random,0.425074,0.285332,0.245881,0.050633\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",D7PM05_CLYGR_Somermeyer_2022,random,0.344065,0.237556,0.197798,0.048780\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SHOC2_HUMAN_Kwon_2022,random,0.309076,0.209949,0.129444,0.009091\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SUMO1_HUMAN_Weile_2017,random,0.502897,0.341062,0.182353,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",AACC1_PSEAI_Dandage_2018,random,0.515107,0.358917,0.226519,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CBS_HUMAN_Sun_2020,random,0.370014,0.255944,0.148199,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HSP82_YEAST_Mishra_2016,random,0.413723,0.282757,0.166282,0.022727\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A4_HUMAN_Seuma_2022,random,0.323904,0.218827,0.089744,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.193222,0.141107,0.294118,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.495391,0.343311,0.152610,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.502917,0.348020,0.135207,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.569424,0.389888,0.250503,0.012048\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",OPSD_HUMAN_Wan_2019,random,0.486082,0.331264,0.352941,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PTEN_HUMAN_Mighell_2018,random,0.550458,0.387175,0.187328,0.054795\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CASP3_HUMAN_Roychowdhury_2020,random,0.660688,0.459567,0.152866,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ADRB2_HUMAN_Jones_2020,random,0.560389,0.386072,0.165385,0.012821\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SPIKE_SARS2_Starr_2020_binding,random,0.343611,0.281074,0.238845,0.051282\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SRC_HUMAN_Nguyen_2022,random,0.436708,0.296118,0.091988,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.568698,0.395388,0.105756,0.013333\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q59976_STRSQ_Romero_2015,random,0.638551,0.450057,0.246667,0.033333\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RL40A_YEAST_Roscoe_2014,random,0.248130,0.167054,0.152174,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SPIKE_SARS2_Starr_2020_expression,random,0.464040,0.343873,0.315789,0.026316\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CAS9_STRP1_Spencer_2017_positive,random,0.179619,0.120339,0.126847,0.024390\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",MET_HUMAN_Estevam_2023,random,0.590374,0.400723,0.181481,0.037037\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CP2C9_HUMAN_Amorosi_2021_activity,random,0.662908,0.474347,0.364228,0.080645\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CCDB_ECOLI_Adkar_2012,random,0.399495,0.269512,0.127119,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",DYR_ECOLI_Thompson_2019,random,0.514169,0.356449,0.126582,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.338112,0.230626,0.196532,0.028571\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",UBC9_HUMAN_Weile_2017,random,0.481441,0.329003,0.163424,0.115385\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PPM1D_HUMAN_Miller_2022,random,0.625410,0.436137,0.193916,0.012658\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",NPC1_HUMAN_Erwood_2022_HEK293T,random,0.687146,0.488335,0.421875,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",BLAT_ECOLX_Deng_2012,random,0.562611,0.388647,0.338000,0.140000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",VKOR1_HUMAN_Chiasson_2020_activity,random,0.436334,0.299263,0.157143,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PRKN_HUMAN_Clausen_2023,random,0.654670,0.475004,0.312785,0.034091\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RASH_HUMAN_Bandaru_2017,random,0.395022,0.265513,0.089172,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",DLG4_HUMAN_Faure_2021,random,0.547037,0.375529,0.295129,0.042857\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HEM3_HUMAN_Loggerenberg_2023,random,0.427119,0.304133,0.173989,0.017544\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",TADBP_HUMAN_Bolognesi_2019,random,0.033719,0.024077,0.100000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",MTH3_HAEAE_RockahShmuel_2015,random,0.605465,0.438190,0.235955,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PTEN_HUMAN_Matreyek_2021,random,0.489312,0.342512,0.180747,0.019608\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CCDB_ECOLI_Tripathi_2016,random,0.444573,0.377315,0.131737,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ESTA_BACSU_Nutschel_2020,random,0.387840,0.267803,0.252294,0.090909\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PAI1_HUMAN_Huttinger_2021,random,0.503745,0.347617,0.239252,0.092593\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",UBE4B_MOUSE_Starita_2013,random,0.441874,0.310216,0.133333,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A2Z5U3Z0_9INFA_Wu_2014,random,0.298325,0.200332,0.170213,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HIS7_YEAST_Pokusaeva_2019,random,0.542324,0.403438,0.218084,0.033253\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PPARG_HUMAN_Majithia_2016,random,0.653586,0.462458,0.222338,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",OXDA_RHOTO_Vanella_2023_expression,random,0.402062,0.277425,0.172821,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",P53_HUMAN_Kotler_2018,random,0.692957,0.490227,0.266667,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",R1AB_SARS2_Flynn_2022,random,0.256768,0.172908,0.095986,0.017241\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ACE2_HUMAN_Chan_2020,random,0.304877,0.211045,0.112108,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",BLAT_ECOLX_Firnberg_2014,random,0.766203,0.570675,0.394572,0.041667\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",P84126_THETH_Chan_2017,random,0.626400,0.440640,0.381579,0.250000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q6WV12_9MAXI_Somermeyer_2022,random,0.049604,0.033748,0.106654,0.012698\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SERC_HUMAN_Xie_2023,random,0.561536,0.390338,0.130208,0.050000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",NCAP_I34A1_Doud_2015,random,0.124824,0.084124,0.152059,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",TRPC_SACS2_Chan_2017,random,0.662481,0.468955,0.460526,0.062500\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PABP_YEAST_Melamed_2013,random,0.704472,0.516052,0.287722,0.026455\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",GFP_AEQVI_Sarkisyan_2016,random,0.618053,0.426358,0.256767,0.057915\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CCR5_HUMAN_Gill_2023,random,0.369124,0.247889,0.177524,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",GDIA_HUMAN_Silverstein_2021,random,0.444006,0.305739,0.112069,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RL40A_YEAST_Mavor_2016,random,0.271837,0.183061,0.174603,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",OTC_HUMAN_Lo_2023,random,0.591009,0.434374,0.369427,0.062500\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",TAT_HV1BR_Fernandes_2016,random,0.182655,0.124010,0.075949,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",IF1_ECOLI_Kelsic_2016,random,0.598078,0.404458,0.226277,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RNC_ECOLI_Weeks_2023,random,0.520744,0.358509,0.205607,0.046512\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HMDH_HUMAN_Jiang_2019,random,0.517742,0.354379,0.143535,0.023669\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",KCNH2_HUMAN_Kozek_2020,random,0.313811,0.209648,0.000000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A4GRB6_PSEAI_Chen_2020,random,0.719302,0.515547,0.295409,0.039216\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",BRCA1_HUMAN_Findlay_2018,random,0.532801,0.371445,0.146739,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q53Z42_HUMAN_McShan_2019_expression,random,0.530367,0.368427,0.271642,0.088235\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",GCN4_YEAST_Staller_2018,random,0.162673,0.107919,0.166667,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",DLG4_RAT_McLaughlin_2012,random,0.526992,0.358156,0.094937,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",GRB2_HUMAN_Faure_2021,random,0.620421,0.436278,0.402241,0.130915\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",MLAC_ECOLI_MacRae_2023,random,0.223305,0.149821,0.124688,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SRC_HUMAN_Ahler_2019,random,0.514703,0.355414,0.082840,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",YAP1_HUMAN_Araya_2012,random,0.435756,0.296030,0.241071,0.039604\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",TPMT_HUMAN_Matreyek_2018,random,0.557153,0.389752,0.205479,0.027027\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",MSH2_HUMAN_Jia_2020,random,0.467673,0.273224,0.155224,0.035714\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SPG1_STRSG_Olson_2014,random,0.413539,0.301307,0.239976,0.040968\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",HXK4_HUMAN_Gersing_2023_abundance,random,0.433179,0.298273,0.172619,0.023810\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",NRAM_I33A0_Jiang_2016,random,0.280787,0.191332,0.100000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",C6KNH7_9INFA_Lee_2018,random,0.305253,0.207776,0.177509,0.037037\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",GAL4_YEAST_Kitzman_2015,random,0.498178,0.325989,0.141667,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RL40A_YEAST_Roscoe_2013,random,0.300704,0.201859,0.175000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",I6TAH8_I68A0_Doud_2015,random,0.057386,0.038301,0.117212,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",S22A1_HUMAN_Yee_2023_activity,random,0.532876,0.368525,0.205941,0.029703\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",MTHR_HUMAN_Weile_2021,random,0.360651,0.219293,0.126704,0.016000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CP2C9_HUMAN_Amorosi_2021_abundance,random,0.616029,0.436404,0.290424,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",TRPC_THEMA_Chan_2017,random,0.496722,0.338988,0.407895,0.125000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",REV_HV1H2_Fernandes_2016,random,0.253179,0.168600,0.106977,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SCN5A_HUMAN_Glazer_2019,random,0.146991,0.101380,0.217391,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ENVZ_ECOLI_Ghose_2023,random,0.170718,0.111713,0.088496,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",VKOR1_HUMAN_Chiasson_2020_abundance,random,0.531288,0.366483,0.188889,0.037037\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",KCNE1_HUMAN_Muhammad_2023_expression,random,0.145180,0.106003,0.055556,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.317698,0.194113,0.379310,0.105263\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SYUA_HUMAN_Newberry_2020,random,0.143219,0.097713,0.032000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.351762,0.227286,0.185075,0.029412\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q8WTC7_9CNID_Somermeyer_2022,random,0.085872,0.058109,0.141152,0.011905\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A192B1T2_9HIV1_Haddox_2018,random,0.230923,0.154985,0.138315,0.007937\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A4D664_9INFA_Soh_2019,random,0.168614,0.113270,0.125433,0.020690\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ANCSZ_Hobbs_2022,random,0.584260,0.412219,0.190578,0.191489\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ENV_HV1B9_DuenasDecamp_2016,random,0.225102,0.159545,0.105263,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",ENV_HV1BR_Haddox_2016,random,0.189352,0.127519,0.122084,0.007752\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PA_I34A1_Wu_2015,random,0.204384,0.138139,0.115385,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",POLG_CXB3N_Mattenberger_2021,random,0.169190,0.114798,0.123488,0.050633\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",POLG_DEN26_Suphatrakul_2023,random,0.182521,0.121361,0.134911,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q2N0S5_9HIV1_Haddox_2018,random,0.246736,0.167439,0.135899,0.007812\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q837P5_ENTFA_Meier_2023,random,0.346103,0.239733,0.213333,0.125000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RDRP_I33A0_Li_2023,random,0.166902,0.111301,0.134888,0.008264\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",TPOR_HUMAN_Bridgford_2020,random,0.384585,0.262692,0.315789,0.500000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.834338,0.625771,0.431373,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.213552,0.152948,0.228070,0.083333\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.466488,0.319019,0.100000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.653891,0.474549,0.315068,0.125000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.679005,0.500663,0.556420,0.153846\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.356121,0.244961,0.439597,0.066667\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.503431,0.360991,0.313433,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.617771,0.448938,0.241935,0.076923\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.601645,0.415850,0.317460,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.543287,0.365450,0.157635,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.574387,0.407535,0.384615,0.150000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.789293,0.573675,0.311321,0.090909\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.589211,0.412334,0.371134,0.200000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.699641,0.502485,0.634241,0.288462\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.783171,0.576815,0.440252,0.125000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.449279,0.299560,0.258741,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.411128,0.269229,0.201439,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.591325,0.432453,0.191781,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.503328,0.344179,0.314010,0.047619\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.757429,0.549860,0.241546,0.047619\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.638632,0.440663,0.351351,0.133333\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.572048,0.394931,0.417808,0.200000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.397889,0.272544,0.172932,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.778056,0.572611,0.456140,0.260870\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.546154,0.370455,0.360606,0.060606\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.448940,0.301076,0.254902,0.090909\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.486854,0.330518,0.484848,0.054054\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.787368,0.574221,0.317181,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.498165,0.348544,0.326733,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.776998,0.578476,0.407407,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.677473,0.487944,0.323810,0.090909\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.380958,0.260119,0.704830,0.125000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.713127,0.518870,0.532710,0.151515\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.766368,0.560130,0.321918,0.200000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.662657,0.473533,0.480519,0.041667\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.808407,0.613345,0.634375,0.187500\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.734803,0.540931,0.326923,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.530785,0.357381,0.367188,0.153846\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.593488,0.415350,0.564748,0.142857\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.615167,0.433439,0.419214,0.043478\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.736322,0.522932,0.250000,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.549485,0.375017,0.287879,0.060606\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.512795,0.353233,0.316456,0.062500\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.526725,0.362524,0.212598,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.309804,0.228335,0.178218,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.573240,0.390588,0.341365,0.040000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.607848,0.435947,0.396226,0.125000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.673834,0.484210,0.437500,0.142857\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.415600,0.269770,0.191257,0.052632\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.319351,0.216879,0.129771,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.659731,0.462670,0.267606,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.802401,0.585436,0.380711,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.570332,0.408587,0.352459,0.307692\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.741563,0.534522,0.330189,0.090909\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.621737,0.422952,0.183544,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.632047,0.432332,0.280822,0.066667\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.613640,0.447967,0.294574,0.153846\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.440956,0.307707,0.097826,0.100000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.671173,0.485848,0.190476,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",SBI_STAA1_ROCKLIN_2023_substitutions,random,0.628807,0.453255,0.300971,0.000000\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.319634,0.218873,0.248120,0.428571\r
+zero_shot,"saprot (1.3B, AFDB/OMG/NCBI)",YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.658646,0.469081,0.436842,0.157895\r
+zero_shot,aido-rag-16b,ERBB2_HUMAN_Elazar_2016,random,0.578032,0.413460,0.212121,0.000000\r
+zero_shot,aido-rag-16b,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.588065,0.408908,0.287313,0.046296\r
+zero_shot,aido-rag-16b,AICDA_HUMAN_Gajula_2014_3cycles,random,0.434531,0.300505,0.285714,0.000000\r
+zero_shot,aido-rag-16b,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.065922,0.043287,0.118280,0.000000\r
+zero_shot,aido-rag-16b,CASP7_HUMAN_Roychowdhury_2020,random,0.640518,0.449895,0.255952,0.058824\r
+zero_shot,aido-rag-16b,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.384770,0.262904,0.173333,0.000000\r
+zero_shot,aido-rag-16b,OXDA_RHOTO_Vanella_2023_activity,random,0.395270,0.269610,0.204687,0.000000\r
+zero_shot,aido-rag-16b,KKA2_KLEPN_Melnikov_2014,random,0.674098,0.472853,0.245968,0.060000\r
+zero_shot,aido-rag-16b,BLAT_ECOLX_Stiffler_2015,random,0.776687,0.569104,0.350000,0.000000\r
+zero_shot,aido-rag-16b,RASK_HUMAN_Weng_2022_abundance,random,0.433623,0.299268,0.214450,0.034483\r
+zero_shot,aido-rag-16b,LYAM1_HUMAN_Elazar_2016,random,0.438124,0.301390,0.250000,0.000000\r
+zero_shot,aido-rag-16b,NPC1_HUMAN_Erwood_2022_RPE1,random,0.748800,0.553507,0.285714,0.000000\r
+zero_shot,aido-rag-16b,NUD15_HUMAN_Suiter_2020,random,0.657804,0.463410,0.263158,0.034483\r
+zero_shot,aido-rag-16b,HXK4_HUMAN_Gersing_2022_activity,random,0.498675,0.335815,0.141190,0.034884\r
+zero_shot,aido-rag-16b,F7YBW8_MESOW_Ding_2023,random,0.529072,0.361311,0.220681,0.012500\r
+zero_shot,aido-rag-16b,RPC1_LAMBD_Li_2019_low-expression,random,0.474790,0.320073,0.166667,0.000000\r
+zero_shot,aido-rag-16b,AMIE_PSEAE_Wrenbeck_2017,random,0.665385,0.472584,0.097913,0.015873\r
+zero_shot,aido-rag-16b,S22A1_HUMAN_Yee_2023_abundance,random,0.634210,0.448014,0.267074,0.040404\r
+zero_shot,aido-rag-16b,GLPA_HUMAN_Elazar_2016,random,0.534747,0.372953,0.320000,0.000000\r
+zero_shot,aido-rag-16b,BLAT_ECOLX_Jacquier_2013,random,0.732048,0.547215,0.202020,0.000000\r
+zero_shot,aido-rag-16b,DYR_ECOLI_Nguyen_2023,random,0.552234,0.349683,0.171233,0.000000\r
+zero_shot,aido-rag-16b,RPC1_LAMBD_Li_2019_high-expression,random,0.455008,0.302327,0.166667,0.000000\r
+zero_shot,aido-rag-16b,TPK1_HUMAN_Weile_2017,random,0.276295,0.185084,0.144201,0.031250\r
+zero_shot,aido-rag-16b,CAR11_HUMAN_Meitlis_2020_lof,random,0.462170,0.314050,0.158333,0.000000\r
+zero_shot,aido-rag-16b,MK01_HUMAN_Brenan_2016,random,0.237436,0.159919,0.091043,0.014493\r
+zero_shot,aido-rag-16b,A0A247D711_LISMN_Stadelmann_2021,random,0.535477,0.371582,0.144578,0.000000\r
+zero_shot,aido-rag-16b,CALM1_HUMAN_Weile_2017,random,0.207432,0.139459,0.060440,0.052632\r
+zero_shot,aido-rag-16b,CAPSD_AAV2S_Sinai_2021,random,0.512748,0.356766,0.212615,0.030660\r
+zero_shot,aido-rag-16b,CAR11_HUMAN_Meitlis_2020_gof,random,0.372230,0.249086,0.130252,0.000000\r
+zero_shot,aido-rag-16b,KCNE1_HUMAN_Muhammad_2023_function,random,0.456087,0.313648,0.181034,0.041667\r
+zero_shot,aido-rag-16b,F7YBW8_MESOW_Aakre_2015,random,0.264778,0.173597,0.264418,0.086957\r
+zero_shot,aido-rag-16b,HSP82_YEAST_Flynn_2019,random,0.433255,0.295100,0.100752,0.030075\r
+zero_shot,aido-rag-16b,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.478387,0.335221,0.133333,0.000000\r
+zero_shot,aido-rag-16b,SC6A4_HUMAN_Young_2021,random,0.528534,0.363329,0.199482,0.025862\r
+zero_shot,aido-rag-16b,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.492136,0.328217,0.093407,0.000000\r
+zero_shot,aido-rag-16b,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.332737,0.221239,0.152080,0.028571\r
+zero_shot,aido-rag-16b,LGK_LIPST_Klesmith_2015,random,0.604201,0.416705,0.453739,0.063291\r
+zero_shot,aido-rag-16b,D7PM05_CLYGR_Somermeyer_2022,random,0.662662,0.480091,0.356444,0.065041\r
+zero_shot,aido-rag-16b,SHOC2_HUMAN_Kwon_2022,random,0.368733,0.247980,0.144029,0.000000\r
+zero_shot,aido-rag-16b,SUMO1_HUMAN_Weile_2017,random,0.515713,0.351108,0.188235,0.000000\r
+zero_shot,aido-rag-16b,AACC1_PSEAI_Dandage_2018,random,0.401968,0.275156,0.209945,0.105263\r
+zero_shot,aido-rag-16b,CBS_HUMAN_Sun_2020,random,0.405293,0.281052,0.168975,0.013699\r
+zero_shot,aido-rag-16b,HSP82_YEAST_Mishra_2016,random,0.493996,0.342102,0.152425,0.000000\r
+zero_shot,aido-rag-16b,A4_HUMAN_Seuma_2022,random,0.343899,0.234245,0.182186,0.060403\r
+zero_shot,aido-rag-16b,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.507793,0.370579,0.352941,0.000000\r
+zero_shot,aido-rag-16b,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.458498,0.309809,0.089692,0.000000\r
+zero_shot,aido-rag-16b,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.495235,0.335019,0.093708,0.000000\r
+zero_shot,aido-rag-16b,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.566552,0.394486,0.302372,0.036145\r
+zero_shot,aido-rag-16b,OPSD_HUMAN_Wan_2019,random,0.309852,0.211382,0.176471,0.000000\r
+zero_shot,aido-rag-16b,PTEN_HUMAN_Mighell_2018,random,0.544097,0.381106,0.161157,0.027397\r
+zero_shot,aido-rag-16b,CASP3_HUMAN_Roychowdhury_2020,random,0.623245,0.436838,0.184713,0.062500\r
+zero_shot,aido-rag-16b,ADRB2_HUMAN_Jones_2020,random,0.561694,0.388627,0.178205,0.025641\r
+zero_shot,aido-rag-16b,SPIKE_SARS2_Starr_2020_binding,random,0.408463,0.294929,0.191601,0.000000\r
+zero_shot,aido-rag-16b,SRC_HUMAN_Nguyen_2022,random,0.492179,0.330131,0.086053,0.000000\r
+zero_shot,aido-rag-16b,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.564057,0.388088,0.097724,0.026667\r
+zero_shot,aido-rag-16b,Q59976_STRSQ_Romero_2015,random,0.690175,0.496232,0.293333,0.000000\r
+zero_shot,aido-rag-16b,RL40A_YEAST_Roscoe_2014,random,0.620279,0.436776,0.188406,0.000000\r
+zero_shot,aido-rag-16b,SPIKE_SARS2_Starr_2020_expression,random,0.479451,0.326557,0.197368,0.052632\r
+zero_shot,aido-rag-16b,CAS9_STRP1_Spencer_2017_positive,random,0.187328,0.125318,0.124384,0.000000\r
+zero_shot,aido-rag-16b,MET_HUMAN_Estevam_2023,random,0.495000,0.329572,0.157407,0.018519\r
+zero_shot,aido-rag-16b,CP2C9_HUMAN_Amorosi_2021_activity,random,0.699344,0.508280,0.323577,0.064516\r
+zero_shot,aido-rag-16b,CCDB_ECOLI_Adkar_2012,random,0.509278,0.345251,0.135593,0.000000\r
+zero_shot,aido-rag-16b,DYR_ECOLI_Thompson_2019,random,0.481765,0.329582,0.143460,0.000000\r
+zero_shot,aido-rag-16b,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.388335,0.263255,0.112717,0.000000\r
+zero_shot,aido-rag-16b,UBC9_HUMAN_Weile_2017,random,0.505941,0.342153,0.136187,0.038462\r
+zero_shot,aido-rag-16b,PPM1D_HUMAN_Miller_2022,random,0.636419,0.442435,0.181242,0.000000\r
+zero_shot,aido-rag-16b,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.700188,0.498763,0.359375,0.000000\r
+zero_shot,aido-rag-16b,BLAT_ECOLX_Deng_2012,random,0.525327,0.353318,0.342000,0.140000\r
+zero_shot,aido-rag-16b,VKOR1_HUMAN_Chiasson_2020_activity,random,0.434821,0.299124,0.185714,0.000000\r
+zero_shot,aido-rag-16b,PRKN_HUMAN_Clausen_2023,random,0.589172,0.413686,0.226027,0.000000\r
+zero_shot,aido-rag-16b,RASH_HUMAN_Bandaru_2017,random,0.522146,0.357913,0.149682,0.031250\r
+zero_shot,aido-rag-16b,DLG4_HUMAN_Faure_2021,random,0.750364,0.539264,0.378223,0.085714\r
+zero_shot,aido-rag-16b,HEM3_HUMAN_Loggerenberg_2023,random,0.467888,0.331365,0.163445,0.017544\r
+zero_shot,aido-rag-16b,TADBP_HUMAN_Bolognesi_2019,random,0.218761,0.144415,0.033333,0.000000\r
+zero_shot,aido-rag-16b,MTH3_HAEAE_RockahShmuel_2015,random,0.711890,0.523333,0.308989,0.055556\r
+zero_shot,aido-rag-16b,PTEN_HUMAN_Matreyek_2021,random,0.531094,0.371763,0.198428,0.039216\r
+zero_shot,aido-rag-16b,CCDB_ECOLI_Tripathi_2016,random,0.507575,0.432667,0.125749,0.000000\r
+zero_shot,aido-rag-16b,ESTA_BACSU_Nutschel_2020,random,0.531324,0.379792,0.325688,0.090909\r
+zero_shot,aido-rag-16b,PAI1_HUMAN_Huttinger_2021,random,0.456464,0.314497,0.209346,0.037037\r
+zero_shot,aido-rag-16b,UBE4B_MOUSE_Starita_2013,random,0.475339,0.331066,0.088889,0.000000\r
+zero_shot,aido-rag-16b,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.477436,0.324355,0.204255,0.000000\r
+zero_shot,aido-rag-16b,HIS7_YEAST_Pokusaeva_2019,random,0.559195,0.417039,0.222740,0.021362\r
+zero_shot,aido-rag-16b,PPARG_HUMAN_Majithia_2016,random,0.658867,0.467371,0.286013,0.020833\r
+zero_shot,aido-rag-16b,OXDA_RHOTO_Vanella_2023_expression,random,0.368839,0.254687,0.168390,0.000000\r
+zero_shot,aido-rag-16b,P53_HUMAN_Kotler_2018,random,0.712593,0.506498,0.323810,0.090909\r
+zero_shot,aido-rag-16b,R1AB_SARS2_Flynn_2022,random,0.579949,0.397955,0.157068,0.000000\r
+zero_shot,aido-rag-16b,ACE2_HUMAN_Chan_2020,random,0.261888,0.174373,0.147982,0.000000\r
+zero_shot,aido-rag-16b,BLAT_ECOLX_Firnberg_2014,random,0.775240,0.575460,0.369520,0.041667\r
+zero_shot,aido-rag-16b,P84126_THETH_Chan_2017,random,0.644392,0.453946,0.414474,0.187500\r
+zero_shot,aido-rag-16b,Q6WV12_9MAXI_Somermeyer_2022,random,0.429043,0.292012,0.168736,0.031746\r
+zero_shot,aido-rag-16b,SERC_HUMAN_Xie_2023,random,0.531584,0.364468,0.145833,0.050000\r
+zero_shot,aido-rag-16b,NCAP_I34A1_Doud_2015,random,0.404801,0.275067,0.213305,0.010526\r
+zero_shot,aido-rag-16b,TRPC_SACS2_Chan_2017,random,0.629449,0.445480,0.519737,0.187500\r
+zero_shot,aido-rag-16b,PABP_YEAST_Melamed_2013,random,0.711362,0.518510,0.265977,0.018519\r
+zero_shot,aido-rag-16b,GFP_AEQVI_Sarkisyan_2016,random,0.704166,0.493244,0.295630,0.048263\r
+zero_shot,aido-rag-16b,CCR5_HUMAN_Gill_2023,random,0.342722,0.223426,0.159609,0.016129\r
+zero_shot,aido-rag-16b,GDIA_HUMAN_Silverstein_2021,random,0.494181,0.343049,0.146552,0.083333\r
+zero_shot,aido-rag-16b,RL40A_YEAST_Mavor_2016,random,0.537901,0.373334,0.174603,0.000000\r
+zero_shot,aido-rag-16b,OTC_HUMAN_Lo_2023,random,0.688000,0.508519,0.324841,0.000000\r
+zero_shot,aido-rag-16b,TAT_HV1BR_Fernandes_2016,random,0.350558,0.236429,0.132911,0.062500\r
+zero_shot,aido-rag-16b,IF1_ECOLI_Kelsic_2016,random,0.565261,0.382288,0.270073,0.142857\r
+zero_shot,aido-rag-16b,RNC_ECOLI_Weeks_2023,random,0.616792,0.433096,0.156542,0.023256\r
+zero_shot,aido-rag-16b,HMDH_HUMAN_Jiang_2019,random,0.463369,0.312692,0.122776,0.011834\r
+zero_shot,aido-rag-16b,KCNH2_HUMAN_Kozek_2020,random,0.450367,0.308802,0.000000,0.000000\r
+zero_shot,aido-rag-16b,A4GRB6_PSEAI_Chen_2020,random,0.749990,0.539065,0.251497,0.000000\r
+zero_shot,aido-rag-16b,BRCA1_HUMAN_Findlay_2018,random,0.554661,0.384753,0.206522,0.052632\r
+zero_shot,aido-rag-16b,Q53Z42_HUMAN_McShan_2019_expression,random,0.622398,0.440604,0.337313,0.088235\r
+zero_shot,aido-rag-16b,GCN4_YEAST_Staller_2018,random,0.268604,0.177823,0.227273,0.037037\r
+zero_shot,aido-rag-16b,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,aido-rag-16b,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,aido-rag-16b,DLG4_RAT_McLaughlin_2012,random,0.536560,0.375015,0.145570,0.000000\r
+zero_shot,aido-rag-16b,GRB2_HUMAN_Faure_2021,random,0.728578,0.525016,0.471832,0.173502\r
+zero_shot,aido-rag-16b,MLAC_ECOLI_MacRae_2023,random,0.408292,0.278048,0.149626,0.000000\r
+zero_shot,aido-rag-16b,SRC_HUMAN_Ahler_2019,random,0.587323,0.403609,0.100592,0.000000\r
+zero_shot,aido-rag-16b,YAP1_HUMAN_Araya_2012,random,0.463036,0.312001,0.170635,0.000000\r
+zero_shot,aido-rag-16b,TPMT_HUMAN_Matreyek_2018,random,0.572092,0.401760,0.216438,0.027027\r
+zero_shot,aido-rag-16b,MSH2_HUMAN_Jia_2020,random,0.449315,0.258212,0.143284,0.035714\r
+zero_shot,aido-rag-16b,SPG1_STRSG_Olson_2014,random,0.494841,0.365985,0.254111,0.036685\r
+zero_shot,aido-rag-16b,HXK4_HUMAN_Gersing_2023_abundance,random,0.405591,0.279609,0.183333,0.023810\r
+zero_shot,aido-rag-16b,NRAM_I33A0_Jiang_2016,random,0.573168,0.417784,0.533333,0.000000\r
+zero_shot,aido-rag-16b,C6KNH7_9INFA_Lee_2018,random,0.553280,0.383127,0.343866,0.064815\r
+zero_shot,aido-rag-16b,GAL4_YEAST_Kitzman_2015,random,0.630571,0.435742,0.283333,0.083333\r
+zero_shot,aido-rag-16b,RL40A_YEAST_Roscoe_2013,random,0.568936,0.391280,0.125000,0.000000\r
+zero_shot,aido-rag-16b,I6TAH8_I68A0_Doud_2015,random,0.354642,0.238923,0.238648,0.073684\r
+zero_shot,aido-rag-16b,S22A1_HUMAN_Yee_2023_activity,random,0.629508,0.442341,0.203960,0.019802\r
+zero_shot,aido-rag-16b,MTHR_HUMAN_Weile_2021,random,0.362556,0.223632,0.135525,0.024000\r
+zero_shot,aido-rag-16b,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.634214,0.454375,0.295133,0.015625\r
+zero_shot,aido-rag-16b,TRPC_THEMA_Chan_2017,random,0.459222,0.311711,0.355263,0.125000\r
+zero_shot,aido-rag-16b,REV_HV1H2_Fernandes_2016,random,0.304463,0.203787,0.134884,0.000000\r
+zero_shot,aido-rag-16b,SCN5A_HUMAN_Glazer_2019,random,0.125937,0.084919,0.086957,0.000000\r
+zero_shot,aido-rag-16b,ENVZ_ECOLI_Ghose_2023,random,0.168314,0.108904,0.115044,0.000000\r
+zero_shot,aido-rag-16b,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.565072,0.397117,0.192593,0.037037\r
+zero_shot,aido-rag-16b,KCNE1_HUMAN_Muhammad_2023_expression,random,0.155177,0.106761,0.038462,0.000000\r
+zero_shot,aido-rag-16b,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.242553,0.163652,0.185676,0.078947\r
+zero_shot,aido-rag-16b,SYUA_HUMAN_Newberry_2020,random,0.235531,0.153807,0.060000,0.000000\r
+zero_shot,aido-rag-16b,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.444158,0.297512,0.194030,0.058824\r
+zero_shot,aido-rag-16b,Q8WTC7_9CNID_Somermeyer_2022,random,0.337684,0.230539,0.218442,0.041667\r
+zero_shot,aido-rag-16b,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,aido-rag-16b,A0A192B1T2_9HIV1_Haddox_2018,random,0.567353,0.391339,0.281399,0.023810\r
+zero_shot,aido-rag-16b,A4D664_9INFA_Soh_2019,random,0.301036,0.201762,0.162162,0.089655\r
+zero_shot,aido-rag-16b,ANCSZ_Hobbs_2022,random,0.586092,0.411339,0.171306,0.021277\r
+zero_shot,aido-rag-16b,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,aido-rag-16b,ENV_HV1B9_DuenasDecamp_2016,random,0.405664,0.246248,0.315789,0.000000\r
+zero_shot,aido-rag-16b,ENV_HV1BR_Haddox_2016,random,0.368101,0.247290,0.195179,0.031008\r
+zero_shot,aido-rag-16b,PA_I34A1_Wu_2015,random,0.316862,0.213391,0.175824,0.000000\r
+zero_shot,aido-rag-16b,POLG_CXB3N_Mattenberger_2021,random,0.375988,0.255204,0.206107,0.069620\r
+zero_shot,aido-rag-16b,POLG_DEN26_Suphatrakul_2023,random,0.619182,0.433337,0.389941,0.106509\r
+zero_shot,aido-rag-16b,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,aido-rag-16b,Q2N0S5_9HIV1_Haddox_2018,random,0.583124,0.404434,0.246661,0.015625\r
+zero_shot,aido-rag-16b,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,aido-rag-16b,Q837P5_ENTFA_Meier_2023,random,0.401125,0.273834,0.200000,0.000000\r
+zero_shot,aido-rag-16b,RDRP_I33A0_Li_2023,random,0.450002,0.304686,0.283097,0.024793\r
+zero_shot,aido-rag-16b,TPOR_HUMAN_Bridgford_2020,random,0.522363,0.363706,0.263158,0.000000\r
+zero_shot,aido-rag-16b,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.870749,0.666810,0.367647,0.047619\r
+zero_shot,aido-rag-16b,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.182543,0.131044,0.192982,0.083333\r
+zero_shot,aido-rag-16b,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.605786,0.434700,0.158333,0.083333\r
+zero_shot,aido-rag-16b,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.625382,0.443641,0.232877,0.000000\r
+zero_shot,aido-rag-16b,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.723641,0.542848,0.583658,0.153846\r
+zero_shot,aido-rag-16b,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.455108,0.314418,0.426174,0.000000\r
+zero_shot,aido-rag-16b,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.436457,0.298236,0.164179,0.000000\r
+zero_shot,aido-rag-16b,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.632695,0.452256,0.169355,0.000000\r
+zero_shot,aido-rag-16b,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.638876,0.452350,0.338624,0.052632\r
+zero_shot,aido-rag-16b,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.786416,0.573157,0.315271,0.047619\r
+zero_shot,aido-rag-16b,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.494403,0.343426,0.271795,0.100000\r
+zero_shot,aido-rag-16b,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.776656,0.556286,0.226415,0.090909\r
+zero_shot,aido-rag-16b,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.565823,0.395538,0.453608,0.300000\r
+zero_shot,aido-rag-16b,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.726689,0.536723,0.651751,0.230769\r
+zero_shot,aido-rag-16b,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.738956,0.529119,0.389937,0.250000\r
+zero_shot,aido-rag-16b,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.735607,0.526864,0.377622,0.000000\r
+zero_shot,aido-rag-16b,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.609731,0.416044,0.237410,0.000000\r
+zero_shot,aido-rag-16b,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.732225,0.527776,0.212329,0.066667\r
+zero_shot,aido-rag-16b,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.528572,0.365380,0.318841,0.047619\r
+zero_shot,aido-rag-16b,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.772382,0.569263,0.265700,0.000000\r
+zero_shot,aido-rag-16b,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.713402,0.508800,0.398649,0.066667\r
+zero_shot,aido-rag-16b,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.533236,0.364826,0.356164,0.166667\r
+zero_shot,aido-rag-16b,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.534540,0.377411,0.127820,0.000000\r
+zero_shot,aido-rag-16b,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.703054,0.494847,0.377193,0.086957\r
+zero_shot,aido-rag-16b,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.670603,0.474924,0.375758,0.060606\r
+zero_shot,aido-rag-16b,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.676446,0.481090,0.303922,0.090909\r
+zero_shot,aido-rag-16b,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.558396,0.389387,0.512397,0.135135\r
+zero_shot,aido-rag-16b,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.847482,0.635182,0.343612,0.086957\r
+zero_shot,aido-rag-16b,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.560917,0.395936,0.178218,0.090909\r
+zero_shot,aido-rag-16b,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.781565,0.586696,0.382716,0.000000\r
+zero_shot,aido-rag-16b,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.570491,0.400829,0.209524,0.000000\r
+zero_shot,aido-rag-16b,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.446952,0.308249,0.704830,0.125000\r
+zero_shot,aido-rag-16b,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.728534,0.530978,0.436137,0.151515\r
+zero_shot,aido-rag-16b,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.772383,0.569939,0.260274,0.200000\r
+zero_shot,aido-rag-16b,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.606885,0.422292,0.415584,0.041667\r
+zero_shot,aido-rag-16b,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.813599,0.616677,0.528125,0.000000\r
+zero_shot,aido-rag-16b,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.720100,0.530622,0.307692,0.090909\r
+zero_shot,aido-rag-16b,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.607888,0.412779,0.367188,0.153846\r
+zero_shot,aido-rag-16b,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.627288,0.446346,0.586331,0.107143\r
+zero_shot,aido-rag-16b,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.719210,0.520331,0.563319,0.130435\r
+zero_shot,aido-rag-16b,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.814316,0.607615,0.326923,0.000000\r
+zero_shot,aido-rag-16b,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.626548,0.439674,0.348485,0.090909\r
+zero_shot,aido-rag-16b,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.613943,0.432127,0.297468,0.062500\r
+zero_shot,aido-rag-16b,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.531272,0.361615,0.181102,0.000000\r
+zero_shot,aido-rag-16b,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.483945,0.348478,0.237624,0.090909\r
+zero_shot,aido-rag-16b,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.676980,0.490739,0.421687,0.000000\r
+zero_shot,aido-rag-16b,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.644823,0.464059,0.377358,0.187500\r
+zero_shot,aido-rag-16b,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.518132,0.354424,0.171875,0.000000\r
+zero_shot,aido-rag-16b,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.673292,0.466285,0.404372,0.105263\r
+zero_shot,aido-rag-16b,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.456696,0.325086,0.152672,0.071429\r
+zero_shot,aido-rag-16b,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.720754,0.523136,0.352113,0.000000\r
+zero_shot,aido-rag-16b,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.870077,0.666449,0.421320,0.050000\r
+zero_shot,aido-rag-16b,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.485730,0.340275,0.155738,0.153846\r
+zero_shot,aido-rag-16b,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.821412,0.608693,0.382075,0.090909\r
+zero_shot,aido-rag-16b,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.659749,0.452916,0.202532,0.000000\r
+zero_shot,aido-rag-16b,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.737762,0.522910,0.267123,0.000000\r
+zero_shot,aido-rag-16b,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.638344,0.463550,0.178295,0.076923\r
+zero_shot,aido-rag-16b,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.560768,0.389412,0.282609,0.200000\r
+zero_shot,aido-rag-16b,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.743650,0.555241,0.176871,0.000000\r
+zero_shot,aido-rag-16b,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.680868,0.486518,0.291262,0.000000\r
+zero_shot,aido-rag-16b,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.418140,0.282010,0.195489,0.000000\r
+zero_shot,aido-rag-16b,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.768043,0.563842,0.400000,0.105263\r
+zero_shot,blosum62,ERBB2_HUMAN_Elazar_2016,random,0.386140,0.312067,0.181818,0.000000\r
+zero_shot,blosum62,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.300623,0.204631,0.200560,0.000000\r
+zero_shot,blosum62,AICDA_HUMAN_Gajula_2014_3cycles,random,0.256202,0.184624,0.142857,0.000000\r
+zero_shot,blosum62,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.098555,0.076062,0.139785,0.000000\r
+zero_shot,blosum62,CASP7_HUMAN_Roychowdhury_2020,random,0.219296,0.148955,0.136905,0.000000\r
+zero_shot,blosum62,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.161524,0.110458,0.128889,0.000000\r
+zero_shot,blosum62,OXDA_RHOTO_Vanella_2023_activity,random,0.190792,0.118868,0.142187,0.000000\r
+zero_shot,blosum62,KKA2_KLEPN_Melnikov_2014,random,0.222071,0.155603,0.090726,0.000000\r
+zero_shot,blosum62,BLAT_ECOLX_Stiffler_2015,random,0.277296,0.190801,0.222000,0.040000\r
+zero_shot,blosum62,RASK_HUMAN_Weng_2022_abundance,random,0.235597,0.155142,0.177171,0.007663\r
+zero_shot,blosum62,LYAM1_HUMAN_Elazar_2016,random,0.170436,0.112526,0.083333,0.000000\r
+zero_shot,blosum62,NPC1_HUMAN_Erwood_2022_RPE1,random,0.059849,0.061852,0.142857,0.000000\r
+zero_shot,blosum62,NUD15_HUMAN_Suiter_2020,random,0.175463,0.107678,0.200000,0.000000\r
+zero_shot,blosum62,HXK4_HUMAN_Gersing_2022_activity,random,0.118811,0.086878,0.126021,0.000000\r
+zero_shot,blosum62,F7YBW8_MESOW_Ding_2023,random,0.529675,0.397498,0.278689,0.000000\r
+zero_shot,blosum62,RPC1_LAMBD_Li_2019_low-expression,random,0.233963,0.175249,0.166667,0.000000\r
+zero_shot,blosum62,AMIE_PSEAE_Wrenbeck_2017,random,0.234356,0.163925,0.121990,0.000000\r
+zero_shot,blosum62,S22A1_HUMAN_Yee_2023_abundance,random,0.229531,0.163156,0.146789,0.000000\r
+zero_shot,blosum62,GLPA_HUMAN_Elazar_2016,random,0.223891,0.139476,0.240000,0.000000\r
+zero_shot,blosum62,BLAT_ECOLX_Jacquier_2013,random,0.348838,0.266115,0.242424,0.000000\r
+zero_shot,blosum62,DYR_ECOLI_Nguyen_2023,random,0.095423,0.033546,0.071918,0.033333\r
+zero_shot,blosum62,RPC1_LAMBD_Li_2019_high-expression,random,0.190858,0.138556,0.055556,0.000000\r
+zero_shot,blosum62,TPK1_HUMAN_Weile_2017,random,0.201684,0.143480,0.150470,0.000000\r
+zero_shot,blosum62,CAR11_HUMAN_Meitlis_2020_lof,random,0.019112,0.013487,0.108333,0.041667\r
+zero_shot,blosum62,MK01_HUMAN_Brenan_2016,random,-0.010787,-0.010261,0.049927,0.028986\r
+zero_shot,blosum62,A0A247D711_LISMN_Stadelmann_2021,random,0.295289,0.202293,0.144578,0.000000\r
+zero_shot,blosum62,CALM1_HUMAN_Weile_2017,random,0.173910,0.120365,0.082418,0.000000\r
+zero_shot,blosum62,CAPSD_AAV2S_Sinai_2021,random,0.311076,0.147977,0.140798,0.004717\r
+zero_shot,blosum62,CAR11_HUMAN_Meitlis_2020_gof,random,0.037549,0.016551,0.096639,0.000000\r
+zero_shot,blosum62,KCNE1_HUMAN_Muhammad_2023_function,random,0.162568,0.125048,0.107759,0.000000\r
+zero_shot,blosum62,F7YBW8_MESOW_Aakre_2015,random,0.549882,0.330965,0.722524,0.597826\r
+zero_shot,blosum62,HSP82_YEAST_Flynn_2019,random,0.144665,0.095533,0.121053,0.000000\r
+zero_shot,blosum62,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.176178,0.136879,0.133333,0.000000\r
+zero_shot,blosum62,SC6A4_HUMAN_Young_2021,random,0.216214,0.152387,0.126079,0.000000\r
+zero_shot,blosum62,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.059970,0.040896,0.090659,0.027027\r
+zero_shot,blosum62,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.099849,0.062254,0.098996,0.014286\r
+zero_shot,blosum62,LGK_LIPST_Klesmith_2015,random,0.227504,0.157616,0.196451,0.025316\r
+zero_shot,blosum62,D7PM05_CLYGR_Somermeyer_2022,random,0.504442,0.395941,0.300163,0.008130\r
+zero_shot,blosum62,SHOC2_HUMAN_Kwon_2022,random,0.126014,0.092549,0.124886,0.018182\r
+zero_shot,blosum62,SUMO1_HUMAN_Weile_2017,random,0.223852,0.153973,0.170588,0.000000\r
+zero_shot,blosum62,AACC1_PSEAI_Dandage_2018,random,0.034778,0.026473,0.088398,0.000000\r
+zero_shot,blosum62,CBS_HUMAN_Sun_2020,random,0.132417,0.090615,0.126039,0.000000\r
+zero_shot,blosum62,HSP82_YEAST_Mishra_2016,random,0.190433,0.125292,0.120092,0.000000\r
+zero_shot,blosum62,A4_HUMAN_Seuma_2022,random,0.088908,0.060125,0.126856,0.013423\r
+zero_shot,blosum62,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.462731,0.347785,0.235294,0.000000\r
+zero_shot,blosum62,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.100633,0.061581,0.070950,0.000000\r
+zero_shot,blosum62,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.099670,0.059970,0.076305,0.013333\r
+zero_shot,blosum62,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.289551,0.191259,0.218335,0.012048\r
+zero_shot,blosum62,OPSD_HUMAN_Wan_2019,random,0.377929,0.283097,0.294118,0.000000\r
+zero_shot,blosum62,PTEN_HUMAN_Mighell_2018,random,0.147266,0.099956,0.121212,0.000000\r
+zero_shot,blosum62,CASP3_HUMAN_Roychowdhury_2020,random,0.240513,0.172597,0.210191,0.000000\r
+zero_shot,blosum62,ADRB2_HUMAN_Jones_2020,random,0.175438,0.113827,0.137179,0.000000\r
+zero_shot,blosum62,SPIKE_SARS2_Starr_2020_binding,random,0.267366,0.224122,0.207349,0.025641\r
+zero_shot,blosum62,SRC_HUMAN_Nguyen_2022,random,0.053500,0.034520,0.083086,0.000000\r
+zero_shot,blosum62,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.080592,0.050143,0.044177,0.013333\r
+zero_shot,blosum62,Q59976_STRSQ_Romero_2015,random,0.271182,0.192135,0.170000,0.000000\r
+zero_shot,blosum62,RL40A_YEAST_Roscoe_2014,random,0.182696,0.132483,0.130435,0.000000\r
+zero_shot,blosum62,SPIKE_SARS2_Starr_2020_expression,random,0.248069,0.177309,0.202632,0.000000\r
+zero_shot,blosum62,CAS9_STRP1_Spencer_2017_positive,random,0.107181,0.075625,0.115764,0.012195\r
+zero_shot,blosum62,MET_HUMAN_Estevam_2023,random,0.198593,0.128981,0.131481,0.055556\r
+zero_shot,blosum62,CP2C9_HUMAN_Amorosi_2021_activity,random,0.263302,0.198692,0.198374,0.016129\r
+zero_shot,blosum62,CCDB_ECOLI_Adkar_2012,random,0.057278,0.015114,0.101695,0.000000\r
+zero_shot,blosum62,DYR_ECOLI_Thompson_2019,random,0.048823,0.019571,0.181435,0.041667\r
+zero_shot,blosum62,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.107767,0.072201,0.065029,0.014286\r
+zero_shot,blosum62,UBC9_HUMAN_Weile_2017,random,0.288242,0.191993,0.171206,0.000000\r
+zero_shot,blosum62,PPM1D_HUMAN_Miller_2022,random,0.071267,0.038790,0.096324,0.000000\r
+zero_shot,blosum62,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.389834,0.274154,0.140625,0.000000\r
+zero_shot,blosum62,BLAT_ECOLX_Deng_2012,random,0.318876,0.218482,0.228000,0.000000\r
+zero_shot,blosum62,VKOR1_HUMAN_Chiasson_2020_activity,random,0.126880,0.102710,0.128571,0.000000\r
+zero_shot,blosum62,PRKN_HUMAN_Clausen_2023,random,0.342451,0.237958,0.138128,0.011364\r
+zero_shot,blosum62,RASH_HUMAN_Bandaru_2017,random,0.187297,0.134618,0.114650,0.000000\r
+zero_shot,blosum62,DLG4_HUMAN_Faure_2021,random,0.364790,0.251785,0.252149,0.014286\r
+zero_shot,blosum62,HEM3_HUMAN_Loggerenberg_2023,random,0.114748,0.086623,0.117750,0.000000\r
+zero_shot,blosum62,TADBP_HUMAN_Bolognesi_2019,random,0.114409,0.092370,0.075000,0.000000\r
+zero_shot,blosum62,MTH3_HAEAE_RockahShmuel_2015,random,0.325758,0.238646,0.202247,0.000000\r
+zero_shot,blosum62,PTEN_HUMAN_Matreyek_2021,random,0.196101,0.136026,0.155206,0.000000\r
+zero_shot,blosum62,CCDB_ECOLI_Tripathi_2016,random,0.197941,0.155152,0.239521,0.058824\r
+zero_shot,blosum62,ESTA_BACSU_Nutschel_2020,random,0.079387,0.055988,0.137615,0.000000\r
+zero_shot,blosum62,PAI1_HUMAN_Huttinger_2021,random,0.140745,0.094364,0.115888,0.037037\r
+zero_shot,blosum62,UBE4B_MOUSE_Starita_2013,random,0.260969,0.186063,0.133333,0.000000\r
+zero_shot,blosum62,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.333737,0.239712,0.217021,0.041667\r
+zero_shot,blosum62,HIS7_YEAST_Pokusaeva_2019,random,0.238748,0.181876,0.174447,0.020355\r
+zero_shot,blosum62,PPARG_HUMAN_Majithia_2016,random,0.080453,0.044608,0.094990,0.000000\r
+zero_shot,blosum62,OXDA_RHOTO_Vanella_2023_expression,random,0.134356,0.086681,0.110783,0.000000\r
+zero_shot,blosum62,P53_HUMAN_Kotler_2018,random,0.230832,0.167185,0.142857,0.000000\r
+zero_shot,blosum62,R1AB_SARS2_Flynn_2022,random,0.202298,0.135813,0.109948,0.000000\r
+zero_shot,blosum62,ACE2_HUMAN_Chan_2020,random,0.190019,0.128739,0.125561,0.043478\r
+zero_shot,blosum62,BLAT_ECOLX_Firnberg_2014,random,0.263606,0.179544,0.173278,0.000000\r
+zero_shot,blosum62,P84126_THETH_Chan_2017,random,0.345063,0.239459,0.269737,0.000000\r
+zero_shot,blosum62,Q6WV12_9MAXI_Somermeyer_2022,random,0.327274,0.224930,0.111111,0.003175\r
+zero_shot,blosum62,SERC_HUMAN_Xie_2023,random,0.318219,0.225976,0.145833,0.050000\r
+zero_shot,blosum62,NCAP_I34A1_Doud_2015,random,0.223605,0.155955,0.186906,0.010526\r
+zero_shot,blosum62,TRPC_SACS2_Chan_2017,random,0.295065,0.198958,0.197368,0.000000\r
+zero_shot,blosum62,PABP_YEAST_Melamed_2013,random,0.213626,0.151333,0.166269,0.013228\r
+zero_shot,blosum62,GFP_AEQVI_Sarkisyan_2016,random,0.569909,0.414497,0.244006,0.017375\r
+zero_shot,blosum62,CCR5_HUMAN_Gill_2023,random,0.133393,0.092188,0.079805,0.000000\r
+zero_shot,blosum62,GDIA_HUMAN_Silverstein_2021,random,0.268480,0.180671,0.129310,0.000000\r
+zero_shot,blosum62,RL40A_YEAST_Mavor_2016,random,0.155722,0.107869,0.126984,0.000000\r
+zero_shot,blosum62,OTC_HUMAN_Lo_2023,random,0.323554,0.239579,0.191083,0.000000\r
+zero_shot,blosum62,TAT_HV1BR_Fernandes_2016,random,0.299448,0.204259,0.208861,0.062500\r
+zero_shot,blosum62,IF1_ECOLI_Kelsic_2016,random,0.095000,0.068228,0.109489,0.000000\r
+zero_shot,blosum62,RNC_ECOLI_Weeks_2023,random,0.167316,0.116319,0.137850,0.000000\r
+zero_shot,blosum62,HMDH_HUMAN_Jiang_2019,random,0.110063,0.078226,0.147094,0.023669\r
+zero_shot,blosum62,KCNH2_HUMAN_Kozek_2020,random,0.326450,0.228390,0.150000,0.000000\r
+zero_shot,blosum62,A4GRB6_PSEAI_Chen_2020,random,0.325892,0.222198,0.173653,0.000000\r
+zero_shot,blosum62,BRCA1_HUMAN_Findlay_2018,random,0.245522,0.166877,0.119565,0.000000\r
+zero_shot,blosum62,Q53Z42_HUMAN_McShan_2019_expression,random,0.219502,0.151687,0.173134,0.000000\r
+zero_shot,blosum62,GCN4_YEAST_Staller_2018,random,0.178701,0.145337,0.189394,0.000000\r
+zero_shot,blosum62,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,blosum62,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,blosum62,DLG4_RAT_McLaughlin_2012,random,0.123804,0.086491,0.120253,0.000000\r
+zero_shot,blosum62,GRB2_HUMAN_Faure_2021,random,0.225122,0.157275,0.217926,0.015773\r
+zero_shot,blosum62,MLAC_ECOLI_MacRae_2023,random,0.166463,0.121951,0.137157,0.000000\r
+zero_shot,blosum62,SRC_HUMAN_Ahler_2019,random,0.087320,0.062116,0.091716,0.000000\r
+zero_shot,blosum62,YAP1_HUMAN_Araya_2012,random,0.152301,0.089079,0.067460,0.000000\r
+zero_shot,blosum62,TPMT_HUMAN_Matreyek_2018,random,0.188470,0.131557,0.175342,0.027027\r
+zero_shot,blosum62,MSH2_HUMAN_Jia_2020,random,0.147008,0.083552,0.139104,0.029762\r
+zero_shot,blosum62,SPG1_STRSG_Olson_2014,random,0.229634,0.169304,0.123433,0.005028\r
+zero_shot,blosum62,HXK4_HUMAN_Gersing_2023_abundance,random,0.192630,0.137249,0.160714,0.035714\r
+zero_shot,blosum62,NRAM_I33A0_Jiang_2016,random,0.384105,0.277689,0.333333,0.000000\r
+zero_shot,blosum62,C6KNH7_9INFA_Lee_2018,random,0.234501,0.159113,0.182156,0.009259\r
+zero_shot,blosum62,GAL4_YEAST_Kitzman_2015,random,0.229971,0.162840,0.108333,0.000000\r
+zero_shot,blosum62,RL40A_YEAST_Roscoe_2013,random,0.184671,0.131410,0.158333,0.000000\r
+zero_shot,blosum62,I6TAH8_I68A0_Doud_2015,random,0.190185,0.130205,0.162619,0.000000\r
+zero_shot,blosum62,S22A1_HUMAN_Yee_2023_activity,random,0.197895,0.139652,0.125743,0.019802\r
+zero_shot,blosum62,MTHR_HUMAN_Weile_2021,random,0.110857,0.077165,0.122694,0.024000\r
+zero_shot,blosum62,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.259674,0.184142,0.191523,0.046875\r
+zero_shot,blosum62,TRPC_THEMA_Chan_2017,random,0.221634,0.146317,0.210526,0.125000\r
+zero_shot,blosum62,REV_HV1H2_Fernandes_2016,random,0.063712,0.034759,0.190698,0.090909\r
+zero_shot,blosum62,SCN5A_HUMAN_Glazer_2019,random,0.036373,0.010635,0.086957,0.000000\r
+zero_shot,blosum62,ENVZ_ECOLI_Ghose_2023,random,0.106683,0.068743,0.097345,0.000000\r
+zero_shot,blosum62,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.219388,0.164776,0.148148,0.037037\r
+zero_shot,blosum62,KCNE1_HUMAN_Muhammad_2023_expression,random,0.036213,0.034643,0.072650,0.000000\r
+zero_shot,blosum62,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.085470,0.090362,0.108753,0.026316\r
+zero_shot,blosum62,SYUA_HUMAN_Newberry_2020,random,-0.028648,-0.026533,0.104000,0.000000\r
+zero_shot,blosum62,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.122148,0.070241,0.125373,0.000000\r
+zero_shot,blosum62,Q8WTC7_9CNID_Somermeyer_2022,random,0.274381,0.185393,0.131901,0.017857\r
+zero_shot,blosum62,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,blosum62,A0A192B1T2_9HIV1_Haddox_2018,random,0.195191,0.121051,0.127981,0.000000\r
+zero_shot,blosum62,A4D664_9INFA_Soh_2019,random,0.183530,0.127839,0.157311,0.020690\r
+zero_shot,blosum62,ANCSZ_Hobbs_2022,random,0.192185,0.119517,0.124197,0.000000\r
+zero_shot,blosum62,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,blosum62,ENV_HV1B9_DuenasDecamp_2016,random,0.274204,0.175509,0.289474,0.000000\r
+zero_shot,blosum62,ENV_HV1BR_Haddox_2016,random,0.232595,0.157066,0.215397,0.085271\r
+zero_shot,blosum62,PA_I34A1_Wu_2015,random,0.269209,0.191849,0.181319,0.000000\r
+zero_shot,blosum62,POLG_CXB3N_Mattenberger_2021,random,0.208954,0.142970,0.183842,0.018987\r
+zero_shot,blosum62,POLG_DEN26_Suphatrakul_2023,random,0.296304,0.201643,0.233728,0.029586\r
+zero_shot,blosum62,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,blosum62,Q2N0S5_9HIV1_Haddox_2018,random,0.256469,0.158147,0.123331,0.000000\r
+zero_shot,blosum62,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,blosum62,Q837P5_ENTFA_Meier_2023,random,0.379147,0.272502,0.306667,0.250000\r
+zero_shot,blosum62,RDRP_I33A0_Li_2023,random,0.248835,0.171675,0.263114,0.074380\r
+zero_shot,blosum62,TPOR_HUMAN_Bridgford_2020,random,0.024207,0.068517,0.105263,0.000000\r
+zero_shot,blosum62,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.673975,0.471983,0.196078,0.000000\r
+zero_shot,blosum62,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.163979,-0.120028,0.070175,0.000000\r
+zero_shot,blosum62,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,-0.023164,-0.013371,0.058333,0.000000\r
+zero_shot,blosum62,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.034868,0.027955,0.109589,0.000000\r
+zero_shot,blosum62,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.576541,0.410101,0.299611,0.000000\r
+zero_shot,blosum62,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.140422,-0.003953,0.228188,0.033333\r
+zero_shot,blosum62,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.072837,0.049958,0.074627,0.000000\r
+zero_shot,blosum62,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.109438,0.079974,0.072581,0.000000\r
+zero_shot,blosum62,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.098907,0.083909,0.095238,0.000000\r
+zero_shot,blosum62,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.433025,0.292838,0.142857,0.000000\r
+zero_shot,blosum62,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.193493,0.132436,0.133333,0.000000\r
+zero_shot,blosum62,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.291520,0.230572,0.084906,0.000000\r
+zero_shot,blosum62,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.270716,0.188232,0.113402,0.000000\r
+zero_shot,blosum62,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.523006,0.361651,0.548638,0.096154\r
+zero_shot,blosum62,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.556497,0.386234,0.150943,0.062500\r
+zero_shot,blosum62,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.526723,0.365821,0.181818,0.000000\r
+zero_shot,blosum62,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.141497,0.093520,0.107914,0.000000\r
+zero_shot,blosum62,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.338924,0.211172,0.095890,0.000000\r
+zero_shot,blosum62,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.273944,0.187882,0.173913,0.000000\r
+zero_shot,blosum62,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.602677,0.417827,0.115942,0.000000\r
+zero_shot,blosum62,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.192626,0.139113,0.189189,0.000000\r
+zero_shot,blosum62,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.267865,0.183721,0.202055,0.000000\r
+zero_shot,blosum62,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.037511,0.023166,0.060150,0.000000\r
+zero_shot,blosum62,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.495417,0.350613,0.258772,0.043478\r
+zero_shot,blosum62,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.346019,0.223927,0.312121,0.000000\r
+zero_shot,blosum62,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.115401,0.070376,0.137255,0.000000\r
+zero_shot,blosum62,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.303592,0.189894,0.294766,0.000000\r
+zero_shot,blosum62,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.729259,0.538084,0.215859,0.043478\r
+zero_shot,blosum62,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.268251,0.174554,0.108911,0.000000\r
+zero_shot,blosum62,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.508487,0.351434,0.123457,0.000000\r
+zero_shot,blosum62,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.004868,0.006987,0.047619,0.000000\r
+zero_shot,blosum62,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.376940,0.211677,0.468694,0.017857\r
+zero_shot,blosum62,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.615211,0.451720,0.327103,0.060606\r
+zero_shot,blosum62,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.408005,0.276787,0.191781,0.000000\r
+zero_shot,blosum62,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.523844,0.340930,0.320346,0.000000\r
+zero_shot,blosum62,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.391191,0.280568,0.321875,0.000000\r
+zero_shot,blosum62,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.171310,0.117728,0.173077,0.000000\r
+zero_shot,blosum62,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.424936,0.276547,0.218750,0.000000\r
+zero_shot,blosum62,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.387293,0.170555,0.399281,0.071429\r
+zero_shot,blosum62,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.547317,0.374408,0.253275,0.130435\r
+zero_shot,blosum62,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.432579,0.266041,0.089744,0.062500\r
+zero_shot,blosum62,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.273680,0.184289,0.193939,0.000000\r
+zero_shot,blosum62,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.398610,0.269103,0.215190,0.000000\r
+zero_shot,blosum62,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.277342,0.169102,0.078740,0.000000\r
+zero_shot,blosum62,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.040072,0.022007,0.079208,0.000000\r
+zero_shot,blosum62,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.398561,0.272942,0.200803,0.000000\r
+zero_shot,blosum62,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.145848,0.101894,0.157233,0.000000\r
+zero_shot,blosum62,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.106815,0.053983,0.062500,0.000000\r
+zero_shot,blosum62,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.273178,0.189151,0.180328,0.000000\r
+zero_shot,blosum62,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,-0.059792,-0.044177,0.030534,0.000000\r
+zero_shot,blosum62,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.204042,0.130316,0.140845,0.000000\r
+zero_shot,blosum62,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.678350,0.481379,0.269036,0.050000\r
+zero_shot,blosum62,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,-0.138278,-0.100019,0.024590,0.000000\r
+zero_shot,blosum62,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.679977,0.507015,0.301887,0.000000\r
+zero_shot,blosum62,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.359380,0.221133,0.094937,0.000000\r
+zero_shot,blosum62,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.494850,0.305904,0.089041,0.000000\r
+zero_shot,blosum62,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.183963,0.129411,0.124031,0.000000\r
+zero_shot,blosum62,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.443676,0.266779,0.130435,0.000000\r
+zero_shot,blosum62,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.607936,0.415657,0.136054,0.000000\r
+zero_shot,blosum62,SBI_STAA1_ROCKLIN_2023_substitutions,random,-0.004707,-0.004270,0.135922,0.090909\r
+zero_shot,blosum62,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.051996,0.057625,0.060150,0.000000\r
+zero_shot,blosum62,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.435660,0.295135,0.200000,0.000000\r
+zero_shot,esm-if1,ERBB2_HUMAN_Elazar_2016,random,-0.164820,-0.109264,0.000000,0.000000\r
+zero_shot,esm-if1,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.470165,0.321350,0.209888,0.000000\r
+zero_shot,esm-if1,AICDA_HUMAN_Gajula_2014_3cycles,random,0.312397,0.204067,0.142857,0.000000\r
+zero_shot,esm-if1,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.048916,0.032749,0.150538,0.000000\r
+zero_shot,esm-if1,CASP7_HUMAN_Roychowdhury_2020,random,0.573443,0.392888,0.238095,0.000000\r
+zero_shot,esm-if1,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.100896,0.067906,0.115556,0.043478\r
+zero_shot,esm-if1,OXDA_RHOTO_Vanella_2023_activity,random,0.376248,0.257214,0.246875,0.031250\r
+zero_shot,esm-if1,KKA2_KLEPN_Melnikov_2014,random,0.526710,0.362652,0.209677,0.060000\r
+zero_shot,esm-if1,BLAT_ECOLX_Stiffler_2015,random,0.689251,0.491645,0.348000,0.020000\r
+zero_shot,esm-if1,RASK_HUMAN_Weng_2022_abundance,random,0.362596,0.248456,0.199078,0.022989\r
+zero_shot,esm-if1,LYAM1_HUMAN_Elazar_2016,random,0.144924,0.097447,0.138889,0.000000\r
+zero_shot,esm-if1,NPC1_HUMAN_Erwood_2022_RPE1,random,-0.122552,-0.076293,0.142857,0.000000\r
+zero_shot,esm-if1,NUD15_HUMAN_Suiter_2020,random,0.537898,0.372133,0.228070,0.000000\r
+zero_shot,esm-if1,HXK4_HUMAN_Gersing_2022_activity,random,0.382323,0.256002,0.152859,0.069767\r
+zero_shot,esm-if1,F7YBW8_MESOW_Ding_2023,random,0.546665,0.379748,0.361917,0.112500\r
+zero_shot,esm-if1,RPC1_LAMBD_Li_2019_low-expression,random,0.409240,0.275721,0.222222,0.000000\r
+zero_shot,esm-if1,AMIE_PSEAE_Wrenbeck_2017,random,0.410998,0.285689,0.211878,0.063492\r
+zero_shot,esm-if1,S22A1_HUMAN_Yee_2023_abundance,random,0.567721,0.394707,0.240571,0.040404\r
+zero_shot,esm-if1,GLPA_HUMAN_Elazar_2016,random,0.286467,0.195249,0.320000,0.000000\r
+zero_shot,esm-if1,BLAT_ECOLX_Jacquier_2013,random,0.608791,0.446806,0.212121,0.000000\r
+zero_shot,esm-if1,DYR_ECOLI_Nguyen_2023,random,0.412895,0.282139,0.212329,0.033333\r
+zero_shot,esm-if1,RPC1_LAMBD_Li_2019_high-expression,random,0.381426,0.255891,0.222222,0.000000\r
+zero_shot,esm-if1,TPK1_HUMAN_Weile_2017,random,0.238117,0.159362,0.144201,0.000000\r
+zero_shot,esm-if1,CAR11_HUMAN_Meitlis_2020_lof,random,0.463431,0.315372,0.154167,0.000000\r
+zero_shot,esm-if1,MK01_HUMAN_Brenan_2016,random,0.133172,0.089057,0.064611,0.000000\r
+zero_shot,esm-if1,A0A247D711_LISMN_Stadelmann_2021,random,0.445202,0.310553,0.198795,0.000000\r
+zero_shot,esm-if1,CALM1_HUMAN_Weile_2017,random,0.163276,0.108933,0.060440,0.000000\r
+zero_shot,esm-if1,CAPSD_AAV2S_Sinai_2021,random,0.086642,0.056036,0.070635,0.002358\r
+zero_shot,esm-if1,CAR11_HUMAN_Meitlis_2020_gof,random,0.355513,0.239601,0.100840,0.000000\r
+zero_shot,esm-if1,KCNE1_HUMAN_Muhammad_2023_function,random,0.306671,0.209294,0.172414,0.041667\r
+zero_shot,esm-if1,F7YBW8_MESOW_Aakre_2015,random,0.073710,0.048035,0.140370,0.021739\r
+zero_shot,esm-if1,HSP82_YEAST_Flynn_2019,random,0.126144,0.083556,0.094737,0.000000\r
+zero_shot,esm-if1,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.255569,0.179545,0.100000,0.000000\r
+zero_shot,esm-if1,SC6A4_HUMAN_Young_2021,random,0.488890,0.333986,0.207254,0.017241\r
+zero_shot,esm-if1,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.328513,0.215794,0.063187,0.054054\r
+zero_shot,esm-if1,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.224921,0.149893,0.140603,0.042857\r
+zero_shot,esm-if1,LGK_LIPST_Klesmith_2015,random,0.501021,0.338510,0.362484,0.063291\r
+zero_shot,esm-if1,D7PM05_CLYGR_Somermeyer_2022,random,0.517433,0.366637,0.309135,0.052846\r
+zero_shot,esm-if1,SHOC2_HUMAN_Kwon_2022,random,0.276169,0.185412,0.108478,0.009091\r
+zero_shot,esm-if1,SUMO1_HUMAN_Weile_2017,random,0.513346,0.347725,0.182353,0.000000\r
+zero_shot,esm-if1,AACC1_PSEAI_Dandage_2018,random,0.399495,0.274641,0.198895,0.052632\r
+zero_shot,esm-if1,CBS_HUMAN_Sun_2020,random,0.317440,0.217781,0.156510,0.013699\r
+zero_shot,esm-if1,HSP82_YEAST_Mishra_2016,random,0.103693,0.067796,0.085450,0.000000\r
+zero_shot,esm-if1,A4_HUMAN_Seuma_2022,random,-0.155021,-0.104830,0.053306,0.000000\r
+zero_shot,esm-if1,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.344530,0.234807,0.294118,0.000000\r
+zero_shot,esm-if1,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.441351,0.300227,0.175368,0.000000\r
+zero_shot,esm-if1,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.428323,0.289717,0.143240,0.000000\r
+zero_shot,esm-if1,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.582107,0.408425,0.287897,0.024096\r
+zero_shot,esm-if1,OPSD_HUMAN_Wan_2019,random,0.612043,0.408426,0.235294,0.000000\r
+zero_shot,esm-if1,PTEN_HUMAN_Mighell_2018,random,0.478670,0.330293,0.184573,0.027397\r
+zero_shot,esm-if1,CASP3_HUMAN_Roychowdhury_2020,random,0.483717,0.329960,0.095541,0.000000\r
+zero_shot,esm-if1,ADRB2_HUMAN_Jones_2020,random,0.468998,0.320779,0.183333,0.012821\r
+zero_shot,esm-if1,SPIKE_SARS2_Starr_2020_binding,random,0.375596,0.321534,0.238845,0.000000\r
+zero_shot,esm-if1,SRC_HUMAN_Nguyen_2022,random,0.314961,0.208952,0.086053,0.000000\r
+zero_shot,esm-if1,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.482500,0.328785,0.119143,0.000000\r
+zero_shot,esm-if1,Q59976_STRSQ_Romero_2015,random,0.541433,0.381632,0.233333,0.033333\r
+zero_shot,esm-if1,RL40A_YEAST_Roscoe_2014,random,0.409528,0.277858,0.108696,0.000000\r
+zero_shot,esm-if1,SPIKE_SARS2_Starr_2020_expression,random,0.496127,0.373020,0.294737,0.000000\r
+zero_shot,esm-if1,CAS9_STRP1_Spencer_2017_positive,random,0.031468,0.019167,0.098522,0.000000\r
+zero_shot,esm-if1,MET_HUMAN_Estevam_2023,random,0.493548,0.332073,0.168519,0.000000\r
+zero_shot,esm-if1,CP2C9_HUMAN_Amorosi_2021_activity,random,0.629497,0.446793,0.336585,0.048387\r
+zero_shot,esm-if1,CCDB_ECOLI_Adkar_2012,random,0.314335,0.236163,0.084746,0.000000\r
+zero_shot,esm-if1,DYR_ECOLI_Thompson_2019,random,0.327972,0.219223,0.147679,0.000000\r
+zero_shot,esm-if1,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.305877,0.204252,0.138728,0.000000\r
+zero_shot,esm-if1,UBC9_HUMAN_Weile_2017,random,0.435864,0.297724,0.108949,0.000000\r
+zero_shot,esm-if1,PPM1D_HUMAN_Miller_2022,random,0.538737,0.372476,0.177440,0.050633\r
+zero_shot,esm-if1,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.028306,0.019821,0.078125,0.000000\r
+zero_shot,esm-if1,BLAT_ECOLX_Deng_2012,random,0.473947,0.319832,0.330000,0.100000\r
+zero_shot,esm-if1,VKOR1_HUMAN_Chiasson_2020_activity,random,0.307587,0.209381,0.100000,0.000000\r
+zero_shot,esm-if1,PRKN_HUMAN_Clausen_2023,random,0.698177,0.503121,0.308219,0.090909\r
+zero_shot,esm-if1,RASH_HUMAN_Bandaru_2017,random,0.452143,0.306429,0.117834,0.000000\r
+zero_shot,esm-if1,DLG4_HUMAN_Faure_2021,random,0.669005,0.472723,0.339542,0.114286\r
+zero_shot,esm-if1,HEM3_HUMAN_Loggerenberg_2023,random,0.300064,0.210050,0.147627,0.017544\r
+zero_shot,esm-if1,TADBP_HUMAN_Bolognesi_2019,random,0.243820,0.165557,0.216667,0.000000\r
+zero_shot,esm-if1,MTH3_HAEAE_RockahShmuel_2015,random,0.587934,0.423669,0.258427,0.111111\r
+zero_shot,esm-if1,PTEN_HUMAN_Matreyek_2021,random,0.481070,0.328744,0.159136,0.039216\r
+zero_shot,esm-if1,CCDB_ECOLI_Tripathi_2016,random,0.299662,0.256654,0.113772,0.000000\r
+zero_shot,esm-if1,ESTA_BACSU_Nutschel_2020,random,0.538303,0.382242,0.311927,0.045455\r
+zero_shot,esm-if1,PAI1_HUMAN_Huttinger_2021,random,0.441350,0.303211,0.241121,0.055556\r
+zero_shot,esm-if1,UBE4B_MOUSE_Starita_2013,random,-0.005267,-0.002564,0.077778,0.000000\r
+zero_shot,esm-if1,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.361344,0.241776,0.157447,0.000000\r
+zero_shot,esm-if1,HIS7_YEAST_Pokusaeva_2019,random,0.528392,0.397895,0.176543,0.012898\r
+zero_shot,esm-if1,PPARG_HUMAN_Majithia_2016,random,0.633850,0.445053,0.243215,0.000000\r
+zero_shot,esm-if1,OXDA_RHOTO_Vanella_2023_expression,random,0.401193,0.275518,0.184638,0.000000\r
+zero_shot,esm-if1,P53_HUMAN_Kotler_2018,random,0.488181,0.331726,0.219048,0.000000\r
+zero_shot,esm-if1,R1AB_SARS2_Flynn_2022,random,0.520195,0.358282,0.158813,0.017241\r
+zero_shot,esm-if1,ACE2_HUMAN_Chan_2020,random,0.299928,0.204387,0.147982,0.043478\r
+zero_shot,esm-if1,BLAT_ECOLX_Firnberg_2014,random,0.697894,0.505697,0.407098,0.041667\r
+zero_shot,esm-if1,P84126_THETH_Chan_2017,random,0.510611,0.353252,0.361842,0.312500\r
+zero_shot,esm-if1,Q6WV12_9MAXI_Somermeyer_2022,random,0.279114,0.190434,0.168418,0.028571\r
+zero_shot,esm-if1,SERC_HUMAN_Xie_2023,random,0.355428,0.243596,0.145833,0.050000\r
+zero_shot,esm-if1,NCAP_I34A1_Doud_2015,random,0.279164,0.188528,0.163675,0.000000\r
+zero_shot,esm-if1,TRPC_SACS2_Chan_2017,random,0.507215,0.348646,0.414474,0.000000\r
+zero_shot,esm-if1,PABP_YEAST_Melamed_2013,random,0.507673,0.354370,0.203394,0.010582\r
+zero_shot,esm-if1,GFP_AEQVI_Sarkisyan_2016,random,0.718994,0.507602,0.315352,0.077220\r
+zero_shot,esm-if1,CCR5_HUMAN_Gill_2023,random,0.299379,0.195590,0.131922,0.016129\r
+zero_shot,esm-if1,GDIA_HUMAN_Silverstein_2021,random,0.381291,0.259498,0.189655,0.000000\r
+zero_shot,esm-if1,RL40A_YEAST_Mavor_2016,random,0.225881,0.151108,0.126984,0.000000\r
+zero_shot,esm-if1,OTC_HUMAN_Lo_2023,random,0.667576,0.486213,0.305732,0.062500\r
+zero_shot,esm-if1,TAT_HV1BR_Fernandes_2016,random,0.362852,0.245862,0.107595,0.000000\r
+zero_shot,esm-if1,IF1_ECOLI_Kelsic_2016,random,0.502637,0.332433,0.226277,0.000000\r
+zero_shot,esm-if1,RNC_ECOLI_Weeks_2023,random,0.284047,0.193093,0.119159,0.023256\r
+zero_shot,esm-if1,HMDH_HUMAN_Jiang_2019,random,-0.159708,-0.105371,0.114472,0.000000\r
+zero_shot,esm-if1,KCNH2_HUMAN_Kozek_2020,random,-0.303510,-0.205729,0.000000,0.000000\r
+zero_shot,esm-if1,A4GRB6_PSEAI_Chen_2020,random,0.626722,0.439868,0.247505,0.039216\r
+zero_shot,esm-if1,BRCA1_HUMAN_Findlay_2018,random,0.137056,0.089161,0.141304,0.000000\r
+zero_shot,esm-if1,Q53Z42_HUMAN_McShan_2019_expression,random,0.469738,0.324579,0.265672,0.000000\r
+zero_shot,esm-if1,GCN4_YEAST_Staller_2018,random,0.198659,0.130193,0.159091,0.037037\r
+zero_shot,esm-if1,SPG1_STRSG_Wu_2016,random,0.292526,0.167068,0.380490,0.076305\r
+zero_shot,esm-if1,PHOT_CHLRE_Chen_2023,random,0.736538,0.539615,0.469767,0.259547\r
+zero_shot,esm-if1,DLG4_RAT_McLaughlin_2012,random,0.440364,0.296045,0.113924,0.000000\r
+zero_shot,esm-if1,GRB2_HUMAN_Faure_2021,random,0.692786,0.496313,0.483352,0.086751\r
+zero_shot,esm-if1,MLAC_ECOLI_MacRae_2023,random,0.124955,0.083392,0.122195,0.000000\r
+zero_shot,esm-if1,SRC_HUMAN_Ahler_2019,random,0.412064,0.274768,0.085799,0.000000\r
+zero_shot,esm-if1,YAP1_HUMAN_Araya_2012,random,0.406254,0.272614,0.132937,0.000000\r
+zero_shot,esm-if1,TPMT_HUMAN_Matreyek_2018,random,0.536795,0.372507,0.210959,0.000000\r
+zero_shot,esm-if1,MSH2_HUMAN_Jia_2020,random,0.115905,0.055268,0.115821,0.017857\r
+zero_shot,esm-if1,SPG1_STRSG_Olson_2014,random,0.372812,0.265329,0.230609,0.034078\r
+zero_shot,esm-if1,HXK4_HUMAN_Gersing_2023_abundance,random,0.385490,0.261326,0.171429,0.000000\r
+zero_shot,esm-if1,NRAM_I33A0_Jiang_2016,random,0.522661,0.357720,0.300000,0.000000\r
+zero_shot,esm-if1,C6KNH7_9INFA_Lee_2018,random,0.555325,0.386677,0.269517,0.064815\r
+zero_shot,esm-if1,GAL4_YEAST_Kitzman_2015,random,0.319871,0.205157,0.075000,0.000000\r
+zero_shot,esm-if1,RL40A_YEAST_Roscoe_2013,random,0.265857,0.177533,0.091667,0.000000\r
+zero_shot,esm-if1,I6TAH8_I68A0_Doud_2015,random,0.212309,0.144676,0.167899,0.000000\r
+zero_shot,esm-if1,S22A1_HUMAN_Yee_2023_activity,random,0.531615,0.366007,0.198020,0.009901\r
+zero_shot,esm-if1,MTHR_HUMAN_Weile_2021,random,0.407407,0.251681,0.125100,0.016000\r
+zero_shot,esm-if1,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.576329,0.403932,0.301413,0.015625\r
+zero_shot,esm-if1,TRPC_THEMA_Chan_2017,random,0.373002,0.254700,0.296053,0.062500\r
+zero_shot,esm-if1,REV_HV1H2_Fernandes_2016,random,0.308367,0.207711,0.120930,0.045455\r
+zero_shot,esm-if1,SCN5A_HUMAN_Glazer_2019,random,0.037800,0.025558,0.130435,0.000000\r
+zero_shot,esm-if1,ENVZ_ECOLI_Ghose_2023,random,0.078201,0.053606,0.079646,0.000000\r
+zero_shot,esm-if1,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.500569,0.340448,0.192593,0.000000\r
+zero_shot,esm-if1,KCNE1_HUMAN_Muhammad_2023_expression,random,0.138381,0.095543,0.055556,0.000000\r
+zero_shot,esm-if1,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.349306,0.218728,0.315650,0.184211\r
+zero_shot,esm-if1,SYUA_HUMAN_Newberry_2020,random,-0.032951,-0.021461,0.052000,0.000000\r
+zero_shot,esm-if1,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.357170,0.234071,0.161194,0.029412\r
+zero_shot,esm-if1,Q8WTC7_9CNID_Somermeyer_2022,random,0.290606,0.196932,0.181737,0.017857\r
+zero_shot,esm-if1,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esm-if1,A0A192B1T2_9HIV1_Haddox_2018,random,0.200420,0.137368,0.133545,0.015873\r
+zero_shot,esm-if1,A4D664_9INFA_Soh_2019,random,0.121762,0.078974,0.069993,0.000000\r
+zero_shot,esm-if1,ANCSZ_Hobbs_2022,random,0.432905,0.296415,0.190578,0.021277\r
+zero_shot,esm-if1,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esm-if1,ENV_HV1B9_DuenasDecamp_2016,random,0.434210,0.282384,0.289474,0.000000\r
+zero_shot,esm-if1,ENV_HV1BR_Haddox_2016,random,0.129334,0.085329,0.127527,0.000000\r
+zero_shot,esm-if1,PA_I34A1_Wu_2015,random,0.149151,0.100329,0.076923,0.000000\r
+zero_shot,esm-if1,POLG_CXB3N_Mattenberger_2021,random,0.147953,0.091363,0.111323,0.037975\r
+zero_shot,esm-if1,POLG_DEN26_Suphatrakul_2023,random,0.137986,0.094394,0.080473,0.005917\r
+zero_shot,esm-if1,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esm-if1,Q2N0S5_9HIV1_Haddox_2018,random,0.308603,0.209575,0.164965,0.015625\r
+zero_shot,esm-if1,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esm-if1,Q837P5_ENTFA_Meier_2023,random,0.391453,0.267461,0.226667,0.000000\r
+zero_shot,esm-if1,RDRP_I33A0_Li_2023,random,0.216239,0.144907,0.123231,0.000000\r
+zero_shot,esm-if1,TPOR_HUMAN_Bridgford_2020,random,0.337113,0.229923,0.315789,0.500000\r
+zero_shot,esm-if1,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.816876,0.611087,0.426471,0.000000\r
+zero_shot,esm-if1,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.459011,0.321546,0.280702,0.166667\r
+zero_shot,esm-if1,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.639573,0.453838,0.241667,0.000000\r
+zero_shot,esm-if1,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.586373,0.417164,0.191781,0.000000\r
+zero_shot,esm-if1,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.796321,0.598838,0.571984,0.192308\r
+zero_shot,esm-if1,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.471097,0.325284,0.412752,0.233333\r
+zero_shot,esm-if1,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.554050,0.398419,0.328358,0.000000\r
+zero_shot,esm-if1,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.676282,0.487551,0.274194,0.230769\r
+zero_shot,esm-if1,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.601803,0.410509,0.275132,0.052632\r
+zero_shot,esm-if1,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.780617,0.561928,0.295567,0.000000\r
+zero_shot,esm-if1,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.568927,0.409446,0.358974,0.150000\r
+zero_shot,esm-if1,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.744383,0.538055,0.188679,0.090909\r
+zero_shot,esm-if1,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.516420,0.360088,0.412371,0.000000\r
+zero_shot,esm-if1,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.687062,0.498782,0.712062,0.230769\r
+zero_shot,esm-if1,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.766302,0.570183,0.477987,0.187500\r
+zero_shot,esm-if1,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.654431,0.460839,0.405594,0.066667\r
+zero_shot,esm-if1,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.726083,0.533321,0.251799,0.000000\r
+zero_shot,esm-if1,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.712246,0.532249,0.232877,0.000000\r
+zero_shot,esm-if1,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.660718,0.460800,0.357488,0.047619\r
+zero_shot,esm-if1,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.818185,0.606570,0.299517,0.095238\r
+zero_shot,esm-if1,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.704564,0.505440,0.371622,0.066667\r
+zero_shot,esm-if1,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.446002,0.305794,0.369863,0.233333\r
+zero_shot,esm-if1,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.500824,0.345001,0.052632,0.000000\r
+zero_shot,esm-if1,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.820516,0.617544,0.482456,0.086957\r
+zero_shot,esm-if1,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.698987,0.510439,0.475758,0.212121\r
+zero_shot,esm-if1,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.555054,0.383971,0.431373,0.090909\r
+zero_shot,esm-if1,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.530237,0.367697,0.515152,0.054054\r
+zero_shot,esm-if1,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.782702,0.576464,0.506608,0.086957\r
+zero_shot,esm-if1,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.653863,0.466205,0.306931,0.000000\r
+zero_shot,esm-if1,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.662809,0.462953,0.308642,0.111111\r
+zero_shot,esm-if1,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.602938,0.432671,0.276190,0.181818\r
+zero_shot,esm-if1,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.425712,0.294000,0.540250,0.196429\r
+zero_shot,esm-if1,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.624040,0.447222,0.570093,0.151515\r
+zero_shot,esm-if1,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.785301,0.578878,0.294521,0.133333\r
+zero_shot,esm-if1,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.683399,0.497016,0.588745,0.125000\r
+zero_shot,esm-if1,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.794446,0.598709,0.625000,0.343750\r
+zero_shot,esm-if1,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.737341,0.540146,0.298077,0.000000\r
+zero_shot,esm-if1,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.618277,0.439403,0.492188,0.230769\r
+zero_shot,esm-if1,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.653633,0.473574,0.615108,0.178571\r
+zero_shot,esm-if1,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.666368,0.476579,0.558952,0.000000\r
+zero_shot,esm-if1,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.729467,0.531089,0.378205,0.062500\r
+zero_shot,esm-if1,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.484925,0.329011,0.342424,0.060606\r
+zero_shot,esm-if1,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.672468,0.482139,0.348101,0.062500\r
+zero_shot,esm-if1,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.561072,0.389957,0.220472,0.000000\r
+zero_shot,esm-if1,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.558663,0.391092,0.168317,0.000000\r
+zero_shot,esm-if1,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.665296,0.472735,0.409639,0.120000\r
+zero_shot,esm-if1,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.673287,0.488239,0.415094,0.125000\r
+zero_shot,esm-if1,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.651676,0.470578,0.343750,0.142857\r
+zero_shot,esm-if1,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.673037,0.479433,0.409836,0.105263\r
+zero_shot,esm-if1,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.557814,0.397479,0.244275,0.000000\r
+zero_shot,esm-if1,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.676411,0.490026,0.352113,0.000000\r
+zero_shot,esm-if1,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.818601,0.610202,0.436548,0.050000\r
+zero_shot,esm-if1,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.578864,0.414494,0.270492,0.153846\r
+zero_shot,esm-if1,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.729451,0.518123,0.306604,0.090909\r
+zero_shot,esm-if1,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.715354,0.509529,0.335443,0.187500\r
+zero_shot,esm-if1,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.717659,0.502105,0.253425,0.000000\r
+zero_shot,esm-if1,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.761471,0.562704,0.356589,0.153846\r
+zero_shot,esm-if1,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.672912,0.483960,0.282609,0.200000\r
+zero_shot,esm-if1,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.826097,0.629230,0.326531,0.266667\r
+zero_shot,esm-if1,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.681151,0.490305,0.310680,0.000000\r
+zero_shot,esm-if1,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.325095,0.220467,0.233083,0.214286\r
+zero_shot,esm-if1,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.657529,0.470642,0.489474,0.105263\r
+zero_shot,esmc (300M),ERBB2_HUMAN_Elazar_2016,random,0.464916,0.319691,0.151515,0.000000\r
+zero_shot,esmc (300M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.050512,0.035120,0.113806,0.009259\r
+zero_shot,esmc (300M),AICDA_HUMAN_Gajula_2014_3cycles,random,0.283371,0.198504,0.142857,0.000000\r
+zero_shot,esmc (300M),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.060518,0.039947,0.107527,0.000000\r
+zero_shot,esmc (300M),CASP7_HUMAN_Roychowdhury_2020,random,0.648803,0.453911,0.250000,0.117647\r
+zero_shot,esmc (300M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.384007,0.258409,0.146667,0.043478\r
+zero_shot,esmc (300M),OXDA_RHOTO_Vanella_2023_activity,random,0.359365,0.244488,0.187500,0.015625\r
+zero_shot,esmc (300M),KKA2_KLEPN_Melnikov_2014,random,0.650484,0.457444,0.245968,0.060000\r
+zero_shot,esmc (300M),BLAT_ECOLX_Stiffler_2015,random,0.705985,0.515296,0.292000,0.020000\r
+zero_shot,esmc (300M),RASK_HUMAN_Weng_2022_abundance,random,0.168013,0.113964,0.134512,0.022989\r
+zero_shot,esmc (300M),LYAM1_HUMAN_Elazar_2016,random,0.328569,0.221878,0.277778,0.000000\r
+zero_shot,esmc (300M),NPC1_HUMAN_Erwood_2022_RPE1,random,0.661194,0.453149,0.142857,0.000000\r
+zero_shot,esmc (300M),NUD15_HUMAN_Suiter_2020,random,0.656997,0.459098,0.252632,0.034483\r
+zero_shot,esmc (300M),HXK4_HUMAN_Gersing_2022_activity,random,0.503891,0.340511,0.155193,0.058140\r
+zero_shot,esmc (300M),F7YBW8_MESOW_Ding_2023,random,0.489669,0.338351,0.247163,0.000000\r
+zero_shot,esmc (300M),RPC1_LAMBD_Li_2019_low-expression,random,0.551253,0.372991,0.250000,0.000000\r
+zero_shot,esmc (300M),AMIE_PSEAE_Wrenbeck_2017,random,0.453872,0.315656,0.208668,0.000000\r
+zero_shot,esmc (300M),S22A1_HUMAN_Yee_2023_abundance,random,0.601995,0.423022,0.278287,0.090909\r
+zero_shot,esmc (300M),GLPA_HUMAN_Elazar_2016,random,0.452189,0.312145,0.200000,0.000000\r
+zero_shot,esmc (300M),BLAT_ECOLX_Jacquier_2013,random,0.682976,0.510494,0.232323,0.000000\r
+zero_shot,esmc (300M),DYR_ECOLI_Nguyen_2023,random,0.566709,0.376971,0.195205,0.000000\r
+zero_shot,esmc (300M),RPC1_LAMBD_Li_2019_high-expression,random,0.554082,0.377192,0.166667,0.000000\r
+zero_shot,esmc (300M),TPK1_HUMAN_Weile_2017,random,0.271378,0.182615,0.115987,0.000000\r
+zero_shot,esmc (300M),CAR11_HUMAN_Meitlis_2020_lof,random,0.437501,0.293611,0.079167,0.000000\r
+zero_shot,esmc (300M),MK01_HUMAN_Brenan_2016,random,0.196398,0.131124,0.080764,0.000000\r
+zero_shot,esmc (300M),A0A247D711_LISMN_Stadelmann_2021,random,0.094676,0.062531,0.114458,0.000000\r
+zero_shot,esmc (300M),CALM1_HUMAN_Weile_2017,random,0.268786,0.182729,0.071429,0.000000\r
+zero_shot,esmc (300M),CAPSD_AAV2S_Sinai_2021,random,0.206115,0.138021,0.140798,0.004717\r
+zero_shot,esmc (300M),CAR11_HUMAN_Meitlis_2020_gof,random,0.282907,0.185797,0.063025,0.000000\r
+zero_shot,esmc (300M),KCNE1_HUMAN_Muhammad_2023_function,random,0.608653,0.429592,0.250000,0.041667\r
+zero_shot,esmc (300M),F7YBW8_MESOW_Aakre_2015,random,0.424227,0.285377,0.542982,0.260870\r
+zero_shot,esmc (300M),HSP82_YEAST_Flynn_2019,random,0.377897,0.256941,0.099248,0.015038\r
+zero_shot,esmc (300M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.459230,0.323098,0.200000,0.333333\r
+zero_shot,esmc (300M),SC6A4_HUMAN_Young_2021,random,0.551787,0.381482,0.217617,0.017241\r
+zero_shot,esmc (300M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.473489,0.316145,0.090659,0.000000\r
+zero_shot,esmc (300M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.364545,0.244107,0.159254,0.042857\r
+zero_shot,esmc (300M),LGK_LIPST_Klesmith_2015,random,0.426182,0.286614,0.216730,0.000000\r
+zero_shot,esmc (300M),D7PM05_CLYGR_Somermeyer_2022,random,0.068970,0.046397,0.098287,0.004065\r
+zero_shot,esmc (300M),SHOC2_HUMAN_Kwon_2022,random,0.288507,0.195408,0.129444,0.045455\r
+zero_shot,esmc (300M),SUMO1_HUMAN_Weile_2017,random,0.385398,0.261217,0.158824,0.000000\r
+zero_shot,esmc (300M),AACC1_PSEAI_Dandage_2018,random,0.520067,0.362807,0.232044,0.000000\r
+zero_shot,esmc (300M),CBS_HUMAN_Sun_2020,random,0.398207,0.275405,0.156510,0.000000\r
+zero_shot,esmc (300M),HSP82_YEAST_Mishra_2016,random,0.494478,0.340207,0.163972,0.000000\r
+zero_shot,esmc (300M),A4_HUMAN_Seuma_2022,random,0.511578,0.349031,0.091093,0.000000\r
+zero_shot,esmc (300M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.167575,0.115489,0.235294,0.000000\r
+zero_shot,esmc (300M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.443720,0.302841,0.143240,0.000000\r
+zero_shot,esmc (300M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.464544,0.316837,0.123159,0.000000\r
+zero_shot,esmc (300M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.642929,0.451880,0.256132,0.004016\r
+zero_shot,esmc (300M),OPSD_HUMAN_Wan_2019,random,0.507304,0.348707,0.352941,0.000000\r
+zero_shot,esmc (300M),PTEN_HUMAN_Mighell_2018,random,0.554441,0.389161,0.177686,0.095890\r
+zero_shot,esmc (300M),CASP3_HUMAN_Roychowdhury_2020,random,0.659789,0.460454,0.165605,0.000000\r
+zero_shot,esmc (300M),ADRB2_HUMAN_Jones_2020,random,0.539568,0.370220,0.167949,0.025641\r
+zero_shot,esmc (300M),SPIKE_SARS2_Starr_2020_binding,random,-0.028800,-0.025878,0.123360,0.000000\r
+zero_shot,esmc (300M),SRC_HUMAN_Nguyen_2022,random,0.467664,0.314279,0.071217,0.000000\r
+zero_shot,esmc (300M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.485050,0.334080,0.123159,0.000000\r
+zero_shot,esmc (300M),Q59976_STRSQ_Romero_2015,random,0.653793,0.462682,0.263333,0.066667\r
+zero_shot,esmc (300M),RL40A_YEAST_Roscoe_2014,random,0.327666,0.220714,0.159420,0.000000\r
+zero_shot,esmc (300M),SPIKE_SARS2_Starr_2020_expression,random,-0.029035,0.001014,0.134211,0.000000\r
+zero_shot,esmc (300M),CAS9_STRP1_Spencer_2017_positive,random,0.165429,0.111106,0.118227,0.012195\r
+zero_shot,esmc (300M),MET_HUMAN_Estevam_2023,random,0.582220,0.395564,0.185185,0.018519\r
+zero_shot,esmc (300M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.633830,0.452058,0.356098,0.161290\r
+zero_shot,esmc (300M),CCDB_ECOLI_Adkar_2012,random,0.495227,0.334181,0.093220,0.000000\r
+zero_shot,esmc (300M),DYR_ECOLI_Thompson_2019,random,0.503070,0.348869,0.160338,0.000000\r
+zero_shot,esmc (300M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.328810,0.223917,0.180636,0.000000\r
+zero_shot,esmc (300M),UBC9_HUMAN_Weile_2017,random,0.498556,0.339653,0.167315,0.038462\r
+zero_shot,esmc (300M),PPM1D_HUMAN_Miller_2022,random,0.610273,0.424303,0.188847,0.012658\r
+zero_shot,esmc (300M),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.653456,0.461795,0.359375,0.000000\r
+zero_shot,esmc (300M),BLAT_ECOLX_Deng_2012,random,0.515590,0.352094,0.290000,0.100000\r
+zero_shot,esmc (300M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.416846,0.284839,0.100000,0.000000\r
+zero_shot,esmc (300M),PRKN_HUMAN_Clausen_2023,random,0.424320,0.299037,0.216895,0.113636\r
+zero_shot,esmc (300M),RASH_HUMAN_Bandaru_2017,random,0.423741,0.291577,0.105096,0.000000\r
+zero_shot,esmc (300M),DLG4_HUMAN_Faure_2021,random,0.557380,0.384624,0.329513,0.085714\r
+zero_shot,esmc (300M),HEM3_HUMAN_Loggerenberg_2023,random,0.400647,0.284783,0.165202,0.035088\r
+zero_shot,esmc (300M),TADBP_HUMAN_Bolognesi_2019,random,-0.014694,-0.009345,0.066667,0.000000\r
+zero_shot,esmc (300M),MTH3_HAEAE_RockahShmuel_2015,random,0.642104,0.469060,0.230337,0.055556\r
+zero_shot,esmc (300M),PTEN_HUMAN_Matreyek_2021,random,0.480437,0.336111,0.172888,0.039216\r
+zero_shot,esmc (300M),CCDB_ECOLI_Tripathi_2016,random,0.509817,0.431032,0.197605,0.000000\r
+zero_shot,esmc (300M),ESTA_BACSU_Nutschel_2020,random,0.332283,0.229695,0.183486,0.045455\r
+zero_shot,esmc (300M),PAI1_HUMAN_Huttinger_2021,random,0.466814,0.318278,0.207477,0.018519\r
+zero_shot,esmc (300M),UBE4B_MOUSE_Starita_2013,random,0.455574,0.316995,0.122222,0.000000\r
+zero_shot,esmc (300M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.090254,0.061064,0.136170,0.000000\r
+zero_shot,esmc (300M),HIS7_YEAST_Pokusaeva_2019,random,0.455471,0.329419,0.206474,0.016324\r
+zero_shot,esmc (300M),PPARG_HUMAN_Majithia_2016,random,0.582108,0.398485,0.174322,0.010417\r
+zero_shot,esmc (300M),OXDA_RHOTO_Vanella_2023_expression,random,0.333947,0.229297,0.155096,0.014706\r
+zero_shot,esmc (300M),P53_HUMAN_Kotler_2018,random,0.688067,0.485936,0.276190,0.181818\r
+zero_shot,esmc (300M),R1AB_SARS2_Flynn_2022,random,-0.037261,-0.025197,0.073298,0.017241\r
+zero_shot,esmc (300M),ACE2_HUMAN_Chan_2020,random,0.230273,0.157913,0.112108,0.000000\r
+zero_shot,esmc (300M),BLAT_ECOLX_Firnberg_2014,random,0.702555,0.515352,0.334029,0.020833\r
+zero_shot,esmc (300M),P84126_THETH_Chan_2017,random,0.614801,0.432797,0.375000,0.312500\r
+zero_shot,esmc (300M),Q6WV12_9MAXI_Somermeyer_2022,random,0.002459,0.001306,0.074817,0.000000\r
+zero_shot,esmc (300M),SERC_HUMAN_Xie_2023,random,0.547954,0.378037,0.114583,0.100000\r
+zero_shot,esmc (300M),NCAP_I34A1_Doud_2015,random,0.024635,0.016680,0.101373,0.010526\r
+zero_shot,esmc (300M),TRPC_SACS2_Chan_2017,random,0.630049,0.441046,0.500000,0.187500\r
+zero_shot,esmc (300M),PABP_YEAST_Melamed_2013,random,0.701465,0.515057,0.274993,0.029101\r
+zero_shot,esmc (300M),GFP_AEQVI_Sarkisyan_2016,random,0.124475,0.082920,0.083140,0.001931\r
+zero_shot,esmc (300M),CCR5_HUMAN_Gill_2023,random,0.363360,0.239452,0.154723,0.000000\r
+zero_shot,esmc (300M),GDIA_HUMAN_Silverstein_2021,random,0.457359,0.316769,0.172414,0.083333\r
+zero_shot,esmc (300M),RL40A_YEAST_Mavor_2016,random,0.392345,0.267974,0.142857,0.000000\r
+zero_shot,esmc (300M),OTC_HUMAN_Lo_2023,random,0.509753,0.368806,0.318471,0.000000\r
+zero_shot,esmc (300M),TAT_HV1BR_Fernandes_2016,random,0.450654,0.307583,0.145570,0.000000\r
+zero_shot,esmc (300M),IF1_ECOLI_Kelsic_2016,random,0.573905,0.384311,0.182482,0.000000\r
+zero_shot,esmc (300M),RNC_ECOLI_Weeks_2023,random,0.612116,0.427642,0.137850,0.069767\r
+zero_shot,esmc (300M),HMDH_HUMAN_Jiang_2019,random,0.488578,0.334606,0.161329,0.011834\r
+zero_shot,esmc (300M),KCNH2_HUMAN_Kozek_2020,random,0.441907,0.293467,0.050000,0.000000\r
+zero_shot,esmc (300M),A4GRB6_PSEAI_Chen_2020,random,0.680448,0.482718,0.267465,0.098039\r
+zero_shot,esmc (300M),BRCA1_HUMAN_Findlay_2018,random,0.516125,0.356580,0.173913,0.052632\r
+zero_shot,esmc (300M),Q53Z42_HUMAN_McShan_2019_expression,random,0.519515,0.360099,0.316418,0.088235\r
+zero_shot,esmc (300M),GCN4_YEAST_Staller_2018,random,0.237863,0.158732,0.200758,0.074074\r
+zero_shot,esmc (300M),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esmc (300M),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esmc (300M),DLG4_RAT_McLaughlin_2012,random,0.570414,0.394418,0.145570,0.000000\r
+zero_shot,esmc (300M),GRB2_HUMAN_Faure_2021,random,0.626541,0.442134,0.425122,0.121451\r
+zero_shot,esmc (300M),MLAC_ECOLI_MacRae_2023,random,0.377519,0.257022,0.149626,0.000000\r
+zero_shot,esmc (300M),SRC_HUMAN_Ahler_2019,random,0.553164,0.379799,0.088757,0.029412\r
+zero_shot,esmc (300M),YAP1_HUMAN_Araya_2012,random,0.394766,0.267327,0.202381,0.029703\r
+zero_shot,esmc (300M),TPMT_HUMAN_Matreyek_2018,random,0.561307,0.393664,0.191781,0.027027\r
+zero_shot,esmc (300M),MSH2_HUMAN_Jia_2020,random,0.453220,0.262916,0.134328,0.029762\r
+zero_shot,esmc (300M),SPG1_STRSG_Olson_2014,random,0.274515,0.209181,0.201445,0.041155\r
+zero_shot,esmc (300M),HXK4_HUMAN_Gersing_2023_abundance,random,0.394056,0.270606,0.171429,0.023810\r
+zero_shot,esmc (300M),NRAM_I33A0_Jiang_2016,random,-0.067907,-0.043500,0.033333,0.000000\r
+zero_shot,esmc (300M),C6KNH7_9INFA_Lee_2018,random,-0.007268,-0.004755,0.101301,0.000000\r
+zero_shot,esmc (300M),GAL4_YEAST_Kitzman_2015,random,0.438103,0.282802,0.125000,0.000000\r
+zero_shot,esmc (300M),RL40A_YEAST_Roscoe_2013,random,0.445049,0.301579,0.183333,0.000000\r
+zero_shot,esmc (300M),I6TAH8_I68A0_Doud_2015,random,0.008921,0.005947,0.083421,0.021053\r
+zero_shot,esmc (300M),S22A1_HUMAN_Yee_2023_activity,random,0.512889,0.352358,0.194059,0.029703\r
+zero_shot,esmc (300M),MTHR_HUMAN_Weile_2021,random,0.516334,0.326303,0.135525,0.024000\r
+zero_shot,esmc (300M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.608780,0.431942,0.279435,0.000000\r
+zero_shot,esmc (300M),TRPC_THEMA_Chan_2017,random,0.476123,0.324201,0.328947,0.062500\r
+zero_shot,esmc (300M),REV_HV1H2_Fernandes_2016,random,0.146054,0.096276,0.097674,0.000000\r
+zero_shot,esmc (300M),SCN5A_HUMAN_Glazer_2019,random,0.232238,0.155455,0.173913,0.000000\r
+zero_shot,esmc (300M),ENVZ_ECOLI_Ghose_2023,random,0.177289,0.114243,0.061947,0.000000\r
+zero_shot,esmc (300M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.447846,0.302432,0.151852,0.000000\r
+zero_shot,esmc (300M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.072794,0.054429,0.051282,0.000000\r
+zero_shot,esmc (300M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.096880,0.042576,0.193634,0.078947\r
+zero_shot,esmc (300M),SYUA_HUMAN_Newberry_2020,random,0.180023,0.119011,0.032000,0.000000\r
+zero_shot,esmc (300M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.319548,0.206376,0.200000,0.058824\r
+zero_shot,esmc (300M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.013318,-0.008361,0.098776,0.011905\r
+zero_shot,esmc (300M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esmc (300M),A0A192B1T2_9HIV1_Haddox_2018,random,0.479631,0.326482,0.256757,0.000000\r
+zero_shot,esmc (300M),A4D664_9INFA_Soh_2019,random,0.032993,0.022168,0.095634,0.034483\r
+zero_shot,esmc (300M),ANCSZ_Hobbs_2022,random,0.592724,0.420552,0.233405,0.063830\r
+zero_shot,esmc (300M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esmc (300M),ENV_HV1B9_DuenasDecamp_2016,random,0.427317,0.270409,0.342105,0.000000\r
+zero_shot,esmc (300M),ENV_HV1BR_Haddox_2016,random,0.323481,0.217007,0.193624,0.023256\r
+zero_shot,esmc (300M),PA_I34A1_Wu_2015,random,0.018099,0.011643,0.104396,0.000000\r
+zero_shot,esmc (300M),POLG_CXB3N_Mattenberger_2021,random,0.131359,0.090078,0.123410,0.012658\r
+zero_shot,esmc (300M),POLG_DEN26_Suphatrakul_2023,random,0.062075,0.041158,0.110059,0.005917\r
+zero_shot,esmc (300M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esmc (300M),Q2N0S5_9HIV1_Haddox_2018,random,0.512102,0.351309,0.233307,0.039062\r
+zero_shot,esmc (300M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esmc (300M),Q837P5_ENTFA_Meier_2023,random,0.335894,0.231162,0.226667,0.125000\r
+zero_shot,esmc (300M),RDRP_I33A0_Li_2023,random,0.074853,0.049496,0.104913,0.008264\r
+zero_shot,esmc (300M),TPOR_HUMAN_Bridgford_2020,random,0.312489,0.213339,0.245614,0.000000\r
+zero_shot,esmc (300M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.806038,0.592464,0.343137,0.000000\r
+zero_shot,esmc (300M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.191562,0.139317,0.219298,0.083333\r
+zero_shot,esmc (300M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.370498,0.259267,0.125000,0.000000\r
+zero_shot,esmc (300M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.566199,0.401631,0.123288,0.000000\r
+zero_shot,esmc (300M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.659595,0.471776,0.459144,0.153846\r
+zero_shot,esmc (300M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.364013,0.251758,0.426174,0.166667\r
+zero_shot,esmc (300M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.488262,0.348265,0.343284,0.000000\r
+zero_shot,esmc (300M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.157993,0.106871,0.072581,0.000000\r
+zero_shot,esmc (300M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.554576,0.381179,0.301587,0.105263\r
+zero_shot,esmc (300M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.500663,0.339612,0.113300,0.000000\r
+zero_shot,esmc (300M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.475638,0.331157,0.420513,0.200000\r
+zero_shot,esmc (300M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.763732,0.543933,0.254717,0.090909\r
+zero_shot,esmc (300M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.548133,0.379899,0.381443,0.200000\r
+zero_shot,esmc (300M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.216074,0.144107,0.171206,0.096154\r
+zero_shot,esmc (300M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.707260,0.508929,0.396226,0.312500\r
+zero_shot,esmc (300M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.558468,0.381282,0.377622,0.000000\r
+zero_shot,esmc (300M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.442766,0.292842,0.208633,0.000000\r
+zero_shot,esmc (300M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.566436,0.404929,0.212329,0.000000\r
+zero_shot,esmc (300M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.522563,0.355973,0.333333,0.047619\r
+zero_shot,esmc (300M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.766536,0.556982,0.275362,0.000000\r
+zero_shot,esmc (300M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.546762,0.369236,0.283784,0.133333\r
+zero_shot,esmc (300M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.480969,0.326182,0.229452,0.100000\r
+zero_shot,esmc (300M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.395447,0.268179,0.105263,0.000000\r
+zero_shot,esmc (300M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.569010,0.382199,0.328947,0.043478\r
+zero_shot,esmc (300M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.515264,0.347985,0.336364,0.060606\r
+zero_shot,esmc (300M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.507206,0.346049,0.235294,0.000000\r
+zero_shot,esmc (300M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.489189,0.333944,0.528926,0.108108\r
+zero_shot,esmc (300M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.777962,0.570968,0.343612,0.043478\r
+zero_shot,esmc (300M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.280271,0.191505,0.237624,0.000000\r
+zero_shot,esmc (300M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.678256,0.493053,0.320988,0.000000\r
+zero_shot,esmc (300M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.627646,0.445835,0.342857,0.181818\r
+zero_shot,esmc (300M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.404159,0.277122,0.669052,0.000000\r
+zero_shot,esmc (300M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.652935,0.462775,0.414330,0.121212\r
+zero_shot,esmc (300M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.749264,0.543042,0.267123,0.133333\r
+zero_shot,esmc (300M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.590400,0.406043,0.467532,0.041667\r
+zero_shot,esmc (300M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.820490,0.623472,0.593750,0.093750\r
+zero_shot,esmc (300M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.655199,0.479581,0.278846,0.090909\r
+zero_shot,esmc (300M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.584076,0.394324,0.406250,0.153846\r
+zero_shot,esmc (300M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.617751,0.437248,0.579137,0.071429\r
+zero_shot,esmc (300M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.625921,0.445552,0.427948,0.000000\r
+zero_shot,esmc (300M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.737492,0.534764,0.326923,0.000000\r
+zero_shot,esmc (300M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.628692,0.441797,0.412121,0.181818\r
+zero_shot,esmc (300M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.451281,0.307479,0.303797,0.125000\r
+zero_shot,esmc (300M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.515424,0.353292,0.181102,0.000000\r
+zero_shot,esmc (300M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.282915,0.205181,0.158416,0.000000\r
+zero_shot,esmc (300M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.542266,0.366544,0.337349,0.040000\r
+zero_shot,esmc (300M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.510797,0.363699,0.283019,0.000000\r
+zero_shot,esmc (300M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.633655,0.447994,0.359375,0.000000\r
+zero_shot,esmc (300M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.435292,0.286108,0.207650,0.000000\r
+zero_shot,esmc (300M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.521353,0.372923,0.198473,0.071429\r
+zero_shot,esmc (300M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.573031,0.399994,0.323944,0.000000\r
+zero_shot,esmc (300M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.815743,0.598944,0.355330,0.000000\r
+zero_shot,esmc (300M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.300567,0.206111,0.295082,0.076923\r
+zero_shot,esmc (300M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.785453,0.569569,0.320755,0.090909\r
+zero_shot,esmc (300M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.642298,0.441800,0.189873,0.000000\r
+zero_shot,esmc (300M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.477378,0.315904,0.246575,0.000000\r
+zero_shot,esmc (300M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.587854,0.428405,0.263566,0.076923\r
+zero_shot,esmc (300M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.380746,0.267712,0.163043,0.000000\r
+zero_shot,esmc (300M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.669100,0.480507,0.156463,0.000000\r
+zero_shot,esmc (300M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.570828,0.411589,0.281553,0.000000\r
+zero_shot,esmc (300M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.298233,0.201579,0.218045,0.214286\r
+zero_shot,esmc (300M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.223054,0.147658,0.073684,0.000000\r
+zero_shot,esmc (600M),ERBB2_HUMAN_Elazar_2016,random,0.482354,0.333396,0.151515,0.000000\r
+zero_shot,esmc (600M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.057115,0.039163,0.110075,0.027778\r
+zero_shot,esmc (600M),AICDA_HUMAN_Gajula_2014_3cycles,random,0.274130,0.187007,0.142857,0.000000\r
+zero_shot,esmc (600M),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.052845,0.033823,0.118280,0.000000\r
+zero_shot,esmc (600M),CASP7_HUMAN_Roychowdhury_2020,random,0.659637,0.464787,0.297619,0.058824\r
+zero_shot,esmc (600M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.414405,0.279953,0.133333,0.000000\r
+zero_shot,esmc (600M),OXDA_RHOTO_Vanella_2023_activity,random,0.380040,0.259126,0.185938,0.000000\r
+zero_shot,esmc (600M),KKA2_KLEPN_Melnikov_2014,random,0.647947,0.455637,0.235887,0.060000\r
+zero_shot,esmc (600M),BLAT_ECOLX_Stiffler_2015,random,0.736425,0.538173,0.304000,0.040000\r
+zero_shot,esmc (600M),RASK_HUMAN_Weng_2022_abundance,random,0.190078,0.128164,0.144120,0.022989\r
+zero_shot,esmc (600M),LYAM1_HUMAN_Elazar_2016,random,0.342597,0.232647,0.222222,0.000000\r
+zero_shot,esmc (600M),NPC1_HUMAN_Erwood_2022_RPE1,random,0.596246,0.437788,0.142857,0.000000\r
+zero_shot,esmc (600M),NUD15_HUMAN_Suiter_2020,random,0.652266,0.457013,0.294737,0.068966\r
+zero_shot,esmc (600M),HXK4_HUMAN_Gersing_2022_activity,random,0.519895,0.352284,0.176196,0.069767\r
+zero_shot,esmc (600M),F7YBW8_MESOW_Ding_2023,random,0.534269,0.369678,0.268600,0.000000\r
+zero_shot,esmc (600M),RPC1_LAMBD_Li_2019_low-expression,random,0.571849,0.393635,0.305556,0.000000\r
+zero_shot,esmc (600M),AMIE_PSEAE_Wrenbeck_2017,random,0.498445,0.348254,0.195827,0.031746\r
+zero_shot,esmc (600M),S22A1_HUMAN_Yee_2023_abundance,random,0.621483,0.437907,0.268094,0.060606\r
+zero_shot,esmc (600M),GLPA_HUMAN_Elazar_2016,random,0.475217,0.327869,0.320000,0.000000\r
+zero_shot,esmc (600M),BLAT_ECOLX_Jacquier_2013,random,0.713405,0.537182,0.242424,0.000000\r
+zero_shot,esmc (600M),DYR_ECOLI_Nguyen_2023,random,0.565199,0.368275,0.195205,0.033333\r
+zero_shot,esmc (600M),RPC1_LAMBD_Li_2019_high-expression,random,0.566945,0.385201,0.138889,0.000000\r
+zero_shot,esmc (600M),TPK1_HUMAN_Weile_2017,random,0.303769,0.204501,0.137931,0.000000\r
+zero_shot,esmc (600M),CAR11_HUMAN_Meitlis_2020_lof,random,0.465239,0.316094,0.087500,0.000000\r
+zero_shot,esmc (600M),MK01_HUMAN_Brenan_2016,random,0.158629,0.105160,0.091043,0.000000\r
+zero_shot,esmc (600M),A0A247D711_LISMN_Stadelmann_2021,random,0.115709,0.076598,0.108434,0.000000\r
+zero_shot,esmc (600M),CALM1_HUMAN_Weile_2017,random,0.251680,0.172582,0.054945,0.000000\r
+zero_shot,esmc (600M),CAPSD_AAV2S_Sinai_2021,random,0.182520,0.121862,0.115048,0.002358\r
+zero_shot,esmc (600M),CAR11_HUMAN_Meitlis_2020_gof,random,0.305480,0.203397,0.075630,0.000000\r
+zero_shot,esmc (600M),KCNE1_HUMAN_Muhammad_2023_function,random,0.566309,0.395765,0.181034,0.000000\r
+zero_shot,esmc (600M),F7YBW8_MESOW_Aakre_2015,random,0.455411,0.308785,0.630033,0.369565\r
+zero_shot,esmc (600M),HSP82_YEAST_Flynn_2019,random,0.389228,0.263921,0.103008,0.022556\r
+zero_shot,esmc (600M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.441950,0.309224,0.133333,0.000000\r
+zero_shot,esmc (600M),SC6A4_HUMAN_Young_2021,random,0.558686,0.386747,0.227116,0.000000\r
+zero_shot,esmc (600M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.462358,0.313397,0.098901,0.000000\r
+zero_shot,esmc (600M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.383057,0.256324,0.166428,0.028571\r
+zero_shot,esmc (600M),LGK_LIPST_Klesmith_2015,random,0.417558,0.280485,0.219265,0.000000\r
+zero_shot,esmc (600M),D7PM05_CLYGR_Somermeyer_2022,random,0.063443,0.042383,0.093801,0.004065\r
+zero_shot,esmc (600M),SHOC2_HUMAN_Kwon_2022,random,0.295777,0.200133,0.120328,0.036364\r
+zero_shot,esmc (600M),SUMO1_HUMAN_Weile_2017,random,0.372607,0.251268,0.152941,0.000000\r
+zero_shot,esmc (600M),AACC1_PSEAI_Dandage_2018,random,0.499560,0.348967,0.220994,0.000000\r
+zero_shot,esmc (600M),CBS_HUMAN_Sun_2020,random,0.398400,0.275913,0.168975,0.000000\r
+zero_shot,esmc (600M),HSP82_YEAST_Mishra_2016,random,0.481001,0.330591,0.166282,0.022727\r
+zero_shot,esmc (600M),A4_HUMAN_Seuma_2022,random,0.466763,0.317812,0.085695,0.000000\r
+zero_shot,esmc (600M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.040370,0.030700,0.176471,0.000000\r
+zero_shot,esmc (600M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.439496,0.300721,0.119143,0.000000\r
+zero_shot,esmc (600M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.460697,0.315994,0.119143,0.000000\r
+zero_shot,esmc (600M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.602997,0.419975,0.256132,0.024096\r
+zero_shot,esmc (600M),OPSD_HUMAN_Wan_2019,random,0.465044,0.307908,0.294118,0.000000\r
+zero_shot,esmc (600M),PTEN_HUMAN_Mighell_2018,random,0.543083,0.380096,0.177686,0.041096\r
+zero_shot,esmc (600M),CASP3_HUMAN_Roychowdhury_2020,random,0.660612,0.461662,0.159236,0.000000\r
+zero_shot,esmc (600M),ADRB2_HUMAN_Jones_2020,random,0.549255,0.377603,0.174359,0.012821\r
+zero_shot,esmc (600M),SPIKE_SARS2_Starr_2020_binding,random,-0.022653,-0.015668,0.110236,0.000000\r
+zero_shot,esmc (600M),SRC_HUMAN_Nguyen_2022,random,0.457653,0.307253,0.089021,0.000000\r
+zero_shot,esmc (600M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.478178,0.331433,0.107095,0.000000\r
+zero_shot,esmc (600M),Q59976_STRSQ_Romero_2015,random,0.659084,0.467270,0.286667,0.066667\r
+zero_shot,esmc (600M),RL40A_YEAST_Roscoe_2014,random,0.291498,0.195937,0.115942,0.000000\r
+zero_shot,esmc (600M),SPIKE_SARS2_Starr_2020_expression,random,-0.015652,0.014001,0.121053,0.000000\r
+zero_shot,esmc (600M),CAS9_STRP1_Spencer_2017_positive,random,0.173725,0.116709,0.114532,0.024390\r
+zero_shot,esmc (600M),MET_HUMAN_Estevam_2023,random,0.598170,0.405523,0.183333,0.018519\r
+zero_shot,esmc (600M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.622466,0.442420,0.369106,0.129032\r
+zero_shot,esmc (600M),CCDB_ECOLI_Adkar_2012,random,0.482119,0.327956,0.084746,0.000000\r
+zero_shot,esmc (600M),DYR_ECOLI_Thompson_2019,random,0.509622,0.353763,0.139241,0.000000\r
+zero_shot,esmc (600M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.309929,0.208517,0.150289,0.000000\r
+zero_shot,esmc (600M),UBC9_HUMAN_Weile_2017,random,0.493860,0.333681,0.136187,0.000000\r
+zero_shot,esmc (600M),PPM1D_HUMAN_Miller_2022,random,0.617031,0.428389,0.205323,0.012658\r
+zero_shot,esmc (600M),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.693164,0.495809,0.421875,0.000000\r
+zero_shot,esmc (600M),BLAT_ECOLX_Deng_2012,random,0.536297,0.368352,0.292000,0.120000\r
+zero_shot,esmc (600M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.437588,0.296607,0.157143,0.000000\r
+zero_shot,esmc (600M),PRKN_HUMAN_Clausen_2023,random,0.586944,0.420218,0.271689,0.056818\r
+zero_shot,esmc (600M),RASH_HUMAN_Bandaru_2017,random,0.363993,0.245918,0.057325,0.000000\r
+zero_shot,esmc (600M),DLG4_HUMAN_Faure_2021,random,0.562158,0.387393,0.292264,0.057143\r
+zero_shot,esmc (600M),HEM3_HUMAN_Loggerenberg_2023,random,0.395083,0.280282,0.163445,0.035088\r
+zero_shot,esmc (600M),TADBP_HUMAN_Bolognesi_2019,random,0.083463,0.058884,0.075000,0.083333\r
+zero_shot,esmc (600M),MTH3_HAEAE_RockahShmuel_2015,random,0.662312,0.486279,0.247191,0.000000\r
+zero_shot,esmc (600M),PTEN_HUMAN_Matreyek_2021,random,0.455766,0.316532,0.170923,0.058824\r
+zero_shot,esmc (600M),CCDB_ECOLI_Tripathi_2016,random,0.507149,0.426242,0.065868,0.000000\r
+zero_shot,esmc (600M),ESTA_BACSU_Nutschel_2020,random,0.307587,0.213425,0.233945,0.181818\r
+zero_shot,esmc (600M),PAI1_HUMAN_Huttinger_2021,random,0.472596,0.322380,0.207477,0.055556\r
+zero_shot,esmc (600M),UBE4B_MOUSE_Starita_2013,random,0.453722,0.317050,0.133333,0.000000\r
+zero_shot,esmc (600M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.089022,0.060140,0.144681,0.000000\r
+zero_shot,esmc (600M),HIS7_YEAST_Pokusaeva_2019,random,0.480236,0.349839,0.184242,0.010681\r
+zero_shot,esmc (600M),PPARG_HUMAN_Majithia_2016,random,0.638608,0.444129,0.181628,0.010417\r
+zero_shot,esmc (600M),OXDA_RHOTO_Vanella_2023_expression,random,0.350036,0.240782,0.146233,0.029412\r
+zero_shot,esmc (600M),P53_HUMAN_Kotler_2018,random,0.695068,0.496103,0.333333,0.090909\r
+zero_shot,esmc (600M),R1AB_SARS2_Flynn_2022,random,0.011391,0.006847,0.076789,0.034483\r
+zero_shot,esmc (600M),ACE2_HUMAN_Chan_2020,random,0.282968,0.193749,0.103139,0.000000\r
+zero_shot,esmc (600M),BLAT_ECOLX_Firnberg_2014,random,0.734320,0.545214,0.363257,0.041667\r
+zero_shot,esmc (600M),P84126_THETH_Chan_2017,random,0.637482,0.452485,0.440789,0.312500\r
+zero_shot,esmc (600M),Q6WV12_9MAXI_Somermeyer_2022,random,0.001695,0.000680,0.073862,0.000000\r
+zero_shot,esmc (600M),SERC_HUMAN_Xie_2023,random,0.584121,0.408854,0.109375,0.100000\r
+zero_shot,esmc (600M),NCAP_I34A1_Doud_2015,random,0.032015,0.021722,0.104541,0.010526\r
+zero_shot,esmc (600M),TRPC_SACS2_Chan_2017,random,0.672808,0.473316,0.500000,0.125000\r
+zero_shot,esmc (600M),PABP_YEAST_Melamed_2013,random,0.715889,0.524573,0.284540,0.031746\r
+zero_shot,esmc (600M),GFP_AEQVI_Sarkisyan_2016,random,0.139185,0.093084,0.086427,0.001931\r
+zero_shot,esmc (600M),CCR5_HUMAN_Gill_2023,random,0.364361,0.240860,0.162866,0.032258\r
+zero_shot,esmc (600M),GDIA_HUMAN_Silverstein_2021,random,0.470620,0.324679,0.146552,0.000000\r
+zero_shot,esmc (600M),RL40A_YEAST_Mavor_2016,random,0.392616,0.262993,0.158730,0.000000\r
+zero_shot,esmc (600M),OTC_HUMAN_Lo_2023,random,0.567257,0.412903,0.388535,0.000000\r
+zero_shot,esmc (600M),TAT_HV1BR_Fernandes_2016,random,-0.031511,-0.021237,0.094937,0.062500\r
+zero_shot,esmc (600M),IF1_ECOLI_Kelsic_2016,random,0.612120,0.413990,0.204380,0.000000\r
+zero_shot,esmc (600M),RNC_ECOLI_Weeks_2023,random,0.627904,0.440685,0.147196,0.046512\r
+zero_shot,esmc (600M),HMDH_HUMAN_Jiang_2019,random,0.433474,0.293651,0.149466,0.005917\r
+zero_shot,esmc (600M),KCNH2_HUMAN_Kozek_2020,random,0.386776,0.264020,0.050000,0.000000\r
+zero_shot,esmc (600M),A4GRB6_PSEAI_Chen_2020,random,0.715605,0.512889,0.289421,0.098039\r
+zero_shot,esmc (600M),BRCA1_HUMAN_Findlay_2018,random,0.543297,0.376959,0.195652,0.052632\r
+zero_shot,esmc (600M),Q53Z42_HUMAN_McShan_2019_expression,random,0.534847,0.370902,0.298507,0.058824\r
+zero_shot,esmc (600M),GCN4_YEAST_Staller_2018,random,0.239880,0.159499,0.215909,0.000000\r
+zero_shot,esmc (600M),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esmc (600M),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esmc (600M),DLG4_RAT_McLaughlin_2012,random,0.542893,0.372304,0.107595,0.000000\r
+zero_shot,esmc (600M),GRB2_HUMAN_Faure_2021,random,0.541539,0.376761,0.375888,0.080442\r
+zero_shot,esmc (600M),MLAC_ECOLI_MacRae_2023,random,0.434909,0.298495,0.189526,0.000000\r
+zero_shot,esmc (600M),SRC_HUMAN_Ahler_2019,random,0.535649,0.367071,0.100592,0.000000\r
+zero_shot,esmc (600M),YAP1_HUMAN_Araya_2012,random,0.298502,0.199384,0.135913,0.000000\r
+zero_shot,esmc (600M),TPMT_HUMAN_Matreyek_2018,random,0.561209,0.392955,0.189041,0.054054\r
+zero_shot,esmc (600M),MSH2_HUMAN_Jia_2020,random,0.459535,0.265244,0.152239,0.029762\r
+zero_shot,esmc (600M),SPG1_STRSG_Olson_2014,random,0.270129,0.204161,0.202823,0.045065\r
+zero_shot,esmc (600M),HXK4_HUMAN_Gersing_2023_abundance,random,0.396230,0.271839,0.180952,0.035714\r
+zero_shot,esmc (600M),NRAM_I33A0_Jiang_2016,random,-0.075056,-0.048878,0.066667,0.000000\r
+zero_shot,esmc (600M),C6KNH7_9INFA_Lee_2018,random,-0.009349,-0.006141,0.094796,0.000000\r
+zero_shot,esmc (600M),GAL4_YEAST_Kitzman_2015,random,0.552593,0.364061,0.183333,0.000000\r
+zero_shot,esmc (600M),RL40A_YEAST_Roscoe_2013,random,0.423567,0.285674,0.216667,0.000000\r
+zero_shot,esmc (600M),I6TAH8_I68A0_Doud_2015,random,0.022905,0.015382,0.090813,0.052632\r
+zero_shot,esmc (600M),S22A1_HUMAN_Yee_2023_activity,random,0.557985,0.386044,0.194059,0.009901\r
+zero_shot,esmc (600M),MTHR_HUMAN_Weile_2021,random,0.364218,0.220084,0.121091,0.000000\r
+zero_shot,esmc (600M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.593938,0.418984,0.285714,0.031250\r
+zero_shot,esmc (600M),TRPC_THEMA_Chan_2017,random,0.522553,0.356730,0.388158,0.062500\r
+zero_shot,esmc (600M),REV_HV1H2_Fernandes_2016,random,0.392552,0.261707,0.093023,0.045455\r
+zero_shot,esmc (600M),SCN5A_HUMAN_Glazer_2019,random,0.124356,0.082954,0.130435,0.000000\r
+zero_shot,esmc (600M),ENVZ_ECOLI_Ghose_2023,random,0.160476,0.101437,0.097345,0.000000\r
+zero_shot,esmc (600M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.458641,0.309727,0.140741,0.000000\r
+zero_shot,esmc (600M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.076976,0.058977,0.072650,0.000000\r
+zero_shot,esmc (600M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.092114,0.038246,0.204244,0.131579\r
+zero_shot,esmc (600M),SYUA_HUMAN_Newberry_2020,random,0.185585,0.122999,0.032000,0.000000\r
+zero_shot,esmc (600M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.348781,0.225791,0.167164,0.088235\r
+zero_shot,esmc (600M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.037842,-0.024621,0.086541,0.008929\r
+zero_shot,esmc (600M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esmc (600M),A0A192B1T2_9HIV1_Haddox_2018,random,0.460782,0.313784,0.279809,0.015873\r
+zero_shot,esmc (600M),A4D664_9INFA_Soh_2019,random,0.043949,0.029535,0.112959,0.020690\r
+zero_shot,esmc (600M),ANCSZ_Hobbs_2022,random,0.561362,0.394501,0.199143,0.127660\r
+zero_shot,esmc (600M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esmc (600M),ENV_HV1B9_DuenasDecamp_2016,random,0.434032,0.275286,0.368421,0.000000\r
+zero_shot,esmc (600M),ENV_HV1BR_Haddox_2016,random,0.317311,0.213032,0.187403,0.038760\r
+zero_shot,esmc (600M),PA_I34A1_Wu_2015,random,0.024161,0.015499,0.087912,0.000000\r
+zero_shot,esmc (600M),POLG_CXB3N_Mattenberger_2021,random,0.153953,0.105133,0.127226,0.006329\r
+zero_shot,esmc (600M),POLG_DEN26_Suphatrakul_2023,random,0.067497,0.044896,0.116568,0.041420\r
+zero_shot,esmc (600M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esmc (600M),Q2N0S5_9HIV1_Haddox_2018,random,0.496632,0.340726,0.238020,0.039062\r
+zero_shot,esmc (600M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esmc (600M),Q837P5_ENTFA_Meier_2023,random,0.365579,0.252768,0.186667,0.000000\r
+zero_shot,esmc (600M),RDRP_I33A0_Li_2023,random,0.081026,0.053688,0.106578,0.000000\r
+zero_shot,esmc (600M),TPOR_HUMAN_Bridgford_2020,random,0.296593,0.201629,0.228070,0.000000\r
+zero_shot,esmc (600M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.777241,0.565744,0.377451,0.047619\r
+zero_shot,esmc (600M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.189975,0.137869,0.228070,0.083333\r
+zero_shot,esmc (600M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.352735,0.241036,0.091667,0.000000\r
+zero_shot,esmc (600M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.574675,0.406811,0.123288,0.000000\r
+zero_shot,esmc (600M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.647765,0.468513,0.490272,0.192308\r
+zero_shot,esmc (600M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.261046,0.176790,0.409396,0.066667\r
+zero_shot,esmc (600M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.527425,0.378484,0.358209,0.000000\r
+zero_shot,esmc (600M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.161630,0.111610,0.056452,0.000000\r
+zero_shot,esmc (600M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.549295,0.376019,0.301587,0.105263\r
+zero_shot,esmc (600M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.610732,0.420378,0.221675,0.000000\r
+zero_shot,esmc (600M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.461061,0.321736,0.415385,0.250000\r
+zero_shot,esmc (600M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.748518,0.529224,0.273585,0.090909\r
+zero_shot,esmc (600M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.526138,0.357620,0.360825,0.100000\r
+zero_shot,esmc (600M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.261128,0.174491,0.188716,0.076923\r
+zero_shot,esmc (600M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.724728,0.520137,0.389937,0.250000\r
+zero_shot,esmc (600M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.610395,0.419045,0.461538,0.066667\r
+zero_shot,esmc (600M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.428840,0.283626,0.244604,0.000000\r
+zero_shot,esmc (600M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.586157,0.419464,0.191781,0.000000\r
+zero_shot,esmc (600M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.507788,0.347276,0.338164,0.047619\r
+zero_shot,esmc (600M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.728972,0.524528,0.241546,0.000000\r
+zero_shot,esmc (600M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.560880,0.376620,0.290541,0.066667\r
+zero_shot,esmc (600M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.473922,0.322666,0.253425,0.133333\r
+zero_shot,esmc (600M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.415484,0.285229,0.112782,0.000000\r
+zero_shot,esmc (600M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.615055,0.422046,0.280702,0.043478\r
+zero_shot,esmc (600M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.538085,0.364667,0.348485,0.030303\r
+zero_shot,esmc (600M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.456995,0.305805,0.225490,0.000000\r
+zero_shot,esmc (600M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.511616,0.350519,0.495868,0.054054\r
+zero_shot,esmc (600M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.758795,0.552526,0.361233,0.086957\r
+zero_shot,esmc (600M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.306285,0.211019,0.257426,0.000000\r
+zero_shot,esmc (600M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.693025,0.501210,0.320988,0.000000\r
+zero_shot,esmc (600M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.634450,0.451270,0.257143,0.000000\r
+zero_shot,esmc (600M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.405060,0.276842,0.692308,0.053571\r
+zero_shot,esmc (600M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.665479,0.472024,0.489097,0.090909\r
+zero_shot,esmc (600M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.725479,0.524074,0.294521,0.133333\r
+zero_shot,esmc (600M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.576381,0.397836,0.441558,0.041667\r
+zero_shot,esmc (600M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.818160,0.615692,0.590625,0.281250\r
+zero_shot,esmc (600M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.678356,0.494899,0.317308,0.090909\r
+zero_shot,esmc (600M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.561071,0.376698,0.398438,0.153846\r
+zero_shot,esmc (600M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.558930,0.386616,0.564748,0.107143\r
+zero_shot,esmc (600M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.609585,0.430364,0.445415,0.043478\r
+zero_shot,esmc (600M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.753559,0.542798,0.288462,0.000000\r
+zero_shot,esmc (600M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.620887,0.435795,0.433333,0.181818\r
+zero_shot,esmc (600M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.549471,0.381739,0.329114,0.250000\r
+zero_shot,esmc (600M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.527957,0.361096,0.188976,0.000000\r
+zero_shot,esmc (600M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.250533,0.187118,0.148515,0.000000\r
+zero_shot,esmc (600M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.558383,0.381306,0.277108,0.000000\r
+zero_shot,esmc (600M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.538334,0.385331,0.289308,0.125000\r
+zero_shot,esmc (600M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.666067,0.479550,0.343750,0.142857\r
+zero_shot,esmc (600M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.430906,0.282111,0.196721,0.000000\r
+zero_shot,esmc (600M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.358977,0.251014,0.137405,0.000000\r
+zero_shot,esmc (600M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.576996,0.404562,0.295775,0.000000\r
+zero_shot,esmc (600M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.787082,0.568771,0.375635,0.000000\r
+zero_shot,esmc (600M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.315150,0.216019,0.286885,0.000000\r
+zero_shot,esmc (600M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.715154,0.496092,0.264151,0.045455\r
+zero_shot,esmc (600M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.597625,0.404589,0.177215,0.000000\r
+zero_shot,esmc (600M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.496076,0.331771,0.246575,0.000000\r
+zero_shot,esmc (600M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.534407,0.390234,0.232558,0.076923\r
+zero_shot,esmc (600M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.421688,0.291285,0.119565,0.000000\r
+zero_shot,esmc (600M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.678571,0.489664,0.156463,0.000000\r
+zero_shot,esmc (600M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.576220,0.415164,0.252427,0.000000\r
+zero_shot,esmc (600M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.310971,0.213056,0.270677,0.285714\r
+zero_shot,esmc (600M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.400452,0.271444,0.047368,0.000000\r
+zero_shot,esmc (6B),ERBB2_HUMAN_Elazar_2016,random,0.473740,0.327544,0.181818,0.000000\r
+zero_shot,esmc (6B),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.136547,0.095552,0.146455,0.009259\r
+zero_shot,esmc (6B),AICDA_HUMAN_Gajula_2014_3cycles,random,0.346723,0.236703,0.238095,0.000000\r
+zero_shot,esmc (6B),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.069485,0.045322,0.139785,0.000000\r
+zero_shot,esmc (6B),CASP7_HUMAN_Roychowdhury_2020,random,0.630631,0.437098,0.196429,0.058824\r
+zero_shot,esmc (6B),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.402639,0.271279,0.111111,0.000000\r
+zero_shot,esmc (6B),OXDA_RHOTO_Vanella_2023_activity,random,0.384149,0.263389,0.212500,0.015625\r
+zero_shot,esmc (6B),KKA2_KLEPN_Melnikov_2014,random,0.707889,0.506835,0.260081,0.080000\r
+zero_shot,esmc (6B),BLAT_ECOLX_Stiffler_2015,random,0.756891,0.554222,0.352000,0.060000\r
+zero_shot,esmc (6B),RASK_HUMAN_Weng_2022_abundance,random,0.164776,0.111056,0.142583,0.022989\r
+zero_shot,esmc (6B),LYAM1_HUMAN_Elazar_2016,random,0.339520,0.231091,0.138889,0.000000\r
+zero_shot,esmc (6B),NPC1_HUMAN_Erwood_2022_RPE1,random,0.677371,0.480799,0.285714,0.000000\r
+zero_shot,esmc (6B),NUD15_HUMAN_Suiter_2020,random,0.598401,0.414683,0.301754,0.068966\r
+zero_shot,esmc (6B),HXK4_HUMAN_Gersing_2022_activity,random,0.509882,0.346003,0.119020,0.000000\r
+zero_shot,esmc (6B),F7YBW8_MESOW_Ding_2023,random,0.541538,0.372551,0.261034,0.012500\r
+zero_shot,esmc (6B),RPC1_LAMBD_Li_2019_low-expression,random,0.618789,0.426455,0.277778,0.000000\r
+zero_shot,esmc (6B),AMIE_PSEAE_Wrenbeck_2017,random,0.690477,0.498425,0.263242,0.015873\r
+zero_shot,esmc (6B),S22A1_HUMAN_Yee_2023_abundance,random,0.656604,0.463226,0.276249,0.090909\r
+zero_shot,esmc (6B),GLPA_HUMAN_Elazar_2016,random,0.429937,0.284978,0.240000,0.000000\r
+zero_shot,esmc (6B),BLAT_ECOLX_Jacquier_2013,random,0.770793,0.587132,0.313131,0.000000\r
+zero_shot,esmc (6B),DYR_ECOLI_Nguyen_2023,random,0.564235,0.346882,0.075342,0.033333\r
+zero_shot,esmc (6B),RPC1_LAMBD_Li_2019_high-expression,random,0.581105,0.395556,0.111111,0.000000\r
+zero_shot,esmc (6B),TPK1_HUMAN_Weile_2017,random,0.385988,0.261280,0.163009,0.000000\r
+zero_shot,esmc (6B),CAR11_HUMAN_Meitlis_2020_lof,random,0.446385,0.302258,0.079167,0.000000\r
+zero_shot,esmc (6B),MK01_HUMAN_Brenan_2016,random,0.064703,0.044354,0.108664,0.000000\r
+zero_shot,esmc (6B),A0A247D711_LISMN_Stadelmann_2021,random,0.145197,0.097292,0.132530,0.000000\r
+zero_shot,esmc (6B),CALM1_HUMAN_Weile_2017,random,0.286490,0.196787,0.060440,0.000000\r
+zero_shot,esmc (6B),CAPSD_AAV2S_Sinai_2021,random,0.334146,0.225672,0.199150,0.009434\r
+zero_shot,esmc (6B),CAR11_HUMAN_Meitlis_2020_gof,random,0.297458,0.199544,0.046218,0.000000\r
+zero_shot,esmc (6B),KCNE1_HUMAN_Muhammad_2023_function,random,0.555018,0.385069,0.198276,0.000000\r
+zero_shot,esmc (6B),F7YBW8_MESOW_Aakre_2015,random,0.490286,0.338368,0.739935,0.630435\r
+zero_shot,esmc (6B),HSP82_YEAST_Flynn_2019,random,0.410690,0.278842,0.112030,0.022556\r
+zero_shot,esmc (6B),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.447177,0.308949,0.200000,0.000000\r
+zero_shot,esmc (6B),SC6A4_HUMAN_Young_2021,random,0.593152,0.417524,0.261658,0.017241\r
+zero_shot,esmc (6B),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.434675,0.295320,0.052198,0.000000\r
+zero_shot,esmc (6B),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.350272,0.234686,0.154950,0.014286\r
+zero_shot,esmc (6B),LGK_LIPST_Klesmith_2015,random,0.592885,0.407530,0.420786,0.050633\r
+zero_shot,esmc (6B),D7PM05_CLYGR_Somermeyer_2022,random,0.083881,0.056472,0.097471,0.004065\r
+zero_shot,esmc (6B),SHOC2_HUMAN_Kwon_2022,random,0.433496,0.291538,0.157703,0.045455\r
+zero_shot,esmc (6B),SUMO1_HUMAN_Weile_2017,random,0.330164,0.222042,0.200000,0.000000\r
+zero_shot,esmc (6B),AACC1_PSEAI_Dandage_2018,random,0.525444,0.369753,0.232044,0.000000\r
+zero_shot,esmc (6B),CBS_HUMAN_Sun_2020,random,0.373688,0.258678,0.173130,0.000000\r
+zero_shot,esmc (6B),HSP82_YEAST_Mishra_2016,random,0.438182,0.301817,0.196305,0.022727\r
+zero_shot,esmc (6B),A4_HUMAN_Seuma_2022,random,0.444652,0.303246,0.116734,0.000000\r
+zero_shot,esmc (6B),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.421447,0.292586,0.352941,0.000000\r
+zero_shot,esmc (6B),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.411320,0.280470,0.104418,0.026667\r
+zero_shot,esmc (6B),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.440712,0.301947,0.119143,0.013333\r
+zero_shot,esmc (6B),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.448922,0.305358,0.217531,0.016064\r
+zero_shot,esmc (6B),OPSD_HUMAN_Wan_2019,random,0.520423,0.343829,0.294118,0.000000\r
+zero_shot,esmc (6B),PTEN_HUMAN_Mighell_2018,random,0.419827,0.286040,0.151515,0.000000\r
+zero_shot,esmc (6B),CASP3_HUMAN_Roychowdhury_2020,random,0.688342,0.488064,0.184713,0.000000\r
+zero_shot,esmc (6B),ADRB2_HUMAN_Jones_2020,random,0.538607,0.369701,0.167949,0.012821\r
+zero_shot,esmc (6B),SPIKE_SARS2_Starr_2020_binding,random,0.036484,0.019452,0.136483,0.000000\r
+zero_shot,esmc (6B),SRC_HUMAN_Nguyen_2022,random,0.445095,0.301412,0.094955,0.000000\r
+zero_shot,esmc (6B),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.428705,0.295108,0.066934,0.000000\r
+zero_shot,esmc (6B),Q59976_STRSQ_Romero_2015,random,0.691276,0.496809,0.273333,0.033333\r
+zero_shot,esmc (6B),RL40A_YEAST_Roscoe_2014,random,0.250989,0.168959,0.144928,0.000000\r
+zero_shot,esmc (6B),SPIKE_SARS2_Starr_2020_expression,random,0.053499,0.052260,0.121053,0.000000\r
+zero_shot,esmc (6B),CAS9_STRP1_Spencer_2017_positive,random,0.209851,0.140748,0.115764,0.012195\r
+zero_shot,esmc (6B),MET_HUMAN_Estevam_2023,random,0.606696,0.413506,0.198148,0.018519\r
+zero_shot,esmc (6B),CP2C9_HUMAN_Amorosi_2021_activity,random,0.618944,0.437897,0.346341,0.064516\r
+zero_shot,esmc (6B),CCDB_ECOLI_Adkar_2012,random,0.371905,0.246662,0.177966,0.000000\r
+zero_shot,esmc (6B),DYR_ECOLI_Thompson_2019,random,0.506389,0.347168,0.139241,0.041667\r
+zero_shot,esmc (6B),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.308168,0.208506,0.101156,0.000000\r
+zero_shot,esmc (6B),UBC9_HUMAN_Weile_2017,random,0.364384,0.245190,0.089494,0.000000\r
+zero_shot,esmc (6B),PPM1D_HUMAN_Miller_2022,random,0.597089,0.409827,0.195184,0.000000\r
+zero_shot,esmc (6B),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.732474,0.526643,0.390625,0.142857\r
+zero_shot,esmc (6B),BLAT_ECOLX_Deng_2012,random,0.558165,0.385316,0.348000,0.160000\r
+zero_shot,esmc (6B),VKOR1_HUMAN_Chiasson_2020_activity,random,0.389021,0.260074,0.171429,0.000000\r
+zero_shot,esmc (6B),PRKN_HUMAN_Clausen_2023,random,0.609490,0.433381,0.164384,0.022727\r
+zero_shot,esmc (6B),RASH_HUMAN_Bandaru_2017,random,0.274465,0.183762,0.070064,0.000000\r
+zero_shot,esmc (6B),DLG4_HUMAN_Faure_2021,random,0.501479,0.344151,0.293696,0.042857\r
+zero_shot,esmc (6B),HEM3_HUMAN_Loggerenberg_2023,random,0.410466,0.290233,0.161687,0.000000\r
+zero_shot,esmc (6B),TADBP_HUMAN_Bolognesi_2019,random,0.077371,0.044408,0.008333,0.000000\r
+zero_shot,esmc (6B),MTH3_HAEAE_RockahShmuel_2015,random,0.762907,0.571579,0.353933,0.055556\r
+zero_shot,esmc (6B),PTEN_HUMAN_Matreyek_2021,random,0.404237,0.275718,0.174853,0.000000\r
+zero_shot,esmc (6B),CCDB_ECOLI_Tripathi_2016,random,0.428926,0.361702,0.071856,0.000000\r
+zero_shot,esmc (6B),ESTA_BACSU_Nutschel_2020,random,0.444638,0.312594,0.270642,0.045455\r
+zero_shot,esmc (6B),PAI1_HUMAN_Huttinger_2021,random,0.421595,0.286212,0.207477,0.018519\r
+zero_shot,esmc (6B),UBE4B_MOUSE_Starita_2013,random,0.453139,0.315043,0.100000,0.000000\r
+zero_shot,esmc (6B),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.210066,0.142519,0.165957,0.000000\r
+zero_shot,esmc (6B),HIS7_YEAST_Pokusaeva_2019,random,0.408354,0.292456,0.192022,0.018339\r
+zero_shot,esmc (6B),PPARG_HUMAN_Majithia_2016,random,0.676260,0.481027,0.244259,0.000000\r
+zero_shot,esmc (6B),OXDA_RHOTO_Vanella_2023_expression,random,0.372041,0.256780,0.183161,0.058824\r
+zero_shot,esmc (6B),P53_HUMAN_Kotler_2018,random,0.709531,0.504750,0.295238,0.000000\r
+zero_shot,esmc (6B),R1AB_SARS2_Flynn_2022,random,0.110586,0.073292,0.080279,0.017241\r
+zero_shot,esmc (6B),ACE2_HUMAN_Chan_2020,random,0.219412,0.145349,0.134529,0.043478\r
+zero_shot,esmc (6B),BLAT_ECOLX_Firnberg_2014,random,0.755546,0.554913,0.392484,0.041667\r
+zero_shot,esmc (6B),P84126_THETH_Chan_2017,random,0.653221,0.458902,0.440789,0.312500\r
+zero_shot,esmc (6B),Q6WV12_9MAXI_Somermeyer_2022,random,0.003313,0.001846,0.080866,0.000000\r
+zero_shot,esmc (6B),SERC_HUMAN_Xie_2023,random,0.560344,0.386985,0.166667,0.050000\r
+zero_shot,esmc (6B),NCAP_I34A1_Doud_2015,random,0.015356,0.010548,0.086589,0.010526\r
+zero_shot,esmc (6B),TRPC_SACS2_Chan_2017,random,0.641788,0.457075,0.473684,0.062500\r
+zero_shot,esmc (6B),PABP_YEAST_Melamed_2013,random,0.696040,0.509874,0.268099,0.029101\r
+zero_shot,esmc (6B),GFP_AEQVI_Sarkisyan_2016,random,0.109684,0.073541,0.083720,0.001931\r
+zero_shot,esmc (6B),CCR5_HUMAN_Gill_2023,random,0.355910,0.233651,0.174267,0.000000\r
+zero_shot,esmc (6B),GDIA_HUMAN_Silverstein_2021,random,0.454767,0.315400,0.146552,0.000000\r
+zero_shot,esmc (6B),RL40A_YEAST_Mavor_2016,random,0.297165,0.199635,0.174603,0.000000\r
+zero_shot,esmc (6B),OTC_HUMAN_Lo_2023,random,0.629598,0.456694,0.363057,0.000000\r
+zero_shot,esmc (6B),TAT_HV1BR_Fernandes_2016,random,0.294596,0.196819,0.126582,0.062500\r
+zero_shot,esmc (6B),IF1_ECOLI_Kelsic_2016,random,0.543250,0.360294,0.145985,0.000000\r
+zero_shot,esmc (6B),RNC_ECOLI_Weeks_2023,random,0.623604,0.439369,0.175234,0.023256\r
+zero_shot,esmc (6B),HMDH_HUMAN_Jiang_2019,random,0.337903,0.226413,0.135824,0.017751\r
+zero_shot,esmc (6B),KCNH2_HUMAN_Kozek_2020,random,0.346710,0.233166,0.100000,0.000000\r
+zero_shot,esmc (6B),A4GRB6_PSEAI_Chen_2020,random,0.734045,0.529646,0.267465,0.156863\r
+zero_shot,esmc (6B),BRCA1_HUMAN_Findlay_2018,random,0.573452,0.399591,0.239130,0.052632\r
+zero_shot,esmc (6B),Q53Z42_HUMAN_McShan_2019_expression,random,0.550654,0.381534,0.307463,0.029412\r
+zero_shot,esmc (6B),GCN4_YEAST_Staller_2018,random,0.264287,0.175568,0.242424,0.000000\r
+zero_shot,esmc (6B),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,esmc (6B),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,esmc (6B),DLG4_RAT_McLaughlin_2012,random,0.489297,0.332400,0.113924,0.000000\r
+zero_shot,esmc (6B),GRB2_HUMAN_Faure_2021,random,0.313463,0.212340,0.228815,0.020505\r
+zero_shot,esmc (6B),MLAC_ECOLI_MacRae_2023,random,0.440886,0.300966,0.162095,0.000000\r
+zero_shot,esmc (6B),SRC_HUMAN_Ahler_2019,random,0.498820,0.343134,0.068047,0.000000\r
+zero_shot,esmc (6B),YAP1_HUMAN_Araya_2012,random,0.151987,0.103488,0.097222,0.000000\r
+zero_shot,esmc (6B),TPMT_HUMAN_Matreyek_2018,random,0.513550,0.355110,0.210959,0.000000\r
+zero_shot,esmc (6B),MSH2_HUMAN_Jia_2020,random,0.480416,0.278515,0.147463,0.047619\r
+zero_shot,esmc (6B),SPG1_STRSG_Olson_2014,random,0.262362,0.198304,0.197125,0.044693\r
+zero_shot,esmc (6B),HXK4_HUMAN_Gersing_2023_abundance,random,0.363179,0.246033,0.158333,0.000000\r
+zero_shot,esmc (6B),NRAM_I33A0_Jiang_2016,random,0.005560,0.004361,0.066667,0.000000\r
+zero_shot,esmc (6B),C6KNH7_9INFA_Lee_2018,random,0.094827,0.064100,0.139405,0.000000\r
+zero_shot,esmc (6B),GAL4_YEAST_Kitzman_2015,random,0.632739,0.433682,0.250000,0.000000\r
+zero_shot,esmc (6B),RL40A_YEAST_Roscoe_2013,random,0.348912,0.233154,0.225000,0.000000\r
+zero_shot,esmc (6B),I6TAH8_I68A0_Doud_2015,random,0.002502,0.001584,0.090813,0.021053\r
+zero_shot,esmc (6B),S22A1_HUMAN_Yee_2023_activity,random,0.590042,0.409692,0.200000,0.039604\r
+zero_shot,esmc (6B),MTHR_HUMAN_Weile_2021,random,0.310053,0.188053,0.117883,0.016000\r
+zero_shot,esmc (6B),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.595845,0.418720,0.279435,0.046875\r
+zero_shot,esmc (6B),TRPC_THEMA_Chan_2017,random,0.481266,0.329823,0.348684,0.062500\r
+zero_shot,esmc (6B),REV_HV1H2_Fernandes_2016,random,0.257279,0.173187,0.125581,0.000000\r
+zero_shot,esmc (6B),SCN5A_HUMAN_Glazer_2019,random,0.185321,0.125974,0.173913,0.000000\r
+zero_shot,esmc (6B),ENVZ_ECOLI_Ghose_2023,random,0.115229,0.073567,0.097345,0.000000\r
+zero_shot,esmc (6B),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.478617,0.325038,0.144444,0.000000\r
+zero_shot,esmc (6B),KCNE1_HUMAN_Muhammad_2023_expression,random,0.055746,0.037944,0.059829,0.000000\r
+zero_shot,esmc (6B),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.233407,0.166827,0.177719,0.052632\r
+zero_shot,esmc (6B),SYUA_HUMAN_Newberry_2020,random,0.138838,0.092818,0.044000,0.000000\r
+zero_shot,esmc (6B),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.299118,0.188818,0.155224,0.029412\r
+zero_shot,esmc (6B),Q8WTC7_9CNID_Somermeyer_2022,random,-0.034319,-0.022115,0.087138,0.002976\r
+zero_shot,esmc (6B),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,esmc (6B),A0A192B1T2_9HIV1_Haddox_2018,random,0.510740,0.348807,0.283784,0.015873\r
+zero_shot,esmc (6B),A4D664_9INFA_Soh_2019,random,0.044356,0.029849,0.100485,0.048276\r
+zero_shot,esmc (6B),ANCSZ_Hobbs_2022,random,0.563624,0.394023,0.158458,0.021277\r
+zero_shot,esmc (6B),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,esmc (6B),ENV_HV1B9_DuenasDecamp_2016,random,0.398305,0.250729,0.368421,0.000000\r
+zero_shot,esmc (6B),ENV_HV1BR_Haddox_2016,random,0.358339,0.240971,0.216174,0.031008\r
+zero_shot,esmc (6B),PA_I34A1_Wu_2015,random,0.028677,0.018317,0.109890,0.000000\r
+zero_shot,esmc (6B),POLG_CXB3N_Mattenberger_2021,random,0.283160,0.193347,0.162850,0.031646\r
+zero_shot,esmc (6B),POLG_DEN26_Suphatrakul_2023,random,0.265271,0.176427,0.123077,0.011834\r
+zero_shot,esmc (6B),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,esmc (6B),Q2N0S5_9HIV1_Haddox_2018,random,0.535936,0.368526,0.232522,0.015625\r
+zero_shot,esmc (6B),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,esmc (6B),Q837P5_ENTFA_Meier_2023,random,0.474986,0.325208,0.280000,0.000000\r
+zero_shot,esmc (6B),RDRP_I33A0_Li_2023,random,0.280289,0.187905,0.150708,0.024793\r
+zero_shot,esmc (6B),TPOR_HUMAN_Bridgford_2020,random,0.291776,0.198787,0.263158,0.500000\r
+zero_shot,esmc (6B),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.720875,0.503037,0.357843,0.000000\r
+zero_shot,esmc (6B),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.315426,0.224421,0.228070,0.333333\r
+zero_shot,esmc (6B),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.269134,0.183107,0.066667,0.000000\r
+zero_shot,esmc (6B),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.593536,0.421930,0.123288,0.000000\r
+zero_shot,esmc (6B),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.594645,0.425209,0.490272,0.230769\r
+zero_shot,esmc (6B),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.319316,0.216662,0.416107,0.033333\r
+zero_shot,esmc (6B),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.545757,0.390102,0.328358,0.000000\r
+zero_shot,esmc (6B),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.351690,0.245047,0.185484,0.000000\r
+zero_shot,esmc (6B),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.585077,0.402209,0.317460,0.052632\r
+zero_shot,esmc (6B),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.599803,0.410721,0.172414,0.000000\r
+zero_shot,esmc (6B),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.478961,0.334389,0.425641,0.250000\r
+zero_shot,esmc (6B),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.702166,0.491081,0.160377,0.000000\r
+zero_shot,esmc (6B),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.566908,0.393098,0.257732,0.000000\r
+zero_shot,esmc (6B),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.346497,0.230762,0.227626,0.038462\r
+zero_shot,esmc (6B),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.733729,0.532008,0.415094,0.125000\r
+zero_shot,esmc (6B),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.575825,0.381530,0.209790,0.000000\r
+zero_shot,esmc (6B),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.341110,0.215402,0.136691,0.000000\r
+zero_shot,esmc (6B),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.550562,0.377048,0.123288,0.000000\r
+zero_shot,esmc (6B),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.465589,0.317699,0.328502,0.047619\r
+zero_shot,esmc (6B),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.725027,0.515297,0.222222,0.000000\r
+zero_shot,esmc (6B),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.571915,0.372083,0.256757,0.066667\r
+zero_shot,esmc (6B),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.523399,0.357993,0.304795,0.166667\r
+zero_shot,esmc (6B),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.308022,0.206054,0.120301,0.000000\r
+zero_shot,esmc (6B),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.670822,0.478364,0.280702,0.086957\r
+zero_shot,esmc (6B),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.450874,0.295943,0.324242,0.030303\r
+zero_shot,esmc (6B),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.477313,0.320957,0.254902,0.000000\r
+zero_shot,esmc (6B),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.484821,0.332397,0.495868,0.135135\r
+zero_shot,esmc (6B),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.673388,0.466741,0.220264,0.000000\r
+zero_shot,esmc (6B),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.506767,0.362100,0.415842,0.181818\r
+zero_shot,esmc (6B),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.623381,0.445768,0.320988,0.000000\r
+zero_shot,esmc (6B),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.487000,0.335364,0.161905,0.000000\r
+zero_shot,esmc (6B),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.426112,0.297612,0.669052,0.178571\r
+zero_shot,esmc (6B),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.664406,0.475955,0.542056,0.121212\r
+zero_shot,esmc (6B),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.667096,0.477700,0.280822,0.133333\r
+zero_shot,esmc (6B),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.595197,0.415048,0.454545,0.041667\r
+zero_shot,esmc (6B),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.726961,0.534424,0.590625,0.062500\r
+zero_shot,esmc (6B),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.637495,0.459987,0.298077,0.090909\r
+zero_shot,esmc (6B),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.560818,0.373455,0.390625,0.153846\r
+zero_shot,esmc (6B),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.538329,0.365266,0.550360,0.071429\r
+zero_shot,esmc (6B),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.546265,0.374364,0.358079,0.000000\r
+zero_shot,esmc (6B),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.788225,0.581994,0.352564,0.062500\r
+zero_shot,esmc (6B),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.546237,0.375296,0.342424,0.090909\r
+zero_shot,esmc (6B),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.534974,0.374203,0.310127,0.125000\r
+zero_shot,esmc (6B),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.510634,0.350316,0.188976,0.000000\r
+zero_shot,esmc (6B),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.127101,0.098961,0.099010,0.000000\r
+zero_shot,esmc (6B),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.542333,0.364758,0.297189,0.000000\r
+zero_shot,esmc (6B),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.543824,0.386359,0.364780,0.125000\r
+zero_shot,esmc (6B),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.248065,0.166894,0.109375,0.000000\r
+zero_shot,esmc (6B),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.335820,0.221428,0.185792,0.000000\r
+zero_shot,esmc (6B),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.302467,0.207547,0.106870,0.000000\r
+zero_shot,esmc (6B),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.468275,0.321315,0.323944,0.000000\r
+zero_shot,esmc (6B),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.783413,0.566889,0.380711,0.000000\r
+zero_shot,esmc (6B),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.349788,0.240139,0.319672,0.076923\r
+zero_shot,esmc (6B),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.824185,0.610632,0.358491,0.000000\r
+zero_shot,esmc (6B),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.584321,0.396585,0.208861,0.000000\r
+zero_shot,esmc (6B),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.586839,0.397142,0.171233,0.000000\r
+zero_shot,esmc (6B),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.476008,0.340642,0.139535,0.000000\r
+zero_shot,esmc (6B),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.412956,0.285256,0.119565,0.000000\r
+zero_shot,esmc (6B),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.700245,0.510402,0.176871,0.000000\r
+zero_shot,esmc (6B),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.574272,0.410983,0.330097,0.000000\r
+zero_shot,esmc (6B),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.337422,0.222090,0.105263,0.000000\r
+zero_shot,esmc (6B),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.724475,0.526361,0.500000,0.157895\r
+zero_shot,evmutation (site-independent),ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,evmutation (site-independent),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.448129,0.311956,0.278918,0.092593\r
+zero_shot,evmutation (site-independent),AICDA_HUMAN_Gajula_2014_3cycles,random,0.305691,0.208421,0.238095,0.333333\r
+zero_shot,evmutation (site-independent),A0A1I9GEU1_NEIME_Kennouche_2019,random,-0.027671,-0.032054,0.053763,0.100000\r
+zero_shot,evmutation (site-independent),CASP7_HUMAN_Roychowdhury_2020,random,0.531297,0.366407,0.202381,0.058824\r
+zero_shot,evmutation (site-independent),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.265188,0.175510,0.075556,0.000000\r
+zero_shot,evmutation (site-independent),OXDA_RHOTO_Vanella_2023_activity,random,0.231482,0.154180,0.126562,0.000000\r
+zero_shot,evmutation (site-independent),KKA2_KLEPN_Melnikov_2014,random,0.282136,0.185430,0.100806,0.000000\r
+zero_shot,evmutation (site-independent),BLAT_ECOLX_Stiffler_2015,random,0.443195,0.298095,0.198000,0.020000\r
+zero_shot,evmutation (site-independent),RASK_HUMAN_Weng_2022_abundance,random,0.394288,0.267001,0.183705,0.034483\r
+zero_shot,evmutation (site-independent),LYAM1_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,evmutation (site-independent),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,evmutation (site-independent),NUD15_HUMAN_Suiter_2020,random,0.383765,0.241659,0.136842,0.000000\r
+zero_shot,evmutation (site-independent),HXK4_HUMAN_Gersing_2022_activity,random,0.485284,0.330120,0.187865,0.058140\r
+zero_shot,evmutation (site-independent),F7YBW8_MESOW_Ding_2023,random,0.522627,0.359255,0.282472,0.050000\r
+zero_shot,evmutation (site-independent),RPC1_LAMBD_Li_2019_low-expression,random,0.282116,0.183850,0.166667,0.000000\r
+zero_shot,evmutation (site-independent),AMIE_PSEAE_Wrenbeck_2017,random,0.424265,0.279935,0.134831,0.015873\r
+zero_shot,evmutation (site-independent),S22A1_HUMAN_Yee_2023_abundance,random,0.373456,0.234514,0.172273,0.030303\r
+zero_shot,evmutation (site-independent),GLPA_HUMAN_Elazar_2016,random,0.274538,0.164836,0.320000,0.000000\r
+zero_shot,evmutation (site-independent),BLAT_ECOLX_Jacquier_2013,random,0.473220,0.319449,0.171717,0.000000\r
+zero_shot,evmutation (site-independent),DYR_ECOLI_Nguyen_2023,random,0.510474,0.326744,0.205479,0.000000\r
+zero_shot,evmutation (site-independent),RPC1_LAMBD_Li_2019_high-expression,random,0.317465,0.211884,0.222222,0.000000\r
+zero_shot,evmutation (site-independent),TPK1_HUMAN_Weile_2017,random,0.187414,0.124301,0.128527,0.031250\r
+zero_shot,evmutation (site-independent),CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,evmutation (site-independent),MK01_HUMAN_Brenan_2016,random,0.224147,0.146105,0.073421,0.000000\r
+zero_shot,evmutation (site-independent),A0A247D711_LISMN_Stadelmann_2021,random,0.374968,0.330591,0.168675,0.058824\r
+zero_shot,evmutation (site-independent),CALM1_HUMAN_Weile_2017,random,0.103093,0.060936,0.093407,0.000000\r
+zero_shot,evmutation (site-independent),CAPSD_AAV2S_Sinai_2021,random,,,,\r
+zero_shot,evmutation (site-independent),CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,evmutation (site-independent),KCNE1_HUMAN_Muhammad_2023_function,random,0.511933,0.348978,0.112069,0.000000\r
+zero_shot,evmutation (site-independent),F7YBW8_MESOW_Aakre_2015,random,0.019163,0.014277,0.072905,0.000000\r
+zero_shot,evmutation (site-independent),HSP82_YEAST_Flynn_2019,random,0.332496,0.222897,0.119549,0.007519\r
+zero_shot,evmutation (site-independent),RAF1_HUMAN_Zinkus-Boltz_2019,random,,,,\r
+zero_shot,evmutation (site-independent),SC6A4_HUMAN_Young_2021,random,0.490467,0.342069,0.205527,0.017241\r
+zero_shot,evmutation (site-independent),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.381337,0.253259,0.126374,0.000000\r
+zero_shot,evmutation (site-independent),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.332676,0.226826,0.153515,0.057143\r
+zero_shot,evmutation (site-independent),LGK_LIPST_Klesmith_2015,random,0.389569,0.257043,0.186312,0.025316\r
+zero_shot,evmutation (site-independent),D7PM05_CLYGR_Somermeyer_2022,random,0.506946,0.356331,0.248777,0.048780\r
+zero_shot,evmutation (site-independent),SHOC2_HUMAN_Kwon_2022,random,0.191209,0.123619,0.142206,0.009091\r
+zero_shot,evmutation (site-independent),SUMO1_HUMAN_Weile_2017,random,0.551495,0.375284,0.164706,0.000000\r
+zero_shot,evmutation (site-independent),AACC1_PSEAI_Dandage_2018,random,0.232290,0.149649,0.127072,0.000000\r
+zero_shot,evmutation (site-independent),CBS_HUMAN_Sun_2020,random,0.285773,0.205104,0.117729,0.013699\r
+zero_shot,evmutation (site-independent),HSP82_YEAST_Mishra_2016,random,0.436251,0.300254,0.207852,0.022727\r
+zero_shot,evmutation (site-independent),A4_HUMAN_Seuma_2022,random,,,,\r
+zero_shot,evmutation (site-independent),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.469581,0.371980,0.294118,0.000000\r
+zero_shot,evmutation (site-independent),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.477005,0.346705,0.081660,0.000000\r
+zero_shot,evmutation (site-independent),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.475975,0.338125,0.091031,0.000000\r
+zero_shot,evmutation (site-independent),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.562194,0.394499,0.242461,0.016064\r
+zero_shot,evmutation (site-independent),OPSD_HUMAN_Wan_2019,random,0.417284,0.279249,0.176471,0.000000\r
+zero_shot,evmutation (site-independent),PTEN_HUMAN_Mighell_2018,random,0.349632,0.215212,0.107438,0.013699\r
+zero_shot,evmutation (site-independent),CASP3_HUMAN_Roychowdhury_2020,random,0.513841,0.344509,0.216561,0.000000\r
+zero_shot,evmutation (site-independent),ADRB2_HUMAN_Jones_2020,random,0.513539,0.347972,0.124359,0.012821\r
+zero_shot,evmutation (site-independent),SPIKE_SARS2_Starr_2020_binding,random,0.097146,0.010475,0.144357,0.102564\r
+zero_shot,evmutation (site-independent),SRC_HUMAN_Nguyen_2022,random,0.369209,0.246091,0.124629,0.000000\r
+zero_shot,evmutation (site-independent),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.500912,0.380673,0.061580,0.000000\r
+zero_shot,evmutation (site-independent),Q59976_STRSQ_Romero_2015,random,0.572418,0.397884,0.266667,0.066667\r
+zero_shot,evmutation (site-independent),RL40A_YEAST_Roscoe_2014,random,0.443167,0.303803,0.137681,0.000000\r
+zero_shot,evmutation (site-independent),SPIKE_SARS2_Starr_2020_expression,random,-0.022534,-0.050282,0.121053,0.026316\r
+zero_shot,evmutation (site-independent),CAS9_STRP1_Spencer_2017_positive,random,0.074603,0.040416,0.092365,0.012195\r
+zero_shot,evmutation (site-independent),MET_HUMAN_Estevam_2023,random,0.472184,0.314220,0.148148,0.018519\r
+zero_shot,evmutation (site-independent),CP2C9_HUMAN_Amorosi_2021_activity,random,0.562051,0.398079,0.300813,0.000000\r
+zero_shot,evmutation (site-independent),CCDB_ECOLI_Adkar_2012,random,0.434394,0.295715,0.076271,0.000000\r
+zero_shot,evmutation (site-independent),DYR_ECOLI_Thompson_2019,random,0.366690,0.247613,0.118143,0.000000\r
+zero_shot,evmutation (site-independent),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.374557,0.243341,0.121387,0.014286\r
+zero_shot,evmutation (site-independent),UBC9_HUMAN_Weile_2017,random,0.399467,0.266405,0.159533,0.038462\r
+zero_shot,evmutation (site-independent),PPM1D_HUMAN_Miller_2022,random,0.480825,0.333071,0.121673,0.037975\r
+zero_shot,evmutation (site-independent),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.208731,0.112118,0.140625,0.000000\r
+zero_shot,evmutation (site-independent),BLAT_ECOLX_Deng_2012,random,0.280269,0.183651,0.240000,0.040000\r
+zero_shot,evmutation (site-independent),VKOR1_HUMAN_Chiasson_2020_activity,random,0.353637,0.224976,0.171429,0.000000\r
+zero_shot,evmutation (site-independent),PRKN_HUMAN_Clausen_2023,random,0.241489,0.158517,0.194064,0.000000\r
+zero_shot,evmutation (site-independent),RASH_HUMAN_Bandaru_2017,random,0.457082,0.314337,0.162420,0.000000\r
+zero_shot,evmutation (site-independent),DLG4_HUMAN_Faure_2021,random,0.711271,0.505315,0.358166,0.042857\r
+zero_shot,evmutation (site-independent),HEM3_HUMAN_Loggerenberg_2023,random,0.406888,0.283423,0.166960,0.000000\r
+zero_shot,evmutation (site-independent),TADBP_HUMAN_Bolognesi_2019,random,,,,\r
+zero_shot,evmutation (site-independent),MTH3_HAEAE_RockahShmuel_2015,random,0.447798,0.318398,0.191011,0.000000\r
+zero_shot,evmutation (site-independent),PTEN_HUMAN_Matreyek_2021,random,0.224460,0.152579,0.137525,0.000000\r
+zero_shot,evmutation (site-independent),CCDB_ECOLI_Tripathi_2016,random,0.437639,0.373180,0.101796,0.000000\r
+zero_shot,evmutation (site-independent),ESTA_BACSU_Nutschel_2020,random,0.154132,0.105256,0.155963,0.000000\r
+zero_shot,evmutation (site-independent),PAI1_HUMAN_Huttinger_2021,random,0.407801,0.275052,0.216822,0.018519\r
+zero_shot,evmutation (site-independent),UBE4B_MOUSE_Starita_2013,random,0.482505,0.324266,0.166667,0.000000\r
+zero_shot,evmutation (site-independent),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.409864,0.275519,0.204255,0.000000\r
+zero_shot,evmutation (site-independent),HIS7_YEAST_Pokusaeva_2019,random,0.449777,0.329191,0.175374,0.004635\r
+zero_shot,evmutation (site-independent),PPARG_HUMAN_Majithia_2016,random,0.613965,0.444864,0.079332,0.000000\r
+zero_shot,evmutation (site-independent),OXDA_RHOTO_Vanella_2023_expression,random,0.198720,0.127308,0.097489,0.014706\r
+zero_shot,evmutation (site-independent),P53_HUMAN_Kotler_2018,random,0.678790,0.475662,0.323810,0.090909\r
+zero_shot,evmutation (site-independent),R1AB_SARS2_Flynn_2022,random,0.472886,0.376215,0.165794,0.017241\r
+zero_shot,evmutation (site-independent),ACE2_HUMAN_Chan_2020,random,0.257228,0.174671,0.147982,0.043478\r
+zero_shot,evmutation (site-independent),BLAT_ECOLX_Firnberg_2014,random,0.439693,0.307336,0.225470,0.000000\r
+zero_shot,evmutation (site-independent),P84126_THETH_Chan_2017,random,0.354408,0.235973,0.203947,0.000000\r
+zero_shot,evmutation (site-independent),Q6WV12_9MAXI_Somermeyer_2022,random,0.305718,0.202507,0.131805,0.019048\r
+zero_shot,evmutation (site-independent),SERC_HUMAN_Xie_2023,random,0.432893,0.291390,0.151042,0.000000\r
+zero_shot,evmutation (site-independent),NCAP_I34A1_Doud_2015,random,0.309565,0.213415,0.201690,0.042105\r
+zero_shot,evmutation (site-independent),TRPC_SACS2_Chan_2017,random,0.348761,0.236510,0.256579,0.000000\r
+zero_shot,evmutation (site-independent),PABP_YEAST_Melamed_2013,random,0.496909,0.347435,0.221957,0.031746\r
+zero_shot,evmutation (site-independent),GFP_AEQVI_Sarkisyan_2016,random,0.657101,0.452806,0.247680,0.040541\r
+zero_shot,evmutation (site-independent),CCR5_HUMAN_Gill_2023,random,0.393457,0.255001,0.099349,0.000000\r
+zero_shot,evmutation (site-independent),GDIA_HUMAN_Silverstein_2021,random,0.324456,0.208840,0.146552,0.083333\r
+zero_shot,evmutation (site-independent),RL40A_YEAST_Mavor_2016,random,0.349018,0.234422,0.166667,0.000000\r
+zero_shot,evmutation (site-independent),OTC_HUMAN_Lo_2023,random,0.492850,0.352621,0.305732,0.000000\r
+zero_shot,evmutation (site-independent),TAT_HV1BR_Fernandes_2016,random,0.278206,0.196736,0.126582,0.062500\r
+zero_shot,evmutation (site-independent),IF1_ECOLI_Kelsic_2016,random,0.537182,0.363444,0.218978,0.000000\r
+zero_shot,evmutation (site-independent),RNC_ECOLI_Weeks_2023,random,0.448786,0.302232,0.126168,0.000000\r
+zero_shot,evmutation (site-independent),HMDH_HUMAN_Jiang_2019,random,-0.145656,-0.126812,0.172005,0.017751\r
+zero_shot,evmutation (site-independent),KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,evmutation (site-independent),A4GRB6_PSEAI_Chen_2020,random,0.497480,0.329392,0.129741,0.000000\r
+zero_shot,evmutation (site-independent),BRCA1_HUMAN_Findlay_2018,random,0.239630,0.127796,0.119565,0.000000\r
+zero_shot,evmutation (site-independent),Q53Z42_HUMAN_McShan_2019_expression,random,0.294959,0.170767,0.143284,0.117647\r
+zero_shot,evmutation (site-independent),GCN4_YEAST_Staller_2018,random,,,,\r
+zero_shot,evmutation (site-independent),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,evmutation (site-independent),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,evmutation (site-independent),DLG4_RAT_McLaughlin_2012,random,0.460550,0.313695,0.202532,0.000000\r
+zero_shot,evmutation (site-independent),GRB2_HUMAN_Faure_2021,random,0.560166,0.389094,0.372574,0.126183\r
+zero_shot,evmutation (site-independent),MLAC_ECOLI_MacRae_2023,random,0.267082,0.177783,0.072319,0.000000\r
+zero_shot,evmutation (site-independent),SRC_HUMAN_Ahler_2019,random,0.467546,0.317520,0.156805,0.000000\r
+zero_shot,evmutation (site-independent),YAP1_HUMAN_Araya_2012,random,0.446091,0.307175,0.267857,0.039604\r
+zero_shot,evmutation (site-independent),TPMT_HUMAN_Matreyek_2018,random,0.384960,0.239786,0.095890,0.000000\r
+zero_shot,evmutation (site-independent),MSH2_HUMAN_Jia_2020,random,0.418414,0.228788,0.133134,0.029762\r
+zero_shot,evmutation (site-independent),SPG1_STRSG_Olson_2014,random,,,,\r
+zero_shot,evmutation (site-independent),HXK4_HUMAN_Gersing_2023_abundance,random,0.353439,0.239689,0.159524,0.035714\r
+zero_shot,evmutation (site-independent),NRAM_I33A0_Jiang_2016,random,0.502234,0.341526,0.366667,0.000000\r
+zero_shot,evmutation (site-independent),C6KNH7_9INFA_Lee_2018,random,0.410761,0.284818,0.322491,0.046296\r
+zero_shot,evmutation (site-independent),GAL4_YEAST_Kitzman_2015,random,0.414751,0.271053,0.116667,0.000000\r
+zero_shot,evmutation (site-independent),RL40A_YEAST_Roscoe_2013,random,0.377685,0.253998,0.150000,0.000000\r
+zero_shot,evmutation (site-independent),I6TAH8_I68A0_Doud_2015,random,0.313161,0.217746,0.219641,0.063158\r
+zero_shot,evmutation (site-independent),S22A1_HUMAN_Yee_2023_activity,random,0.375150,0.235662,0.158416,0.019802\r
+zero_shot,evmutation (site-independent),MTHR_HUMAN_Weile_2021,random,0.548639,0.348288,0.078589,0.016000\r
+zero_shot,evmutation (site-independent),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.488869,0.340155,0.243328,0.015625\r
+zero_shot,evmutation (site-independent),TRPC_THEMA_Chan_2017,random,0.298067,0.199334,0.177632,0.062500\r
+zero_shot,evmutation (site-independent),REV_HV1H2_Fernandes_2016,random,0.223878,0.154883,0.139535,0.045455\r
+zero_shot,evmutation (site-independent),SCN5A_HUMAN_Glazer_2019,random,0.173257,0.114678,0.130435,0.000000\r
+zero_shot,evmutation (site-independent),ENVZ_ECOLI_Ghose_2023,random,0.189504,0.125711,0.123894,0.000000\r
+zero_shot,evmutation (site-independent),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.424721,0.289293,0.225926,0.037037\r
+zero_shot,evmutation (site-independent),KCNE1_HUMAN_Muhammad_2023_expression,random,0.050993,0.030294,0.068376,0.000000\r
+zero_shot,evmutation (site-independent),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.084248,0.075824,0.135279,0.000000\r
+zero_shot,evmutation (site-independent),SYUA_HUMAN_Newberry_2020,random,0.114401,0.078031,0.020000,0.000000\r
+zero_shot,evmutation (site-independent),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.435738,0.294984,0.125373,0.058824\r
+zero_shot,evmutation (site-independent),Q8WTC7_9CNID_Somermeyer_2022,random,0.279255,0.188484,0.180543,0.083333\r
+zero_shot,evmutation (site-independent),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,evmutation (site-independent),A0A192B1T2_9HIV1_Haddox_2018,random,0.115041,0.024325,0.150238,0.007937\r
+zero_shot,evmutation (site-independent),A4D664_9INFA_Soh_2019,random,0.265237,0.190979,0.156618,0.055172\r
+zero_shot,evmutation (site-independent),ANCSZ_Hobbs_2022,random,0.558876,0.389573,0.162741,0.085106\r
+zero_shot,evmutation (site-independent),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,evmutation (site-independent),ENV_HV1B9_DuenasDecamp_2016,random,0.396420,0.251692,0.342105,0.000000\r
+zero_shot,evmutation (site-independent),ENV_HV1BR_Haddox_2016,random,0.071798,0.006974,0.110420,0.031008\r
+zero_shot,evmutation (site-independent),PA_I34A1_Wu_2015,random,0.281742,0.189332,0.109890,0.000000\r
+zero_shot,evmutation (site-independent),POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,evmutation (site-independent),POLG_DEN26_Suphatrakul_2023,random,0.048959,0.009702,0.119527,0.029586\r
+zero_shot,evmutation (site-independent),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,evmutation (site-independent),Q2N0S5_9HIV1_Haddox_2018,random,0.185192,0.082758,0.155538,0.015625\r
+zero_shot,evmutation (site-independent),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,evmutation (site-independent),Q837P5_ENTFA_Meier_2023,random,0.174259,0.116243,0.066667,0.000000\r
+zero_shot,evmutation (site-independent),RDRP_I33A0_Li_2023,random,0.247955,0.173945,0.163197,0.024793\r
+zero_shot,evmutation (site-independent),TPOR_HUMAN_Bridgford_2020,random,,,,\r
+zero_shot,evmutation (site-independent),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.785737,0.564432,0.313725,0.000000\r
+zero_shot,evmutation (site-independent),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.286757,0.196624,0.087719,0.166667\r
+zero_shot,evmutation (site-independent),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.412307,0.286173,0.141667,0.000000\r
+zero_shot,evmutation (site-independent),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.320262,0.256443,0.191781,0.000000\r
+zero_shot,evmutation (site-independent),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.700224,0.494485,0.525292,0.115385\r
+zero_shot,evmutation (site-independent),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.404580,0.223599,0.372483,0.066667\r
+zero_shot,evmutation (site-independent),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.292120,0.186551,0.149254,0.000000\r
+zero_shot,evmutation (site-independent),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.439440,0.313432,0.185484,0.230769\r
+zero_shot,evmutation (site-independent),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.456455,0.309478,0.216931,0.000000\r
+zero_shot,evmutation (site-independent),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.521885,0.353320,0.142857,0.000000\r
+zero_shot,evmutation (site-independent),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.319684,0.176344,0.205128,0.050000\r
+zero_shot,evmutation (site-independent),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.786164,0.573409,0.386792,0.090909\r
+zero_shot,evmutation (site-independent),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.542535,0.402815,0.443299,0.300000\r
+zero_shot,evmutation (site-independent),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.502266,0.340903,0.498054,0.173077\r
+zero_shot,evmutation (site-independent),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.681365,0.479392,0.295597,0.250000\r
+zero_shot,evmutation (site-independent),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.550643,0.389798,0.314685,0.000000\r
+zero_shot,evmutation (site-independent),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.512768,0.344870,0.294964,0.000000\r
+zero_shot,evmutation (site-independent),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.500007,0.354190,0.157534,0.066667\r
+zero_shot,evmutation (site-independent),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.167379,0.110774,0.207729,0.047619\r
+zero_shot,evmutation (site-independent),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.689823,0.497358,0.251208,0.047619\r
+zero_shot,evmutation (site-independent),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.573373,0.396537,0.277027,0.066667\r
+zero_shot,evmutation (site-independent),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.504878,0.346176,0.226027,0.166667\r
+zero_shot,evmutation (site-independent),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.395476,0.260234,0.135338,0.000000\r
+zero_shot,evmutation (site-independent),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.556119,0.353144,0.267544,0.043478\r
+zero_shot,evmutation (site-independent),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.527624,0.367783,0.390909,0.090909\r
+zero_shot,evmutation (site-independent),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.599177,0.429898,0.303922,0.181818\r
+zero_shot,evmutation (site-independent),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.409612,0.273604,0.190083,0.054054\r
+zero_shot,evmutation (site-independent),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.812422,0.600182,0.378855,0.043478\r
+zero_shot,evmutation (site-independent),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.382167,0.278581,0.267327,0.090909\r
+zero_shot,evmutation (site-independent),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.693083,0.516579,0.345679,0.333333\r
+zero_shot,evmutation (site-independent),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.408140,0.273666,0.085714,0.000000\r
+zero_shot,evmutation (site-independent),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.327051,0.209227,0.656530,0.000000\r
+zero_shot,evmutation (site-independent),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.601976,0.418346,0.252336,0.060606\r
+zero_shot,evmutation (site-independent),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.725722,0.521679,0.267123,0.200000\r
+zero_shot,evmutation (site-independent),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.651015,0.448019,0.471861,0.041667\r
+zero_shot,evmutation (site-independent),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.651573,0.466572,0.409375,0.093750\r
+zero_shot,evmutation (site-independent),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.510410,0.371492,0.240385,0.181818\r
+zero_shot,evmutation (site-independent),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.556456,0.391028,0.351562,0.230769\r
+zero_shot,evmutation (site-independent),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.706585,0.442403,0.528777,0.071429\r
+zero_shot,evmutation (site-independent),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.691223,0.496456,0.484716,0.086957\r
+zero_shot,evmutation (site-independent),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.725680,0.521420,0.307692,0.000000\r
+zero_shot,evmutation (site-independent),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.349182,0.238473,0.257576,0.121212\r
+zero_shot,evmutation (site-independent),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.467983,0.321661,0.303797,0.062500\r
+zero_shot,evmutation (site-independent),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.444497,0.299190,0.220472,0.000000\r
+zero_shot,evmutation (site-independent),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.275984,0.202929,0.178218,0.000000\r
+zero_shot,evmutation (site-independent),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.527831,0.367911,0.401606,0.000000\r
+zero_shot,evmutation (site-independent),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.446160,0.310273,0.251572,0.062500\r
+zero_shot,evmutation (site-independent),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.517412,0.360265,0.296875,0.142857\r
+zero_shot,evmutation (site-independent),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.495230,0.336809,0.316940,0.105263\r
+zero_shot,evmutation (site-independent),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.331585,0.232774,0.152672,0.071429\r
+zero_shot,evmutation (site-independent),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.582621,0.428530,0.394366,0.000000\r
+zero_shot,evmutation (site-independent),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.781446,0.561058,0.314721,0.000000\r
+zero_shot,evmutation (site-independent),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.271327,0.211047,0.106557,0.076923\r
+zero_shot,evmutation (site-independent),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.711555,0.498041,0.254717,0.045455\r
+zero_shot,evmutation (site-independent),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.498686,0.409380,0.202532,0.000000\r
+zero_shot,evmutation (site-independent),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.501261,0.434760,0.184932,0.000000\r
+zero_shot,evmutation (site-independent),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.418415,0.303366,0.201550,0.076923\r
+zero_shot,evmutation (site-independent),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.668714,0.476756,0.195652,0.200000\r
+zero_shot,evmutation (site-independent),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.603798,0.438893,0.129252,0.000000\r
+zero_shot,evmutation (site-independent),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.326580,0.239933,0.213592,0.090909\r
+zero_shot,evmutation (site-independent),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.163496,0.112685,0.195489,0.285714\r
+zero_shot,evmutation (site-independent),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.604693,0.464218,0.305263,0.052632\r
+zero_shot,evmutation (couplings),ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,evmutation (couplings),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.500658,0.344659,0.319030,0.092593\r
+zero_shot,evmutation (couplings),AICDA_HUMAN_Gajula_2014_3cycles,random,0.406906,0.275957,0.238095,0.000000\r
+zero_shot,evmutation (couplings),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.001747,-0.005628,0.118280,0.000000\r
+zero_shot,evmutation (couplings),CASP7_HUMAN_Roychowdhury_2020,random,0.585889,0.401941,0.125000,0.000000\r
+zero_shot,evmutation (couplings),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.299313,0.199562,0.133333,0.000000\r
+zero_shot,evmutation (couplings),OXDA_RHOTO_Vanella_2023_activity,random,0.309643,0.209154,0.176563,0.015625\r
+zero_shot,evmutation (couplings),KKA2_KLEPN_Melnikov_2014,random,0.520451,0.355950,0.173387,0.000000\r
+zero_shot,evmutation (couplings),BLAT_ECOLX_Stiffler_2015,random,0.590538,0.410949,0.148000,0.040000\r
+zero_shot,evmutation (couplings),RASK_HUMAN_Weng_2022_abundance,random,0.350210,0.238273,0.142583,0.080460\r
+zero_shot,evmutation (couplings),LYAM1_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,evmutation (couplings),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,evmutation (couplings),NUD15_HUMAN_Suiter_2020,random,0.525298,0.346938,0.192982,0.000000\r
+zero_shot,evmutation (couplings),HXK4_HUMAN_Gersing_2022_activity,random,0.507109,0.345011,0.158693,0.023256\r
+zero_shot,evmutation (couplings),F7YBW8_MESOW_Ding_2023,random,0.541611,0.372529,0.271122,0.012500\r
+zero_shot,evmutation (couplings),RPC1_LAMBD_Li_2019_low-expression,random,0.377539,0.255059,0.138889,0.000000\r
+zero_shot,evmutation (couplings),AMIE_PSEAE_Wrenbeck_2017,random,0.562595,0.397678,0.162119,0.000000\r
+zero_shot,evmutation (couplings),S22A1_HUMAN_Yee_2023_abundance,random,0.323941,0.193317,0.100917,0.020202\r
+zero_shot,evmutation (couplings),GLPA_HUMAN_Elazar_2016,random,0.231594,0.144698,0.160000,0.000000\r
+zero_shot,evmutation (couplings),BLAT_ECOLX_Jacquier_2013,random,0.602847,0.438039,0.222222,0.000000\r
+zero_shot,evmutation (couplings),DYR_ECOLI_Nguyen_2023,random,0.518363,0.295522,0.054795,0.000000\r
+zero_shot,evmutation (couplings),RPC1_LAMBD_Li_2019_high-expression,random,0.396887,0.270069,0.166667,0.000000\r
+zero_shot,evmutation (couplings),TPK1_HUMAN_Weile_2017,random,0.203498,0.129757,0.106583,0.000000\r
+zero_shot,evmutation (couplings),CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,evmutation (couplings),MK01_HUMAN_Brenan_2016,random,0.251052,0.171742,0.173275,0.014493\r
+zero_shot,evmutation (couplings),A0A247D711_LISMN_Stadelmann_2021,random,0.367125,0.329794,0.180723,0.000000\r
+zero_shot,evmutation (couplings),CALM1_HUMAN_Weile_2017,random,0.162309,0.097518,0.082418,0.000000\r
+zero_shot,evmutation (couplings),CAPSD_AAV2S_Sinai_2021,random,,,,\r
+zero_shot,evmutation (couplings),CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,evmutation (couplings),KCNE1_HUMAN_Muhammad_2023_function,random,0.555289,0.376772,0.107759,0.041667\r
+zero_shot,evmutation (couplings),F7YBW8_MESOW_Aakre_2015,random,0.450739,0.307260,0.673558,0.597826\r
+zero_shot,evmutation (couplings),HSP82_YEAST_Flynn_2019,random,0.394683,0.265769,0.095489,0.097744\r
+zero_shot,evmutation (couplings),RAF1_HUMAN_Zinkus-Boltz_2019,random,,,,\r
+zero_shot,evmutation (couplings),SC6A4_HUMAN_Young_2021,random,0.500989,0.352852,0.221071,0.017241\r
+zero_shot,evmutation (couplings),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.390840,0.261745,0.085165,0.000000\r
+zero_shot,evmutation (couplings),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.368846,0.249815,0.160689,0.000000\r
+zero_shot,evmutation (couplings),LGK_LIPST_Klesmith_2015,random,0.504282,0.340551,0.294043,0.075949\r
+zero_shot,evmutation (couplings),D7PM05_CLYGR_Somermeyer_2022,random,0.576874,0.411518,0.293230,0.004065\r
+zero_shot,evmutation (couplings),SHOC2_HUMAN_Kwon_2022,random,0.256008,0.152639,0.125798,0.027273\r
+zero_shot,evmutation (couplings),SUMO1_HUMAN_Weile_2017,random,0.444061,0.304875,0.111765,0.000000\r
+zero_shot,evmutation (couplings),AACC1_PSEAI_Dandage_2018,random,0.397579,0.265138,0.204420,0.000000\r
+zero_shot,evmutation (couplings),CBS_HUMAN_Sun_2020,random,0.363201,0.257562,0.113573,0.068493\r
+zero_shot,evmutation (couplings),HSP82_YEAST_Mishra_2016,random,0.498783,0.344792,0.230947,0.000000\r
+zero_shot,evmutation (couplings),A4_HUMAN_Seuma_2022,random,,,,\r
+zero_shot,evmutation (couplings),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.265689,0.080826,0.294118,0.000000\r
+zero_shot,evmutation (couplings),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.500695,0.371008,0.074967,0.000000\r
+zero_shot,evmutation (couplings),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.487035,0.352171,0.097724,0.000000\r
+zero_shot,evmutation (couplings),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.573646,0.400991,0.255730,0.112450\r
+zero_shot,evmutation (couplings),OPSD_HUMAN_Wan_2019,random,0.379061,0.266477,0.176471,0.000000\r
+zero_shot,evmutation (couplings),PTEN_HUMAN_Mighell_2018,random,0.371141,0.214691,0.088154,0.068493\r
+zero_shot,evmutation (couplings),CASP3_HUMAN_Roychowdhury_2020,random,0.520133,0.347199,0.108280,0.062500\r
+zero_shot,evmutation (couplings),ADRB2_HUMAN_Jones_2020,random,0.531477,0.371343,0.184615,0.000000\r
+zero_shot,evmutation (couplings),SPIKE_SARS2_Starr_2020_binding,random,0.080393,-0.014641,0.160105,0.051282\r
+zero_shot,evmutation (couplings),SRC_HUMAN_Nguyen_2022,random,0.398431,0.269109,0.071217,0.000000\r
+zero_shot,evmutation (couplings),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.531381,0.408835,0.070950,0.000000\r
+zero_shot,evmutation (couplings),Q59976_STRSQ_Romero_2015,random,0.660357,0.470737,0.253333,0.033333\r
+zero_shot,evmutation (couplings),RL40A_YEAST_Roscoe_2014,random,0.337778,0.228761,0.108696,0.000000\r
+zero_shot,evmutation (couplings),SPIKE_SARS2_Starr_2020_expression,random,-0.002042,-0.064023,0.147368,0.000000\r
+zero_shot,evmutation (couplings),CAS9_STRP1_Spencer_2017_positive,random,0.074566,0.036376,0.093596,0.012195\r
+zero_shot,evmutation (couplings),MET_HUMAN_Estevam_2023,random,0.559712,0.378268,0.175926,0.018519\r
+zero_shot,evmutation (couplings),CP2C9_HUMAN_Amorosi_2021_activity,random,0.567314,0.400985,0.256911,0.112903\r
+zero_shot,evmutation (couplings),CCDB_ECOLI_Adkar_2012,random,0.391411,0.254416,0.067797,0.000000\r
+zero_shot,evmutation (couplings),DYR_ECOLI_Thompson_2019,random,0.455588,0.307704,0.126582,0.000000\r
+zero_shot,evmutation (couplings),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.324121,0.210330,0.161850,0.014286\r
+zero_shot,evmutation (couplings),UBC9_HUMAN_Weile_2017,random,0.454401,0.304290,0.128405,0.000000\r
+zero_shot,evmutation (couplings),PPM1D_HUMAN_Miller_2022,random,0.521932,0.365038,0.153359,0.025316\r
+zero_shot,evmutation (couplings),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.203292,0.094209,0.156250,0.000000\r
+zero_shot,evmutation (couplings),BLAT_ECOLX_Deng_2012,random,0.406367,0.265079,0.130000,0.120000\r
+zero_shot,evmutation (couplings),VKOR1_HUMAN_Chiasson_2020_activity,random,0.376466,0.251859,0.071429,0.000000\r
+zero_shot,evmutation (couplings),PRKN_HUMAN_Clausen_2023,random,0.241939,0.126301,0.176941,0.000000\r
+zero_shot,evmutation (couplings),RASH_HUMAN_Bandaru_2017,random,0.386954,0.260600,0.063694,0.000000\r
+zero_shot,evmutation (couplings),DLG4_HUMAN_Faure_2021,random,0.568682,0.397590,0.338109,0.057143\r
+zero_shot,evmutation (couplings),HEM3_HUMAN_Loggerenberg_2023,random,0.392432,0.274724,0.182777,0.000000\r
+zero_shot,evmutation (couplings),TADBP_HUMAN_Bolognesi_2019,random,,,,\r
+zero_shot,evmutation (couplings),MTH3_HAEAE_RockahShmuel_2015,random,0.673742,0.487439,0.320225,0.055556\r
+zero_shot,evmutation (couplings),PTEN_HUMAN_Matreyek_2021,random,0.239602,0.144769,0.119843,0.039216\r
+zero_shot,evmutation (couplings),CCDB_ECOLI_Tripathi_2016,random,0.436759,0.373527,0.089820,0.000000\r
+zero_shot,evmutation (couplings),ESTA_BACSU_Nutschel_2020,random,0.173760,0.107763,0.110092,0.000000\r
+zero_shot,evmutation (couplings),PAI1_HUMAN_Huttinger_2021,random,0.376711,0.253676,0.205607,0.000000\r
+zero_shot,evmutation (couplings),UBE4B_MOUSE_Starita_2013,random,0.482055,0.338120,0.100000,0.000000\r
+zero_shot,evmutation (couplings),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.439301,0.297427,0.221277,0.000000\r
+zero_shot,evmutation (couplings),HIS7_YEAST_Pokusaeva_2019,random,0.501418,0.366505,0.201455,0.015316\r
+zero_shot,evmutation (couplings),PPARG_HUMAN_Majithia_2016,random,0.699381,0.556009,0.347599,0.010417\r
+zero_shot,evmutation (couplings),OXDA_RHOTO_Vanella_2023_expression,random,0.193622,0.133597,0.158050,0.029412\r
+zero_shot,evmutation (couplings),P53_HUMAN_Kotler_2018,random,0.611457,0.422948,0.228571,0.000000\r
+zero_shot,evmutation (couplings),R1AB_SARS2_Flynn_2022,random,0.516625,0.407192,0.181501,0.051724\r
+zero_shot,evmutation (couplings),ACE2_HUMAN_Chan_2020,random,0.233015,0.156382,0.103139,0.000000\r
+zero_shot,evmutation (couplings),BLAT_ECOLX_Firnberg_2014,random,0.593510,0.416929,0.139875,0.020833\r
+zero_shot,evmutation (couplings),P84126_THETH_Chan_2017,random,0.465728,0.308766,0.105263,0.062500\r
+zero_shot,evmutation (couplings),Q6WV12_9MAXI_Somermeyer_2022,random,0.392576,0.268577,0.219357,0.079365\r
+zero_shot,evmutation (couplings),SERC_HUMAN_Xie_2023,random,0.470037,0.319887,0.140625,0.100000\r
+zero_shot,evmutation (couplings),NCAP_I34A1_Doud_2015,random,0.323899,0.219568,0.223865,0.052632\r
+zero_shot,evmutation (couplings),TRPC_SACS2_Chan_2017,random,0.419216,0.286154,0.138158,0.000000\r
+zero_shot,evmutation (couplings),PABP_YEAST_Melamed_2013,random,0.563516,0.397871,0.252718,0.018519\r
+zero_shot,evmutation (couplings),GFP_AEQVI_Sarkisyan_2016,random,0.696444,0.487516,0.303944,0.054054\r
+zero_shot,evmutation (couplings),CCR5_HUMAN_Gill_2023,random,0.381784,0.260274,0.229642,0.016129\r
+zero_shot,evmutation (couplings),GDIA_HUMAN_Silverstein_2021,random,0.309855,0.186479,0.120690,0.000000\r
+zero_shot,evmutation (couplings),RL40A_YEAST_Mavor_2016,random,0.361037,0.240872,0.174603,0.000000\r
+zero_shot,evmutation (couplings),OTC_HUMAN_Lo_2023,random,0.534753,0.384073,0.242038,0.000000\r
+zero_shot,evmutation (couplings),TAT_HV1BR_Fernandes_2016,random,0.239260,0.151140,0.139241,0.062500\r
+zero_shot,evmutation (couplings),IF1_ECOLI_Kelsic_2016,random,0.551849,0.379810,0.226277,0.000000\r
+zero_shot,evmutation (couplings),RNC_ECOLI_Weeks_2023,random,0.485312,0.330061,0.081776,0.000000\r
+zero_shot,evmutation (couplings),HMDH_HUMAN_Jiang_2019,random,-0.152375,-0.164082,0.168446,0.017751\r
+zero_shot,evmutation (couplings),KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,evmutation (couplings),A4GRB6_PSEAI_Chen_2020,random,0.564154,0.380178,0.205589,0.019608\r
+zero_shot,evmutation (couplings),BRCA1_HUMAN_Findlay_2018,random,0.191570,0.084589,0.152174,0.000000\r
+zero_shot,evmutation (couplings),Q53Z42_HUMAN_McShan_2019_expression,random,0.306355,0.159279,0.080597,0.058824\r
+zero_shot,evmutation (couplings),GCN4_YEAST_Staller_2018,random,,,,\r
+zero_shot,evmutation (couplings),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,evmutation (couplings),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,evmutation (couplings),DLG4_RAT_McLaughlin_2012,random,0.511800,0.348840,0.227848,0.250000\r
+zero_shot,evmutation (couplings),GRB2_HUMAN_Faure_2021,random,0.573355,0.400486,0.359792,0.056782\r
+zero_shot,evmutation (couplings),MLAC_ECOLI_MacRae_2023,random,0.384544,0.262155,0.147132,0.000000\r
+zero_shot,evmutation (couplings),SRC_HUMAN_Ahler_2019,random,0.473410,0.321833,0.079882,0.000000\r
+zero_shot,evmutation (couplings),YAP1_HUMAN_Araya_2012,random,0.259318,0.173919,0.126984,0.000000\r
+zero_shot,evmutation (couplings),TPMT_HUMAN_Matreyek_2018,random,0.432423,0.279198,0.136986,0.000000\r
+zero_shot,evmutation (couplings),MSH2_HUMAN_Jia_2020,random,0.455426,0.262372,0.143881,0.047619\r
+zero_shot,evmutation (couplings),SPG1_STRSG_Olson_2014,random,,,,\r
+zero_shot,evmutation (couplings),HXK4_HUMAN_Gersing_2023_abundance,random,0.348689,0.236245,0.178571,0.035714\r
+zero_shot,evmutation (couplings),NRAM_I33A0_Jiang_2016,random,0.528970,0.367850,0.533333,0.000000\r
+zero_shot,evmutation (couplings),C6KNH7_9INFA_Lee_2018,random,0.463128,0.320305,0.355019,0.083333\r
+zero_shot,evmutation (couplings),GAL4_YEAST_Kitzman_2015,random,0.536328,0.358248,0.125000,0.000000\r
+zero_shot,evmutation (couplings),RL40A_YEAST_Roscoe_2013,random,0.402492,0.268963,0.233333,0.000000\r
+zero_shot,evmutation (couplings),I6TAH8_I68A0_Doud_2015,random,0.334739,0.228435,0.243928,0.073684\r
+zero_shot,evmutation (couplings),S22A1_HUMAN_Yee_2023_activity,random,0.371111,0.233943,0.127723,0.009901\r
+zero_shot,evmutation (couplings),MTHR_HUMAN_Weile_2021,random,0.583294,0.384635,0.077787,0.000000\r
+zero_shot,evmutation (couplings),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.517110,0.362548,0.193093,0.015625\r
+zero_shot,evmutation (couplings),TRPC_THEMA_Chan_2017,random,0.384344,0.251061,0.131579,0.062500\r
+zero_shot,evmutation (couplings),REV_HV1H2_Fernandes_2016,random,0.196541,0.129676,0.130233,0.000000\r
+zero_shot,evmutation (couplings),SCN5A_HUMAN_Glazer_2019,random,0.120297,0.084156,0.130435,0.000000\r
+zero_shot,evmutation (couplings),ENVZ_ECOLI_Ghose_2023,random,0.158768,0.103162,0.061947,0.000000\r
+zero_shot,evmutation (couplings),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.414628,0.276607,0.122222,0.000000\r
+zero_shot,evmutation (couplings),KCNE1_HUMAN_Muhammad_2023_expression,random,0.020243,0.011287,0.059829,0.000000\r
+zero_shot,evmutation (couplings),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.088417,0.059984,0.066313,0.000000\r
+zero_shot,evmutation (couplings),SYUA_HUMAN_Newberry_2020,random,0.107366,0.068820,0.012000,0.000000\r
+zero_shot,evmutation (couplings),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.438746,0.293779,0.089552,0.029412\r
+zero_shot,evmutation (couplings),Q8WTC7_9CNID_Somermeyer_2022,random,0.373100,0.256143,0.206506,0.023810\r
+zero_shot,evmutation (couplings),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,evmutation (couplings),A0A192B1T2_9HIV1_Haddox_2018,random,0.110915,0.014255,0.125596,0.000000\r
+zero_shot,evmutation (couplings),A4D664_9INFA_Soh_2019,random,0.338037,0.229819,0.188496,0.027586\r
+zero_shot,evmutation (couplings),ANCSZ_Hobbs_2022,random,0.455575,0.311395,0.190578,0.042553\r
+zero_shot,evmutation (couplings),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,evmutation (couplings),ENV_HV1B9_DuenasDecamp_2016,random,0.401868,0.264856,0.394737,0.000000\r
+zero_shot,evmutation (couplings),ENV_HV1BR_Haddox_2016,random,0.057789,-0.000171,0.110420,0.015504\r
+zero_shot,evmutation (couplings),PA_I34A1_Wu_2015,random,0.410452,0.278008,0.203297,0.052632\r
+zero_shot,evmutation (couplings),POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,evmutation (couplings),POLG_DEN26_Suphatrakul_2023,random,0.050128,-0.022716,0.098817,0.029586\r
+zero_shot,evmutation (couplings),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,evmutation (couplings),Q2N0S5_9HIV1_Haddox_2018,random,0.182300,0.075457,0.141398,0.007812\r
+zero_shot,evmutation (couplings),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,evmutation (couplings),Q837P5_ENTFA_Meier_2023,random,0.431775,0.295029,0.253333,0.000000\r
+zero_shot,evmutation (couplings),RDRP_I33A0_Li_2023,random,0.375406,0.254782,0.287261,0.090909\r
+zero_shot,evmutation (couplings),TPOR_HUMAN_Bridgford_2020,random,,,,\r
+zero_shot,evmutation (couplings),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.752577,0.533957,0.313725,0.190476\r
+zero_shot,evmutation (couplings),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.239938,0.184732,0.271930,0.083333\r
+zero_shot,evmutation (couplings),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.315126,0.220207,0.066667,0.000000\r
+zero_shot,evmutation (couplings),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.306851,0.247217,0.178082,0.000000\r
+zero_shot,evmutation (couplings),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.640203,0.432719,0.498054,0.000000\r
+zero_shot,evmutation (couplings),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.420015,0.232601,0.402685,0.000000\r
+zero_shot,evmutation (couplings),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.293677,0.190114,0.156716,0.000000\r
+zero_shot,evmutation (couplings),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.360683,0.251126,0.153226,0.000000\r
+zero_shot,evmutation (couplings),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.453087,0.303422,0.264550,0.052632\r
+zero_shot,evmutation (couplings),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.642305,0.447824,0.152709,0.000000\r
+zero_shot,evmutation (couplings),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.336644,0.184241,0.205128,0.050000\r
+zero_shot,evmutation (couplings),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.699605,0.489504,0.132075,0.000000\r
+zero_shot,evmutation (couplings),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.465298,0.317170,0.092784,0.000000\r
+zero_shot,evmutation (couplings),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.492667,0.325524,0.511673,0.134615\r
+zero_shot,evmutation (couplings),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.659428,0.457527,0.276730,0.187500\r
+zero_shot,evmutation (couplings),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.601007,0.415449,0.307692,0.000000\r
+zero_shot,evmutation (couplings),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.433592,0.276889,0.215827,0.000000\r
+zero_shot,evmutation (couplings),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.575460,0.386266,0.191781,0.000000\r
+zero_shot,evmutation (couplings),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.176476,0.093145,0.149758,0.000000\r
+zero_shot,evmutation (couplings),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.726778,0.524218,0.198068,0.047619\r
+zero_shot,evmutation (couplings),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.503966,0.328344,0.222973,0.066667\r
+zero_shot,evmutation (couplings),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.431331,0.294944,0.287671,0.033333\r
+zero_shot,evmutation (couplings),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.444768,0.306668,0.218045,0.142857\r
+zero_shot,evmutation (couplings),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.602763,0.395826,0.289474,0.000000\r
+zero_shot,evmutation (couplings),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.485118,0.325988,0.372727,0.000000\r
+zero_shot,evmutation (couplings),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.489060,0.326866,0.058824,0.090909\r
+zero_shot,evmutation (couplings),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.468212,0.319741,0.443526,0.054054\r
+zero_shot,evmutation (couplings),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.814424,0.605927,0.303965,0.043478\r
+zero_shot,evmutation (couplings),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.344383,0.250775,0.287129,0.090909\r
+zero_shot,evmutation (couplings),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.679069,0.494942,0.111111,0.000000\r
+zero_shot,evmutation (couplings),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.408146,0.288033,0.076190,0.000000\r
+zero_shot,evmutation (couplings),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.402624,0.276734,0.606440,0.142857\r
+zero_shot,evmutation (couplings),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.582645,0.412189,0.330218,0.030303\r
+zero_shot,evmutation (couplings),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.725909,0.521573,0.280822,0.133333\r
+zero_shot,evmutation (couplings),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.636562,0.440235,0.450216,0.041667\r
+zero_shot,evmutation (couplings),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.749576,0.555645,0.503125,0.031250\r
+zero_shot,evmutation (couplings),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.508281,0.357072,0.201923,0.000000\r
+zero_shot,evmutation (couplings),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.536239,0.360383,0.390625,0.153846\r
+zero_shot,evmutation (couplings),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.678905,0.428906,0.543165,0.000000\r
+zero_shot,evmutation (couplings),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.676677,0.481897,0.475983,0.043478\r
+zero_shot,evmutation (couplings),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.693554,0.501120,0.371795,0.000000\r
+zero_shot,evmutation (couplings),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.408091,0.276470,0.169697,0.090909\r
+zero_shot,evmutation (couplings),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.510907,0.348443,0.272152,0.062500\r
+zero_shot,evmutation (couplings),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.481007,0.332939,0.149606,0.000000\r
+zero_shot,evmutation (couplings),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.299426,0.223227,0.118812,0.000000\r
+zero_shot,evmutation (couplings),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.606417,0.422349,0.357430,0.040000\r
+zero_shot,evmutation (couplings),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.504463,0.340380,0.314465,0.125000\r
+zero_shot,evmutation (couplings),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.320078,0.215374,0.015625,0.000000\r
+zero_shot,evmutation (couplings),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.529861,0.352236,0.284153,0.000000\r
+zero_shot,evmutation (couplings),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.321210,0.219304,0.083969,0.000000\r
+zero_shot,evmutation (couplings),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.559084,0.407274,0.338028,0.000000\r
+zero_shot,evmutation (couplings),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.779877,0.560728,0.365482,0.000000\r
+zero_shot,evmutation (couplings),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.265074,0.204736,0.090164,0.000000\r
+zero_shot,evmutation (couplings),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.747076,0.529412,0.245283,0.000000\r
+zero_shot,evmutation (couplings),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.491622,0.388953,0.183544,0.062500\r
+zero_shot,evmutation (couplings),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.516613,0.428866,0.246575,0.000000\r
+zero_shot,evmutation (couplings),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.456583,0.328367,0.155039,0.000000\r
+zero_shot,evmutation (couplings),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.615543,0.451864,0.130435,0.100000\r
+zero_shot,evmutation (couplings),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.633167,0.474522,0.129252,0.000000\r
+zero_shot,evmutation (couplings),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.302936,0.219654,0.213592,0.000000\r
+zero_shot,evmutation (couplings),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.255891,0.168035,0.112782,0.000000\r
+zero_shot,evmutation (couplings),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.604891,0.430372,0.331579,0.052632\r
+zero_shot,eve,ERBB2_HUMAN_Elazar_2016,random,0.256142,0.173263,0.151515,0.000000\r
+zero_shot,eve,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.487595,0.332546,0.291045,0.064815\r
+zero_shot,eve,AICDA_HUMAN_Gajula_2014_3cycles,random,0.448190,0.303458,0.285714,0.000000\r
+zero_shot,eve,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.034879,0.022059,0.086022,0.000000\r
+zero_shot,eve,CASP7_HUMAN_Roychowdhury_2020,random,0.587266,0.405135,0.244048,0.058824\r
+zero_shot,eve,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.342170,0.229226,0.136364,0.000000\r
+zero_shot,eve,OXDA_RHOTO_Vanella_2023_activity,random,0.306806,0.207715,0.192188,0.000000\r
+zero_shot,eve,KKA2_KLEPN_Melnikov_2014,random,0.582142,0.401532,0.195565,0.020000\r
+zero_shot,eve,BLAT_ECOLX_Stiffler_2015,random,0.723580,0.524450,0.390000,0.040000\r
+zero_shot,eve,RASK_HUMAN_Weng_2022_abundance,random,0.338024,0.231321,0.169166,0.011494\r
+zero_shot,eve,LYAM1_HUMAN_Elazar_2016,random,0.354407,0.235946,0.138889,0.000000\r
+zero_shot,eve,NPC1_HUMAN_Erwood_2022_RPE1,random,0.702189,0.513569,0.714286,0.000000\r
+zero_shot,eve,NUD15_HUMAN_Suiter_2020,random,0.538210,0.370461,0.249123,0.068966\r
+zero_shot,eve,HXK4_HUMAN_Gersing_2022_activity,random,0.464855,0.315066,0.149358,0.023256\r
+zero_shot,eve,F7YBW8_MESOW_Ding_2023,random,0.561881,0.386994,0.279040,0.000000\r
+zero_shot,eve,RPC1_LAMBD_Li_2019_low-expression,random,0.461281,0.316304,0.250000,0.000000\r
+zero_shot,eve,AMIE_PSEAE_Wrenbeck_2017,random,0.415904,0.292461,0.126806,0.015873\r
+zero_shot,eve,S22A1_HUMAN_Yee_2023_abundance,random,0.580741,0.402921,0.257900,0.020202\r
+zero_shot,eve,GLPA_HUMAN_Elazar_2016,random,0.219874,0.148812,0.360000,0.000000\r
+zero_shot,eve,BLAT_ECOLX_Jacquier_2013,random,0.712969,0.544534,0.323232,0.000000\r
+zero_shot,eve,DYR_ECOLI_Nguyen_2023,random,0.535493,0.304595,0.075342,0.000000\r
+zero_shot,eve,RPC1_LAMBD_Li_2019_high-expression,random,0.465883,0.311648,0.138889,0.000000\r
+zero_shot,eve,TPK1_HUMAN_Weile_2017,random,0.233701,0.156160,0.122257,0.000000\r
+zero_shot,eve,CAR11_HUMAN_Meitlis_2020_lof,random,0.402404,0.265381,0.083333,0.000000\r
+zero_shot,eve,MK01_HUMAN_Brenan_2016,random,0.222621,0.149353,0.102790,0.000000\r
+zero_shot,eve,A0A247D711_LISMN_Stadelmann_2021,random,0.459183,0.312637,0.156627,0.058824\r
+zero_shot,eve,CALM1_HUMAN_Weile_2017,random,0.238460,0.160370,0.060440,0.000000\r
+zero_shot,eve,CAPSD_AAV2S_Sinai_2021,random,0.514143,0.353297,0.293645,0.042453\r
+zero_shot,eve,CAR11_HUMAN_Meitlis_2020_gof,random,0.231565,0.150815,0.063025,0.000000\r
+zero_shot,eve,KCNE1_HUMAN_Muhammad_2023_function,random,0.551022,0.381037,0.215517,0.083333\r
+zero_shot,eve,F7YBW8_MESOW_Aakre_2015,random,0.440691,0.298844,0.656079,0.521739\r
+zero_shot,eve,HSP82_YEAST_Flynn_2019,random,0.385038,0.261016,0.103085,0.015038\r
+zero_shot,eve,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.400248,0.280906,0.200000,0.000000\r
+zero_shot,eve,SC6A4_HUMAN_Young_2021,random,0.496727,0.338923,0.184801,0.025862\r
+zero_shot,eve,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.413174,0.276999,0.090659,0.000000\r
+zero_shot,eve,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.330801,0.219597,0.150646,0.028571\r
+zero_shot,eve,LGK_LIPST_Klesmith_2015,random,0.493605,0.330273,0.394170,0.101266\r
+zero_shot,eve,D7PM05_CLYGR_Somermeyer_2022,random,0.612637,0.441276,0.331566,0.069106\r
+zero_shot,eve,SHOC2_HUMAN_Kwon_2022,random,0.198545,0.131713,0.134002,0.009091\r
+zero_shot,eve,SUMO1_HUMAN_Weile_2017,random,0.404947,0.273084,0.182353,0.000000\r
+zero_shot,eve,AACC1_PSEAI_Dandage_2018,random,0.421241,0.287185,0.187845,0.052632\r
+zero_shot,eve,CBS_HUMAN_Sun_2020,random,0.332117,0.229043,0.163435,0.013699\r
+zero_shot,eve,HSP82_YEAST_Mishra_2016,random,0.509292,0.350267,0.166667,0.045455\r
+zero_shot,eve,A4_HUMAN_Seuma_2022,random,0.373211,0.253843,0.122132,0.000000\r
+zero_shot,eve,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.442314,0.290637,0.294118,0.000000\r
+zero_shot,eve,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.334511,0.224355,0.085676,0.000000\r
+zero_shot,eve,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.397775,0.267912,0.100402,0.000000\r
+zero_shot,eve,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.599991,0.419069,0.281464,0.024096\r
+zero_shot,eve,OPSD_HUMAN_Wan_2019,random,0.313079,0.212565,0.352941,0.000000\r
+zero_shot,eve,PTEN_HUMAN_Mighell_2018,random,0.503540,0.347685,0.180441,0.041096\r
+zero_shot,eve,CASP3_HUMAN_Roychowdhury_2020,random,0.628058,0.439967,0.146497,0.000000\r
+zero_shot,eve,ADRB2_HUMAN_Jones_2020,random,0.491420,0.334945,0.182051,0.025641\r
+zero_shot,eve,SPIKE_SARS2_Starr_2020_binding,random,0.283823,0.212185,0.228346,0.076923\r
+zero_shot,eve,SRC_HUMAN_Nguyen_2022,random,0.396297,0.267879,0.068249,0.000000\r
+zero_shot,eve,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.388646,0.260852,0.054886,0.000000\r
+zero_shot,eve,Q59976_STRSQ_Romero_2015,random,0.647826,0.456212,0.226667,0.066667\r
+zero_shot,eve,RL40A_YEAST_Roscoe_2014,random,0.354388,0.245996,0.123188,0.000000\r
+zero_shot,eve,SPIKE_SARS2_Starr_2020_expression,random,0.473433,0.319868,0.236842,0.078947\r
+zero_shot,eve,CAS9_STRP1_Spencer_2017_positive,random,0.179568,0.119615,0.110837,0.000000\r
+zero_shot,eve,MET_HUMAN_Estevam_2023,random,0.557934,0.377170,0.185185,0.018519\r
+zero_shot,eve,CP2C9_HUMAN_Amorosi_2021_activity,random,0.614112,0.434952,0.370732,0.112903\r
+zero_shot,eve,CCDB_ECOLI_Adkar_2012,random,0.516923,0.349371,0.203390,0.000000\r
+zero_shot,eve,DYR_ECOLI_Thompson_2019,random,0.453261,0.308785,0.088608,0.000000\r
+zero_shot,eve,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.342350,0.229935,0.121387,0.014286\r
+zero_shot,eve,UBC9_HUMAN_Weile_2017,random,0.503929,0.342877,0.178988,0.076923\r
+zero_shot,eve,PPM1D_HUMAN_Miller_2022,random,0.609135,0.419853,0.197719,0.012658\r
+zero_shot,eve,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.676952,0.480530,0.421875,0.142857\r
+zero_shot,eve,BLAT_ECOLX_Deng_2012,random,0.534092,0.365819,0.370000,0.180000\r
+zero_shot,eve,VKOR1_HUMAN_Chiasson_2020_activity,random,0.422584,0.290867,0.214286,0.000000\r
+zero_shot,eve,PRKN_HUMAN_Clausen_2023,random,0.609752,0.435511,0.194064,0.056818\r
+zero_shot,eve,RASH_HUMAN_Bandaru_2017,random,0.443137,0.300507,0.098726,0.031250\r
+zero_shot,eve,DLG4_HUMAN_Faure_2021,random,0.532220,0.369052,0.313754,0.057143\r
+zero_shot,eve,HEM3_HUMAN_Loggerenberg_2023,random,0.414703,0.293630,0.161687,0.000000\r
+zero_shot,eve,TADBP_HUMAN_Bolognesi_2019,random,0.030521,0.019513,0.000000,0.000000\r
+zero_shot,eve,MTH3_HAEAE_RockahShmuel_2015,random,0.699758,0.513416,0.342697,0.055556\r
+zero_shot,eve,PTEN_HUMAN_Matreyek_2021,random,0.412736,0.284963,0.168959,0.000000\r
+zero_shot,eve,CCDB_ECOLI_Tripathi_2016,random,0.503443,0.416378,0.221557,0.000000\r
+zero_shot,eve,ESTA_BACSU_Nutschel_2020,random,0.385285,0.266880,0.252294,0.045455\r
+zero_shot,eve,PAI1_HUMAN_Huttinger_2021,random,0.406005,0.274688,0.218692,0.037037\r
+zero_shot,eve,UBE4B_MOUSE_Starita_2013,random,0.424795,0.294320,0.122222,0.000000\r
+zero_shot,eve,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.426142,0.287613,0.200000,0.041667\r
+zero_shot,eve,HIS7_YEAST_Pokusaeva_2019,random,0.521261,0.384366,0.200064,0.014510\r
+zero_shot,eve,PPARG_HUMAN_Majithia_2016,random,0.585535,0.404291,0.201461,0.020833\r
+zero_shot,eve,OXDA_RHOTO_Vanella_2023_expression,random,0.254165,0.172135,0.125554,0.014706\r
+zero_shot,eve,P53_HUMAN_Kotler_2018,random,0.642070,0.447180,0.257143,0.090909\r
+zero_shot,eve,R1AB_SARS2_Flynn_2022,random,0.566184,0.387569,0.158813,0.000000\r
+zero_shot,eve,ACE2_HUMAN_Chan_2020,random,0.255967,0.171472,0.139013,0.086957\r
+zero_shot,eve,BLAT_ECOLX_Firnberg_2014,random,0.718273,0.528378,0.425887,0.041667\r
+zero_shot,eve,P84126_THETH_Chan_2017,random,0.579252,0.405239,0.368421,0.062500\r
+zero_shot,eve,Q6WV12_9MAXI_Somermeyer_2022,random,0.341588,0.231457,0.130532,0.012698\r
+zero_shot,eve,SERC_HUMAN_Xie_2023,random,0.519957,0.357207,0.125000,0.100000\r
+zero_shot,eve,NCAP_I34A1_Doud_2015,random,0.301851,0.202044,0.213305,0.021053\r
+zero_shot,eve,TRPC_SACS2_Chan_2017,random,0.559931,0.389567,0.467105,0.187500\r
+zero_shot,eve,PABP_YEAST_Melamed_2013,random,0.591369,0.421346,0.266508,0.013228\r
+zero_shot,eve,GFP_AEQVI_Sarkisyan_2016,random,0.669901,0.465468,0.276102,0.038610\r
+zero_shot,eve,CCR5_HUMAN_Gill_2023,random,0.335085,0.217577,0.166124,0.000000\r
+zero_shot,eve,GDIA_HUMAN_Silverstein_2021,random,0.430401,0.296839,0.112069,0.000000\r
+zero_shot,eve,RL40A_YEAST_Mavor_2016,random,0.399075,0.266066,0.198413,0.000000\r
+zero_shot,eve,OTC_HUMAN_Lo_2023,random,0.552820,0.396185,0.299363,0.062500\r
+zero_shot,eve,TAT_HV1BR_Fernandes_2016,random,0.373453,0.252113,0.126582,0.000000\r
+zero_shot,eve,IF1_ECOLI_Kelsic_2016,random,0.596696,0.404316,0.255474,0.000000\r
+zero_shot,eve,RNC_ECOLI_Weeks_2023,random,0.579434,0.404858,0.170561,0.000000\r
+zero_shot,eve,HMDH_HUMAN_Jiang_2019,random,0.440733,0.298429,0.119217,0.005917\r
+zero_shot,eve,KCNH2_HUMAN_Kozek_2020,random,0.411847,0.270151,0.050000,0.000000\r
+zero_shot,eve,A4GRB6_PSEAI_Chen_2020,random,0.565750,0.392551,0.221557,0.019608\r
+zero_shot,eve,BRCA1_HUMAN_Findlay_2018,random,0.555499,0.383789,0.233696,0.157895\r
+zero_shot,eve,Q53Z42_HUMAN_McShan_2019_expression,random,0.536397,0.372756,0.307463,0.029412\r
+zero_shot,eve,GCN4_YEAST_Staller_2018,random,0.252804,0.167585,0.227273,0.000000\r
+zero_shot,eve,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,eve,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,eve,DLG4_RAT_McLaughlin_2012,random,0.507200,0.348277,0.145570,0.000000\r
+zero_shot,eve,GRB2_HUMAN_Faure_2021,random,0.582370,0.405228,0.380148,0.099369\r
+zero_shot,eve,MLAC_ECOLI_MacRae_2023,random,0.398187,0.270548,0.134663,0.000000\r
+zero_shot,eve,SRC_HUMAN_Ahler_2019,random,0.480586,0.328700,0.085799,0.000000\r
+zero_shot,eve,YAP1_HUMAN_Araya_2012,random,0.277525,0.185910,0.140873,0.000000\r
+zero_shot,eve,TPMT_HUMAN_Matreyek_2018,random,0.452813,0.312151,0.210959,0.000000\r
+zero_shot,eve,MSH2_HUMAN_Jia_2020,random,0.436636,0.254230,0.148657,0.047619\r
+zero_shot,eve,SPG1_STRSG_Olson_2014,random,0.210626,0.146735,0.170587,0.004655\r
+zero_shot,eve,HXK4_HUMAN_Gersing_2023_abundance,random,0.336307,0.226994,0.147619,0.011905\r
+zero_shot,eve,NRAM_I33A0_Jiang_2016,random,0.526915,0.348067,0.233333,0.000000\r
+zero_shot,eve,C6KNH7_9INFA_Lee_2018,random,0.358541,0.241742,0.238848,0.046296\r
+zero_shot,eve,GAL4_YEAST_Kitzman_2015,random,0.445922,0.300662,0.158333,0.000000\r
+zero_shot,eve,RL40A_YEAST_Roscoe_2013,random,0.438409,0.294250,0.183333,0.000000\r
+zero_shot,eve,I6TAH8_I68A0_Doud_2015,random,0.318875,0.214363,0.227033,0.042105\r
+zero_shot,eve,S22A1_HUMAN_Yee_2023_activity,random,0.548907,0.377155,0.199010,0.029703\r
+zero_shot,eve,MTHR_HUMAN_Weile_2021,random,0.295387,0.179054,0.134723,0.008000\r
+zero_shot,eve,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.594847,0.420583,0.290424,0.015625\r
+zero_shot,eve,TRPC_THEMA_Chan_2017,random,0.423500,0.287576,0.315789,0.187500\r
+zero_shot,eve,REV_HV1H2_Fernandes_2016,random,0.284751,0.190716,0.130233,0.045455\r
+zero_shot,eve,SCN5A_HUMAN_Glazer_2019,random,0.189531,0.124297,0.130435,0.000000\r
+zero_shot,eve,ENVZ_ECOLI_Ghose_2023,random,0.114797,0.074364,0.053097,0.000000\r
+zero_shot,eve,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.427818,0.290914,0.185185,0.000000\r
+zero_shot,eve,KCNE1_HUMAN_Muhammad_2023_expression,random,0.119373,0.081245,0.038462,0.000000\r
+zero_shot,eve,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.226950,0.153691,0.151194,0.026316\r
+zero_shot,eve,SYUA_HUMAN_Newberry_2020,random,0.099422,0.066261,0.028000,0.000000\r
+zero_shot,eve,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.370691,0.241348,0.185075,0.058824\r
+zero_shot,eve,Q8WTC7_9CNID_Somermeyer_2022,random,0.302439,0.205410,0.183527,0.020833\r
+zero_shot,eve,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,eve,A0A192B1T2_9HIV1_Haddox_2018,random,0.518742,0.355469,0.275835,0.015873\r
+zero_shot,eve,A4D664_9INFA_Soh_2019,random,0.351885,0.235743,0.167706,0.006897\r
+zero_shot,eve,ANCSZ_Hobbs_2022,random,0.515990,0.356587,0.184154,0.021277\r
+zero_shot,eve,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,eve,ENV_HV1B9_DuenasDecamp_2016,random,0.381286,0.212383,0.342105,0.000000\r
+zero_shot,eve,ENV_HV1BR_Haddox_2016,random,0.314233,0.211343,0.201563,0.023438\r
+zero_shot,eve,PA_I34A1_Wu_2015,random,0.358483,0.242733,0.137363,0.052632\r
+zero_shot,eve,POLG_CXB3N_Mattenberger_2021,random,0.379812,0.255665,0.262087,0.031646\r
+zero_shot,eve,POLG_DEN26_Suphatrakul_2023,random,0.570668,0.390090,0.362722,0.053254\r
+zero_shot,eve,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,eve,Q2N0S5_9HIV1_Haddox_2018,random,0.532649,0.368985,0.233307,0.023438\r
+zero_shot,eve,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,eve,Q837P5_ENTFA_Meier_2023,random,0.382675,0.259893,0.240000,0.000000\r
+zero_shot,eve,RDRP_I33A0_Li_2023,random,0.367493,0.247961,0.258951,0.049587\r
+zero_shot,eve,TPOR_HUMAN_Bridgford_2020,random,0.352872,0.236462,0.228070,0.000000\r
+zero_shot,eve,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.739756,0.525250,0.259804,0.000000\r
+zero_shot,eve,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.095670,-0.052051,0.140351,0.083333\r
+zero_shot,eve,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.339992,0.234401,0.116667,0.000000\r
+zero_shot,eve,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.309216,0.206665,0.164384,0.000000\r
+zero_shot,eve,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.665343,0.486745,0.498054,0.192308\r
+zero_shot,eve,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.361059,0.243195,0.372483,0.100000\r
+zero_shot,eve,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.246138,0.167333,0.141791,0.000000\r
+zero_shot,eve,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.467274,0.326624,0.209677,0.153846\r
+zero_shot,eve,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.456572,0.303665,0.232804,0.052632\r
+zero_shot,eve,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.622300,0.430468,0.192118,0.000000\r
+zero_shot,eve,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.251207,0.170923,0.174359,0.050000\r
+zero_shot,eve,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.663578,0.470721,0.311321,0.090909\r
+zero_shot,eve,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.313889,0.215975,0.474227,0.300000\r
+zero_shot,eve,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.386925,0.260680,0.584795,0.173077\r
+zero_shot,eve,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.644978,0.444319,0.257862,0.187500\r
+zero_shot,eve,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.615971,0.428126,0.363636,0.000000\r
+zero_shot,eve,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.432689,0.287205,0.208633,0.000000\r
+zero_shot,eve,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.589194,0.400725,0.184932,0.000000\r
+zero_shot,eve,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.380778,0.253036,0.231884,0.047619\r
+zero_shot,eve,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.732871,0.524589,0.207729,0.000000\r
+zero_shot,eve,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.491536,0.320406,0.263514,0.066667\r
+zero_shot,eve,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.459330,0.312317,0.328767,0.100000\r
+zero_shot,eve,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.468679,0.325729,0.120301,0.000000\r
+zero_shot,eve,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.506558,0.331951,0.289474,0.043478\r
+zero_shot,eve,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.447248,0.293217,0.324242,0.060606\r
+zero_shot,eve,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.436398,0.294306,0.323529,0.090909\r
+zero_shot,eve,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.446659,0.303148,0.393939,0.081081\r
+zero_shot,eve,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.757020,0.540536,0.277533,0.130435\r
+zero_shot,eve,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.278799,0.189027,0.267327,0.181818\r
+zero_shot,eve,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.582611,0.422928,0.345679,0.000000\r
+zero_shot,eve,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.298430,0.198084,0.219048,0.000000\r
+zero_shot,eve,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.355134,0.240101,0.593918,0.053571\r
+zero_shot,eve,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.640806,0.456463,0.436137,0.090909\r
+zero_shot,eve,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.654858,0.467466,0.280822,0.133333\r
+zero_shot,eve,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.606737,0.417613,0.380952,0.041667\r
+zero_shot,eve,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.780925,0.584211,0.521875,0.156250\r
+zero_shot,eve,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.518179,0.363194,0.278846,0.090909\r
+zero_shot,eve,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.502831,0.344511,0.304688,0.230769\r
+zero_shot,eve,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.648787,0.461799,0.557554,0.071429\r
+zero_shot,eve,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.655978,0.464923,0.427948,0.130435\r
+zero_shot,eve,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.605304,0.422304,0.198718,0.062500\r
+zero_shot,eve,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.391855,0.262192,0.242424,0.030303\r
+zero_shot,eve,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.344856,0.240148,0.240506,0.062500\r
+zero_shot,eve,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.400446,0.272875,0.133858,0.000000\r
+zero_shot,eve,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.281099,0.209787,0.148515,0.000000\r
+zero_shot,eve,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.536510,0.368575,0.405622,0.000000\r
+zero_shot,eve,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.434979,0.300848,0.327044,0.062500\r
+zero_shot,eve,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.445202,0.309730,0.312500,0.285714\r
+zero_shot,eve,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.537411,0.365355,0.333333,0.105263\r
+zero_shot,eve,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.284670,0.196547,0.167939,0.000000\r
+zero_shot,eve,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.606590,0.426482,0.422535,0.000000\r
+zero_shot,eve,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.717419,0.503122,0.304569,0.000000\r
+zero_shot,eve,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.323861,0.215335,0.139344,0.076923\r
+zero_shot,eve,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.745508,0.532752,0.367925,0.045455\r
+zero_shot,eve,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.590526,0.401416,0.164557,0.000000\r
+zero_shot,eve,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.588651,0.409591,0.143836,0.000000\r
+zero_shot,eve,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.437712,0.320864,0.209302,0.000000\r
+zero_shot,eve,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.321812,0.226072,0.119565,0.100000\r
+zero_shot,eve,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.592924,0.426895,0.122449,0.000000\r
+zero_shot,eve,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.367009,0.245812,0.203883,0.090909\r
+zero_shot,eve,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.265395,0.173631,0.187970,0.214286\r
+zero_shot,eve,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.659260,0.468193,0.310526,0.157895\r
+zero_shot,evmutation2,ERBB2_HUMAN_Elazar_2016,random,,,,\r
+zero_shot,evmutation2,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.503210,0.345298,0.324627,0.064815\r
+zero_shot,evmutation2,AICDA_HUMAN_Gajula_2014_3cycles,random,0.376150,0.256915,0.238095,0.000000\r
+zero_shot,evmutation2,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.031183,0.019779,0.107527,0.000000\r
+zero_shot,evmutation2,CASP7_HUMAN_Roychowdhury_2020,random,0.625610,0.431165,0.196429,0.058824\r
+zero_shot,evmutation2,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.344566,0.232013,0.120000,0.000000\r
+zero_shot,evmutation2,OXDA_RHOTO_Vanella_2023_activity,random,0.311736,0.210202,0.159375,0.000000\r
+zero_shot,evmutation2,KKA2_KLEPN_Melnikov_2014,random,0.562966,0.387150,0.215726,0.000000\r
+zero_shot,evmutation2,BLAT_ECOLX_Stiffler_2015,random,0.680180,0.486867,0.314000,0.000000\r
+zero_shot,evmutation2,RASK_HUMAN_Weng_2022_abundance,random,0.348295,0.237337,0.165642,0.015326\r
+zero_shot,evmutation2,LYAM1_HUMAN_Elazar_2016,random,0.332429,0.223248,0.166667,0.000000\r
+zero_shot,evmutation2,NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,evmutation2,NUD15_HUMAN_Suiter_2020,random,0.505185,0.346978,0.196491,0.000000\r
+zero_shot,evmutation2,HXK4_HUMAN_Gersing_2022_activity,random,0.479037,0.326162,0.149358,0.011628\r
+zero_shot,evmutation2,F7YBW8_MESOW_Ding_2023,random,0.519867,0.356163,0.250946,0.000000\r
+zero_shot,evmutation2,RPC1_LAMBD_Li_2019_low-expression,random,0.391055,0.263869,0.194444,0.000000\r
+zero_shot,evmutation2,AMIE_PSEAE_Wrenbeck_2017,random,0.497440,0.345892,0.123596,0.015873\r
+zero_shot,evmutation2,S22A1_HUMAN_Yee_2023_abundance,random,0.546563,0.377090,0.257900,0.050505\r
+zero_shot,evmutation2,GLPA_HUMAN_Elazar_2016,random,0.306807,0.203918,0.080000,0.000000\r
+zero_shot,evmutation2,BLAT_ECOLX_Jacquier_2013,random,0.640249,0.467531,0.242424,0.000000\r
+zero_shot,evmutation2,DYR_ECOLI_Nguyen_2023,random,0.563132,0.357285,0.171233,0.000000\r
+zero_shot,evmutation2,RPC1_LAMBD_Li_2019_high-expression,random,0.409066,0.273618,0.138889,0.000000\r
+zero_shot,evmutation2,TPK1_HUMAN_Weile_2017,random,0.299330,0.200619,0.131661,0.000000\r
+zero_shot,evmutation2,CAR11_HUMAN_Meitlis_2020_lof,random,,,,\r
+zero_shot,evmutation2,MK01_HUMAN_Brenan_2016,random,0.153525,0.102878,0.111601,0.000000\r
+zero_shot,evmutation2,A0A247D711_LISMN_Stadelmann_2021,random,0.364439,0.247552,0.150602,0.000000\r
+zero_shot,evmutation2,CALM1_HUMAN_Weile_2017,random,0.261763,0.174950,0.049451,0.000000\r
+zero_shot,evmutation2,CAPSD_AAV2S_Sinai_2021,random,0.420891,0.291323,0.280888,0.049528\r
+zero_shot,evmutation2,CAR11_HUMAN_Meitlis_2020_gof,random,,,,\r
+zero_shot,evmutation2,KCNE1_HUMAN_Muhammad_2023_function,random,0.521104,0.361155,0.219828,0.041667\r
+zero_shot,evmutation2,F7YBW8_MESOW_Aakre_2015,random,0.400568,0.269225,0.589771,0.467391\r
+zero_shot,evmutation2,HSP82_YEAST_Flynn_2019,random,0.378142,0.255410,0.089474,0.007519\r
+zero_shot,evmutation2,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.460837,0.321202,0.133333,0.000000\r
+zero_shot,evmutation2,SC6A4_HUMAN_Young_2021,random,0.524258,0.359914,0.212435,0.017241\r
+zero_shot,evmutation2,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.393255,0.260972,0.087912,0.000000\r
+zero_shot,evmutation2,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.336279,0.223972,0.127690,0.014286\r
+zero_shot,evmutation2,LGK_LIPST_Klesmith_2015,random,0.560186,0.380378,0.411914,0.037975\r
+zero_shot,evmutation2,D7PM05_CLYGR_Somermeyer_2022,random,0.604976,0.435587,0.342985,0.069106\r
+zero_shot,evmutation2,SHOC2_HUMAN_Kwon_2022,random,0.281851,0.187170,0.132179,0.000000\r
+zero_shot,evmutation2,SUMO1_HUMAN_Weile_2017,random,0.443296,0.303276,0.188235,0.000000\r
+zero_shot,evmutation2,AACC1_PSEAI_Dandage_2018,random,0.321778,0.217788,0.187845,0.000000\r
+zero_shot,evmutation2,CBS_HUMAN_Sun_2020,random,0.351496,0.241955,0.157895,0.013699\r
+zero_shot,evmutation2,HSP82_YEAST_Mishra_2016,random,0.504607,0.351701,0.173210,0.045455\r
+zero_shot,evmutation2,A4_HUMAN_Seuma_2022,random,0.398120,0.270911,0.148448,0.000000\r
+zero_shot,evmutation2,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.289252,0.203898,0.294118,0.000000\r
+zero_shot,evmutation2,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.365142,0.245219,0.068273,0.000000\r
+zero_shot,evmutation2,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.384368,0.258256,0.082999,0.000000\r
+zero_shot,evmutation2,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.579694,0.399980,0.260153,0.004016\r
+zero_shot,evmutation2,OPSD_HUMAN_Wan_2019,random,0.512871,0.341907,0.235294,0.000000\r
+zero_shot,evmutation2,PTEN_HUMAN_Mighell_2018,random,0.485243,0.334012,0.158402,0.027397\r
+zero_shot,evmutation2,CASP3_HUMAN_Roychowdhury_2020,random,0.618392,0.428794,0.127389,0.062500\r
+zero_shot,evmutation2,ADRB2_HUMAN_Jones_2020,random,0.495583,0.336375,0.166667,0.025641\r
+zero_shot,evmutation2,SPIKE_SARS2_Starr_2020_binding,random,,,,\r
+zero_shot,evmutation2,SRC_HUMAN_Nguyen_2022,random,0.388580,0.260953,0.074184,0.000000\r
+zero_shot,evmutation2,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.399939,0.265927,0.049531,0.000000\r
+zero_shot,evmutation2,Q59976_STRSQ_Romero_2015,random,0.631634,0.447148,0.233333,0.100000\r
+zero_shot,evmutation2,RL40A_YEAST_Roscoe_2014,random,0.361934,0.245313,0.115942,0.000000\r
+zero_shot,evmutation2,SPIKE_SARS2_Starr_2020_expression,random,,,,\r
+zero_shot,evmutation2,CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,evmutation2,MET_HUMAN_Estevam_2023,random,0.571811,0.387143,0.200000,0.037037\r
+zero_shot,evmutation2,CP2C9_HUMAN_Amorosi_2021_activity,random,0.637692,0.455995,0.377236,0.129032\r
+zero_shot,evmutation2,CCDB_ECOLI_Adkar_2012,random,0.435965,0.290193,0.084746,0.000000\r
+zero_shot,evmutation2,DYR_ECOLI_Thompson_2019,random,0.418511,0.285170,0.135021,0.000000\r
+zero_shot,evmutation2,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.327054,0.220259,0.112717,0.000000\r
+zero_shot,evmutation2,UBC9_HUMAN_Weile_2017,random,0.500707,0.339954,0.159533,0.076923\r
+zero_shot,evmutation2,PPM1D_HUMAN_Miller_2022,random,0.554201,0.379449,0.191381,0.025316\r
+zero_shot,evmutation2,NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,evmutation2,BLAT_ECOLX_Deng_2012,random,0.487417,0.328600,0.310000,0.100000\r
+zero_shot,evmutation2,VKOR1_HUMAN_Chiasson_2020_activity,random,0.395157,0.264923,0.171429,0.000000\r
+zero_shot,evmutation2,PRKN_HUMAN_Clausen_2023,random,0.568519,0.398077,0.194064,0.034091\r
+zero_shot,evmutation2,RASH_HUMAN_Bandaru_2017,random,0.466586,0.319167,0.089172,0.031250\r
+zero_shot,evmutation2,DLG4_HUMAN_Faure_2021,random,0.601473,0.419201,0.332378,0.071429\r
+zero_shot,evmutation2,HEM3_HUMAN_Loggerenberg_2023,random,0.426077,0.299398,0.158172,0.017544\r
+zero_shot,evmutation2,TADBP_HUMAN_Bolognesi_2019,random,0.169036,0.110881,0.008333,0.000000\r
+zero_shot,evmutation2,MTH3_HAEAE_RockahShmuel_2015,random,0.655049,0.479155,0.331461,0.055556\r
+zero_shot,evmutation2,PTEN_HUMAN_Matreyek_2021,random,0.445022,0.306416,0.184676,0.039216\r
+zero_shot,evmutation2,CCDB_ECOLI_Tripathi_2016,random,0.455522,0.378005,0.137725,0.000000\r
+zero_shot,evmutation2,ESTA_BACSU_Nutschel_2020,random,0.383163,0.264953,0.247706,0.181818\r
+zero_shot,evmutation2,PAI1_HUMAN_Huttinger_2021,random,0.386195,0.260819,0.205607,0.018519\r
+zero_shot,evmutation2,UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,evmutation2,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.464161,0.318348,0.246809,0.000000\r
+zero_shot,evmutation2,HIS7_YEAST_Pokusaeva_2019,random,0.539896,0.400124,0.208248,0.017936\r
+zero_shot,evmutation2,PPARG_HUMAN_Majithia_2016,random,0.608114,0.423214,0.236952,0.000000\r
+zero_shot,evmutation2,OXDA_RHOTO_Vanella_2023_expression,random,0.276931,0.187609,0.121123,0.000000\r
+zero_shot,evmutation2,P53_HUMAN_Kotler_2018,random,0.639466,0.444935,0.266667,0.090909\r
+zero_shot,evmutation2,R1AB_SARS2_Flynn_2022,random,0.466646,0.316555,0.148342,0.017241\r
+zero_shot,evmutation2,ACE2_HUMAN_Chan_2020,random,0.254739,0.169971,0.116592,0.000000\r
+zero_shot,evmutation2,BLAT_ECOLX_Firnberg_2014,random,0.656561,0.474444,0.313152,0.020833\r
+zero_shot,evmutation2,P84126_THETH_Chan_2017,random,0.503507,0.352654,0.322368,0.000000\r
+zero_shot,evmutation2,Q6WV12_9MAXI_Somermeyer_2022,random,0.392823,0.267875,0.122572,0.003175\r
+zero_shot,evmutation2,SERC_HUMAN_Xie_2023,random,0.522373,0.360209,0.135417,0.100000\r
+zero_shot,evmutation2,NCAP_I34A1_Doud_2015,random,0.379433,0.255045,0.230201,0.000000\r
+zero_shot,evmutation2,TRPC_SACS2_Chan_2017,random,0.540961,0.375721,0.388158,0.187500\r
+zero_shot,evmutation2,PABP_YEAST_Melamed_2013,random,0.580289,0.409540,0.268894,0.026455\r
+zero_shot,evmutation2,GFP_AEQVI_Sarkisyan_2016,random,0.700612,0.490965,0.297757,0.057915\r
+zero_shot,evmutation2,CCR5_HUMAN_Gill_2023,random,0.357669,0.234689,0.161238,0.000000\r
+zero_shot,evmutation2,GDIA_HUMAN_Silverstein_2021,random,0.458397,0.315208,0.129310,0.000000\r
+zero_shot,evmutation2,RL40A_YEAST_Mavor_2016,random,0.377199,0.252914,0.150794,0.000000\r
+zero_shot,evmutation2,OTC_HUMAN_Lo_2023,random,0.579750,0.416410,0.312102,0.062500\r
+zero_shot,evmutation2,TAT_HV1BR_Fernandes_2016,random,0.266366,0.176626,0.120253,0.062500\r
+zero_shot,evmutation2,IF1_ECOLI_Kelsic_2016,random,0.552179,0.373907,0.255474,0.000000\r
+zero_shot,evmutation2,RNC_ECOLI_Weeks_2023,random,0.581580,0.406561,0.182243,0.000000\r
+zero_shot,evmutation2,HMDH_HUMAN_Jiang_2019,random,0.377929,0.254416,0.118031,0.000000\r
+zero_shot,evmutation2,KCNH2_HUMAN_Kozek_2020,random,,,,\r
+zero_shot,evmutation2,A4GRB6_PSEAI_Chen_2020,random,0.577111,0.401826,0.245509,0.019608\r
+zero_shot,evmutation2,BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,evmutation2,Q53Z42_HUMAN_McShan_2019_expression,random,0.549506,0.383089,0.295522,0.058824\r
+zero_shot,evmutation2,GCN4_YEAST_Staller_2018,random,0.256267,0.169924,0.215909,0.000000\r
+zero_shot,evmutation2,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,evmutation2,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,evmutation2,DLG4_RAT_McLaughlin_2012,random,0.477760,0.325372,0.126582,0.000000\r
+zero_shot,evmutation2,GRB2_HUMAN_Faure_2021,random,0.559039,0.387956,0.365788,0.119874\r
+zero_shot,evmutation2,MLAC_ECOLI_MacRae_2023,random,0.393769,0.266528,0.139651,0.000000\r
+zero_shot,evmutation2,SRC_HUMAN_Ahler_2019,random,0.489117,0.334936,0.106509,0.000000\r
+zero_shot,evmutation2,YAP1_HUMAN_Araya_2012,random,0.294247,0.196855,0.138889,0.000000\r
+zero_shot,evmutation2,TPMT_HUMAN_Matreyek_2018,random,0.498418,0.345019,0.216438,0.000000\r
+zero_shot,evmutation2,MSH2_HUMAN_Jia_2020,random,0.432888,0.250904,0.148657,0.023810\r
+zero_shot,evmutation2,SPG1_STRSG_Olson_2014,random,0.133848,0.099389,0.142280,0.001676\r
+zero_shot,evmutation2,HXK4_HUMAN_Gersing_2023_abundance,random,0.363634,0.246808,0.169048,0.011905\r
+zero_shot,evmutation2,NRAM_I33A0_Jiang_2016,random,0.612650,0.438275,0.533333,0.000000\r
+zero_shot,evmutation2,C6KNH7_9INFA_Lee_2018,random,0.479886,0.327365,0.307621,0.101852\r
+zero_shot,evmutation2,GAL4_YEAST_Kitzman_2015,random,0.431244,0.283372,0.116667,0.000000\r
+zero_shot,evmutation2,RL40A_YEAST_Roscoe_2013,random,0.407441,0.273739,0.183333,0.000000\r
+zero_shot,evmutation2,I6TAH8_I68A0_Doud_2015,random,0.303546,0.203776,0.242872,0.052632\r
+zero_shot,evmutation2,S22A1_HUMAN_Yee_2023_activity,random,0.509979,0.348855,0.207921,0.019802\r
+zero_shot,evmutation2,MTHR_HUMAN_Weile_2021,random,0.282962,0.171386,0.150762,0.016000\r
+zero_shot,evmutation2,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.589853,0.416726,0.273155,0.031250\r
+zero_shot,evmutation2,TRPC_THEMA_Chan_2017,random,0.354356,0.237691,0.309211,0.062500\r
+zero_shot,evmutation2,REV_HV1H2_Fernandes_2016,random,0.278944,0.186840,0.134884,0.000000\r
+zero_shot,evmutation2,SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,evmutation2,ENVZ_ECOLI_Ghose_2023,random,0.142122,0.092807,0.106195,0.000000\r
+zero_shot,evmutation2,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.489602,0.335296,0.159259,0.000000\r
+zero_shot,evmutation2,KCNE1_HUMAN_Muhammad_2023_expression,random,0.127508,0.084728,0.025641,0.000000\r
+zero_shot,evmutation2,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.196306,0.141997,0.135279,0.026316\r
+zero_shot,evmutation2,SYUA_HUMAN_Newberry_2020,random,0.057363,0.038652,0.048000,0.000000\r
+zero_shot,evmutation2,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.395477,0.257769,0.164179,0.029412\r
+zero_shot,evmutation2,Q8WTC7_9CNID_Somermeyer_2022,random,0.340518,0.231924,0.200239,0.047619\r
+zero_shot,evmutation2,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,evmutation2,A0A192B1T2_9HIV1_Haddox_2018,random,0.482361,0.328670,0.291733,0.015873\r
+zero_shot,evmutation2,A4D664_9INFA_Soh_2019,random,0.244755,0.163938,0.173250,0.006897\r
+zero_shot,evmutation2,ANCSZ_Hobbs_2022,random,0.536010,0.373054,0.169165,0.021277\r
+zero_shot,evmutation2,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,evmutation2,ENV_HV1B9_DuenasDecamp_2016,random,0.426083,0.248854,0.315789,0.000000\r
+zero_shot,evmutation2,ENV_HV1BR_Haddox_2016,random,0.319165,0.213198,0.196734,0.023256\r
+zero_shot,evmutation2,PA_I34A1_Wu_2015,random,0.362132,0.247628,0.219780,0.000000\r
+zero_shot,evmutation2,POLG_CXB3N_Mattenberger_2021,random,,,,\r
+zero_shot,evmutation2,POLG_DEN26_Suphatrakul_2023,random,0.567434,0.394020,0.384615,0.065089\r
+zero_shot,evmutation2,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,evmutation2,Q2N0S5_9HIV1_Haddox_2018,random,0.510398,0.351066,0.232522,0.023438\r
+zero_shot,evmutation2,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,evmutation2,Q837P5_ENTFA_Meier_2023,random,0.269438,0.181445,0.133333,0.000000\r
+zero_shot,evmutation2,RDRP_I33A0_Li_2023,random,0.398290,0.270480,0.281432,0.074380\r
+zero_shot,evmutation2,TPOR_HUMAN_Bridgford_2020,random,0.365598,0.247202,0.228070,0.166667\r
+zero_shot,evmutation2,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.764392,0.545329,0.264706,0.000000\r
+zero_shot,evmutation2,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.047738,-0.026641,0.140351,0.000000\r
+zero_shot,evmutation2,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.384974,0.262675,0.100000,0.000000\r
+zero_shot,evmutation2,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.196823,0.132998,0.150685,0.000000\r
+zero_shot,evmutation2,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.637014,0.457272,0.459144,0.038462\r
+zero_shot,evmutation2,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.253001,0.164368,0.369128,0.066667\r
+zero_shot,evmutation2,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.285411,0.191447,0.164179,0.000000\r
+zero_shot,evmutation2,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.406254,0.281245,0.145161,0.076923\r
+zero_shot,evmutation2,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.489127,0.327418,0.222222,0.000000\r
+zero_shot,evmutation2,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.594095,0.408015,0.206897,0.000000\r
+zero_shot,evmutation2,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.235367,0.154739,0.184615,0.050000\r
+zero_shot,evmutation2,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.689355,0.473069,0.273585,0.090909\r
+zero_shot,evmutation2,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.375087,0.259074,0.474227,0.300000\r
+zero_shot,evmutation2,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.520075,0.366458,0.579767,0.076923\r
+zero_shot,evmutation2,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.651568,0.452453,0.283019,0.250000\r
+zero_shot,evmutation2,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.625737,0.425317,0.300699,0.000000\r
+zero_shot,evmutation2,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.405464,0.264778,0.201439,0.000000\r
+zero_shot,evmutation2,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.545812,0.370413,0.150685,0.000000\r
+zero_shot,evmutation2,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.382366,0.253139,0.275362,0.047619\r
+zero_shot,evmutation2,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.737998,0.525639,0.207729,0.000000\r
+zero_shot,evmutation2,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.522445,0.349467,0.297297,0.066667\r
+zero_shot,evmutation2,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.482937,0.331881,0.332192,0.233333\r
+zero_shot,evmutation2,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.430401,0.298651,0.127820,0.000000\r
+zero_shot,evmutation2,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.571193,0.380278,0.289474,0.043478\r
+zero_shot,evmutation2,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.495880,0.330115,0.342424,0.030303\r
+zero_shot,evmutation2,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.477987,0.323120,0.303922,0.090909\r
+zero_shot,evmutation2,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.415328,0.278171,0.319559,0.108108\r
+zero_shot,evmutation2,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.793552,0.576341,0.268722,0.130435\r
+zero_shot,evmutation2,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.338915,0.229721,0.188119,0.090909\r
+zero_shot,evmutation2,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.577020,0.410593,0.370370,0.222222\r
+zero_shot,evmutation2,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.353514,0.239663,0.180952,0.000000\r
+zero_shot,evmutation2,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.273189,0.172796,0.592129,0.089286\r
+zero_shot,evmutation2,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.653105,0.465782,0.423676,0.090909\r
+zero_shot,evmutation2,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.689053,0.485720,0.280822,0.200000\r
+zero_shot,evmutation2,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.574744,0.391196,0.363636,0.041667\r
+zero_shot,evmutation2,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.727299,0.530307,0.471875,0.125000\r
+zero_shot,evmutation2,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.503675,0.350309,0.269231,0.090909\r
+zero_shot,evmutation2,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.478981,0.319473,0.320312,0.230769\r
+zero_shot,evmutation2,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.585042,0.406693,0.528777,0.071429\r
+zero_shot,evmutation2,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.685206,0.487917,0.432314,0.086957\r
+zero_shot,evmutation2,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.643371,0.440537,0.173077,0.062500\r
+zero_shot,evmutation2,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.267849,0.178213,0.218182,0.121212\r
+zero_shot,evmutation2,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.293995,0.201073,0.196203,0.062500\r
+zero_shot,evmutation2,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.419048,0.282865,0.125984,0.000000\r
+zero_shot,evmutation2,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.218145,0.158025,0.108911,0.000000\r
+zero_shot,evmutation2,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.559363,0.382764,0.381526,0.000000\r
+zero_shot,evmutation2,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.476166,0.329426,0.371069,0.125000\r
+zero_shot,evmutation2,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.360012,0.246241,0.187500,0.000000\r
+zero_shot,evmutation2,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.450896,0.298621,0.322404,0.105263\r
+zero_shot,evmutation2,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.308986,0.213042,0.152672,0.000000\r
+zero_shot,evmutation2,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.544914,0.379760,0.295775,0.000000\r
+zero_shot,evmutation2,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.771328,0.554099,0.340102,0.000000\r
+zero_shot,evmutation2,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.212547,0.144247,0.081967,0.000000\r
+zero_shot,evmutation2,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.732376,0.515972,0.330189,0.045455\r
+zero_shot,evmutation2,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.530162,0.354475,0.183544,0.000000\r
+zero_shot,evmutation2,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.605563,0.413225,0.150685,0.000000\r
+zero_shot,evmutation2,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.433343,0.305644,0.139535,0.000000\r
+zero_shot,evmutation2,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.450122,0.311080,0.130435,0.000000\r
+zero_shot,evmutation2,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.619838,0.444947,0.129252,0.000000\r
+zero_shot,evmutation2,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.365187,0.247885,0.145631,0.000000\r
+zero_shot,evmutation2,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.243528,0.160285,0.150376,0.142857\r
+zero_shot,evmutation2,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.604699,0.421019,0.315789,0.105263\r
+zero_shot,gemme,ERBB2_HUMAN_Elazar_2016,random,0.396465,0.266381,0.121212,0.000000\r
+zero_shot,gemme,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.466126,0.327012,0.304104,0.064815\r
+zero_shot,gemme,AICDA_HUMAN_Gajula_2014_3cycles,random,0.411879,0.278433,0.190476,0.000000\r
+zero_shot,gemme,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.040520,0.026762,0.064516,0.000000\r
+zero_shot,gemme,CASP7_HUMAN_Roychowdhury_2020,random,0.637913,0.442488,0.226190,0.058824\r
+zero_shot,gemme,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.334899,0.224750,0.173333,0.000000\r
+zero_shot,gemme,OXDA_RHOTO_Vanella_2023_activity,random,0.433487,0.296835,0.256250,0.031250\r
+zero_shot,gemme,KKA2_KLEPN_Melnikov_2014,random,0.644314,0.451033,0.258065,0.020000\r
+zero_shot,gemme,BLAT_ECOLX_Stiffler_2015,random,0.644610,0.458615,0.262000,0.000000\r
+zero_shot,gemme,RASK_HUMAN_Weng_2022_abundance,random,0.246165,0.166386,0.117218,0.022989\r
+zero_shot,gemme,LYAM1_HUMAN_Elazar_2016,random,0.255264,0.169280,0.222222,0.000000\r
+zero_shot,gemme,NPC1_HUMAN_Erwood_2022_RPE1,random,0.671419,0.492063,0.428571,0.000000\r
+zero_shot,gemme,NUD15_HUMAN_Suiter_2020,random,0.579820,0.403161,0.305263,0.103448\r
+zero_shot,gemme,HXK4_HUMAN_Gersing_2022_activity,random,0.450940,0.304269,0.115519,0.000000\r
+zero_shot,gemme,F7YBW8_MESOW_Ding_2023,random,0.485166,0.334194,0.253468,0.000000\r
+zero_shot,gemme,RPC1_LAMBD_Li_2019_low-expression,random,0.486939,0.330794,0.277778,0.000000\r
+zero_shot,gemme,AMIE_PSEAE_Wrenbeck_2017,random,0.541029,0.374544,0.097913,0.000000\r
+zero_shot,gemme,S22A1_HUMAN_Yee_2023_abundance,random,0.526032,0.359130,0.238532,0.000000\r
+zero_shot,gemme,GLPA_HUMAN_Elazar_2016,random,0.205205,0.130939,0.200000,0.000000\r
+zero_shot,gemme,BLAT_ECOLX_Jacquier_2013,random,0.498913,0.363546,0.121212,0.000000\r
+zero_shot,gemme,DYR_ECOLI_Nguyen_2023,random,0.553681,0.335493,0.082192,0.033333\r
+zero_shot,gemme,RPC1_LAMBD_Li_2019_high-expression,random,0.414349,0.272660,0.166667,0.000000\r
+zero_shot,gemme,TPK1_HUMAN_Weile_2017,random,0.269661,0.180387,0.141066,0.000000\r
+zero_shot,gemme,CAR11_HUMAN_Meitlis_2020_lof,random,0.487043,0.328395,0.058333,0.000000\r
+zero_shot,gemme,MK01_HUMAN_Brenan_2016,random,0.181175,0.121607,0.118943,0.043478\r
+zero_shot,gemme,A0A247D711_LISMN_Stadelmann_2021,random,0.343125,0.278968,0.168675,0.000000\r
+zero_shot,gemme,CALM1_HUMAN_Weile_2017,random,0.252608,0.169556,0.082418,0.000000\r
+zero_shot,gemme,CAPSD_AAV2S_Sinai_2021,random,0.329140,0.226278,0.219939,0.056604\r
+zero_shot,gemme,CAR11_HUMAN_Meitlis_2020_gof,random,0.326810,0.216223,0.075630,0.000000\r
+zero_shot,gemme,KCNE1_HUMAN_Muhammad_2023_function,random,0.524469,0.379529,0.198276,0.000000\r
+zero_shot,gemme,F7YBW8_MESOW_Aakre_2015,random,0.386023,0.258840,0.591948,0.423913\r
+zero_shot,gemme,HSP82_YEAST_Flynn_2019,random,0.384816,0.261029,0.095489,0.045113\r
+zero_shot,gemme,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.401332,0.279093,0.166667,0.000000\r
+zero_shot,gemme,SC6A4_HUMAN_Young_2021,random,0.492964,0.337003,0.242660,0.034483\r
+zero_shot,gemme,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.355351,0.236129,0.120879,0.027027\r
+zero_shot,gemme,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.361726,0.241499,0.153515,0.000000\r
+zero_shot,gemme,LGK_LIPST_Klesmith_2015,random,0.555813,0.370396,0.518378,0.101266\r
+zero_shot,gemme,D7PM05_CLYGR_Somermeyer_2022,random,0.574289,0.411693,0.315661,0.024390\r
+zero_shot,gemme,SHOC2_HUMAN_Kwon_2022,random,0.330351,0.219530,0.144941,0.009091\r
+zero_shot,gemme,SUMO1_HUMAN_Weile_2017,random,0.423461,0.285035,0.129412,0.000000\r
+zero_shot,gemme,AACC1_PSEAI_Dandage_2018,random,0.469851,0.321978,0.276243,0.000000\r
+zero_shot,gemme,CBS_HUMAN_Sun_2020,random,0.364837,0.250777,0.150970,0.000000\r
+zero_shot,gemme,HSP82_YEAST_Mishra_2016,random,0.490572,0.338359,0.168591,0.000000\r
+zero_shot,gemme,A4_HUMAN_Seuma_2022,random,0.461822,0.319563,0.126181,0.006711\r
+zero_shot,gemme,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.560657,0.528126,0.235294,0.000000\r
+zero_shot,gemme,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.354705,0.248297,0.077644,0.000000\r
+zero_shot,gemme,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.380905,0.268502,0.076305,0.000000\r
+zero_shot,gemme,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.487529,0.332312,0.212304,0.020080\r
+zero_shot,gemme,OPSD_HUMAN_Wan_2019,random,0.416924,0.283370,0.294118,0.000000\r
+zero_shot,gemme,PTEN_HUMAN_Mighell_2018,random,0.503786,0.350865,0.143251,0.013699\r
+zero_shot,gemme,CASP3_HUMAN_Roychowdhury_2020,random,0.591374,0.411759,0.171975,0.062500\r
+zero_shot,gemme,ADRB2_HUMAN_Jones_2020,random,0.533965,0.365472,0.141026,0.038462\r
+zero_shot,gemme,SPIKE_SARS2_Starr_2020_binding,random,0.192504,0.158716,0.230971,0.051282\r
+zero_shot,gemme,SRC_HUMAN_Nguyen_2022,random,0.362533,0.242844,0.124629,0.058824\r
+zero_shot,gemme,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.416031,0.291458,0.042838,0.000000\r
+zero_shot,gemme,Q59976_STRSQ_Romero_2015,random,0.699463,0.502517,0.266667,0.000000\r
+zero_shot,gemme,RL40A_YEAST_Roscoe_2014,random,0.293771,0.197203,0.130435,0.000000\r
+zero_shot,gemme,SPIKE_SARS2_Starr_2020_expression,random,0.379385,0.263827,0.250000,0.026316\r
+zero_shot,gemme,CAS9_STRP1_Spencer_2017_positive,random,0.184812,0.123681,0.100985,0.012195\r
+zero_shot,gemme,MET_HUMAN_Estevam_2023,random,0.581932,0.393313,0.175926,0.018519\r
+zero_shot,gemme,CP2C9_HUMAN_Amorosi_2021_activity,random,0.592787,0.416183,0.315447,0.096774\r
+zero_shot,gemme,CCDB_ECOLI_Adkar_2012,random,0.507863,0.350204,0.127119,0.083333\r
+zero_shot,gemme,DYR_ECOLI_Thompson_2019,random,0.449759,0.307077,0.160338,0.000000\r
+zero_shot,gemme,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.350993,0.237209,0.098266,0.014286\r
+zero_shot,gemme,UBC9_HUMAN_Weile_2017,random,0.462970,0.315293,0.132296,0.000000\r
+zero_shot,gemme,PPM1D_HUMAN_Miller_2022,random,0.607853,0.417568,0.193916,0.025316\r
+zero_shot,gemme,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.708222,0.493742,0.328125,0.000000\r
+zero_shot,gemme,BLAT_ECOLX_Deng_2012,random,0.464397,0.310895,0.262000,0.040000\r
+zero_shot,gemme,VKOR1_HUMAN_Chiasson_2020_activity,random,0.421297,0.289931,0.157143,0.000000\r
+zero_shot,gemme,PRKN_HUMAN_Clausen_2023,random,0.607273,0.429054,0.155251,0.000000\r
+zero_shot,gemme,RASH_HUMAN_Bandaru_2017,random,0.349647,0.235638,0.095541,0.000000\r
+zero_shot,gemme,DLG4_HUMAN_Faure_2021,random,0.391632,0.266142,0.253582,0.028571\r
+zero_shot,gemme,HEM3_HUMAN_Loggerenberg_2023,random,0.394161,0.279081,0.158172,0.000000\r
+zero_shot,gemme,TADBP_HUMAN_Bolognesi_2019,random,0.051816,0.032037,0.025000,0.000000\r
+zero_shot,gemme,MTH3_HAEAE_RockahShmuel_2015,random,0.703960,0.514298,0.331461,0.000000\r
+zero_shot,gemme,PTEN_HUMAN_Matreyek_2021,random,0.432523,0.299839,0.198428,0.039216\r
+zero_shot,gemme,CCDB_ECOLI_Tripathi_2016,random,0.442942,0.385929,0.107784,0.000000\r
+zero_shot,gemme,ESTA_BACSU_Nutschel_2020,random,0.372177,0.258045,0.215596,0.000000\r
+zero_shot,gemme,PAI1_HUMAN_Huttinger_2021,random,0.386592,0.258420,0.157009,0.000000\r
+zero_shot,gemme,UBE4B_MOUSE_Starita_2013,random,0.448147,0.311530,0.088889,0.000000\r
+zero_shot,gemme,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.484530,0.330693,0.229787,0.083333\r
+zero_shot,gemme,HIS7_YEAST_Pokusaeva_2019,random,0.510499,0.378204,0.193050,0.019750\r
+zero_shot,gemme,PPARG_HUMAN_Majithia_2016,random,0.663886,0.471067,0.242171,0.010417\r
+zero_shot,gemme,OXDA_RHOTO_Vanella_2023_expression,random,0.320221,0.221512,0.225997,0.014706\r
+zero_shot,gemme,P53_HUMAN_Kotler_2018,random,0.619524,0.433151,0.238095,0.000000\r
+zero_shot,gemme,R1AB_SARS2_Flynn_2022,random,0.438488,0.388182,0.171030,0.017241\r
+zero_shot,gemme,ACE2_HUMAN_Chan_2020,random,0.230280,0.154656,0.228700,0.000000\r
+zero_shot,gemme,BLAT_ECOLX_Firnberg_2014,random,0.626353,0.450844,0.250522,0.000000\r
+zero_shot,gemme,P84126_THETH_Chan_2017,random,0.522881,0.362773,0.375000,0.187500\r
+zero_shot,gemme,Q6WV12_9MAXI_Somermeyer_2022,random,0.414937,0.283897,0.175103,0.022222\r
+zero_shot,gemme,SERC_HUMAN_Xie_2023,random,0.448876,0.306909,0.145833,0.000000\r
+zero_shot,gemme,NCAP_I34A1_Doud_2015,random,0.370585,0.280296,0.267159,0.010526\r
+zero_shot,gemme,TRPC_SACS2_Chan_2017,random,0.434869,0.304250,0.282895,0.000000\r
+zero_shot,gemme,PABP_YEAST_Melamed_2013,random,0.591273,0.420690,0.260143,0.026455\r
+zero_shot,gemme,GFP_AEQVI_Sarkisyan_2016,random,0.674332,0.469535,0.288863,0.050193\r
+zero_shot,gemme,CCR5_HUMAN_Gill_2023,random,0.362101,0.237476,0.140065,0.000000\r
+zero_shot,gemme,GDIA_HUMAN_Silverstein_2021,random,0.380261,0.262045,0.146552,0.083333\r
+zero_shot,gemme,RL40A_YEAST_Mavor_2016,random,0.320463,0.217340,0.142857,0.000000\r
+zero_shot,gemme,OTC_HUMAN_Lo_2023,random,0.563901,0.404191,0.280255,0.000000\r
+zero_shot,gemme,TAT_HV1BR_Fernandes_2016,random,0.262617,0.210157,0.132911,0.000000\r
+zero_shot,gemme,IF1_ECOLI_Kelsic_2016,random,0.558097,0.390149,0.233577,0.000000\r
+zero_shot,gemme,RNC_ECOLI_Weeks_2023,random,0.592461,0.413438,0.175234,0.000000\r
+zero_shot,gemme,HMDH_HUMAN_Jiang_2019,random,0.425321,0.290168,0.126335,0.000000\r
+zero_shot,gemme,KCNH2_HUMAN_Kozek_2020,random,0.336092,0.232696,0.050000,0.000000\r
+zero_shot,gemme,A4GRB6_PSEAI_Chen_2020,random,0.719388,0.509908,0.237525,0.039216\r
+zero_shot,gemme,BRCA1_HUMAN_Findlay_2018,random,0.525286,0.359433,0.152174,0.000000\r
+zero_shot,gemme,Q53Z42_HUMAN_McShan_2019_expression,random,0.447432,0.298937,0.158209,0.029412\r
+zero_shot,gemme,GCN4_YEAST_Staller_2018,random,0.230497,0.153113,0.208333,0.000000\r
+zero_shot,gemme,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,gemme,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,gemme,DLG4_RAT_McLaughlin_2012,random,0.360575,0.235375,0.139241,0.000000\r
+zero_shot,gemme,GRB2_HUMAN_Faure_2021,random,0.551406,0.381367,0.324286,0.031546\r
+zero_shot,gemme,MLAC_ECOLI_MacRae_2023,random,0.396931,0.270390,0.162095,0.000000\r
+zero_shot,gemme,SRC_HUMAN_Ahler_2019,random,0.428623,0.289387,0.121302,0.029412\r
+zero_shot,gemme,YAP1_HUMAN_Araya_2012,random,0.294333,0.196786,0.129960,0.000000\r
+zero_shot,gemme,TPMT_HUMAN_Matreyek_2018,random,0.515356,0.355051,0.205479,0.000000\r
+zero_shot,gemme,MSH2_HUMAN_Jia_2020,random,0.455745,0.267811,0.128955,0.029762\r
+zero_shot,gemme,SPG1_STRSG_Olson_2014,random,0.083772,0.065083,0.126785,0.007449\r
+zero_shot,gemme,HXK4_HUMAN_Gersing_2023_abundance,random,0.348218,0.235721,0.176190,0.035714\r
+zero_shot,gemme,NRAM_I33A0_Jiang_2016,random,0.569059,0.400939,0.600000,0.000000\r
+zero_shot,gemme,C6KNH7_9INFA_Lee_2018,random,0.411308,0.287966,0.261152,0.018519\r
+zero_shot,gemme,GAL4_YEAST_Kitzman_2015,random,0.639001,0.434586,0.208333,0.000000\r
+zero_shot,gemme,RL40A_YEAST_Roscoe_2013,random,0.358050,0.240872,0.166667,0.083333\r
+zero_shot,gemme,I6TAH8_I68A0_Doud_2015,random,0.332740,0.260793,0.292503,0.031579\r
+zero_shot,gemme,S22A1_HUMAN_Yee_2023_activity,random,0.535597,0.366545,0.182178,0.019802\r
+zero_shot,gemme,MTHR_HUMAN_Weile_2021,random,0.300969,0.181709,0.150762,0.024000\r
+zero_shot,gemme,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.569473,0.398058,0.238619,0.031250\r
+zero_shot,gemme,TRPC_THEMA_Chan_2017,random,0.370032,0.247286,0.250000,0.062500\r
+zero_shot,gemme,REV_HV1H2_Fernandes_2016,random,0.209510,0.149805,0.120930,0.000000\r
+zero_shot,gemme,SCN5A_HUMAN_Glazer_2019,random,0.098822,0.068064,0.000000,0.000000\r
+zero_shot,gemme,ENVZ_ECOLI_Ghose_2023,random,0.076362,0.051767,0.026549,0.000000\r
+zero_shot,gemme,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.449792,0.305334,0.155556,0.000000\r
+zero_shot,gemme,KCNE1_HUMAN_Muhammad_2023_expression,random,0.094529,0.066508,0.051282,0.000000\r
+zero_shot,gemme,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.268016,0.190289,0.122016,0.000000\r
+zero_shot,gemme,SYUA_HUMAN_Newberry_2020,random,0.135119,0.089772,0.072000,0.000000\r
+zero_shot,gemme,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.269631,0.167784,0.095522,0.000000\r
+zero_shot,gemme,Q8WTC7_9CNID_Somermeyer_2022,random,0.312872,0.213208,0.187108,0.041667\r
+zero_shot,gemme,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,gemme,A0A192B1T2_9HIV1_Haddox_2018,random,0.469436,0.317052,0.290143,0.007937\r
+zero_shot,gemme,A4D664_9INFA_Soh_2019,random,0.349803,0.266019,0.241857,0.027586\r
+zero_shot,gemme,ANCSZ_Hobbs_2022,random,0.527074,0.364359,0.177730,0.000000\r
+zero_shot,gemme,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,gemme,ENV_HV1B9_DuenasDecamp_2016,random,0.399699,0.250401,0.289474,0.000000\r
+zero_shot,gemme,ENV_HV1BR_Haddox_2016,random,0.331596,0.224694,0.185070,0.031008\r
+zero_shot,gemme,PA_I34A1_Wu_2015,random,0.592614,0.413160,0.313187,0.000000\r
+zero_shot,gemme,POLG_CXB3N_Mattenberger_2021,random,0.447033,0.291047,0.405852,0.082278\r
+zero_shot,gemme,POLG_DEN26_Suphatrakul_2023,random,0.496739,0.338940,0.390533,0.082840\r
+zero_shot,gemme,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,gemme,Q2N0S5_9HIV1_Haddox_2018,random,0.484538,0.328877,0.235664,0.007812\r
+zero_shot,gemme,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,gemme,Q837P5_ENTFA_Meier_2023,random,0.379989,0.258660,0.293333,0.000000\r
+zero_shot,gemme,RDRP_I33A0_Li_2023,random,0.494123,0.328666,0.421316,0.099174\r
+zero_shot,gemme,TPOR_HUMAN_Bridgford_2020,random,0.263194,0.175443,0.122807,0.000000\r
+zero_shot,gemme,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.701581,0.486574,0.250000,0.000000\r
+zero_shot,gemme,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.056319,-0.030222,0.122807,0.000000\r
+zero_shot,gemme,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.293846,0.199510,0.058333,0.000000\r
+zero_shot,gemme,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.264034,0.214870,0.178082,0.000000\r
+zero_shot,gemme,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.658750,0.440440,0.466926,0.000000\r
+zero_shot,gemme,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.430129,0.237951,0.359060,0.000000\r
+zero_shot,gemme,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.282415,0.185647,0.126866,0.000000\r
+zero_shot,gemme,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.384402,0.280802,0.185484,0.076923\r
+zero_shot,gemme,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.452717,0.302706,0.153439,0.000000\r
+zero_shot,gemme,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.591068,0.427073,0.206897,0.000000\r
+zero_shot,gemme,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.307051,0.175248,0.179487,0.000000\r
+zero_shot,gemme,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.636094,0.430493,0.084906,0.000000\r
+zero_shot,gemme,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.461019,0.302735,0.134021,0.000000\r
+zero_shot,gemme,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.506296,0.336252,0.579767,0.115385\r
+zero_shot,gemme,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.627400,0.433142,0.201258,0.062500\r
+zero_shot,gemme,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.563982,0.427424,0.237762,0.000000\r
+zero_shot,gemme,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.441081,0.282321,0.172662,0.000000\r
+zero_shot,gemme,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.500809,0.350766,0.143836,0.000000\r
+zero_shot,gemme,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.397460,0.259328,0.236715,0.000000\r
+zero_shot,gemme,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.693609,0.501335,0.149758,0.000000\r
+zero_shot,gemme,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.539729,0.346115,0.243243,0.000000\r
+zero_shot,gemme,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.499376,0.332989,0.253425,0.033333\r
+zero_shot,gemme,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.397191,0.276852,0.135338,0.000000\r
+zero_shot,gemme,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.590800,0.429714,0.267544,0.000000\r
+zero_shot,gemme,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.480747,0.317232,0.303030,0.030303\r
+zero_shot,gemme,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.447890,0.295936,0.245098,0.000000\r
+zero_shot,gemme,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.505203,0.345806,0.426997,0.054054\r
+zero_shot,gemme,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.651569,0.458025,0.162996,0.043478\r
+zero_shot,gemme,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.282763,0.218302,0.188119,0.090909\r
+zero_shot,gemme,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.648508,0.457573,0.123457,0.000000\r
+zero_shot,gemme,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.387203,0.266989,0.276190,0.000000\r
+zero_shot,gemme,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.314153,0.204250,0.561717,0.017857\r
+zero_shot,gemme,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.650334,0.466516,0.504673,0.000000\r
+zero_shot,gemme,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.699314,0.494177,0.267123,0.000000\r
+zero_shot,gemme,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.616359,0.399925,0.402597,0.041667\r
+zero_shot,gemme,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.739661,0.537307,0.434375,0.000000\r
+zero_shot,gemme,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.508811,0.380303,0.182692,0.000000\r
+zero_shot,gemme,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.584795,0.391285,0.320312,0.076923\r
+zero_shot,gemme,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.700616,0.446463,0.557554,0.000000\r
+zero_shot,gemme,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.690746,0.491053,0.340611,0.000000\r
+zero_shot,gemme,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.695621,0.483315,0.192308,0.062500\r
+zero_shot,gemme,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.296744,0.197378,0.196970,0.000000\r
+zero_shot,gemme,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.522640,0.365806,0.202532,0.125000\r
+zero_shot,gemme,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.364898,0.247608,0.157480,0.000000\r
+zero_shot,gemme,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.133332,0.101033,0.089109,0.000000\r
+zero_shot,gemme,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.554543,0.374152,0.365462,0.000000\r
+zero_shot,gemme,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.465437,0.301654,0.295597,0.000000\r
+zero_shot,gemme,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.357647,0.243853,0.062500,0.000000\r
+zero_shot,gemme,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.468205,0.313023,0.256831,0.052632\r
+zero_shot,gemme,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.281824,0.191465,0.091603,0.000000\r
+zero_shot,gemme,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.618660,0.466641,0.253521,0.000000\r
+zero_shot,gemme,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.727331,0.502693,0.269036,0.000000\r
+zero_shot,gemme,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.244933,0.204823,0.122951,0.000000\r
+zero_shot,gemme,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.700235,0.482264,0.254717,0.000000\r
+zero_shot,gemme,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.440757,0.375288,0.151899,0.000000\r
+zero_shot,gemme,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.511709,0.457528,0.232877,0.000000\r
+zero_shot,gemme,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.429691,0.297254,0.124031,0.000000\r
+zero_shot,gemme,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.372011,0.264906,0.130435,0.000000\r
+zero_shot,gemme,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.605563,0.468423,0.129252,0.000000\r
+zero_shot,gemme,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.383305,0.299549,0.165049,0.000000\r
+zero_shot,gemme,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.258449,0.167747,0.090226,0.000000\r
+zero_shot,gemme,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.522096,0.455883,0.326316,0.105263\r
+zero_shot,msa-pairformer,ERBB2_HUMAN_Elazar_2016,random,0.426079,0.295735,0.181818,0.000000\r
+zero_shot,msa-pairformer,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.519305,0.362485,0.323694,0.074074\r
+zero_shot,msa-pairformer,AICDA_HUMAN_Gajula_2014_3cycles,random,0.458048,0.323295,0.190476,0.000000\r
+zero_shot,msa-pairformer,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.015530,0.010184,0.075269,0.000000\r
+zero_shot,msa-pairformer,CASP7_HUMAN_Roychowdhury_2020,random,0.577460,0.397087,0.220238,0.000000\r
+zero_shot,msa-pairformer,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.383754,0.257529,0.151111,0.043478\r
+zero_shot,msa-pairformer,OXDA_RHOTO_Vanella_2023_activity,random,0.329812,0.222337,0.173437,0.000000\r
+zero_shot,msa-pairformer,KKA2_KLEPN_Melnikov_2014,random,0.393674,0.263360,0.159274,0.000000\r
+zero_shot,msa-pairformer,BLAT_ECOLX_Stiffler_2015,random,0.557691,0.386029,0.220000,0.020000\r
+zero_shot,msa-pairformer,RASK_HUMAN_Weng_2022_abundance,random,0.312885,0.211146,0.209070,0.042146\r
+zero_shot,msa-pairformer,LYAM1_HUMAN_Elazar_2016,random,0.285162,0.193942,0.138889,0.000000\r
+zero_shot,msa-pairformer,NPC1_HUMAN_Erwood_2022_RPE1,random,0.708745,0.515881,0.285714,0.000000\r
+zero_shot,msa-pairformer,NUD15_HUMAN_Suiter_2020,random,0.462641,0.311688,0.192982,0.000000\r
+zero_shot,msa-pairformer,HXK4_HUMAN_Gersing_2022_activity,random,0.499877,0.336429,0.172695,0.104651\r
+zero_shot,msa-pairformer,F7YBW8_MESOW_Ding_2023,random,0.524045,0.361718,0.263556,0.012500\r
+zero_shot,msa-pairformer,RPC1_LAMBD_Li_2019_low-expression,random,0.278590,0.184251,0.166667,0.000000\r
+zero_shot,msa-pairformer,AMIE_PSEAE_Wrenbeck_2017,random,0.358842,0.237338,0.146067,0.015873\r
+zero_shot,msa-pairformer,S22A1_HUMAN_Yee_2023_abundance,random,0.535371,0.367276,0.224261,0.070707\r
+zero_shot,msa-pairformer,GLPA_HUMAN_Elazar_2016,random,0.374898,0.247180,0.160000,0.000000\r
+zero_shot,msa-pairformer,BLAT_ECOLX_Jacquier_2013,random,0.515113,0.362106,0.202020,0.000000\r
+zero_shot,msa-pairformer,DYR_ECOLI_Nguyen_2023,random,0.567899,0.332997,0.095890,0.000000\r
+zero_shot,msa-pairformer,RPC1_LAMBD_Li_2019_high-expression,random,0.316922,0.213893,0.027778,0.000000\r
+zero_shot,msa-pairformer,TPK1_HUMAN_Weile_2017,random,0.266060,0.176880,0.141066,0.000000\r
+zero_shot,msa-pairformer,CAR11_HUMAN_Meitlis_2020_lof,random,0.453576,0.301000,0.120833,0.000000\r
+zero_shot,msa-pairformer,MK01_HUMAN_Brenan_2016,random,0.190580,0.123041,0.073421,0.014493\r
+zero_shot,msa-pairformer,A0A247D711_LISMN_Stadelmann_2021,random,0.348024,0.234270,0.138554,0.058824\r
+zero_shot,msa-pairformer,CALM1_HUMAN_Weile_2017,random,0.240504,0.160347,0.060440,0.000000\r
+zero_shot,msa-pairformer,CAPSD_AAV2S_Sinai_2021,random,0.562220,0.388271,0.287030,0.049528\r
+zero_shot,msa-pairformer,CAR11_HUMAN_Meitlis_2020_gof,random,0.288485,0.187324,0.063025,0.000000\r
+zero_shot,msa-pairformer,KCNE1_HUMAN_Muhammad_2023_function,random,0.566742,0.387186,0.215517,0.000000\r
+zero_shot,msa-pairformer,F7YBW8_MESOW_Aakre_2015,random,0.495705,0.335016,0.729053,0.608696\r
+zero_shot,msa-pairformer,HSP82_YEAST_Flynn_2019,random,0.407788,0.272419,0.111278,0.022556\r
+zero_shot,msa-pairformer,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.020000,0.017947,0.033333,0.000000\r
+zero_shot,msa-pairformer,SC6A4_HUMAN_Young_2021,random,0.550161,0.380932,0.236615,0.034483\r
+zero_shot,msa-pairformer,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.452871,0.301804,0.093407,0.000000\r
+zero_shot,msa-pairformer,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.348119,0.233296,0.134864,0.014286\r
+zero_shot,msa-pairformer,LGK_LIPST_Klesmith_2015,random,0.479607,0.323810,0.291508,0.037975\r
+zero_shot,msa-pairformer,D7PM05_CLYGR_Somermeyer_2022,random,0.643449,0.485839,0.398042,0.105691\r
+zero_shot,msa-pairformer,SHOC2_HUMAN_Kwon_2022,random,0.282059,0.178235,0.141294,0.018182\r
+zero_shot,msa-pairformer,SUMO1_HUMAN_Weile_2017,random,0.509162,0.347506,0.188235,0.058824\r
+zero_shot,msa-pairformer,AACC1_PSEAI_Dandage_2018,random,0.271172,0.179131,0.154696,0.000000\r
+zero_shot,msa-pairformer,CBS_HUMAN_Sun_2020,random,0.344835,0.229788,0.138504,0.041096\r
+zero_shot,msa-pairformer,HSP82_YEAST_Mishra_2016,random,0.503612,0.347371,0.152425,0.000000\r
+zero_shot,msa-pairformer,A4_HUMAN_Seuma_2022,random,0.241622,0.146072,0.071573,0.000000\r
+zero_shot,msa-pairformer,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.316635,0.219646,0.352941,0.000000\r
+zero_shot,msa-pairformer,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.377744,0.244909,0.087015,0.000000\r
+zero_shot,msa-pairformer,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.399612,0.258980,0.077644,0.013333\r
+zero_shot,msa-pairformer,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.603497,0.419522,0.312023,0.044177\r
+zero_shot,msa-pairformer,OPSD_HUMAN_Wan_2019,random,0.393166,0.267549,0.294118,0.000000\r
+zero_shot,msa-pairformer,PTEN_HUMAN_Mighell_2018,random,0.553781,0.376375,0.199725,0.068493\r
+zero_shot,msa-pairformer,CASP3_HUMAN_Roychowdhury_2020,random,0.654315,0.459499,0.184713,0.000000\r
+zero_shot,msa-pairformer,ADRB2_HUMAN_Jones_2020,random,0.423477,0.283592,0.160256,0.025641\r
+zero_shot,msa-pairformer,SPIKE_SARS2_Starr_2020_binding,random,0.308154,0.214927,0.225722,0.102564\r
+zero_shot,msa-pairformer,SRC_HUMAN_Nguyen_2022,random,0.448703,0.299032,0.083086,0.000000\r
+zero_shot,msa-pairformer,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.399224,0.259191,0.053548,0.000000\r
+zero_shot,msa-pairformer,Q59976_STRSQ_Romero_2015,random,0.631507,0.440426,0.200000,0.100000\r
+zero_shot,msa-pairformer,RL40A_YEAST_Roscoe_2014,random,0.420688,0.285174,0.123188,0.000000\r
+zero_shot,msa-pairformer,SPIKE_SARS2_Starr_2020_expression,random,0.529824,0.360264,0.255263,0.105263\r
+zero_shot,msa-pairformer,CAS9_STRP1_Spencer_2017_positive,random,0.173579,0.110976,0.104680,0.012195\r
+zero_shot,msa-pairformer,MET_HUMAN_Estevam_2023,random,0.579004,0.390011,0.170370,0.018519\r
+zero_shot,msa-pairformer,CP2C9_HUMAN_Amorosi_2021_activity,random,0.606231,0.428149,0.326829,0.080645\r
+zero_shot,msa-pairformer,CCDB_ECOLI_Adkar_2012,random,0.442281,0.282259,0.135593,0.000000\r
+zero_shot,msa-pairformer,DYR_ECOLI_Thompson_2019,random,0.478398,0.324843,0.118143,0.083333\r
+zero_shot,msa-pairformer,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.259539,0.175738,0.096821,0.014286\r
+zero_shot,msa-pairformer,UBC9_HUMAN_Weile_2017,random,0.537278,0.369370,0.155642,0.115385\r
+zero_shot,msa-pairformer,PPM1D_HUMAN_Miller_2022,random,0.555366,0.377208,0.174905,0.000000\r
+zero_shot,msa-pairformer,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.646192,0.453304,0.375000,0.000000\r
+zero_shot,msa-pairformer,BLAT_ECOLX_Deng_2012,random,0.422579,0.283728,0.248000,0.060000\r
+zero_shot,msa-pairformer,VKOR1_HUMAN_Chiasson_2020_activity,random,0.425261,0.287990,0.214286,0.000000\r
+zero_shot,msa-pairformer,PRKN_HUMAN_Clausen_2023,random,0.534329,0.366630,0.203196,0.147727\r
+zero_shot,msa-pairformer,RASH_HUMAN_Bandaru_2017,random,0.447969,0.306741,0.111465,0.000000\r
+zero_shot,msa-pairformer,DLG4_HUMAN_Faure_2021,random,0.524403,0.358080,0.279370,0.028571\r
+zero_shot,msa-pairformer,HEM3_HUMAN_Loggerenberg_2023,random,0.429617,0.303575,0.170475,0.000000\r
+zero_shot,msa-pairformer,TADBP_HUMAN_Bolognesi_2019,random,0.193854,0.124741,0.183333,0.000000\r
+zero_shot,msa-pairformer,MTH3_HAEAE_RockahShmuel_2015,random,0.536161,0.380533,0.157303,0.000000\r
+zero_shot,msa-pairformer,PTEN_HUMAN_Matreyek_2021,random,0.449788,0.312223,0.165029,0.078431\r
+zero_shot,msa-pairformer,CCDB_ECOLI_Tripathi_2016,random,0.494132,0.398582,0.089820,0.000000\r
+zero_shot,msa-pairformer,ESTA_BACSU_Nutschel_2020,random,0.303816,0.208235,0.233945,0.045455\r
+zero_shot,msa-pairformer,PAI1_HUMAN_Huttinger_2021,random,0.446592,0.305439,0.224299,0.055556\r
+zero_shot,msa-pairformer,UBE4B_MOUSE_Starita_2013,random,0.457022,0.316110,0.144444,0.000000\r
+zero_shot,msa-pairformer,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.507005,0.355305,0.251064,0.000000\r
+zero_shot,msa-pairformer,HIS7_YEAST_Pokusaeva_2019,random,0.507894,0.371233,0.206587,0.017936\r
+zero_shot,msa-pairformer,PPARG_HUMAN_Majithia_2016,random,0.452530,0.292703,0.132568,0.000000\r
+zero_shot,msa-pairformer,OXDA_RHOTO_Vanella_2023_expression,random,0.268941,0.181817,0.124077,0.014706\r
+zero_shot,msa-pairformer,P53_HUMAN_Kotler_2018,random,0.608820,0.424473,0.285714,0.000000\r
+zero_shot,msa-pairformer,R1AB_SARS2_Flynn_2022,random,0.466571,0.314065,0.160558,0.051724\r
+zero_shot,msa-pairformer,ACE2_HUMAN_Chan_2020,random,0.175475,0.115253,0.156951,0.000000\r
+zero_shot,msa-pairformer,BLAT_ECOLX_Firnberg_2014,random,0.548450,0.384179,0.263048,0.000000\r
+zero_shot,msa-pairformer,P84126_THETH_Chan_2017,random,0.498986,0.353466,0.250000,0.000000\r
+zero_shot,msa-pairformer,Q6WV12_9MAXI_Somermeyer_2022,random,0.394983,0.275724,0.118434,0.003175\r
+zero_shot,msa-pairformer,SERC_HUMAN_Xie_2023,random,0.563890,0.382423,0.135417,0.150000\r
+zero_shot,msa-pairformer,NCAP_I34A1_Doud_2015,random,0.475377,0.333246,0.292503,0.010526\r
+zero_shot,msa-pairformer,TRPC_SACS2_Chan_2017,random,0.608304,0.422596,0.348684,0.000000\r
+zero_shot,msa-pairformer,PABP_YEAST_Melamed_2013,random,0.648528,0.469697,0.272872,0.039683\r
+zero_shot,msa-pairformer,GFP_AEQVI_Sarkisyan_2016,random,0.732384,0.522993,0.312065,0.034749\r
+zero_shot,msa-pairformer,CCR5_HUMAN_Gill_2023,random,0.312486,0.195703,0.123779,0.048387\r
+zero_shot,msa-pairformer,GDIA_HUMAN_Silverstein_2021,random,0.444852,0.302054,0.137931,0.083333\r
+zero_shot,msa-pairformer,RL40A_YEAST_Mavor_2016,random,0.426122,0.288003,0.190476,0.000000\r
+zero_shot,msa-pairformer,OTC_HUMAN_Lo_2023,random,0.528424,0.384814,0.337580,0.000000\r
+zero_shot,msa-pairformer,TAT_HV1BR_Fernandes_2016,random,0.288061,0.190469,0.170886,0.062500\r
+zero_shot,msa-pairformer,IF1_ECOLI_Kelsic_2016,random,0.627950,0.428444,0.248175,0.000000\r
+zero_shot,msa-pairformer,RNC_ECOLI_Weeks_2023,random,0.561322,0.387580,0.135514,0.046512\r
+zero_shot,msa-pairformer,HMDH_HUMAN_Jiang_2019,random,0.479224,0.324878,0.137011,0.000000\r
+zero_shot,msa-pairformer,KCNH2_HUMAN_Kozek_2020,random,0.400203,0.273104,0.050000,0.000000\r
+zero_shot,msa-pairformer,A4GRB6_PSEAI_Chen_2020,random,0.505331,0.341889,0.159681,0.000000\r
+zero_shot,msa-pairformer,BRCA1_HUMAN_Findlay_2018,random,0.484874,0.334053,0.190217,0.000000\r
+zero_shot,msa-pairformer,Q53Z42_HUMAN_McShan_2019_expression,random,0.519539,0.358429,0.259701,0.088235\r
+zero_shot,msa-pairformer,GCN4_YEAST_Staller_2018,random,0.245938,0.163814,0.242424,0.000000\r
+zero_shot,msa-pairformer,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,msa-pairformer,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,msa-pairformer,DLG4_RAT_McLaughlin_2012,random,0.563099,0.389877,0.158228,0.000000\r
+zero_shot,msa-pairformer,GRB2_HUMAN_Faure_2021,random,0.604419,0.423618,0.412340,0.167192\r
+zero_shot,msa-pairformer,MLAC_ECOLI_MacRae_2023,random,0.410183,0.273901,0.169576,0.000000\r
+zero_shot,msa-pairformer,SRC_HUMAN_Ahler_2019,random,0.543052,0.371611,0.103550,0.000000\r
+zero_shot,msa-pairformer,YAP1_HUMAN_Araya_2012,random,0.397566,0.270652,0.193452,0.000000\r
+zero_shot,msa-pairformer,TPMT_HUMAN_Matreyek_2018,random,0.461925,0.315104,0.167123,0.054054\r
+zero_shot,msa-pairformer,MSH2_HUMAN_Jia_2020,random,0.444844,0.247883,0.136716,0.005952\r
+zero_shot,msa-pairformer,SPG1_STRSG_Olson_2014,random,0.233937,0.185082,0.170177,0.008566\r
+zero_shot,msa-pairformer,HXK4_HUMAN_Gersing_2023_abundance,random,0.404222,0.276142,0.173810,0.011905\r
+zero_shot,msa-pairformer,NRAM_I33A0_Jiang_2016,random,0.679458,0.488460,0.533333,0.000000\r
+zero_shot,msa-pairformer,C6KNH7_9INFA_Lee_2018,random,0.327887,0.226929,0.250929,0.055556\r
+zero_shot,msa-pairformer,GAL4_YEAST_Kitzman_2015,random,0.434676,0.284774,0.125000,0.000000\r
+zero_shot,msa-pairformer,RL40A_YEAST_Roscoe_2013,random,0.476501,0.321196,0.208333,0.000000\r
+zero_shot,msa-pairformer,I6TAH8_I68A0_Doud_2015,random,0.385041,0.270064,0.289335,0.052632\r
+zero_shot,msa-pairformer,S22A1_HUMAN_Yee_2023_activity,random,0.454275,0.303611,0.169307,0.009901\r
+zero_shot,msa-pairformer,MTHR_HUMAN_Weile_2021,random,0.355406,0.208777,0.115477,0.016000\r
+zero_shot,msa-pairformer,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.577264,0.405065,0.284144,0.031250\r
+zero_shot,msa-pairformer,TRPC_THEMA_Chan_2017,random,0.422049,0.285048,0.296053,0.062500\r
+zero_shot,msa-pairformer,REV_HV1H2_Fernandes_2016,random,0.234651,0.159132,0.120930,0.000000\r
+zero_shot,msa-pairformer,SCN5A_HUMAN_Glazer_2019,random,0.149990,0.101290,0.217391,0.000000\r
+zero_shot,msa-pairformer,ENVZ_ECOLI_Ghose_2023,random,0.154290,0.096070,0.106195,0.083333\r
+zero_shot,msa-pairformer,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.440795,0.301699,0.218519,0.037037\r
+zero_shot,msa-pairformer,KCNE1_HUMAN_Muhammad_2023_expression,random,0.075196,0.050514,0.021368,0.000000\r
+zero_shot,msa-pairformer,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.240773,0.171233,0.175066,0.026316\r
+zero_shot,msa-pairformer,SYUA_HUMAN_Newberry_2020,random,0.134147,0.092842,0.056000,0.000000\r
+zero_shot,msa-pairformer,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.341268,0.215759,0.173134,0.029412\r
+zero_shot,msa-pairformer,Q8WTC7_9CNID_Somermeyer_2022,random,0.326914,0.216677,0.211579,0.029762\r
+zero_shot,msa-pairformer,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,msa-pairformer,A0A192B1T2_9HIV1_Haddox_2018,random,0.458857,0.314583,0.276630,0.007937\r
+zero_shot,msa-pairformer,A4D664_9INFA_Soh_2019,random,0.437112,0.299631,0.232848,0.013793\r
+zero_shot,msa-pairformer,ANCSZ_Hobbs_2022,random,0.572383,0.396340,0.182013,0.234043\r
+zero_shot,msa-pairformer,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,msa-pairformer,ENV_HV1B9_DuenasDecamp_2016,random,0.376652,0.248456,0.289474,0.000000\r
+zero_shot,msa-pairformer,ENV_HV1BR_Haddox_2016,random,0.318827,0.215259,0.195179,0.023256\r
+zero_shot,msa-pairformer,PA_I34A1_Wu_2015,random,0.573700,0.398405,0.274725,0.000000\r
+zero_shot,msa-pairformer,POLG_CXB3N_Mattenberger_2021,random,0.397695,0.269855,0.234097,0.012658\r
+zero_shot,msa-pairformer,POLG_DEN26_Suphatrakul_2023,random,0.516535,0.353513,0.253254,0.035503\r
+zero_shot,msa-pairformer,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,msa-pairformer,Q2N0S5_9HIV1_Haddox_2018,random,0.503717,0.347943,0.238806,0.031250\r
+zero_shot,msa-pairformer,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,msa-pairformer,Q837P5_ENTFA_Meier_2023,random,0.328540,0.221332,0.160000,0.000000\r
+zero_shot,msa-pairformer,RDRP_I33A0_Li_2023,random,0.452876,0.309812,0.272273,0.016529\r
+zero_shot,msa-pairformer,TPOR_HUMAN_Bridgford_2020,random,0.213927,0.141756,0.228070,0.166667\r
+zero_shot,msa-pairformer,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.766095,0.549971,0.284314,0.000000\r
+zero_shot,msa-pairformer,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.027116,-0.010490,0.149123,0.000000\r
+zero_shot,msa-pairformer,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.377793,0.262328,0.116667,0.000000\r
+zero_shot,msa-pairformer,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.202260,0.132280,0.164384,0.000000\r
+zero_shot,msa-pairformer,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.658253,0.494466,0.513619,0.153846\r
+zero_shot,msa-pairformer,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.256686,0.160132,0.392617,0.066667\r
+zero_shot,msa-pairformer,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.271737,0.184348,0.164179,0.000000\r
+zero_shot,msa-pairformer,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.321743,0.225251,0.137097,0.153846\r
+zero_shot,msa-pairformer,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.482897,0.326063,0.227513,0.000000\r
+zero_shot,msa-pairformer,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.672476,0.469758,0.236453,0.000000\r
+zero_shot,msa-pairformer,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.272100,0.182931,0.158974,0.050000\r
+zero_shot,msa-pairformer,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.719476,0.506804,0.386792,0.181818\r
+zero_shot,msa-pairformer,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.375065,0.261738,0.556701,0.300000\r
+zero_shot,msa-pairformer,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.466605,0.321772,0.597276,0.115385\r
+zero_shot,msa-pairformer,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.653957,0.457511,0.352201,0.250000\r
+zero_shot,msa-pairformer,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.575466,0.394664,0.314685,0.000000\r
+zero_shot,msa-pairformer,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.415680,0.276100,0.230216,0.000000\r
+zero_shot,msa-pairformer,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.515345,0.342031,0.130137,0.000000\r
+zero_shot,msa-pairformer,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.394429,0.263738,0.265700,0.047619\r
+zero_shot,msa-pairformer,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.727269,0.523450,0.236715,0.000000\r
+zero_shot,msa-pairformer,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.493445,0.331880,0.277027,0.066667\r
+zero_shot,msa-pairformer,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.494979,0.341882,0.335616,0.200000\r
+zero_shot,msa-pairformer,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.462624,0.315556,0.135338,0.000000\r
+zero_shot,msa-pairformer,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.566974,0.386388,0.324561,0.000000\r
+zero_shot,msa-pairformer,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.413792,0.275785,0.312121,0.030303\r
+zero_shot,msa-pairformer,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.425691,0.285783,0.313725,0.090909\r
+zero_shot,msa-pairformer,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.439558,0.298605,0.399449,0.054054\r
+zero_shot,msa-pairformer,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.788609,0.578420,0.308370,0.130435\r
+zero_shot,msa-pairformer,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.269519,0.186994,0.138614,0.090909\r
+zero_shot,msa-pairformer,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.652076,0.462290,0.358025,0.111111\r
+zero_shot,msa-pairformer,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.279793,0.186445,0.123810,0.000000\r
+zero_shot,msa-pairformer,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.435937,0.291145,0.624329,0.089286\r
+zero_shot,msa-pairformer,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.674207,0.484434,0.439252,0.121212\r
+zero_shot,msa-pairformer,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.741853,0.536223,0.301370,0.200000\r
+zero_shot,msa-pairformer,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.526905,0.351780,0.398268,0.041667\r
+zero_shot,msa-pairformer,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.704889,0.514036,0.490625,0.125000\r
+zero_shot,msa-pairformer,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.587684,0.415853,0.240385,0.090909\r
+zero_shot,msa-pairformer,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.504415,0.335952,0.343750,0.230769\r
+zero_shot,msa-pairformer,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.549714,0.373579,0.579137,0.035714\r
+zero_shot,msa-pairformer,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.598166,0.423836,0.524017,0.086957\r
+zero_shot,msa-pairformer,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.669886,0.462656,0.230769,0.000000\r
+zero_shot,msa-pairformer,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.419468,0.278732,0.230303,0.090909\r
+zero_shot,msa-pairformer,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.404572,0.278295,0.265823,0.062500\r
+zero_shot,msa-pairformer,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.403838,0.269587,0.133858,0.000000\r
+zero_shot,msa-pairformer,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.270759,0.207356,0.158416,0.000000\r
+zero_shot,msa-pairformer,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.591670,0.412364,0.397590,0.000000\r
+zero_shot,msa-pairformer,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.531285,0.376995,0.352201,0.125000\r
+zero_shot,msa-pairformer,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.390056,0.269058,0.218750,0.142857\r
+zero_shot,msa-pairformer,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.547858,0.370367,0.300546,0.157895\r
+zero_shot,msa-pairformer,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.260393,0.179888,0.091603,0.000000\r
+zero_shot,msa-pairformer,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.623976,0.443798,0.380282,0.000000\r
+zero_shot,msa-pairformer,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.734673,0.518352,0.279188,0.000000\r
+zero_shot,msa-pairformer,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.156526,0.108132,0.065574,0.000000\r
+zero_shot,msa-pairformer,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.720690,0.509275,0.353774,0.090909\r
+zero_shot,msa-pairformer,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.542897,0.358373,0.145570,0.000000\r
+zero_shot,msa-pairformer,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.566385,0.376798,0.205479,0.066667\r
+zero_shot,msa-pairformer,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.479872,0.341570,0.201550,0.000000\r
+zero_shot,msa-pairformer,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.352364,0.245415,0.163043,0.000000\r
+zero_shot,msa-pairformer,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.671383,0.477175,0.163265,0.000000\r
+zero_shot,msa-pairformer,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.291069,0.198265,0.165049,0.000000\r
+zero_shot,msa-pairformer,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.290479,0.195864,0.165414,0.000000\r
+zero_shot,msa-pairformer,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.611361,0.422895,0.347368,0.157895\r
+zero_shot,poet,ERBB2_HUMAN_Elazar_2016,random,0.499044,0.348823,0.151515,0.000000\r
+zero_shot,poet,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.521150,0.356196,0.322761,0.074074\r
+zero_shot,poet,AICDA_HUMAN_Gajula_2014_3cycles,random,0.426585,0.297246,0.238095,0.000000\r
+zero_shot,poet,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.024579,0.015398,0.096774,0.000000\r
+zero_shot,poet,CASP7_HUMAN_Roychowdhury_2020,random,0.627561,0.437021,0.261905,0.000000\r
+zero_shot,poet,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.362355,0.244533,0.155556,0.000000\r
+zero_shot,poet,OXDA_RHOTO_Vanella_2023_activity,random,0.255121,0.171329,0.146875,0.000000\r
+zero_shot,poet,KKA2_KLEPN_Melnikov_2014,random,0.395250,0.267372,0.169355,0.000000\r
+zero_shot,poet,BLAT_ECOLX_Stiffler_2015,random,0.629630,0.444503,0.280000,0.020000\r
+zero_shot,poet,RASK_HUMAN_Weng_2022_abundance,random,0.309906,0.210717,0.196003,0.030651\r
+zero_shot,poet,LYAM1_HUMAN_Elazar_2016,random,0.373688,0.255744,0.222222,0.000000\r
+zero_shot,poet,NPC1_HUMAN_Erwood_2022_RPE1,random,0.617431,0.440461,0.142857,0.000000\r
+zero_shot,poet,NUD15_HUMAN_Suiter_2020,random,0.553661,0.380381,0.189474,0.000000\r
+zero_shot,poet,HXK4_HUMAN_Gersing_2022_activity,random,0.516032,0.350281,0.168028,0.081395\r
+zero_shot,poet,F7YBW8_MESOW_Ding_2023,random,0.563885,0.389373,0.291299,0.037500\r
+zero_shot,poet,RPC1_LAMBD_Li_2019_low-expression,random,0.367793,0.247407,0.194444,0.000000\r
+zero_shot,poet,AMIE_PSEAE_Wrenbeck_2017,random,0.385038,0.265393,0.182986,0.015873\r
+zero_shot,poet,S22A1_HUMAN_Yee_2023_abundance,random,0.539201,0.375735,0.214067,0.030303\r
+zero_shot,poet,GLPA_HUMAN_Elazar_2016,random,0.452108,0.298762,0.120000,0.000000\r
+zero_shot,poet,BLAT_ECOLX_Jacquier_2013,random,0.599617,0.437987,0.212121,0.000000\r
+zero_shot,poet,DYR_ECOLI_Nguyen_2023,random,0.563854,0.368891,0.178082,0.000000\r
+zero_shot,poet,RPC1_LAMBD_Li_2019_high-expression,random,0.404340,0.271665,0.222222,0.000000\r
+zero_shot,poet,TPK1_HUMAN_Weile_2017,random,0.259045,0.173690,0.122257,0.000000\r
+zero_shot,poet,CAR11_HUMAN_Meitlis_2020_lof,random,0.495891,0.333257,0.116667,0.000000\r
+zero_shot,poet,MK01_HUMAN_Brenan_2016,random,0.190438,0.127172,0.077827,0.000000\r
+zero_shot,poet,A0A247D711_LISMN_Stadelmann_2021,random,0.456138,0.309742,0.144578,0.000000\r
+zero_shot,poet,CALM1_HUMAN_Weile_2017,random,0.226678,0.150547,0.060440,0.000000\r
+zero_shot,poet,CAPSD_AAV2S_Sinai_2021,random,0.573218,0.396230,0.259154,0.025943\r
+zero_shot,poet,CAR11_HUMAN_Meitlis_2020_gof,random,0.327851,0.218060,0.088235,0.000000\r
+zero_shot,poet,KCNE1_HUMAN_Muhammad_2023_function,random,0.574594,0.401337,0.224138,0.041667\r
+zero_shot,poet,F7YBW8_MESOW_Aakre_2015,random,0.430081,0.289799,0.609358,0.413043\r
+zero_shot,poet,HSP82_YEAST_Flynn_2019,random,0.351201,0.238816,0.115038,0.015038\r
+zero_shot,poet,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.182316,0.130824,0.133333,0.000000\r
+zero_shot,poet,SC6A4_HUMAN_Young_2021,random,0.543755,0.375922,0.221071,0.017241\r
+zero_shot,poet,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.475238,0.316800,0.109890,0.000000\r
+zero_shot,poet,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.376857,0.252086,0.156385,0.071429\r
+zero_shot,poet,LGK_LIPST_Klesmith_2015,random,0.418244,0.279383,0.243346,0.012658\r
+zero_shot,poet,D7PM05_CLYGR_Somermeyer_2022,random,0.639317,0.463225,0.357667,0.093496\r
+zero_shot,poet,SHOC2_HUMAN_Kwon_2022,random,0.262875,0.174872,0.118505,0.036364\r
+zero_shot,poet,SUMO1_HUMAN_Weile_2017,random,0.530858,0.362468,0.188235,0.000000\r
+zero_shot,poet,AACC1_PSEAI_Dandage_2018,random,0.277732,0.186528,0.171271,0.052632\r
+zero_shot,poet,CBS_HUMAN_Sun_2020,random,0.312819,0.212976,0.142659,0.041096\r
+zero_shot,poet,HSP82_YEAST_Mishra_2016,random,0.473985,0.329377,0.173210,0.000000\r
+zero_shot,poet,A4_HUMAN_Seuma_2022,random,0.370511,0.246163,0.056680,0.000000\r
+zero_shot,poet,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.528821,0.374313,0.352941,0.000000\r
+zero_shot,poet,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.413986,0.278746,0.085676,0.000000\r
+zero_shot,poet,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.453500,0.308188,0.093708,0.000000\r
+zero_shot,poet,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.694604,0.495839,0.289103,0.036145\r
+zero_shot,poet,OPSD_HUMAN_Wan_2019,random,0.457171,0.305248,0.352941,0.000000\r
+zero_shot,poet,PTEN_HUMAN_Mighell_2018,random,0.540498,0.377533,0.206612,0.041096\r
+zero_shot,poet,CASP3_HUMAN_Roychowdhury_2020,random,0.615204,0.426019,0.171975,0.000000\r
+zero_shot,poet,ADRB2_HUMAN_Jones_2020,random,0.493639,0.337240,0.164103,0.012821\r
+zero_shot,poet,SPIKE_SARS2_Starr_2020_binding,random,0.306103,0.220221,0.188976,0.025641\r
+zero_shot,poet,SRC_HUMAN_Nguyen_2022,random,0.467054,0.313457,0.103858,0.000000\r
+zero_shot,poet,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.440321,0.300102,0.057564,0.000000\r
+zero_shot,poet,Q59976_STRSQ_Romero_2015,random,0.590421,0.410572,0.263333,0.066667\r
+zero_shot,poet,RL40A_YEAST_Roscoe_2014,random,0.454669,0.309667,0.115942,0.000000\r
+zero_shot,poet,SPIKE_SARS2_Starr_2020_expression,random,0.383880,0.260114,0.205263,0.078947\r
+zero_shot,poet,CAS9_STRP1_Spencer_2017_positive,random,0.196023,0.129069,0.121921,0.012195\r
+zero_shot,poet,MET_HUMAN_Estevam_2023,random,0.532069,0.357650,0.168519,0.037037\r
+zero_shot,poet,CP2C9_HUMAN_Amorosi_2021_activity,random,0.640436,0.458701,0.369106,0.032258\r
+zero_shot,poet,CCDB_ECOLI_Adkar_2012,random,0.525072,0.347666,0.084746,0.083333\r
+zero_shot,poet,DYR_ECOLI_Thompson_2019,random,0.458163,0.315094,0.139241,0.000000\r
+zero_shot,poet,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.383637,0.260928,0.161850,0.000000\r
+zero_shot,poet,UBC9_HUMAN_Weile_2017,random,0.529126,0.359704,0.159533,0.076923\r
+zero_shot,poet,PPM1D_HUMAN_Miller_2022,random,0.513770,0.352746,0.182510,0.025316\r
+zero_shot,poet,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.600586,0.421755,0.359375,0.000000\r
+zero_shot,poet,BLAT_ECOLX_Deng_2012,random,0.461399,0.309818,0.270000,0.100000\r
+zero_shot,poet,VKOR1_HUMAN_Chiasson_2020_activity,random,0.445686,0.306149,0.114286,0.000000\r
+zero_shot,poet,PRKN_HUMAN_Clausen_2023,random,0.635775,0.455271,0.295662,0.034091\r
+zero_shot,poet,RASH_HUMAN_Bandaru_2017,random,0.509348,0.357674,0.114650,0.000000\r
+zero_shot,poet,DLG4_HUMAN_Faure_2021,random,0.765396,0.554500,0.393983,0.071429\r
+zero_shot,poet,HEM3_HUMAN_Loggerenberg_2023,random,0.407407,0.289379,0.179262,0.017544\r
+zero_shot,poet,TADBP_HUMAN_Bolognesi_2019,random,0.063505,0.040842,0.100000,0.000000\r
+zero_shot,poet,MTH3_HAEAE_RockahShmuel_2015,random,0.402670,0.287338,0.140449,0.000000\r
+zero_shot,poet,PTEN_HUMAN_Matreyek_2021,random,0.448094,0.309419,0.166994,0.039216\r
+zero_shot,poet,CCDB_ECOLI_Tripathi_2016,random,0.554218,0.461095,0.191617,0.000000\r
+zero_shot,poet,ESTA_BACSU_Nutschel_2020,random,0.237278,0.160894,0.243119,0.090909\r
+zero_shot,poet,PAI1_HUMAN_Huttinger_2021,random,0.443372,0.301713,0.229907,0.018519\r
+zero_shot,poet,UBE4B_MOUSE_Starita_2013,random,0.499291,0.349938,0.111111,0.000000\r
+zero_shot,poet,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.510035,0.349929,0.251064,0.041667\r
+zero_shot,poet,HIS7_YEAST_Pokusaeva_2019,random,,,,\r
+zero_shot,poet,PPARG_HUMAN_Majithia_2016,random,0.457228,0.300682,0.139875,0.010417\r
+zero_shot,poet,OXDA_RHOTO_Vanella_2023_expression,random,0.294333,0.200280,0.137371,0.014706\r
+zero_shot,poet,P53_HUMAN_Kotler_2018,random,0.714387,0.507938,0.304762,0.181818\r
+zero_shot,poet,R1AB_SARS2_Flynn_2022,random,0.648892,0.453321,0.162304,0.017241\r
+zero_shot,poet,ACE2_HUMAN_Chan_2020,random,0.218604,0.151032,0.134529,0.043478\r
+zero_shot,poet,BLAT_ECOLX_Firnberg_2014,random,0.618889,0.444056,0.313152,0.020833\r
+zero_shot,poet,P84126_THETH_Chan_2017,random,0.569116,0.400151,0.375000,0.187500\r
+zero_shot,poet,Q6WV12_9MAXI_Somermeyer_2022,random,0.497155,0.342393,0.156001,0.015873\r
+zero_shot,poet,SERC_HUMAN_Xie_2023,random,0.515620,0.353264,0.125000,0.050000\r
+zero_shot,poet,NCAP_I34A1_Doud_2015,random,0.484154,0.332763,0.298838,0.063158\r
+zero_shot,poet,TRPC_SACS2_Chan_2017,random,0.609645,0.429931,0.381579,0.000000\r
+zero_shot,poet,PABP_YEAST_Melamed_2013,random,0.680872,0.497140,0.277645,0.042328\r
+zero_shot,poet,GFP_AEQVI_Sarkisyan_2016,random,0.737560,0.521086,0.310905,0.030888\r
+zero_shot,poet,CCR5_HUMAN_Gill_2023,random,0.361941,0.236483,0.148208,0.000000\r
+zero_shot,poet,GDIA_HUMAN_Silverstein_2021,random,0.398027,0.272618,0.112069,0.083333\r
+zero_shot,poet,RL40A_YEAST_Mavor_2016,random,0.444454,0.299436,0.214286,0.000000\r
+zero_shot,poet,OTC_HUMAN_Lo_2023,random,0.529927,0.383440,0.331210,0.000000\r
+zero_shot,poet,TAT_HV1BR_Fernandes_2016,random,0.284663,0.190198,0.120253,0.062500\r
+zero_shot,poet,IF1_ECOLI_Kelsic_2016,random,0.616316,0.421187,0.233577,0.000000\r
+zero_shot,poet,RNC_ECOLI_Weeks_2023,random,0.597506,0.413519,0.154206,0.046512\r
+zero_shot,poet,HMDH_HUMAN_Jiang_2019,random,0.479187,0.323185,0.142942,0.011834\r
+zero_shot,poet,KCNH2_HUMAN_Kozek_2020,random,0.420017,0.282412,0.000000,0.000000\r
+zero_shot,poet,A4GRB6_PSEAI_Chen_2020,random,0.509157,0.349387,0.169661,0.039216\r
+zero_shot,poet,BRCA1_HUMAN_Findlay_2018,random,0.537465,0.370449,0.206522,0.052632\r
+zero_shot,poet,Q53Z42_HUMAN_McShan_2019_expression,random,0.604030,0.424693,0.301493,0.205882\r
+zero_shot,poet,GCN4_YEAST_Staller_2018,random,0.135314,0.087204,0.200758,0.000000\r
+zero_shot,poet,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,poet,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,poet,DLG4_RAT_McLaughlin_2012,random,0.555905,0.390841,0.183544,0.062500\r
+zero_shot,poet,GRB2_HUMAN_Faure_2021,random,0.620181,0.434936,0.405239,0.154574\r
+zero_shot,poet,MLAC_ECOLI_MacRae_2023,random,0.386285,0.263595,0.164589,0.000000\r
+zero_shot,poet,SRC_HUMAN_Ahler_2019,random,0.571984,0.394861,0.121302,0.000000\r
+zero_shot,poet,YAP1_HUMAN_Araya_2012,random,0.470784,0.321785,0.252976,0.049505\r
+zero_shot,poet,TPMT_HUMAN_Matreyek_2018,random,0.486706,0.336025,0.186301,0.000000\r
+zero_shot,poet,MSH2_HUMAN_Jia_2020,random,0.435857,0.243784,0.137910,0.041667\r
+zero_shot,poet,SPG1_STRSG_Olson_2014,random,,,,\r
+zero_shot,poet,HXK4_HUMAN_Gersing_2023_abundance,random,0.392277,0.268684,0.178571,0.011905\r
+zero_shot,poet,NRAM_I33A0_Jiang_2016,random,0.685888,0.495204,0.600000,0.000000\r
+zero_shot,poet,C6KNH7_9INFA_Lee_2018,random,0.380109,0.256731,0.299257,0.083333\r
+zero_shot,poet,GAL4_YEAST_Kitzman_2015,random,0.412957,0.268818,0.133333,0.000000\r
+zero_shot,poet,RL40A_YEAST_Roscoe_2013,random,0.485246,0.326927,0.191667,0.000000\r
+zero_shot,poet,I6TAH8_I68A0_Doud_2015,random,0.434563,0.295884,0.294615,0.084211\r
+zero_shot,poet,S22A1_HUMAN_Yee_2023_activity,random,0.479310,0.326637,0.171287,0.000000\r
+zero_shot,poet,MTHR_HUMAN_Weile_2021,random,0.367894,0.218720,0.112269,0.008000\r
+zero_shot,poet,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.600914,0.425359,0.288854,0.062500\r
+zero_shot,poet,TRPC_THEMA_Chan_2017,random,0.464098,0.313045,0.361842,0.125000\r
+zero_shot,poet,REV_HV1H2_Fernandes_2016,random,0.269932,0.182151,0.111628,0.000000\r
+zero_shot,poet,SCN5A_HUMAN_Glazer_2019,random,0.121320,0.079872,0.086957,0.333333\r
+zero_shot,poet,ENVZ_ECOLI_Ghose_2023,random,0.171052,0.111981,0.106195,0.083333\r
+zero_shot,poet,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.486914,0.335750,0.218519,0.037037\r
+zero_shot,poet,KCNE1_HUMAN_Muhammad_2023_expression,random,0.087612,0.061433,0.042735,0.000000\r
+zero_shot,poet,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.242198,0.157797,0.212202,0.052632\r
+zero_shot,poet,SYUA_HUMAN_Newberry_2020,random,0.188288,0.126996,0.052000,0.000000\r
+zero_shot,poet,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.424421,0.280360,0.205970,0.117647\r
+zero_shot,poet,Q8WTC7_9CNID_Somermeyer_2022,random,0.359918,0.245087,0.210683,0.014881\r
+zero_shot,poet,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,poet,A0A192B1T2_9HIV1_Haddox_2018,random,0.461643,0.312589,0.267886,0.015873\r
+zero_shot,poet,A4D664_9INFA_Soh_2019,random,0.346686,0.232481,0.207900,0.020690\r
+zero_shot,poet,ANCSZ_Hobbs_2022,random,0.573675,0.403205,0.216274,0.255319\r
+zero_shot,poet,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,poet,ENV_HV1B9_DuenasDecamp_2016,random,0.384029,0.252461,0.315789,0.000000\r
+zero_shot,poet,ENV_HV1BR_Haddox_2016,random,0.311365,0.208329,0.204510,0.031008\r
+zero_shot,poet,PA_I34A1_Wu_2015,random,0.500095,0.343712,0.219780,0.000000\r
+zero_shot,poet,POLG_CXB3N_Mattenberger_2021,random,0.206949,0.138012,0.169211,0.006329\r
+zero_shot,poet,POLG_DEN26_Suphatrakul_2023,random,0.559228,0.384507,0.297633,0.029586\r
+zero_shot,poet,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,poet,Q2N0S5_9HIV1_Haddox_2018,random,0.503601,0.343631,0.243519,0.039062\r
+zero_shot,poet,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,poet,Q837P5_ENTFA_Meier_2023,random,,,,\r
+zero_shot,poet,RDRP_I33A0_Li_2023,random,0.418095,0.283747,0.303081,0.074380\r
+zero_shot,poet,TPOR_HUMAN_Bridgford_2020,random,0.309812,0.212882,0.228070,0.000000\r
+zero_shot,poet,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.789446,0.572449,0.313725,0.000000\r
+zero_shot,poet,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.001154,0.008122,0.157895,0.000000\r
+zero_shot,poet,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.382363,0.263492,0.108333,0.000000\r
+zero_shot,poet,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.313460,0.210147,0.164384,0.000000\r
+zero_shot,poet,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.669214,0.484201,0.490272,0.230769\r
+zero_shot,poet,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.292401,0.197154,0.379195,0.066667\r
+zero_shot,poet,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.282704,0.189396,0.126866,0.000000\r
+zero_shot,poet,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.322835,0.219180,0.104839,0.000000\r
+zero_shot,poet,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.495309,0.332139,0.238095,0.052632\r
+zero_shot,poet,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.630170,0.435016,0.192118,0.000000\r
+zero_shot,poet,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.282498,0.187768,0.174359,0.100000\r
+zero_shot,poet,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.752931,0.535247,0.320755,0.090909\r
+zero_shot,poet,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.538483,0.380384,0.474227,0.200000\r
+zero_shot,poet,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.550305,0.392199,0.603113,0.134615\r
+zero_shot,poet,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.684491,0.481596,0.364780,0.187500\r
+zero_shot,poet,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.603563,0.409019,0.279720,0.000000\r
+zero_shot,poet,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.495331,0.334537,0.251799,0.000000\r
+zero_shot,poet,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.542269,0.363921,0.150685,0.066667\r
+zero_shot,poet,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.401337,0.265285,0.246377,0.047619\r
+zero_shot,poet,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.749464,0.537182,0.207729,0.000000\r
+zero_shot,poet,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.536449,0.352853,0.270270,0.066667\r
+zero_shot,poet,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.519897,0.357026,0.328767,0.200000\r
+zero_shot,poet,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.450020,0.307771,0.097744,0.000000\r
+zero_shot,poet,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.664407,0.468447,0.302632,0.000000\r
+zero_shot,poet,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.536532,0.362747,0.351515,0.030303\r
+zero_shot,poet,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.496129,0.336830,0.274510,0.090909\r
+zero_shot,poet,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.456052,0.305691,0.385675,0.081081\r
+zero_shot,poet,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.797190,0.583771,0.343612,0.173913\r
+zero_shot,poet,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.325006,0.220094,0.188119,0.090909\r
+zero_shot,poet,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.714617,0.518134,0.345679,0.111111\r
+zero_shot,poet,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.432966,0.295593,0.190476,0.000000\r
+zero_shot,poet,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.391054,0.268469,0.686941,0.107143\r
+zero_shot,poet,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.677908,0.484954,0.476636,0.151515\r
+zero_shot,poet,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.770883,0.564787,0.294521,0.133333\r
+zero_shot,poet,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.527418,0.355244,0.402597,0.041667\r
+zero_shot,poet,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.776764,0.576521,0.518750,0.125000\r
+zero_shot,poet,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.628452,0.450374,0.326923,0.090909\r
+zero_shot,poet,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.558666,0.378017,0.359375,0.230769\r
+zero_shot,poet,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.525380,0.355135,0.557554,0.107143\r
+zero_shot,poet,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.701352,0.503275,0.475983,0.130435\r
+zero_shot,poet,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.728023,0.520468,0.275641,0.000000\r
+zero_shot,poet,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.474132,0.324035,0.312121,0.242424\r
+zero_shot,poet,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.398084,0.276535,0.259494,0.062500\r
+zero_shot,poet,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.430739,0.289933,0.157480,0.000000\r
+zero_shot,poet,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.301829,0.224137,0.148515,0.000000\r
+zero_shot,poet,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.593927,0.413520,0.373494,0.000000\r
+zero_shot,poet,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.591521,0.420891,0.396226,0.125000\r
+zero_shot,poet,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.458985,0.316486,0.125000,0.000000\r
+zero_shot,poet,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.550531,0.374086,0.333333,0.157895\r
+zero_shot,poet,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.303507,0.208545,0.076336,0.000000\r
+zero_shot,poet,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.657942,0.468408,0.380282,0.000000\r
+zero_shot,poet,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.785088,0.564151,0.304569,0.000000\r
+zero_shot,poet,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.269924,0.183452,0.098361,0.000000\r
+zero_shot,poet,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.749544,0.533295,0.358491,0.045455\r
+zero_shot,poet,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.580514,0.389588,0.170886,0.000000\r
+zero_shot,poet,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.548052,0.363135,0.178082,0.066667\r
+zero_shot,poet,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.517120,0.374251,0.170543,0.076923\r
+zero_shot,poet,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.369807,0.262605,0.206522,0.000000\r
+zero_shot,poet,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.616296,0.442413,0.142857,0.000000\r
+zero_shot,poet,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.318672,0.215027,0.165049,0.000000\r
+zero_shot,poet,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.304136,0.204152,0.195489,0.000000\r
+zero_shot,poet,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.605738,0.414285,0.336842,0.157895\r
+zero_shot,pottsmpnn,ERBB2_HUMAN_Elazar_2016,random,0.196606,0.133143,0.090909,0.000000\r
+zero_shot,pottsmpnn,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.447553,0.305767,0.214552,0.018519\r
+zero_shot,pottsmpnn,AICDA_HUMAN_Gajula_2014_3cycles,random,0.243857,0.164663,0.238095,0.000000\r
+zero_shot,pottsmpnn,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.072442,0.048455,0.129032,0.000000\r
+zero_shot,pottsmpnn,CASP7_HUMAN_Roychowdhury_2020,random,0.496799,0.343668,0.172619,0.000000\r
+zero_shot,pottsmpnn,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.057174,0.038563,0.115556,0.043478\r
+zero_shot,pottsmpnn,OXDA_RHOTO_Vanella_2023_activity,random,0.296290,0.202051,0.176563,0.015625\r
+zero_shot,pottsmpnn,KKA2_KLEPN_Melnikov_2014,random,0.491824,0.338510,0.175403,0.040000\r
+zero_shot,pottsmpnn,BLAT_ECOLX_Stiffler_2015,random,0.630021,0.448897,0.260000,0.000000\r
+zero_shot,pottsmpnn,RASK_HUMAN_Weng_2022_abundance,random,0.464793,0.319899,0.196003,0.076628\r
+zero_shot,pottsmpnn,LYAM1_HUMAN_Elazar_2016,random,-0.161119,-0.108558,0.138889,0.000000\r
+zero_shot,pottsmpnn,NPC1_HUMAN_Erwood_2022_RPE1,random,0.416283,0.285202,0.142857,0.000000\r
+zero_shot,pottsmpnn,NUD15_HUMAN_Suiter_2020,random,0.515471,0.358307,0.157895,0.034483\r
+zero_shot,pottsmpnn,HXK4_HUMAN_Gersing_2022_activity,random,0.350588,0.235264,0.169195,0.058140\r
+zero_shot,pottsmpnn,F7YBW8_MESOW_Ding_2023,random,0.283287,0.193152,0.126103,0.025000\r
+zero_shot,pottsmpnn,RPC1_LAMBD_Li_2019_low-expression,random,0.284298,0.195279,0.111111,0.000000\r
+zero_shot,pottsmpnn,AMIE_PSEAE_Wrenbeck_2017,random,0.387044,0.268631,0.200642,0.031746\r
+zero_shot,pottsmpnn,S22A1_HUMAN_Yee_2023_abundance,random,0.491563,0.337930,0.231397,0.030303\r
+zero_shot,pottsmpnn,GLPA_HUMAN_Elazar_2016,random,0.250428,0.163868,0.360000,0.000000\r
+zero_shot,pottsmpnn,BLAT_ECOLX_Jacquier_2013,random,0.557396,0.411625,0.181818,0.000000\r
+zero_shot,pottsmpnn,DYR_ECOLI_Nguyen_2023,random,0.292969,0.210352,0.205479,0.000000\r
+zero_shot,pottsmpnn,RPC1_LAMBD_Li_2019_high-expression,random,0.295307,0.205600,0.194444,0.250000\r
+zero_shot,pottsmpnn,TPK1_HUMAN_Weile_2017,random,0.230618,0.155986,0.156740,0.000000\r
+zero_shot,pottsmpnn,CAR11_HUMAN_Meitlis_2020_lof,random,0.405027,0.271277,0.137500,0.000000\r
+zero_shot,pottsmpnn,MK01_HUMAN_Brenan_2016,random,0.069457,0.047828,0.076358,0.000000\r
+zero_shot,pottsmpnn,A0A247D711_LISMN_Stadelmann_2021,random,0.434430,0.302092,0.144578,0.000000\r
+zero_shot,pottsmpnn,CALM1_HUMAN_Weile_2017,random,0.151594,0.101866,0.104396,0.000000\r
+zero_shot,pottsmpnn,CAPSD_AAV2S_Sinai_2021,random,0.479455,0.331202,0.176943,0.007075\r
+zero_shot,pottsmpnn,CAR11_HUMAN_Meitlis_2020_gof,random,0.331692,0.224074,0.109244,0.000000\r
+zero_shot,pottsmpnn,KCNE1_HUMAN_Muhammad_2023_function,random,0.095720,0.065130,0.206897,0.041667\r
+zero_shot,pottsmpnn,F7YBW8_MESOW_Aakre_2015,random,-0.035305,-0.019388,0.068553,0.000000\r
+zero_shot,pottsmpnn,HSP82_YEAST_Flynn_2019,random,0.190541,0.128279,0.127820,0.007519\r
+zero_shot,pottsmpnn,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.214959,0.148407,0.100000,0.000000\r
+zero_shot,pottsmpnn,SC6A4_HUMAN_Young_2021,random,0.491493,0.336386,0.184801,0.000000\r
+zero_shot,pottsmpnn,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.192126,0.125060,0.076923,0.000000\r
+zero_shot,pottsmpnn,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.166514,0.111799,0.127690,0.028571\r
+zero_shot,pottsmpnn,LGK_LIPST_Klesmith_2015,random,0.400600,0.267553,0.186312,0.012658\r
+zero_shot,pottsmpnn,D7PM05_CLYGR_Somermeyer_2022,random,0.484221,0.343190,0.246737,0.044715\r
+zero_shot,pottsmpnn,SHOC2_HUMAN_Kwon_2022,random,0.307701,0.208645,0.133090,0.027273\r
+zero_shot,pottsmpnn,SUMO1_HUMAN_Weile_2017,random,0.494486,0.333799,0.129412,0.000000\r
+zero_shot,pottsmpnn,AACC1_PSEAI_Dandage_2018,random,0.291715,0.199383,0.154696,0.052632\r
+zero_shot,pottsmpnn,CBS_HUMAN_Sun_2020,random,0.186895,0.129134,0.141274,0.000000\r
+zero_shot,pottsmpnn,HSP82_YEAST_Mishra_2016,random,0.117619,0.078824,0.080831,0.000000\r
+zero_shot,pottsmpnn,A4_HUMAN_Seuma_2022,random,0.030278,0.020042,0.121457,0.000000\r
+zero_shot,pottsmpnn,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.428768,0.288966,0.294118,0.000000\r
+zero_shot,pottsmpnn,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.352447,0.237900,0.139224,0.000000\r
+zero_shot,pottsmpnn,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.336759,0.226703,0.109772,0.000000\r
+zero_shot,pottsmpnn,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.447723,0.311087,0.227583,0.084337\r
+zero_shot,pottsmpnn,OPSD_HUMAN_Wan_2019,random,0.575591,0.378714,0.294118,0.000000\r
+zero_shot,pottsmpnn,PTEN_HUMAN_Mighell_2018,random,0.413536,0.282299,0.170799,0.027397\r
+zero_shot,pottsmpnn,CASP3_HUMAN_Roychowdhury_2020,random,0.453800,0.310260,0.089172,0.000000\r
+zero_shot,pottsmpnn,ADRB2_HUMAN_Jones_2020,random,0.377633,0.254852,0.124359,0.000000\r
+zero_shot,pottsmpnn,SPIKE_SARS2_Starr_2020_binding,random,0.474120,0.335876,0.223097,0.000000\r
+zero_shot,pottsmpnn,SRC_HUMAN_Nguyen_2022,random,0.193271,0.125599,0.089021,0.000000\r
+zero_shot,pottsmpnn,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.400192,0.270889,0.095047,0.000000\r
+zero_shot,pottsmpnn,Q59976_STRSQ_Romero_2015,random,0.415809,0.297271,0.196667,0.033333\r
+zero_shot,pottsmpnn,RL40A_YEAST_Roscoe_2014,random,0.233750,0.166960,0.043478,0.000000\r
+zero_shot,pottsmpnn,SPIKE_SARS2_Starr_2020_expression,random,0.561264,0.395153,0.302632,0.052632\r
+zero_shot,pottsmpnn,CAS9_STRP1_Spencer_2017_positive,random,0.163668,0.109784,0.115764,0.012195\r
+zero_shot,pottsmpnn,MET_HUMAN_Estevam_2023,random,0.365455,0.244452,0.142593,0.018519\r
+zero_shot,pottsmpnn,CP2C9_HUMAN_Amorosi_2021_activity,random,0.612771,0.436866,0.320325,0.064516\r
+zero_shot,pottsmpnn,CCDB_ECOLI_Adkar_2012,random,0.290881,0.203204,0.059322,0.000000\r
+zero_shot,pottsmpnn,DYR_ECOLI_Thompson_2019,random,0.259129,0.174424,0.126582,0.041667\r
+zero_shot,pottsmpnn,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.281418,0.188506,0.119942,0.000000\r
+zero_shot,pottsmpnn,UBC9_HUMAN_Weile_2017,random,0.378637,0.261614,0.136187,0.076923\r
+zero_shot,pottsmpnn,PPM1D_HUMAN_Miller_2022,random,0.415797,0.282852,0.147022,0.050633\r
+zero_shot,pottsmpnn,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.523597,0.369262,0.375000,0.142857\r
+zero_shot,pottsmpnn,BLAT_ECOLX_Deng_2012,random,0.456356,0.299919,0.282000,0.020000\r
+zero_shot,pottsmpnn,VKOR1_HUMAN_Chiasson_2020_activity,random,0.217229,0.146434,0.142857,0.000000\r
+zero_shot,pottsmpnn,PRKN_HUMAN_Clausen_2023,random,0.654669,0.471580,0.312785,0.181818\r
+zero_shot,pottsmpnn,RASH_HUMAN_Bandaru_2017,random,0.449942,0.315469,0.203822,0.000000\r
+zero_shot,pottsmpnn,DLG4_HUMAN_Faure_2021,random,0.694579,0.495450,0.415473,0.071429\r
+zero_shot,pottsmpnn,HEM3_HUMAN_Loggerenberg_2023,random,0.287771,0.199277,0.149385,0.000000\r
+zero_shot,pottsmpnn,TADBP_HUMAN_Bolognesi_2019,random,0.259583,0.177637,0.183333,0.250000\r
+zero_shot,pottsmpnn,MTH3_HAEAE_RockahShmuel_2015,random,0.426020,0.305114,0.157303,0.111111\r
+zero_shot,pottsmpnn,PTEN_HUMAN_Matreyek_2021,random,0.499504,0.346463,0.151277,0.000000\r
+zero_shot,pottsmpnn,CCDB_ECOLI_Tripathi_2016,random,0.304571,0.268095,0.065868,0.000000\r
+zero_shot,pottsmpnn,ESTA_BACSU_Nutschel_2020,random,0.511219,0.359366,0.376147,0.272727\r
+zero_shot,pottsmpnn,PAI1_HUMAN_Huttinger_2021,random,0.450375,0.310999,0.256075,0.037037\r
+zero_shot,pottsmpnn,UBE4B_MOUSE_Starita_2013,random,0.316763,0.219445,0.155556,0.333333\r
+zero_shot,pottsmpnn,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.379021,0.253712,0.170213,0.000000\r
+zero_shot,pottsmpnn,HIS7_YEAST_Pokusaeva_2019,random,0.566046,0.429603,0.181562,0.014510\r
+zero_shot,pottsmpnn,PPARG_HUMAN_Majithia_2016,random,0.559300,0.385493,0.187891,0.031250\r
+zero_shot,pottsmpnn,OXDA_RHOTO_Vanella_2023_expression,random,0.415841,0.285300,0.181684,0.014706\r
+zero_shot,pottsmpnn,P53_HUMAN_Kotler_2018,random,0.453827,0.310177,0.180952,0.090909\r
+zero_shot,pottsmpnn,R1AB_SARS2_Flynn_2022,random,0.420759,0.286198,0.132635,0.034483\r
+zero_shot,pottsmpnn,ACE2_HUMAN_Chan_2020,random,0.281023,0.188983,0.076233,0.043478\r
+zero_shot,pottsmpnn,BLAT_ECOLX_Firnberg_2014,random,0.638234,0.459919,0.298539,0.000000\r
+zero_shot,pottsmpnn,P84126_THETH_Chan_2017,random,0.333162,0.230356,0.223684,0.125000\r
+zero_shot,pottsmpnn,Q6WV12_9MAXI_Somermeyer_2022,random,0.177456,0.121245,0.138809,0.012698\r
+zero_shot,pottsmpnn,SERC_HUMAN_Xie_2023,random,0.344732,0.235823,0.161458,0.050000\r
+zero_shot,pottsmpnn,NCAP_I34A1_Doud_2015,random,0.300257,0.202829,0.168955,0.010526\r
+zero_shot,pottsmpnn,TRPC_SACS2_Chan_2017,random,0.309827,0.213766,0.210526,0.000000\r
+zero_shot,pottsmpnn,PABP_YEAST_Melamed_2013,random,0.440087,0.309135,0.156722,0.007937\r
+zero_shot,pottsmpnn,GFP_AEQVI_Sarkisyan_2016,random,0.692384,0.485673,0.274555,0.027027\r
+zero_shot,pottsmpnn,CCR5_HUMAN_Gill_2023,random,0.294013,0.188008,0.133550,0.000000\r
+zero_shot,pottsmpnn,GDIA_HUMAN_Silverstein_2021,random,0.385354,0.262008,0.112069,0.000000\r
+zero_shot,pottsmpnn,RL40A_YEAST_Mavor_2016,random,0.079952,0.054246,0.079365,0.076923\r
+zero_shot,pottsmpnn,OTC_HUMAN_Lo_2023,random,0.636182,0.459221,0.369427,0.125000\r
+zero_shot,pottsmpnn,TAT_HV1BR_Fernandes_2016,random,0.260397,0.176667,0.094937,0.000000\r
+zero_shot,pottsmpnn,IF1_ECOLI_Kelsic_2016,random,0.334173,0.208172,0.160584,0.000000\r
+zero_shot,pottsmpnn,RNC_ECOLI_Weeks_2023,random,0.299951,0.205516,0.102804,0.000000\r
+zero_shot,pottsmpnn,HMDH_HUMAN_Jiang_2019,random,0.296876,0.200821,0.142942,0.011834\r
+zero_shot,pottsmpnn,KCNH2_HUMAN_Kozek_2020,random,0.222312,0.147940,0.050000,0.000000\r
+zero_shot,pottsmpnn,A4GRB6_PSEAI_Chen_2020,random,0.665351,0.473973,0.257485,0.058824\r
+zero_shot,pottsmpnn,BRCA1_HUMAN_Findlay_2018,random,0.422936,0.288596,0.141304,0.000000\r
+zero_shot,pottsmpnn,Q53Z42_HUMAN_McShan_2019_expression,random,0.516936,0.364446,0.316418,0.117647\r
+zero_shot,pottsmpnn,GCN4_YEAST_Staller_2018,random,0.194876,0.127447,0.162879,0.000000\r
+zero_shot,pottsmpnn,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,pottsmpnn,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,pottsmpnn,DLG4_RAT_McLaughlin_2012,random,0.402696,0.277744,0.145570,0.125000\r
+zero_shot,pottsmpnn,GRB2_HUMAN_Faure_2021,random,0.719251,0.519066,0.502288,0.110410\r
+zero_shot,pottsmpnn,MLAC_ECOLI_MacRae_2023,random,0.022003,0.015517,0.069825,0.024390\r
+zero_shot,pottsmpnn,SRC_HUMAN_Ahler_2019,random,0.260621,0.170823,0.071006,0.000000\r
+zero_shot,pottsmpnn,YAP1_HUMAN_Araya_2012,random,0.362379,0.241438,0.179563,0.019802\r
+zero_shot,pottsmpnn,TPMT_HUMAN_Matreyek_2018,random,0.517018,0.360498,0.186301,0.000000\r
+zero_shot,pottsmpnn,MSH2_HUMAN_Jia_2020,random,0.367391,0.200889,0.130746,0.035714\r
+zero_shot,pottsmpnn,SPG1_STRSG_Olson_2014,random,0.435152,0.313050,0.190476,0.011918\r
+zero_shot,pottsmpnn,HXK4_HUMAN_Gersing_2023_abundance,random,0.410254,0.280596,0.158333,0.000000\r
+zero_shot,pottsmpnn,NRAM_I33A0_Jiang_2016,random,0.396295,0.275710,0.233333,0.000000\r
+zero_shot,pottsmpnn,C6KNH7_9INFA_Lee_2018,random,0.527503,0.368578,0.251859,0.092593\r
+zero_shot,pottsmpnn,GAL4_YEAST_Kitzman_2015,random,0.282412,0.182454,0.100000,0.000000\r
+zero_shot,pottsmpnn,RL40A_YEAST_Roscoe_2013,random,0.052471,0.041727,0.050000,0.000000\r
+zero_shot,pottsmpnn,I6TAH8_I68A0_Doud_2015,random,0.217314,0.146518,0.187962,0.000000\r
+zero_shot,pottsmpnn,S22A1_HUMAN_Yee_2023_activity,random,0.416592,0.284039,0.185149,0.019802\r
+zero_shot,pottsmpnn,MTHR_HUMAN_Weile_2021,random,0.301062,0.184878,0.114675,0.024000\r
+zero_shot,pottsmpnn,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.569165,0.403768,0.246468,0.015625\r
+zero_shot,pottsmpnn,TRPC_THEMA_Chan_2017,random,0.222185,0.149020,0.184211,0.000000\r
+zero_shot,pottsmpnn,REV_HV1H2_Fernandes_2016,random,0.223048,0.151005,0.083721,0.000000\r
+zero_shot,pottsmpnn,SCN5A_HUMAN_Glazer_2019,random,0.080027,0.052593,0.086957,0.000000\r
+zero_shot,pottsmpnn,ENVZ_ECOLI_Ghose_2023,random,0.036104,0.025204,0.088496,0.000000\r
+zero_shot,pottsmpnn,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.433193,0.294455,0.207407,0.000000\r
+zero_shot,pottsmpnn,KCNE1_HUMAN_Muhammad_2023_expression,random,0.077578,0.052370,0.123932,0.000000\r
+zero_shot,pottsmpnn,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.344248,0.212221,0.323607,0.105263\r
+zero_shot,pottsmpnn,SYUA_HUMAN_Newberry_2020,random,-0.048404,-0.031637,0.052000,0.000000\r
+zero_shot,pottsmpnn,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.391557,0.264974,0.211940,0.058824\r
+zero_shot,pottsmpnn,Q8WTC7_9CNID_Somermeyer_2022,random,0.215935,0.147766,0.184423,0.077381\r
+zero_shot,pottsmpnn,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,pottsmpnn,A0A192B1T2_9HIV1_Haddox_2018,random,0.329221,0.224142,0.166137,0.031746\r
+zero_shot,pottsmpnn,A4D664_9INFA_Soh_2019,random,0.257638,0.173300,0.111573,0.020690\r
+zero_shot,pottsmpnn,ANCSZ_Hobbs_2022,random,0.444297,0.304814,0.173448,0.021277\r
+zero_shot,pottsmpnn,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,pottsmpnn,ENV_HV1B9_DuenasDecamp_2016,random,0.334920,0.208023,0.368421,0.250000\r
+zero_shot,pottsmpnn,ENV_HV1BR_Haddox_2016,random,0.208467,0.139537,0.134526,0.038760\r
+zero_shot,pottsmpnn,PA_I34A1_Wu_2015,random,0.225454,0.152184,0.087912,0.052632\r
+zero_shot,pottsmpnn,POLG_CXB3N_Mattenberger_2021,random,0.222255,0.150733,0.158397,0.018987\r
+zero_shot,pottsmpnn,POLG_DEN26_Suphatrakul_2023,random,0.358645,0.244332,0.168047,0.000000\r
+zero_shot,pottsmpnn,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,pottsmpnn,Q2N0S5_9HIV1_Haddox_2018,random,0.390974,0.267752,0.168892,0.023438\r
+zero_shot,pottsmpnn,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,pottsmpnn,Q837P5_ENTFA_Meier_2023,random,0.278615,0.191124,0.146667,0.000000\r
+zero_shot,pottsmpnn,RDRP_I33A0_Li_2023,random,0.231909,0.155413,0.141549,0.008264\r
+zero_shot,pottsmpnn,TPOR_HUMAN_Bridgford_2020,random,0.004698,0.002836,0.280702,0.000000\r
+zero_shot,pottsmpnn,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.823058,0.612587,0.382353,0.000000\r
+zero_shot,pottsmpnn,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.364516,0.260204,0.298246,0.416667\r
+zero_shot,pottsmpnn,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.611969,0.441366,0.316667,0.166667\r
+zero_shot,pottsmpnn,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.578843,0.408114,0.287671,0.000000\r
+zero_shot,pottsmpnn,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.794712,0.592944,0.424125,0.153846\r
+zero_shot,pottsmpnn,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.466271,0.320167,0.395973,0.066667\r
+zero_shot,pottsmpnn,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.520718,0.371924,0.320896,0.000000\r
+zero_shot,pottsmpnn,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.736390,0.538182,0.306452,0.076923\r
+zero_shot,pottsmpnn,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.660864,0.462956,0.370370,0.210526\r
+zero_shot,pottsmpnn,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.813781,0.598620,0.408867,0.095238\r
+zero_shot,pottsmpnn,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.629972,0.446141,0.441026,0.150000\r
+zero_shot,pottsmpnn,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.804958,0.598573,0.311321,0.181818\r
+zero_shot,pottsmpnn,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.638344,0.456488,0.567010,0.300000\r
+zero_shot,pottsmpnn,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.810625,0.612673,0.591440,0.211538\r
+zero_shot,pottsmpnn,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.758960,0.556878,0.459119,0.125000\r
+zero_shot,pottsmpnn,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.694170,0.492688,0.419580,0.066667\r
+zero_shot,pottsmpnn,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.745903,0.545551,0.359712,0.000000\r
+zero_shot,pottsmpnn,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.664579,0.480621,0.226027,0.000000\r
+zero_shot,pottsmpnn,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.672150,0.475632,0.410628,0.142857\r
+zero_shot,pottsmpnn,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.855803,0.651374,0.323671,0.142857\r
+zero_shot,pottsmpnn,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.699142,0.516699,0.364865,0.133333\r
+zero_shot,pottsmpnn,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.447327,0.308056,0.493151,0.233333\r
+zero_shot,pottsmpnn,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.467164,0.321045,0.060150,0.000000\r
+zero_shot,pottsmpnn,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.797089,0.596591,0.539474,0.173913\r
+zero_shot,pottsmpnn,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.738296,0.541499,0.484848,0.212121\r
+zero_shot,pottsmpnn,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.579808,0.405361,0.441176,0.181818\r
+zero_shot,pottsmpnn,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.517559,0.351216,0.457300,0.135135\r
+zero_shot,pottsmpnn,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.854129,0.653440,0.453744,0.130435\r
+zero_shot,pottsmpnn,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.675953,0.493005,0.376238,0.272727\r
+zero_shot,pottsmpnn,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.720700,0.523370,0.320988,0.111111\r
+zero_shot,pottsmpnn,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.644836,0.460091,0.314286,0.181818\r
+zero_shot,pottsmpnn,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.423088,0.286936,0.495528,0.196429\r
+zero_shot,pottsmpnn,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.739086,0.543492,0.616822,0.181818\r
+zero_shot,pottsmpnn,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.791526,0.587721,0.424658,0.266667\r
+zero_shot,pottsmpnn,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.726370,0.532875,0.554113,0.250000\r
+zero_shot,pottsmpnn,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.794431,0.598654,0.618750,0.281250\r
+zero_shot,pottsmpnn,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.689826,0.498438,0.384615,0.181818\r
+zero_shot,pottsmpnn,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.632120,0.445712,0.500000,0.384615\r
+zero_shot,pottsmpnn,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.617690,0.443384,0.607914,0.178571\r
+zero_shot,pottsmpnn,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.578637,0.408323,0.506550,0.260870\r
+zero_shot,pottsmpnn,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.744232,0.548050,0.346154,0.000000\r
+zero_shot,pottsmpnn,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.471765,0.323098,0.315152,0.090909\r
+zero_shot,pottsmpnn,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.728673,0.530540,0.335443,0.187500\r
+zero_shot,pottsmpnn,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.555819,0.387033,0.314961,0.000000\r
+zero_shot,pottsmpnn,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.615382,0.444265,0.287129,0.090909\r
+zero_shot,pottsmpnn,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.738141,0.542606,0.413655,0.000000\r
+zero_shot,pottsmpnn,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.637711,0.455390,0.314465,0.000000\r
+zero_shot,pottsmpnn,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.680470,0.485939,0.312500,0.142857\r
+zero_shot,pottsmpnn,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.690707,0.492019,0.459016,0.157895\r
+zero_shot,pottsmpnn,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.494509,0.344388,0.175573,0.000000\r
+zero_shot,pottsmpnn,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.695976,0.495310,0.422535,0.000000\r
+zero_shot,pottsmpnn,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.871076,0.671465,0.461929,0.100000\r
+zero_shot,pottsmpnn,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.558767,0.398094,0.303279,0.076923\r
+zero_shot,pottsmpnn,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.579454,0.404826,0.193396,0.045455\r
+zero_shot,pottsmpnn,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.699285,0.500195,0.360759,0.187500\r
+zero_shot,pottsmpnn,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.694222,0.490225,0.342466,0.066667\r
+zero_shot,pottsmpnn,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.774763,0.581159,0.387597,0.076923\r
+zero_shot,pottsmpnn,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.728769,0.535746,0.315217,0.100000\r
+zero_shot,pottsmpnn,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.837565,0.647902,0.360544,0.066667\r
+zero_shot,pottsmpnn,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.712619,0.522264,0.436893,0.000000\r
+zero_shot,pottsmpnn,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.384184,0.262254,0.270677,0.214286\r
+zero_shot,pottsmpnn,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.520820,0.361210,0.363158,0.000000\r
+zero_shot,progen3 (112M),ERBB2_HUMAN_Elazar_2016,random,0.527130,0.376928,0.212121,0.000000\r
+zero_shot,progen3 (112M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.441780,0.298987,0.319030,0.046296\r
+zero_shot,progen3 (112M),AICDA_HUMAN_Gajula_2014_3cycles,random,-0.256557,-0.163735,0.047619,0.000000\r
+zero_shot,progen3 (112M),A0A1I9GEU1_NEIME_Kennouche_2019,random,-0.011978,-0.009066,0.086022,0.000000\r
+zero_shot,progen3 (112M),CASP7_HUMAN_Roychowdhury_2020,random,0.197777,0.132273,0.101190,0.000000\r
+zero_shot,progen3 (112M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.311356,0.212383,0.142222,0.043478\r
+zero_shot,progen3 (112M),OXDA_RHOTO_Vanella_2023_activity,random,0.161800,0.107456,0.114062,0.015625\r
+zero_shot,progen3 (112M),KKA2_KLEPN_Melnikov_2014,random,0.330968,0.223594,0.125000,0.000000\r
+zero_shot,progen3 (112M),BLAT_ECOLX_Stiffler_2015,random,0.504411,0.350038,0.280000,0.020000\r
+zero_shot,progen3 (112M),RASK_HUMAN_Weng_2022_abundance,random,0.192069,0.129640,0.135665,0.011494\r
+zero_shot,progen3 (112M),LYAM1_HUMAN_Elazar_2016,random,0.298948,0.204760,0.222222,0.000000\r
+zero_shot,progen3 (112M),NPC1_HUMAN_Erwood_2022_RPE1,random,0.450273,0.310371,0.142857,0.000000\r
+zero_shot,progen3 (112M),NUD15_HUMAN_Suiter_2020,random,0.412232,0.276594,0.164912,0.000000\r
+zero_shot,progen3 (112M),HXK4_HUMAN_Gersing_2022_activity,random,0.361647,0.240682,0.143524,0.093023\r
+zero_shot,progen3 (112M),F7YBW8_MESOW_Ding_2023,random,0.512814,0.350250,0.218159,0.050000\r
+zero_shot,progen3 (112M),RPC1_LAMBD_Li_2019_low-expression,random,0.247001,0.163663,0.222222,0.000000\r
+zero_shot,progen3 (112M),AMIE_PSEAE_Wrenbeck_2017,random,0.601585,0.421525,0.218299,0.000000\r
+zero_shot,progen3 (112M),S22A1_HUMAN_Yee_2023_abundance,random,0.415026,0.283313,0.186544,0.050505\r
+zero_shot,progen3 (112M),GLPA_HUMAN_Elazar_2016,random,0.345587,0.235664,0.320000,0.000000\r
+zero_shot,progen3 (112M),BLAT_ECOLX_Jacquier_2013,random,0.524604,0.380644,0.212121,0.000000\r
+zero_shot,progen3 (112M),DYR_ECOLI_Nguyen_2023,random,0.515701,0.331859,0.174658,0.000000\r
+zero_shot,progen3 (112M),RPC1_LAMBD_Li_2019_high-expression,random,0.201387,0.131722,0.166667,0.000000\r
+zero_shot,progen3 (112M),TPK1_HUMAN_Weile_2017,random,0.114003,0.075695,0.078370,0.000000\r
+zero_shot,progen3 (112M),CAR11_HUMAN_Meitlis_2020_lof,random,0.060717,0.040365,0.162500,0.041667\r
+zero_shot,progen3 (112M),MK01_HUMAN_Brenan_2016,random,0.217956,0.148784,0.102790,0.000000\r
+zero_shot,progen3 (112M),A0A247D711_LISMN_Stadelmann_2021,random,0.045263,0.029985,0.096386,0.000000\r
+zero_shot,progen3 (112M),CALM1_HUMAN_Weile_2017,random,0.202088,0.134332,0.054945,0.000000\r
+zero_shot,progen3 (112M),CAPSD_AAV2S_Sinai_2021,random,0.210652,0.131618,0.131821,0.007075\r
+zero_shot,progen3 (112M),CAR11_HUMAN_Meitlis_2020_gof,random,0.073578,0.049199,0.138655,0.000000\r
+zero_shot,progen3 (112M),KCNE1_HUMAN_Muhammad_2023_function,random,0.244499,0.168020,0.198276,0.125000\r
+zero_shot,progen3 (112M),F7YBW8_MESOW_Aakre_2015,random,-0.087371,-0.055101,0.046790,0.000000\r
+zero_shot,progen3 (112M),HSP82_YEAST_Flynn_2019,random,0.379046,0.255504,0.112782,0.007519\r
+zero_shot,progen3 (112M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.040140,0.031161,0.066667,0.000000\r
+zero_shot,progen3 (112M),SC6A4_HUMAN_Young_2021,random,0.408077,0.277342,0.201209,0.034483\r
+zero_shot,progen3 (112M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.419283,0.278790,0.065934,0.000000\r
+zero_shot,progen3 (112M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.266015,0.177404,0.129125,0.057143\r
+zero_shot,progen3 (112M),LGK_LIPST_Klesmith_2015,random,0.336493,0.221272,0.217997,0.012658\r
+zero_shot,progen3 (112M),D7PM05_CLYGR_Somermeyer_2022,random,0.036886,0.024059,0.075449,0.004065\r
+zero_shot,progen3 (112M),SHOC2_HUMAN_Kwon_2022,random,0.238916,0.157401,0.116682,0.027273\r
+zero_shot,progen3 (112M),SUMO1_HUMAN_Weile_2017,random,0.169137,0.113171,0.105882,0.000000\r
+zero_shot,progen3 (112M),AACC1_PSEAI_Dandage_2018,random,0.246404,0.165528,0.149171,0.000000\r
+zero_shot,progen3 (112M),CBS_HUMAN_Sun_2020,random,0.356466,0.241845,0.175900,0.000000\r
+zero_shot,progen3 (112M),HSP82_YEAST_Mishra_2016,random,0.520263,0.362527,0.219400,0.045455\r
+zero_shot,progen3 (112M),A4_HUMAN_Seuma_2022,random,0.349401,0.225867,0.064103,0.000000\r
+zero_shot,progen3 (112M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.450842,0.312994,0.352941,0.000000\r
+zero_shot,progen3 (112M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,-0.137049,-0.090392,0.120482,0.013333\r
+zero_shot,progen3 (112M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,-0.121212,-0.079431,0.111111,0.013333\r
+zero_shot,progen3 (112M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.571727,0.404635,0.262565,0.028112\r
+zero_shot,progen3 (112M),OPSD_HUMAN_Wan_2019,random,0.431574,0.287509,0.411765,0.500000\r
+zero_shot,progen3 (112M),PTEN_HUMAN_Mighell_2018,random,0.254842,0.167991,0.129477,0.013699\r
+zero_shot,progen3 (112M),CASP3_HUMAN_Roychowdhury_2020,random,0.187569,0.124591,0.082803,0.000000\r
+zero_shot,progen3 (112M),ADRB2_HUMAN_Jones_2020,random,0.453081,0.308401,0.160256,0.012821\r
+zero_shot,progen3 (112M),SPIKE_SARS2_Starr_2020_binding,random,0.331864,0.254905,0.233596,0.102564\r
+zero_shot,progen3 (112M),SRC_HUMAN_Nguyen_2022,random,0.413556,0.278106,0.062315,0.000000\r
+zero_shot,progen3 (112M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,-0.157008,-0.103097,0.089692,0.000000\r
+zero_shot,progen3 (112M),Q59976_STRSQ_Romero_2015,random,0.593206,0.409288,0.223333,0.066667\r
+zero_shot,progen3 (112M),RL40A_YEAST_Roscoe_2014,random,0.339895,0.225527,0.123188,0.000000\r
+zero_shot,progen3 (112M),SPIKE_SARS2_Starr_2020_expression,random,0.402747,0.283411,0.207895,0.026316\r
+zero_shot,progen3 (112M),CAS9_STRP1_Spencer_2017_positive,random,0.119060,0.077740,0.087438,0.012195\r
+zero_shot,progen3 (112M),MET_HUMAN_Estevam_2023,random,0.449777,0.299960,0.162963,0.055556\r
+zero_shot,progen3 (112M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.559385,0.394907,0.347967,0.064516\r
+zero_shot,progen3 (112M),CCDB_ECOLI_Adkar_2012,random,-0.057645,-0.037311,0.050847,0.000000\r
+zero_shot,progen3 (112M),DYR_ECOLI_Thompson_2019,random,0.369350,0.248762,0.105485,0.000000\r
+zero_shot,progen3 (112M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.266539,0.178243,0.160405,0.000000\r
+zero_shot,progen3 (112M),UBC9_HUMAN_Weile_2017,random,0.205432,0.138766,0.132296,0.076923\r
+zero_shot,progen3 (112M),PPM1D_HUMAN_Miller_2022,random,0.311284,0.210250,0.121673,0.012658\r
+zero_shot,progen3 (112M),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.196066,0.133294,0.187500,0.000000\r
+zero_shot,progen3 (112M),BLAT_ECOLX_Deng_2012,random,0.369603,0.239117,0.278000,0.000000\r
+zero_shot,progen3 (112M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.043100,0.027928,0.085714,0.000000\r
+zero_shot,progen3 (112M),PRKN_HUMAN_Clausen_2023,random,0.193188,0.128553,0.136986,0.079545\r
+zero_shot,progen3 (112M),RASH_HUMAN_Bandaru_2017,random,0.432856,0.301583,0.101911,0.062500\r
+zero_shot,progen3 (112M),DLG4_HUMAN_Faure_2021,random,0.670615,0.469616,0.333811,0.042857\r
+zero_shot,progen3 (112M),HEM3_HUMAN_Loggerenberg_2023,random,0.375419,0.262706,0.140598,0.017544\r
+zero_shot,progen3 (112M),TADBP_HUMAN_Bolognesi_2019,random,0.213568,0.144672,0.208333,0.083333\r
+zero_shot,progen3 (112M),MTH3_HAEAE_RockahShmuel_2015,random,0.595122,0.431218,0.241573,0.111111\r
+zero_shot,progen3 (112M),PTEN_HUMAN_Matreyek_2021,random,0.185500,0.124001,0.113949,0.000000\r
+zero_shot,progen3 (112M),CCDB_ECOLI_Tripathi_2016,random,-0.005576,-0.015205,0.101796,0.000000\r
+zero_shot,progen3 (112M),ESTA_BACSU_Nutschel_2020,random,0.236792,0.162574,0.238532,0.181818\r
+zero_shot,progen3 (112M),PAI1_HUMAN_Huttinger_2021,random,0.326321,0.219075,0.166355,0.018519\r
+zero_shot,progen3 (112M),UBE4B_MOUSE_Starita_2013,random,0.087261,0.060175,0.144444,0.000000\r
+zero_shot,progen3 (112M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.424795,0.287069,0.229787,0.041667\r
+zero_shot,progen3 (112M),HIS7_YEAST_Pokusaeva_2019,random,0.430903,0.309517,0.206232,0.030633\r
+zero_shot,progen3 (112M),PPARG_HUMAN_Majithia_2016,random,0.352994,0.239347,0.219207,0.020833\r
+zero_shot,progen3 (112M),OXDA_RHOTO_Vanella_2023_expression,random,0.192234,0.128190,0.107829,0.000000\r
+zero_shot,progen3 (112M),P53_HUMAN_Kotler_2018,random,0.120617,0.080707,0.142857,0.000000\r
+zero_shot,progen3 (112M),R1AB_SARS2_Flynn_2022,random,0.015013,0.010148,0.113438,0.017241\r
+zero_shot,progen3 (112M),ACE2_HUMAN_Chan_2020,random,0.076425,0.050085,0.089686,0.000000\r
+zero_shot,progen3 (112M),BLAT_ECOLX_Firnberg_2014,random,0.508347,0.360538,0.277662,0.062500\r
+zero_shot,progen3 (112M),P84126_THETH_Chan_2017,random,0.463848,0.315435,0.302632,0.000000\r
+zero_shot,progen3 (112M),Q6WV12_9MAXI_Somermeyer_2022,random,-0.011304,-0.007638,0.086278,0.000000\r
+zero_shot,progen3 (112M),SERC_HUMAN_Xie_2023,random,0.488654,0.335794,0.119792,0.050000\r
+zero_shot,progen3 (112M),NCAP_I34A1_Doud_2015,random,0.314349,0.210767,0.239704,0.031579\r
+zero_shot,progen3 (112M),TRPC_SACS2_Chan_2017,random,0.529081,0.362782,0.427632,0.000000\r
+zero_shot,progen3 (112M),PABP_YEAST_Melamed_2013,random,0.629905,0.454519,0.233095,0.037037\r
+zero_shot,progen3 (112M),GFP_AEQVI_Sarkisyan_2016,random,0.080862,0.052323,0.076566,0.003861\r
+zero_shot,progen3 (112M),CCR5_HUMAN_Gill_2023,random,0.374146,0.244834,0.130293,0.000000\r
+zero_shot,progen3 (112M),GDIA_HUMAN_Silverstein_2021,random,0.258671,0.174701,0.103448,0.166667\r
+zero_shot,progen3 (112M),RL40A_YEAST_Mavor_2016,random,0.315544,0.216712,0.142857,0.000000\r
+zero_shot,progen3 (112M),OTC_HUMAN_Lo_2023,random,0.459376,0.325108,0.331210,0.000000\r
+zero_shot,progen3 (112M),TAT_HV1BR_Fernandes_2016,random,0.458365,0.309941,0.101266,0.062500\r
+zero_shot,progen3 (112M),IF1_ECOLI_Kelsic_2016,random,0.530626,0.353852,0.175182,0.000000\r
+zero_shot,progen3 (112M),RNC_ECOLI_Weeks_2023,random,0.585969,0.407141,0.154206,0.023256\r
+zero_shot,progen3 (112M),HMDH_HUMAN_Jiang_2019,random,0.482671,0.320795,0.153025,0.005917\r
+zero_shot,progen3 (112M),KCNH2_HUMAN_Kozek_2020,random,0.506683,0.352462,0.250000,0.000000\r
+zero_shot,progen3 (112M),A4GRB6_PSEAI_Chen_2020,random,0.446307,0.305247,0.167665,0.000000\r
+zero_shot,progen3 (112M),BRCA1_HUMAN_Findlay_2018,random,0.144666,0.096178,0.146739,0.000000\r
+zero_shot,progen3 (112M),Q53Z42_HUMAN_McShan_2019_expression,random,0.152737,0.103102,0.167164,0.029412\r
+zero_shot,progen3 (112M),GCN4_YEAST_Staller_2018,random,0.194462,0.131726,0.079545,0.000000\r
+zero_shot,progen3 (112M),SPG1_STRSG_Wu_2016,random,0.004697,-0.020487,0.219470,0.029451\r
+zero_shot,progen3 (112M),PHOT_CHLRE_Chen_2023,random,0.531072,0.369145,0.374619,0.119332\r
+zero_shot,progen3 (112M),DLG4_RAT_McLaughlin_2012,random,0.382448,0.258111,0.139241,0.000000\r
+zero_shot,progen3 (112M),GRB2_HUMAN_Faure_2021,random,0.447689,0.305489,0.317027,0.083596\r
+zero_shot,progen3 (112M),MLAC_ECOLI_MacRae_2023,random,0.348897,0.235671,0.137157,0.000000\r
+zero_shot,progen3 (112M),SRC_HUMAN_Ahler_2019,random,0.489305,0.335228,0.065089,0.000000\r
+zero_shot,progen3 (112M),YAP1_HUMAN_Araya_2012,random,0.380200,0.257344,0.238095,0.029703\r
+zero_shot,progen3 (112M),TPMT_HUMAN_Matreyek_2018,random,0.378970,0.257826,0.142466,0.054054\r
+zero_shot,progen3 (112M),MSH2_HUMAN_Jia_2020,random,0.339545,0.192095,0.124776,0.029762\r
+zero_shot,progen3 (112M),SPG1_STRSG_Olson_2014,random,0.182744,0.142086,0.191165,0.051210\r
+zero_shot,progen3 (112M),HXK4_HUMAN_Gersing_2023_abundance,random,0.161832,0.108135,0.115476,0.011905\r
+zero_shot,progen3 (112M),NRAM_I33A0_Jiang_2016,random,0.586670,0.402752,0.466667,0.000000\r
+zero_shot,progen3 (112M),C6KNH7_9INFA_Lee_2018,random,0.370546,0.249798,0.239777,0.027778\r
+zero_shot,progen3 (112M),GAL4_YEAST_Kitzman_2015,random,0.259806,0.165479,0.100000,0.000000\r
+zero_shot,progen3 (112M),RL40A_YEAST_Roscoe_2013,random,0.360039,0.245745,0.133333,0.000000\r
+zero_shot,progen3 (112M),I6TAH8_I68A0_Doud_2015,random,0.321609,0.213257,0.281943,0.063158\r
+zero_shot,progen3 (112M),S22A1_HUMAN_Yee_2023_activity,random,0.407357,0.275416,0.155446,0.029703\r
+zero_shot,progen3 (112M),MTHR_HUMAN_Weile_2021,random,0.473897,0.284899,0.109062,0.008000\r
+zero_shot,progen3 (112M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.535622,0.372765,0.251177,0.031250\r
+zero_shot,progen3 (112M),TRPC_THEMA_Chan_2017,random,0.427002,0.291785,0.302632,0.125000\r
+zero_shot,progen3 (112M),REV_HV1H2_Fernandes_2016,random,0.049592,0.033001,0.083721,0.000000\r
+zero_shot,progen3 (112M),SCN5A_HUMAN_Glazer_2019,random,0.077426,0.050830,0.043478,0.000000\r
+zero_shot,progen3 (112M),ENVZ_ECOLI_Ghose_2023,random,0.130778,0.086015,0.097345,0.000000\r
+zero_shot,progen3 (112M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.268682,0.182059,0.125926,0.000000\r
+zero_shot,progen3 (112M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.158695,0.108004,0.072650,0.000000\r
+zero_shot,progen3 (112M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.089422,0.033257,0.262599,0.000000\r
+zero_shot,progen3 (112M),SYUA_HUMAN_Newberry_2020,random,0.085721,0.060855,0.052000,0.000000\r
+zero_shot,progen3 (112M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.137926,0.096293,0.149254,0.058824\r
+zero_shot,progen3 (112M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.016411,-0.011142,0.089227,0.014881\r
+zero_shot,progen3 (112M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,progen3 (112M),A0A192B1T2_9HIV1_Haddox_2018,random,0.414977,0.280577,0.237679,0.015873\r
+zero_shot,progen3 (112M),A4D664_9INFA_Soh_2019,random,0.339027,0.227661,0.207900,0.027586\r
+zero_shot,progen3 (112M),ANCSZ_Hobbs_2022,random,0.427323,0.295750,0.188437,0.255319\r
+zero_shot,progen3 (112M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,progen3 (112M),ENV_HV1B9_DuenasDecamp_2016,random,0.263202,0.150253,0.210526,0.000000\r
+zero_shot,progen3 (112M),ENV_HV1BR_Haddox_2016,random,0.301336,0.201862,0.176516,0.038760\r
+zero_shot,progen3 (112M),PA_I34A1_Wu_2015,random,0.421076,0.287204,0.263736,0.000000\r
+zero_shot,progen3 (112M),POLG_CXB3N_Mattenberger_2021,random,-0.039562,-0.027222,0.090331,0.000000\r
+zero_shot,progen3 (112M),POLG_DEN26_Suphatrakul_2023,random,0.375111,0.253756,0.237870,0.035503\r
+zero_shot,progen3 (112M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,progen3 (112M),Q2N0S5_9HIV1_Haddox_2018,random,0.441519,0.299194,0.201885,0.007812\r
+zero_shot,progen3 (112M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,progen3 (112M),Q837P5_ENTFA_Meier_2023,random,0.417154,0.283185,0.240000,0.125000\r
+zero_shot,progen3 (112M),RDRP_I33A0_Li_2023,random,0.342000,0.228273,0.324729,0.090909\r
+zero_shot,progen3 (112M),TPOR_HUMAN_Bridgford_2020,random,0.281042,0.192257,0.245614,0.166667\r
+zero_shot,progen3 (112M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.350056,0.234505,0.161765,0.000000\r
+zero_shot,progen3 (112M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.085962,-0.055906,0.114035,0.000000\r
+zero_shot,progen3 (112M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.322735,0.226543,0.108333,0.000000\r
+zero_shot,progen3 (112M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.315201,0.212009,0.150685,0.000000\r
+zero_shot,progen3 (112M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.164170,0.111541,0.143969,0.000000\r
+zero_shot,progen3 (112M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.257062,-0.174804,0.100671,0.000000\r
+zero_shot,progen3 (112M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.316686,0.225428,0.358209,0.000000\r
+zero_shot,progen3 (112M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.120229,0.082231,0.048387,0.000000\r
+zero_shot,progen3 (112M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.063245,0.043199,0.153439,0.000000\r
+zero_shot,progen3 (112M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.394429,0.268903,0.157635,0.000000\r
+zero_shot,progen3 (112M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.347096,0.235044,0.348718,0.050000\r
+zero_shot,progen3 (112M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.285324,0.195113,0.179245,0.090909\r
+zero_shot,progen3 (112M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.083042,0.054315,0.123711,0.000000\r
+zero_shot,progen3 (112M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.198002,0.129661,0.134241,0.038462\r
+zero_shot,progen3 (112M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,-0.242672,-0.164096,0.062893,0.062500\r
+zero_shot,progen3 (112M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.278426,0.188462,0.314685,0.000000\r
+zero_shot,progen3 (112M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.333470,0.222061,0.172662,0.000000\r
+zero_shot,progen3 (112M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.206025,0.137462,0.150685,0.000000\r
+zero_shot,progen3 (112M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.327886,0.222798,0.222222,0.047619\r
+zero_shot,progen3 (112M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.366270,0.249340,0.212560,0.095238\r
+zero_shot,progen3 (112M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,-0.216497,-0.139899,0.027027,0.000000\r
+zero_shot,progen3 (112M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.203966,0.127914,0.017123,0.000000\r
+zero_shot,progen3 (112M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.177667,0.117885,0.075188,0.000000\r
+zero_shot,progen3 (112M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.165900,0.112891,0.192982,0.086957\r
+zero_shot,progen3 (112M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.450304,0.314839,0.300000,0.060606\r
+zero_shot,progen3 (112M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.136955,0.093931,0.264706,0.000000\r
+zero_shot,progen3 (112M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,-0.061895,-0.042526,0.085399,0.000000\r
+zero_shot,progen3 (112M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.725485,0.523259,0.387665,0.173913\r
+zero_shot,progen3 (112M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.022925,0.014557,0.099010,0.000000\r
+zero_shot,progen3 (112M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.041577,0.029119,0.197531,0.000000\r
+zero_shot,progen3 (112M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.284494,0.187950,0.180952,0.090909\r
+zero_shot,progen3 (112M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.185346,0.118958,0.237925,0.089286\r
+zero_shot,progen3 (112M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.301913,0.195434,0.202492,0.000000\r
+zero_shot,progen3 (112M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.724537,0.526981,0.321918,0.200000\r
+zero_shot,progen3 (112M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.603842,0.428131,0.450216,0.000000\r
+zero_shot,progen3 (112M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.462847,0.309710,0.134375,0.000000\r
+zero_shot,progen3 (112M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.377435,0.256334,0.201923,0.000000\r
+zero_shot,progen3 (112M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.312839,0.215781,0.234375,0.076923\r
+zero_shot,progen3 (112M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.164490,0.104679,0.183453,0.142857\r
+zero_shot,progen3 (112M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,-0.290071,-0.191121,0.030568,0.000000\r
+zero_shot,progen3 (112M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.566796,0.388281,0.217949,0.000000\r
+zero_shot,progen3 (112M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.175867,0.116311,0.109091,0.000000\r
+zero_shot,progen3 (112M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.246096,0.162261,0.215190,0.062500\r
+zero_shot,progen3 (112M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.302508,0.202978,0.204724,0.000000\r
+zero_shot,progen3 (112M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.231240,0.152018,0.089109,0.000000\r
+zero_shot,progen3 (112M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.537865,0.377577,0.357430,0.040000\r
+zero_shot,progen3 (112M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.146593,0.097231,0.144654,0.000000\r
+zero_shot,progen3 (112M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.247642,0.170715,0.125000,0.000000\r
+zero_shot,progen3 (112M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.442819,0.296175,0.273224,0.052632\r
+zero_shot,progen3 (112M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.231593,0.158767,0.190840,0.000000\r
+zero_shot,progen3 (112M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.137166,0.095937,0.112676,0.000000\r
+zero_shot,progen3 (112M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,-0.049084,-0.026563,0.076142,0.000000\r
+zero_shot,progen3 (112M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.242764,0.166328,0.270492,0.076923\r
+zero_shot,progen3 (112M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,-0.081412,-0.054448,0.033019,0.000000\r
+zero_shot,progen3 (112M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.435882,0.291582,0.126582,0.000000\r
+zero_shot,progen3 (112M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.387397,0.255039,0.178082,0.000000\r
+zero_shot,progen3 (112M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.372491,0.258119,0.178295,0.076923\r
+zero_shot,progen3 (112M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.379838,0.259209,0.173913,0.000000\r
+zero_shot,progen3 (112M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.458050,0.321976,0.122449,0.000000\r
+zero_shot,progen3 (112M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.224917,0.154730,0.145631,0.000000\r
+zero_shot,progen3 (112M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,-0.022103,-0.012663,0.142857,0.142857\r
+zero_shot,progen3 (112M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,-0.078252,-0.048453,0.052632,0.000000\r
+zero_shot,progen3 (1B),ERBB2_HUMAN_Elazar_2016,random,0.517589,0.354652,0.212121,0.000000\r
+zero_shot,progen3 (1B),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.529678,0.362133,0.336754,0.074074\r
+zero_shot,progen3 (1B),AICDA_HUMAN_Gajula_2014_3cycles,random,0.326836,0.219550,0.142857,0.000000\r
+zero_shot,progen3 (1B),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.087975,0.057792,0.075269,0.000000\r
+zero_shot,progen3 (1B),CASP7_HUMAN_Roychowdhury_2020,random,0.545385,0.372654,0.214286,0.000000\r
+zero_shot,progen3 (1B),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.384359,0.261335,0.173333,0.000000\r
+zero_shot,progen3 (1B),OXDA_RHOTO_Vanella_2023_activity,random,0.327947,0.221441,0.159375,0.000000\r
+zero_shot,progen3 (1B),KKA2_KLEPN_Melnikov_2014,random,0.622668,0.434179,0.225806,0.000000\r
+zero_shot,progen3 (1B),BLAT_ECOLX_Stiffler_2015,random,0.525363,0.362690,0.258000,0.020000\r
+zero_shot,progen3 (1B),RASK_HUMAN_Weng_2022_abundance,random,0.351021,0.238543,0.146810,0.015326\r
+zero_shot,progen3 (1B),LYAM1_HUMAN_Elazar_2016,random,0.408054,0.278091,0.222222,0.000000\r
+zero_shot,progen3 (1B),NPC1_HUMAN_Erwood_2022_RPE1,random,0.652506,0.462366,0.285714,0.000000\r
+zero_shot,progen3 (1B),NUD15_HUMAN_Suiter_2020,random,0.522118,0.358339,0.252632,0.068966\r
+zero_shot,progen3 (1B),HXK4_HUMAN_Gersing_2022_activity,random,0.419690,0.282897,0.131855,0.000000\r
+zero_shot,progen3 (1B),F7YBW8_MESOW_Ding_2023,random,0.364473,0.255030,0.175284,0.000000\r
+zero_shot,progen3 (1B),RPC1_LAMBD_Li_2019_low-expression,random,0.446999,0.307611,0.138889,0.000000\r
+zero_shot,progen3 (1B),AMIE_PSEAE_Wrenbeck_2017,random,0.449253,0.309749,0.096308,0.015873\r
+zero_shot,progen3 (1B),S22A1_HUMAN_Yee_2023_abundance,random,0.605197,0.422042,0.232416,0.050505\r
+zero_shot,progen3 (1B),GLPA_HUMAN_Elazar_2016,random,0.346243,0.229910,0.320000,0.000000\r
+zero_shot,progen3 (1B),BLAT_ECOLX_Jacquier_2013,random,0.541670,0.388234,0.191919,0.000000\r
+zero_shot,progen3 (1B),DYR_ECOLI_Nguyen_2023,random,0.365599,0.177704,0.044521,0.000000\r
+zero_shot,progen3 (1B),RPC1_LAMBD_Li_2019_high-expression,random,0.419416,0.277623,0.027778,0.000000\r
+zero_shot,progen3 (1B),TPK1_HUMAN_Weile_2017,random,0.221390,0.147793,0.119122,0.000000\r
+zero_shot,progen3 (1B),CAR11_HUMAN_Meitlis_2020_lof,random,0.381277,0.256989,0.066667,0.000000\r
+zero_shot,progen3 (1B),MK01_HUMAN_Brenan_2016,random,0.111303,0.076120,0.102790,0.043478\r
+zero_shot,progen3 (1B),A0A247D711_LISMN_Stadelmann_2021,random,0.066939,0.044271,0.108434,0.000000\r
+zero_shot,progen3 (1B),CALM1_HUMAN_Weile_2017,random,0.255455,0.172801,0.060440,0.000000\r
+zero_shot,progen3 (1B),CAPSD_AAV2S_Sinai_2021,random,0.229939,0.146919,0.139381,0.004717\r
+zero_shot,progen3 (1B),CAR11_HUMAN_Meitlis_2020_gof,random,0.222726,0.148029,0.075630,0.000000\r
+zero_shot,progen3 (1B),KCNE1_HUMAN_Muhammad_2023_function,random,0.324211,0.223375,0.271552,0.166667\r
+zero_shot,progen3 (1B),F7YBW8_MESOW_Aakre_2015,random,0.230956,0.152906,0.392818,0.326087\r
+zero_shot,progen3 (1B),HSP82_YEAST_Flynn_2019,random,0.414600,0.281172,0.104511,0.000000\r
+zero_shot,progen3 (1B),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.378867,0.265997,0.233333,0.000000\r
+zero_shot,progen3 (1B),SC6A4_HUMAN_Young_2021,random,0.497448,0.343801,0.293610,0.025862\r
+zero_shot,progen3 (1B),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.301617,0.199613,0.060440,0.000000\r
+zero_shot,progen3 (1B),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.315628,0.210276,0.153515,0.014286\r
+zero_shot,progen3 (1B),LGK_LIPST_Klesmith_2015,random,0.479091,0.318577,0.343473,0.037975\r
+zero_shot,progen3 (1B),D7PM05_CLYGR_Somermeyer_2022,random,0.045868,0.031029,0.060359,0.008130\r
+zero_shot,progen3 (1B),SHOC2_HUMAN_Kwon_2022,random,0.255957,0.170162,0.124886,0.018182\r
+zero_shot,progen3 (1B),SUMO1_HUMAN_Weile_2017,random,0.430300,0.291493,0.152941,0.000000\r
+zero_shot,progen3 (1B),AACC1_PSEAI_Dandage_2018,random,0.459015,0.313212,0.232044,0.000000\r
+zero_shot,progen3 (1B),CBS_HUMAN_Sun_2020,random,0.272988,0.189668,0.134349,0.000000\r
+zero_shot,progen3 (1B),HSP82_YEAST_Mishra_2016,random,0.539273,0.374849,0.203233,0.022727\r
+zero_shot,progen3 (1B),A4_HUMAN_Seuma_2022,random,0.331181,0.218824,0.060729,0.000000\r
+zero_shot,progen3 (1B),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.224437,0.172723,0.117647,0.000000\r
+zero_shot,progen3 (1B),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.481170,0.330906,0.253012,0.000000\r
+zero_shot,progen3 (1B),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.489577,0.336054,0.202142,0.000000\r
+zero_shot,progen3 (1B),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.560982,0.389084,0.275432,0.020080\r
+zero_shot,progen3 (1B),OPSD_HUMAN_Wan_2019,random,0.543042,0.366593,0.411765,0.000000\r
+zero_shot,progen3 (1B),PTEN_HUMAN_Mighell_2018,random,0.389134,0.265599,0.141873,0.013699\r
+zero_shot,progen3 (1B),CASP3_HUMAN_Roychowdhury_2020,random,0.543510,0.370713,0.146497,0.062500\r
+zero_shot,progen3 (1B),ADRB2_HUMAN_Jones_2020,random,0.527783,0.363395,0.183333,0.025641\r
+zero_shot,progen3 (1B),SPIKE_SARS2_Starr_2020_binding,random,0.332828,0.247013,0.212598,0.102564\r
+zero_shot,progen3 (1B),SRC_HUMAN_Nguyen_2022,random,0.315863,0.210136,0.077151,0.000000\r
+zero_shot,progen3 (1B),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.597277,0.407320,0.148594,0.000000\r
+zero_shot,progen3 (1B),Q59976_STRSQ_Romero_2015,random,0.658003,0.468333,0.280000,0.066667\r
+zero_shot,progen3 (1B),RL40A_YEAST_Roscoe_2014,random,0.387487,0.262645,0.123188,0.000000\r
+zero_shot,progen3 (1B),SPIKE_SARS2_Starr_2020_expression,random,0.376222,0.258917,0.178947,0.026316\r
+zero_shot,progen3 (1B),CAS9_STRP1_Spencer_2017_positive,random,0.192484,0.128767,0.130542,0.012195\r
+zero_shot,progen3 (1B),MET_HUMAN_Estevam_2023,random,0.522466,0.351904,0.190741,0.018519\r
+zero_shot,progen3 (1B),CP2C9_HUMAN_Amorosi_2021_activity,random,0.634644,0.453546,0.344715,0.129032\r
+zero_shot,progen3 (1B),CCDB_ECOLI_Adkar_2012,random,0.438881,0.290628,0.161017,0.000000\r
+zero_shot,progen3 (1B),DYR_ECOLI_Thompson_2019,random,0.380520,0.253556,0.147679,0.083333\r
+zero_shot,progen3 (1B),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.253745,0.169032,0.093931,0.000000\r
+zero_shot,progen3 (1B),UBC9_HUMAN_Weile_2017,random,0.477994,0.323273,0.159533,0.076923\r
+zero_shot,progen3 (1B),PPM1D_HUMAN_Miller_2022,random,0.593819,0.412454,0.221800,0.000000\r
+zero_shot,progen3 (1B),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.639928,0.457214,0.375000,0.000000\r
+zero_shot,progen3 (1B),BLAT_ECOLX_Deng_2012,random,0.408548,0.271982,0.258000,0.020000\r
+zero_shot,progen3 (1B),VKOR1_HUMAN_Chiasson_2020_activity,random,0.408908,0.274885,0.114286,0.000000\r
+zero_shot,progen3 (1B),PRKN_HUMAN_Clausen_2023,random,0.564646,0.398797,0.236301,0.000000\r
+zero_shot,progen3 (1B),RASH_HUMAN_Bandaru_2017,random,0.424787,0.293865,0.089172,0.000000\r
+zero_shot,progen3 (1B),DLG4_HUMAN_Faure_2021,random,0.629420,0.442382,0.295129,0.028571\r
+zero_shot,progen3 (1B),HEM3_HUMAN_Loggerenberg_2023,random,0.351363,0.248367,0.182777,0.017544\r
+zero_shot,progen3 (1B),TADBP_HUMAN_Bolognesi_2019,random,-0.012869,-0.011937,0.000000,0.000000\r
+zero_shot,progen3 (1B),MTH3_HAEAE_RockahShmuel_2015,random,0.716735,0.532107,0.365169,0.055556\r
+zero_shot,progen3 (1B),PTEN_HUMAN_Matreyek_2021,random,0.431146,0.295420,0.220039,0.039216\r
+zero_shot,progen3 (1B),CCDB_ECOLI_Tripathi_2016,random,0.423315,0.347966,0.023952,0.000000\r
+zero_shot,progen3 (1B),ESTA_BACSU_Nutschel_2020,random,0.335654,0.230778,0.188073,0.000000\r
+zero_shot,progen3 (1B),PAI1_HUMAN_Huttinger_2021,random,0.404089,0.272812,0.192523,0.018519\r
+zero_shot,progen3 (1B),UBE4B_MOUSE_Starita_2013,random,0.342420,0.232074,0.122222,0.000000\r
+zero_shot,progen3 (1B),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.492056,0.334505,0.246809,0.041667\r
+zero_shot,progen3 (1B),HIS7_YEAST_Pokusaeva_2019,random,0.482758,0.358730,0.201133,0.021161\r
+zero_shot,progen3 (1B),PPARG_HUMAN_Majithia_2016,random,0.707976,0.509811,0.299582,0.010417\r
+zero_shot,progen3 (1B),OXDA_RHOTO_Vanella_2023_expression,random,0.253333,0.171365,0.137371,0.000000\r
+zero_shot,progen3 (1B),P53_HUMAN_Kotler_2018,random,0.473908,0.320755,0.190476,0.090909\r
+zero_shot,progen3 (1B),R1AB_SARS2_Flynn_2022,random,0.128046,0.086513,0.113438,0.017241\r
+zero_shot,progen3 (1B),ACE2_HUMAN_Chan_2020,random,0.214150,0.141299,0.237668,0.000000\r
+zero_shot,progen3 (1B),BLAT_ECOLX_Firnberg_2014,random,0.523147,0.367753,0.233820,0.000000\r
+zero_shot,progen3 (1B),P84126_THETH_Chan_2017,random,0.597680,0.422792,0.342105,0.250000\r
+zero_shot,progen3 (1B),Q6WV12_9MAXI_Somermeyer_2022,random,-0.023050,-0.016418,0.077046,0.000000\r
+zero_shot,progen3 (1B),SERC_HUMAN_Xie_2023,random,0.529490,0.367685,0.130208,0.100000\r
+zero_shot,progen3 (1B),NCAP_I34A1_Doud_2015,random,0.355767,0.239983,0.237592,0.000000\r
+zero_shot,progen3 (1B),TRPC_SACS2_Chan_2017,random,0.548487,0.381064,0.401316,0.125000\r
+zero_shot,progen3 (1B),PABP_YEAST_Melamed_2013,random,0.678176,0.493782,0.297003,0.047619\r
+zero_shot,progen3 (1B),GFP_AEQVI_Sarkisyan_2016,random,0.631568,0.436179,0.264114,0.044402\r
+zero_shot,progen3 (1B),CCR5_HUMAN_Gill_2023,random,0.362976,0.243475,0.190554,0.000000\r
+zero_shot,progen3 (1B),GDIA_HUMAN_Silverstein_2021,random,0.405794,0.278069,0.155172,0.000000\r
+zero_shot,progen3 (1B),RL40A_YEAST_Mavor_2016,random,0.462138,0.318241,0.126984,0.000000\r
+zero_shot,progen3 (1B),OTC_HUMAN_Lo_2023,random,0.521627,0.372865,0.299363,0.000000\r
+zero_shot,progen3 (1B),TAT_HV1BR_Fernandes_2016,random,0.369861,0.248906,0.094937,0.062500\r
+zero_shot,progen3 (1B),IF1_ECOLI_Kelsic_2016,random,0.501629,0.335570,0.160584,0.000000\r
+zero_shot,progen3 (1B),RNC_ECOLI_Weeks_2023,random,0.439782,0.300623,0.147196,0.000000\r
+zero_shot,progen3 (1B),HMDH_HUMAN_Jiang_2019,random,0.203095,0.141931,0.125741,0.005917\r
+zero_shot,progen3 (1B),KCNH2_HUMAN_Kozek_2020,random,0.512793,0.346592,0.100000,0.000000\r
+zero_shot,progen3 (1B),A4GRB6_PSEAI_Chen_2020,random,0.619846,0.434611,0.263473,0.000000\r
+zero_shot,progen3 (1B),BRCA1_HUMAN_Findlay_2018,random,0.393072,0.267138,0.211957,0.000000\r
+zero_shot,progen3 (1B),Q53Z42_HUMAN_McShan_2019_expression,random,0.506407,0.346690,0.253731,0.000000\r
+zero_shot,progen3 (1B),GCN4_YEAST_Staller_2018,random,0.130564,0.088260,0.045455,0.000000\r
+zero_shot,progen3 (1B),SPG1_STRSG_Wu_2016,random,0.079058,0.028149,0.260445,0.048193\r
+zero_shot,progen3 (1B),PHOT_CHLRE_Chen_2023,random,0.665924,0.477542,0.456694,0.140215\r
+zero_shot,progen3 (1B),DLG4_RAT_McLaughlin_2012,random,0.354077,0.240191,0.101266,0.000000\r
+zero_shot,progen3 (1B),GRB2_HUMAN_Faure_2021,random,0.438483,0.298415,0.317500,0.064669\r
+zero_shot,progen3 (1B),MLAC_ECOLI_MacRae_2023,random,0.342387,0.231461,0.107232,0.000000\r
+zero_shot,progen3 (1B),SRC_HUMAN_Ahler_2019,random,0.392080,0.265346,0.073964,0.000000\r
+zero_shot,progen3 (1B),YAP1_HUMAN_Araya_2012,random,0.248202,0.163426,0.068452,0.000000\r
+zero_shot,progen3 (1B),TPMT_HUMAN_Matreyek_2018,random,0.511848,0.354007,0.208219,0.000000\r
+zero_shot,progen3 (1B),MSH2_HUMAN_Jia_2020,random,0.405005,0.233100,0.137313,0.035714\r
+zero_shot,progen3 (1B),SPG1_STRSG_Olson_2014,random,0.221574,0.159825,0.202097,0.045810\r
+zero_shot,progen3 (1B),HXK4_HUMAN_Gersing_2023_abundance,random,0.295109,0.200448,0.171429,0.011905\r
+zero_shot,progen3 (1B),NRAM_I33A0_Jiang_2016,random,0.663693,0.476962,0.666667,0.000000\r
+zero_shot,progen3 (1B),C6KNH7_9INFA_Lee_2018,random,0.392723,0.264988,0.245353,0.037037\r
+zero_shot,progen3 (1B),GAL4_YEAST_Kitzman_2015,random,0.477257,0.312581,0.158333,0.000000\r
+zero_shot,progen3 (1B),RL40A_YEAST_Roscoe_2013,random,0.528939,0.365674,0.175000,0.000000\r
+zero_shot,progen3 (1B),I6TAH8_I68A0_Doud_2015,random,0.346842,0.232555,0.244984,0.031579\r
+zero_shot,progen3 (1B),S22A1_HUMAN_Yee_2023_activity,random,0.587872,0.406993,0.209901,0.009901\r
+zero_shot,progen3 (1B),MTHR_HUMAN_Weile_2021,random,0.247670,0.149543,0.124298,0.008000\r
+zero_shot,progen3 (1B),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.583941,0.414099,0.268446,0.000000\r
+zero_shot,progen3 (1B),TRPC_THEMA_Chan_2017,random,0.427491,0.289731,0.381579,0.125000\r
+zero_shot,progen3 (1B),REV_HV1H2_Fernandes_2016,random,0.222573,0.148497,0.120930,0.000000\r
+zero_shot,progen3 (1B),SCN5A_HUMAN_Glazer_2019,random,0.092746,0.059963,0.086957,0.000000\r
+zero_shot,progen3 (1B),ENVZ_ECOLI_Ghose_2023,random,0.164848,0.108839,0.115044,0.083333\r
+zero_shot,progen3 (1B),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.456547,0.316384,0.200000,0.037037\r
+zero_shot,progen3 (1B),KCNE1_HUMAN_Muhammad_2023_expression,random,0.179793,0.126721,0.081197,0.000000\r
+zero_shot,progen3 (1B),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.125054,0.062603,0.185676,0.026316\r
+zero_shot,progen3 (1B),SYUA_HUMAN_Newberry_2020,random,0.172463,0.116725,0.060000,0.000000\r
+zero_shot,progen3 (1B),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.327597,0.213645,0.131343,0.000000\r
+zero_shot,progen3 (1B),Q8WTC7_9CNID_Somermeyer_2022,random,0.216195,0.145018,0.171292,0.008929\r
+zero_shot,progen3 (1B),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,progen3 (1B),A0A192B1T2_9HIV1_Haddox_2018,random,0.480689,0.326260,0.265501,0.000000\r
+zero_shot,progen3 (1B),A4D664_9INFA_Soh_2019,random,0.389128,0.262560,0.222453,0.041379\r
+zero_shot,progen3 (1B),ANCSZ_Hobbs_2022,random,0.482977,0.330367,0.147752,0.021277\r
+zero_shot,progen3 (1B),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,progen3 (1B),ENV_HV1B9_DuenasDecamp_2016,random,0.435411,0.258636,0.289474,0.000000\r
+zero_shot,progen3 (1B),ENV_HV1BR_Haddox_2016,random,0.342466,0.229952,0.196734,0.023256\r
+zero_shot,progen3 (1B),PA_I34A1_Wu_2015,random,0.506708,0.349056,0.285714,0.000000\r
+zero_shot,progen3 (1B),POLG_CXB3N_Mattenberger_2021,random,0.388939,0.263142,0.302799,0.063291\r
+zero_shot,progen3 (1B),POLG_DEN26_Suphatrakul_2023,random,0.462440,0.314604,0.292308,0.053254\r
+zero_shot,progen3 (1B),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,progen3 (1B),Q2N0S5_9HIV1_Haddox_2018,random,0.515059,0.354417,0.243519,0.031250\r
+zero_shot,progen3 (1B),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,progen3 (1B),Q837P5_ENTFA_Meier_2023,random,0.455378,0.310612,0.293333,0.125000\r
+zero_shot,progen3 (1B),RDRP_I33A0_Li_2023,random,0.428459,0.289005,0.378018,0.115702\r
+zero_shot,progen3 (1B),TPOR_HUMAN_Bridgford_2020,random,0.169379,0.116068,0.140351,0.000000\r
+zero_shot,progen3 (1B),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.651072,0.462885,0.303922,0.142857\r
+zero_shot,progen3 (1B),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.144572,0.097855,0.122807,0.083333\r
+zero_shot,progen3 (1B),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.306008,0.210683,0.083333,0.000000\r
+zero_shot,progen3 (1B),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.511236,0.351253,0.041096,0.000000\r
+zero_shot,progen3 (1B),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.423985,0.282991,0.287938,0.000000\r
+zero_shot,progen3 (1B),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.153838,-0.111737,0.211409,0.033333\r
+zero_shot,progen3 (1B),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.278392,0.194346,0.253731,0.000000\r
+zero_shot,progen3 (1B),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.126532,0.084442,0.064516,0.000000\r
+zero_shot,progen3 (1B),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.294421,0.190771,0.174603,0.000000\r
+zero_shot,progen3 (1B),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.326785,0.213367,0.093596,0.000000\r
+zero_shot,progen3 (1B),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.245454,0.164380,0.251282,0.050000\r
+zero_shot,progen3 (1B),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.644406,0.443613,0.198113,0.090909\r
+zero_shot,progen3 (1B),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.534607,0.372162,0.309278,0.000000\r
+zero_shot,progen3 (1B),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.202022,0.132849,0.101167,0.019231\r
+zero_shot,progen3 (1B),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.590698,0.410168,0.301887,0.062500\r
+zero_shot,progen3 (1B),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.485264,0.321996,0.307692,0.000000\r
+zero_shot,progen3 (1B),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.386435,0.253691,0.143885,0.000000\r
+zero_shot,progen3 (1B),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.395717,0.279093,0.184932,0.000000\r
+zero_shot,progen3 (1B),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.346729,0.226091,0.193237,0.000000\r
+zero_shot,progen3 (1B),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.663594,0.461693,0.285024,0.047619\r
+zero_shot,progen3 (1B),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.380689,0.240035,0.270270,0.000000\r
+zero_shot,progen3 (1B),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.263072,0.172173,0.092466,0.000000\r
+zero_shot,progen3 (1B),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.322827,0.218820,0.120301,0.000000\r
+zero_shot,progen3 (1B),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.497678,0.346498,0.289474,0.347826\r
+zero_shot,progen3 (1B),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.584714,0.409166,0.372727,0.030303\r
+zero_shot,progen3 (1B),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.497876,0.343547,0.245098,0.000000\r
+zero_shot,progen3 (1B),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.418496,0.284147,0.421488,0.027027\r
+zero_shot,progen3 (1B),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.734023,0.538587,0.334802,0.043478\r
+zero_shot,progen3 (1B),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.157743,0.103740,0.138614,0.000000\r
+zero_shot,progen3 (1B),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.679361,0.484036,0.271605,0.111111\r
+zero_shot,progen3 (1B),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.379352,0.253002,0.171429,0.090909\r
+zero_shot,progen3 (1B),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.197139,0.128965,0.341682,0.000000\r
+zero_shot,progen3 (1B),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.543207,0.377960,0.364486,0.000000\r
+zero_shot,progen3 (1B),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.677260,0.481883,0.239726,0.133333\r
+zero_shot,progen3 (1B),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.577011,0.400900,0.454545,0.041667\r
+zero_shot,progen3 (1B),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.548507,0.382009,0.268750,0.031250\r
+zero_shot,progen3 (1B),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.424130,0.292154,0.221154,0.000000\r
+zero_shot,progen3 (1B),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.560744,0.396713,0.453125,0.153846\r
+zero_shot,progen3 (1B),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.140038,0.067245,0.464029,0.071429\r
+zero_shot,progen3 (1B),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.596972,0.419962,0.467249,0.000000\r
+zero_shot,progen3 (1B),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.672441,0.477271,0.224359,0.000000\r
+zero_shot,progen3 (1B),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.215928,0.142825,0.142424,0.000000\r
+zero_shot,progen3 (1B),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.349815,0.236343,0.259494,0.062500\r
+zero_shot,progen3 (1B),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.418431,0.285841,0.236220,0.000000\r
+zero_shot,progen3 (1B),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.418517,0.295056,0.168317,0.000000\r
+zero_shot,progen3 (1B),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.561978,0.392228,0.341365,0.080000\r
+zero_shot,progen3 (1B),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.193969,0.131184,0.169811,0.000000\r
+zero_shot,progen3 (1B),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.362907,0.247175,0.093750,0.000000\r
+zero_shot,progen3 (1B),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.552038,0.370958,0.240437,0.052632\r
+zero_shot,progen3 (1B),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.334463,0.232143,0.175573,0.071429\r
+zero_shot,progen3 (1B),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.517961,0.360863,0.380282,0.000000\r
+zero_shot,progen3 (1B),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.611391,0.423041,0.355330,0.000000\r
+zero_shot,progen3 (1B),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.230098,0.158325,0.336066,0.076923\r
+zero_shot,progen3 (1B),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.322077,0.222148,0.117925,0.000000\r
+zero_shot,progen3 (1B),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.494747,0.333816,0.145570,0.000000\r
+zero_shot,progen3 (1B),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.497411,0.333588,0.267123,0.000000\r
+zero_shot,progen3 (1B),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.367582,0.258722,0.131783,0.000000\r
+zero_shot,progen3 (1B),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.490151,0.342470,0.108696,0.000000\r
+zero_shot,progen3 (1B),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.552773,0.385495,0.149660,0.000000\r
+zero_shot,progen3 (1B),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.310574,0.216656,0.233010,0.000000\r
+zero_shot,progen3 (1B),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.146292,0.098644,0.097744,0.000000\r
+zero_shot,progen3 (1B),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.396365,0.271662,0.363158,0.000000\r
+zero_shot,progen3 (219M),ERBB2_HUMAN_Elazar_2016,random,0.568829,0.394620,0.212121,0.000000\r
+zero_shot,progen3 (219M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.468738,0.317704,0.300373,0.037037\r
+zero_shot,progen3 (219M),AICDA_HUMAN_Gajula_2014_3cycles,random,-0.231370,-0.152146,0.047619,0.000000\r
+zero_shot,progen3 (219M),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.005911,0.002878,0.118280,0.000000\r
+zero_shot,progen3 (219M),CASP7_HUMAN_Roychowdhury_2020,random,0.336852,0.225704,0.142857,0.000000\r
+zero_shot,progen3 (219M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.337116,0.227021,0.164444,0.000000\r
+zero_shot,progen3 (219M),OXDA_RHOTO_Vanella_2023_activity,random,0.175708,0.117283,0.126562,0.015625\r
+zero_shot,progen3 (219M),KKA2_KLEPN_Melnikov_2014,random,0.445583,0.303485,0.153226,0.020000\r
+zero_shot,progen3 (219M),BLAT_ECOLX_Stiffler_2015,random,0.526126,0.366351,0.298000,0.040000\r
+zero_shot,progen3 (219M),RASK_HUMAN_Weng_2022_abundance,random,0.203759,0.135827,0.124904,0.011494\r
+zero_shot,progen3 (219M),LYAM1_HUMAN_Elazar_2016,random,0.320670,0.215173,0.166667,0.000000\r
+zero_shot,progen3 (219M),NPC1_HUMAN_Erwood_2022_RPE1,random,0.016081,0.019969,0.000000,0.000000\r
+zero_shot,progen3 (219M),NUD15_HUMAN_Suiter_2020,random,0.420891,0.282289,0.157895,0.034483\r
+zero_shot,progen3 (219M),HXK4_HUMAN_Gersing_2022_activity,random,0.436208,0.292482,0.123687,0.046512\r
+zero_shot,progen3 (219M),F7YBW8_MESOW_Ding_2023,random,0.490727,0.335483,0.223203,0.012500\r
+zero_shot,progen3 (219M),RPC1_LAMBD_Li_2019_low-expression,random,0.257673,0.171477,0.055556,0.000000\r
+zero_shot,progen3 (219M),AMIE_PSEAE_Wrenbeck_2017,random,0.516379,0.352304,0.191011,0.000000\r
+zero_shot,progen3 (219M),S22A1_HUMAN_Yee_2023_abundance,random,0.437904,0.300548,0.187564,0.040404\r
+zero_shot,progen3 (219M),GLPA_HUMAN_Elazar_2016,random,0.361796,0.244430,0.320000,0.000000\r
+zero_shot,progen3 (219M),BLAT_ECOLX_Jacquier_2013,random,0.551814,0.404888,0.212121,0.000000\r
+zero_shot,progen3 (219M),DYR_ECOLI_Nguyen_2023,random,0.505245,0.297846,0.095890,0.000000\r
+zero_shot,progen3 (219M),RPC1_LAMBD_Li_2019_high-expression,random,0.310211,0.208270,0.138889,0.000000\r
+zero_shot,progen3 (219M),TPK1_HUMAN_Weile_2017,random,0.165387,0.111039,0.106583,0.000000\r
+zero_shot,progen3 (219M),CAR11_HUMAN_Meitlis_2020_lof,random,0.018970,0.011911,0.066667,0.000000\r
+zero_shot,progen3 (219M),MK01_HUMAN_Brenan_2016,random,0.207983,0.141945,0.086637,0.000000\r
+zero_shot,progen3 (219M),A0A247D711_LISMN_Stadelmann_2021,random,0.075339,0.049510,0.108434,0.000000\r
+zero_shot,progen3 (219M),CALM1_HUMAN_Weile_2017,random,0.199293,0.133203,0.060440,0.000000\r
+zero_shot,progen3 (219M),CAPSD_AAV2S_Sinai_2021,random,0.283347,0.185603,0.152847,0.002358\r
+zero_shot,progen3 (219M),CAR11_HUMAN_Meitlis_2020_gof,random,0.045624,0.030830,0.058824,0.000000\r
+zero_shot,progen3 (219M),KCNE1_HUMAN_Muhammad_2023_function,random,0.163733,0.111183,0.228448,0.125000\r
+zero_shot,progen3 (219M),F7YBW8_MESOW_Aakre_2015,random,0.041724,0.028457,0.072905,0.000000\r
+zero_shot,progen3 (219M),HSP82_YEAST_Flynn_2019,random,0.406327,0.276350,0.115789,0.045113\r
+zero_shot,progen3 (219M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.063948,0.046798,0.133333,0.000000\r
+zero_shot,progen3 (219M),SC6A4_HUMAN_Young_2021,random,0.457221,0.311123,0.222798,0.025862\r
+zero_shot,progen3 (219M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.401151,0.267406,0.074176,0.000000\r
+zero_shot,progen3 (219M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.323027,0.217584,0.163558,0.057143\r
+zero_shot,progen3 (219M),LGK_LIPST_Klesmith_2015,random,0.354112,0.234287,0.200253,0.025316\r
+zero_shot,progen3 (219M),D7PM05_CLYGR_Somermeyer_2022,random,0.086911,0.058867,0.085237,0.004065\r
+zero_shot,progen3 (219M),SHOC2_HUMAN_Kwon_2022,random,0.235551,0.154979,0.123974,0.036364\r
+zero_shot,progen3 (219M),SUMO1_HUMAN_Weile_2017,random,0.306994,0.206530,0.094118,0.000000\r
+zero_shot,progen3 (219M),AACC1_PSEAI_Dandage_2018,random,0.338508,0.228462,0.209945,0.000000\r
+zero_shot,progen3 (219M),CBS_HUMAN_Sun_2020,random,0.349175,0.238390,0.145429,0.027397\r
+zero_shot,progen3 (219M),HSP82_YEAST_Mishra_2016,random,0.541397,0.376988,0.166282,0.022727\r
+zero_shot,progen3 (219M),A4_HUMAN_Seuma_2022,random,0.378586,0.247901,0.092443,0.000000\r
+zero_shot,progen3 (219M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.345068,0.236338,0.470588,0.000000\r
+zero_shot,progen3 (219M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,-0.094925,-0.063073,0.101740,0.026667\r
+zero_shot,progen3 (219M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,-0.058881,-0.038699,0.104418,0.013333\r
+zero_shot,progen3 (219M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.536164,0.378294,0.249296,0.004016\r
+zero_shot,progen3 (219M),OPSD_HUMAN_Wan_2019,random,0.538284,0.367184,0.470588,0.000000\r
+zero_shot,progen3 (219M),PTEN_HUMAN_Mighell_2018,random,0.345395,0.232417,0.137741,0.000000\r
+zero_shot,progen3 (219M),CASP3_HUMAN_Roychowdhury_2020,random,0.312619,0.209885,0.114650,0.000000\r
+zero_shot,progen3 (219M),ADRB2_HUMAN_Jones_2020,random,0.498463,0.340468,0.148718,0.000000\r
+zero_shot,progen3 (219M),SPIKE_SARS2_Starr_2020_binding,random,0.333085,0.263041,0.220472,0.076923\r
+zero_shot,progen3 (219M),SRC_HUMAN_Nguyen_2022,random,0.392828,0.263744,0.080119,0.000000\r
+zero_shot,progen3 (219M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,-0.121525,-0.078569,0.068273,0.000000\r
+zero_shot,progen3 (219M),Q59976_STRSQ_Romero_2015,random,0.621740,0.437550,0.286667,0.033333\r
+zero_shot,progen3 (219M),RL40A_YEAST_Roscoe_2014,random,0.406742,0.272060,0.130435,0.000000\r
+zero_shot,progen3 (219M),SPIKE_SARS2_Starr_2020_expression,random,0.408760,0.285772,0.207895,0.026316\r
+zero_shot,progen3 (219M),CAS9_STRP1_Spencer_2017_positive,random,0.161475,0.106835,0.110837,0.000000\r
+zero_shot,progen3 (219M),MET_HUMAN_Estevam_2023,random,0.497630,0.335840,0.183333,0.037037\r
+zero_shot,progen3 (219M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.613030,0.437205,0.360976,0.080645\r
+zero_shot,progen3 (219M),CCDB_ECOLI_Adkar_2012,random,0.075608,0.045616,0.110169,0.000000\r
+zero_shot,progen3 (219M),DYR_ECOLI_Thompson_2019,random,0.428923,0.291351,0.113924,0.000000\r
+zero_shot,progen3 (219M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.299262,0.200818,0.186416,0.000000\r
+zero_shot,progen3 (219M),UBC9_HUMAN_Weile_2017,random,0.279702,0.188745,0.143969,0.000000\r
+zero_shot,progen3 (219M),PPM1D_HUMAN_Miller_2022,random,0.452967,0.307568,0.162231,0.063291\r
+zero_shot,progen3 (219M),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.310707,0.209713,0.234375,0.000000\r
+zero_shot,progen3 (219M),BLAT_ECOLX_Deng_2012,random,0.383305,0.247415,0.296000,0.040000\r
+zero_shot,progen3 (219M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.211419,0.143193,0.114286,0.000000\r
+zero_shot,progen3 (219M),PRKN_HUMAN_Clausen_2023,random,0.247103,0.167084,0.163242,0.159091\r
+zero_shot,progen3 (219M),RASH_HUMAN_Bandaru_2017,random,0.408505,0.281712,0.092357,0.000000\r
+zero_shot,progen3 (219M),DLG4_HUMAN_Faure_2021,random,0.606492,0.425617,0.305158,0.042857\r
+zero_shot,progen3 (219M),HEM3_HUMAN_Loggerenberg_2023,random,0.359520,0.251058,0.165202,0.035088\r
+zero_shot,progen3 (219M),TADBP_HUMAN_Bolognesi_2019,random,0.157926,0.106647,0.175000,0.000000\r
+zero_shot,progen3 (219M),MTH3_HAEAE_RockahShmuel_2015,random,0.650865,0.476850,0.269663,0.000000\r
+zero_shot,progen3 (219M),PTEN_HUMAN_Matreyek_2021,random,0.196524,0.133395,0.121807,0.000000\r
+zero_shot,progen3 (219M),CCDB_ECOLI_Tripathi_2016,random,0.113974,0.072785,0.185629,0.058824\r
+zero_shot,progen3 (219M),ESTA_BACSU_Nutschel_2020,random,0.286234,0.196037,0.275229,0.181818\r
+zero_shot,progen3 (219M),PAI1_HUMAN_Huttinger_2021,random,0.361008,0.242855,0.175701,0.018519\r
+zero_shot,progen3 (219M),UBE4B_MOUSE_Starita_2013,random,0.167623,0.114726,0.144444,0.000000\r
+zero_shot,progen3 (219M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.444064,0.300553,0.212766,0.000000\r
+zero_shot,progen3 (219M),HIS7_YEAST_Pokusaeva_2019,random,0.412286,0.299235,0.156992,0.006046\r
+zero_shot,progen3 (219M),PPARG_HUMAN_Majithia_2016,random,0.384780,0.256627,0.223382,0.020833\r
+zero_shot,progen3 (219M),OXDA_RHOTO_Vanella_2023_expression,random,0.201880,0.134676,0.121123,0.014706\r
+zero_shot,progen3 (219M),P53_HUMAN_Kotler_2018,random,0.264070,0.178782,0.152381,0.000000\r
+zero_shot,progen3 (219M),R1AB_SARS2_Flynn_2022,random,0.095999,0.063589,0.101222,0.051724\r
+zero_shot,progen3 (219M),ACE2_HUMAN_Chan_2020,random,0.106692,0.068501,0.139013,0.000000\r
+zero_shot,progen3 (219M),BLAT_ECOLX_Firnberg_2014,random,0.528660,0.374888,0.298539,0.000000\r
+zero_shot,progen3 (219M),P84126_THETH_Chan_2017,random,0.471791,0.323794,0.361842,0.062500\r
+zero_shot,progen3 (219M),Q6WV12_9MAXI_Somermeyer_2022,random,-0.012564,-0.009277,0.067176,0.000000\r
+zero_shot,progen3 (219M),SERC_HUMAN_Xie_2023,random,0.496443,0.338111,0.145833,0.050000\r
+zero_shot,progen3 (219M),NCAP_I34A1_Doud_2015,random,0.315665,0.211740,0.229145,0.031579\r
+zero_shot,progen3 (219M),TRPC_SACS2_Chan_2017,random,0.520806,0.351270,0.322368,0.125000\r
+zero_shot,progen3 (219M),PABP_YEAST_Melamed_2013,random,0.611514,0.441696,0.255105,0.031746\r
+zero_shot,progen3 (219M),GFP_AEQVI_Sarkisyan_2016,random,0.142297,0.093703,0.091261,0.013514\r
+zero_shot,progen3 (219M),CCR5_HUMAN_Gill_2023,random,0.368674,0.240807,0.130293,0.000000\r
+zero_shot,progen3 (219M),GDIA_HUMAN_Silverstein_2021,random,0.322730,0.221291,0.137931,0.083333\r
+zero_shot,progen3 (219M),RL40A_YEAST_Mavor_2016,random,0.445667,0.303509,0.166667,0.000000\r
+zero_shot,progen3 (219M),OTC_HUMAN_Lo_2023,random,0.486104,0.344161,0.312102,0.062500\r
+zero_shot,progen3 (219M),TAT_HV1BR_Fernandes_2016,random,0.423498,0.287420,0.113924,0.000000\r
+zero_shot,progen3 (219M),IF1_ECOLI_Kelsic_2016,random,0.508058,0.335191,0.109489,0.000000\r
+zero_shot,progen3 (219M),RNC_ECOLI_Weeks_2023,random,0.581187,0.405024,0.161215,0.023256\r
+zero_shot,progen3 (219M),HMDH_HUMAN_Jiang_2019,random,0.530661,0.362888,0.174970,0.017751\r
+zero_shot,progen3 (219M),KCNH2_HUMAN_Kozek_2020,random,0.521742,0.352060,0.000000,0.000000\r
+zero_shot,progen3 (219M),A4GRB6_PSEAI_Chen_2020,random,0.524356,0.358855,0.187625,0.000000\r
+zero_shot,progen3 (219M),BRCA1_HUMAN_Findlay_2018,random,0.155306,0.101744,0.146739,0.052632\r
+zero_shot,progen3 (219M),Q53Z42_HUMAN_McShan_2019_expression,random,0.304074,0.206289,0.211940,0.000000\r
+zero_shot,progen3 (219M),GCN4_YEAST_Staller_2018,random,0.194371,0.131582,0.090909,0.000000\r
+zero_shot,progen3 (219M),SPG1_STRSG_Wu_2016,random,0.011056,-0.008166,0.226567,0.038822\r
+zero_shot,progen3 (219M),PHOT_CHLRE_Chen_2023,random,0.469398,0.328355,0.375037,0.155728\r
+zero_shot,progen3 (219M),DLG4_RAT_McLaughlin_2012,random,0.376721,0.256456,0.132911,0.000000\r
+zero_shot,progen3 (219M),GRB2_HUMAN_Faure_2021,random,0.442684,0.303421,0.331703,0.052050\r
+zero_shot,progen3 (219M),MLAC_ECOLI_MacRae_2023,random,0.364035,0.248098,0.154613,0.000000\r
+zero_shot,progen3 (219M),SRC_HUMAN_Ahler_2019,random,0.469177,0.321324,0.082840,0.000000\r
+zero_shot,progen3 (219M),YAP1_HUMAN_Araya_2012,random,0.327039,0.219272,0.171627,0.039604\r
+zero_shot,progen3 (219M),TPMT_HUMAN_Matreyek_2018,random,0.443206,0.303814,0.175342,0.000000\r
+zero_shot,progen3 (219M),MSH2_HUMAN_Jia_2020,random,0.322160,0.181128,0.114030,0.029762\r
+zero_shot,progen3 (219M),SPG1_STRSG_Olson_2014,random,0.166029,0.123408,0.178185,0.048231\r
+zero_shot,progen3 (219M),HXK4_HUMAN_Gersing_2023_abundance,random,0.238647,0.160471,0.165476,0.011905\r
+zero_shot,progen3 (219M),NRAM_I33A0_Jiang_2016,random,0.622402,0.438230,0.566667,0.000000\r
+zero_shot,progen3 (219M),C6KNH7_9INFA_Lee_2018,random,0.382439,0.257979,0.260223,0.046296\r
+zero_shot,progen3 (219M),GAL4_YEAST_Kitzman_2015,random,0.322901,0.208200,0.125000,0.000000\r
+zero_shot,progen3 (219M),RL40A_YEAST_Roscoe_2013,random,0.513324,0.350723,0.183333,0.000000\r
+zero_shot,progen3 (219M),I6TAH8_I68A0_Doud_2015,random,0.318254,0.212478,0.271383,0.084211\r
+zero_shot,progen3 (219M),S22A1_HUMAN_Yee_2023_activity,random,0.452492,0.307023,0.150495,0.019802\r
+zero_shot,progen3 (219M),MTHR_HUMAN_Weile_2021,random,0.507991,0.312574,0.117883,0.000000\r
+zero_shot,progen3 (219M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.574385,0.405043,0.273155,0.031250\r
+zero_shot,progen3 (219M),TRPC_THEMA_Chan_2017,random,0.408229,0.279764,0.296053,0.062500\r
+zero_shot,progen3 (219M),REV_HV1H2_Fernandes_2016,random,0.216149,0.142998,0.074419,0.045455\r
+zero_shot,progen3 (219M),SCN5A_HUMAN_Glazer_2019,random,0.102444,0.067535,0.086957,0.000000\r
+zero_shot,progen3 (219M),ENVZ_ECOLI_Ghose_2023,random,0.176735,0.118026,0.106195,0.000000\r
+zero_shot,progen3 (219M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.336852,0.232187,0.207407,0.037037\r
+zero_shot,progen3 (219M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.144674,0.098930,0.055556,0.000000\r
+zero_shot,progen3 (219M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.071607,0.029676,0.161804,0.000000\r
+zero_shot,progen3 (219M),SYUA_HUMAN_Newberry_2020,random,0.084226,0.059264,0.052000,0.000000\r
+zero_shot,progen3 (219M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.197007,0.128518,0.128358,0.000000\r
+zero_shot,progen3 (219M),Q8WTC7_9CNID_Somermeyer_2022,random,0.032251,0.021043,0.102954,0.020833\r
+zero_shot,progen3 (219M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,progen3 (219M),A0A192B1T2_9HIV1_Haddox_2018,random,0.475681,0.323808,0.242448,0.000000\r
+zero_shot,progen3 (219M),A4D664_9INFA_Soh_2019,random,0.347578,0.233413,0.208593,0.034483\r
+zero_shot,progen3 (219M),ANCSZ_Hobbs_2022,random,0.483770,0.333383,0.156317,0.148936\r
+zero_shot,progen3 (219M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,progen3 (219M),ENV_HV1B9_DuenasDecamp_2016,random,0.347443,0.204877,0.315789,0.000000\r
+zero_shot,progen3 (219M),ENV_HV1BR_Haddox_2016,random,0.323427,0.216708,0.186625,0.023256\r
+zero_shot,progen3 (219M),PA_I34A1_Wu_2015,random,0.442687,0.301354,0.269231,0.000000\r
+zero_shot,progen3 (219M),POLG_CXB3N_Mattenberger_2021,random,-0.007061,-0.004452,0.117048,0.000000\r
+zero_shot,progen3 (219M),POLG_DEN26_Suphatrakul_2023,random,0.440204,0.300306,0.321893,0.065089\r
+zero_shot,progen3 (219M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,progen3 (219M),Q2N0S5_9HIV1_Haddox_2018,random,0.474029,0.323709,0.221524,0.015625\r
+zero_shot,progen3 (219M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,progen3 (219M),Q837P5_ENTFA_Meier_2023,random,0.430213,0.291113,0.253333,0.125000\r
+zero_shot,progen3 (219M),RDRP_I33A0_Li_2023,random,0.369184,0.247677,0.329725,0.115702\r
+zero_shot,progen3 (219M),TPOR_HUMAN_Bridgford_2020,random,0.281553,0.194323,0.245614,0.500000\r
+zero_shot,progen3 (219M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.514136,0.352213,0.166667,0.000000\r
+zero_shot,progen3 (219M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.091805,0.064083,0.087719,0.000000\r
+zero_shot,progen3 (219M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.355711,0.245841,0.125000,0.000000\r
+zero_shot,progen3 (219M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.342998,0.232384,0.219178,0.000000\r
+zero_shot,progen3 (219M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.148203,0.095427,0.132296,0.000000\r
+zero_shot,progen3 (219M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.165788,-0.111316,0.100671,0.000000\r
+zero_shot,progen3 (219M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.320247,0.226184,0.335821,0.000000\r
+zero_shot,progen3 (219M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.174786,0.117026,0.104839,0.000000\r
+zero_shot,progen3 (219M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.144161,0.096079,0.137566,0.000000\r
+zero_shot,progen3 (219M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.351454,0.235473,0.108374,0.000000\r
+zero_shot,progen3 (219M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.348844,0.235596,0.343590,0.100000\r
+zero_shot,progen3 (219M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.532649,0.362754,0.339623,0.090909\r
+zero_shot,progen3 (219M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.273853,0.190843,0.278351,0.000000\r
+zero_shot,progen3 (219M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.243931,0.162397,0.149805,0.038462\r
+zero_shot,progen3 (219M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,-0.077196,-0.050727,0.088050,0.062500\r
+zero_shot,progen3 (219M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.561555,0.383503,0.258741,0.000000\r
+zero_shot,progen3 (219M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.397447,0.266629,0.187050,0.000000\r
+zero_shot,progen3 (219M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.358065,0.235877,0.184932,0.000000\r
+zero_shot,progen3 (219M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.214535,0.146098,0.130435,0.000000\r
+zero_shot,progen3 (219M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.593855,0.410610,0.289855,0.047619\r
+zero_shot,progen3 (219M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.015328,0.011133,0.067568,0.000000\r
+zero_shot,progen3 (219M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.185362,0.110430,0.010274,0.000000\r
+zero_shot,progen3 (219M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.206267,0.136540,0.120301,0.000000\r
+zero_shot,progen3 (219M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,-0.015194,-0.003874,0.206140,0.217391\r
+zero_shot,progen3 (219M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.487153,0.344147,0.266667,0.030303\r
+zero_shot,progen3 (219M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.123037,0.085395,0.245098,0.090909\r
+zero_shot,progen3 (219M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,-0.061396,-0.044303,0.157025,0.000000\r
+zero_shot,progen3 (219M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.742399,0.529615,0.387665,0.086957\r
+zero_shot,progen3 (219M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.118073,0.078967,0.138614,0.000000\r
+zero_shot,progen3 (219M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.445208,0.299467,0.234568,0.111111\r
+zero_shot,progen3 (219M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.197313,0.128997,0.133333,0.090909\r
+zero_shot,progen3 (219M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.202152,0.129320,0.114490,0.089286\r
+zero_shot,progen3 (219M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.257789,0.167626,0.274143,0.030303\r
+zero_shot,progen3 (219M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.738490,0.534929,0.315068,0.133333\r
+zero_shot,progen3 (219M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.593441,0.419991,0.484848,0.083333\r
+zero_shot,progen3 (219M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.394709,0.264715,0.137500,0.000000\r
+zero_shot,progen3 (219M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.366162,0.251639,0.259615,0.000000\r
+zero_shot,progen3 (219M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.383545,0.263775,0.296875,0.153846\r
+zero_shot,progen3 (219M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.151353,0.096343,0.212230,0.071429\r
+zero_shot,progen3 (219M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.376554,0.260258,0.161572,0.000000\r
+zero_shot,progen3 (219M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.617640,0.428141,0.243590,0.000000\r
+zero_shot,progen3 (219M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.257189,0.168706,0.084848,0.000000\r
+zero_shot,progen3 (219M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.377577,0.256172,0.310127,0.062500\r
+zero_shot,progen3 (219M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.242179,0.161386,0.196850,0.000000\r
+zero_shot,progen3 (219M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.301585,0.203425,0.148515,0.000000\r
+zero_shot,progen3 (219M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.638042,0.458383,0.441767,0.000000\r
+zero_shot,progen3 (219M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.167165,0.112660,0.138365,0.000000\r
+zero_shot,progen3 (219M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.208028,0.143561,0.171875,0.000000\r
+zero_shot,progen3 (219M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.575076,0.391665,0.284153,0.105263\r
+zero_shot,progen3 (219M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.343088,0.238142,0.229008,0.071429\r
+zero_shot,progen3 (219M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.083782,0.060893,0.126761,0.000000\r
+zero_shot,progen3 (219M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.478902,0.325435,0.324873,0.000000\r
+zero_shot,progen3 (219M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.253277,0.171920,0.237705,0.000000\r
+zero_shot,progen3 (219M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.040856,0.034240,0.051887,0.000000\r
+zero_shot,progen3 (219M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.532347,0.357753,0.158228,0.062500\r
+zero_shot,progen3 (219M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.471734,0.320105,0.273973,0.000000\r
+zero_shot,progen3 (219M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.420111,0.292579,0.186047,0.000000\r
+zero_shot,progen3 (219M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.381475,0.259560,0.173913,0.000000\r
+zero_shot,progen3 (219M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.422824,0.293954,0.122449,0.000000\r
+zero_shot,progen3 (219M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.244980,0.170873,0.174757,0.000000\r
+zero_shot,progen3 (219M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.122148,0.084526,0.127820,0.000000\r
+zero_shot,progen3 (219M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.061893,0.041488,0.094737,0.000000\r
+zero_shot,progen3 (339M),ERBB2_HUMAN_Elazar_2016,random,0.459708,0.315711,0.121212,0.000000\r
+zero_shot,progen3 (339M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.491728,0.334971,0.331157,0.018519\r
+zero_shot,progen3 (339M),AICDA_HUMAN_Gajula_2014_3cycles,random,-0.232721,-0.149044,0.047619,0.000000\r
+zero_shot,progen3 (339M),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.048055,0.030143,0.107527,0.000000\r
+zero_shot,progen3 (339M),CASP7_HUMAN_Roychowdhury_2020,random,0.495401,0.335834,0.125000,0.000000\r
+zero_shot,progen3 (339M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.341839,0.232573,0.164444,0.000000\r
+zero_shot,progen3 (339M),OXDA_RHOTO_Vanella_2023_activity,random,0.242602,0.161921,0.123438,0.000000\r
+zero_shot,progen3 (339M),KKA2_KLEPN_Melnikov_2014,random,0.530516,0.363740,0.183468,0.020000\r
+zero_shot,progen3 (339M),BLAT_ECOLX_Stiffler_2015,random,0.512238,0.354380,0.276000,0.020000\r
+zero_shot,progen3 (339M),RASK_HUMAN_Weng_2022_abundance,random,0.260422,0.175217,0.141045,0.030651\r
+zero_shot,progen3 (339M),LYAM1_HUMAN_Elazar_2016,random,0.421920,0.288358,0.277778,0.000000\r
+zero_shot,progen3 (339M),NPC1_HUMAN_Erwood_2022_RPE1,random,0.434140,0.271889,0.000000,0.000000\r
+zero_shot,progen3 (339M),NUD15_HUMAN_Suiter_2020,random,0.465263,0.314653,0.185965,0.000000\r
+zero_shot,progen3 (339M),HXK4_HUMAN_Gersing_2022_activity,random,0.465016,0.314483,0.151692,0.000000\r
+zero_shot,progen3 (339M),F7YBW8_MESOW_Ding_2023,random,0.416434,0.285450,0.190416,0.000000\r
+zero_shot,progen3 (339M),RPC1_LAMBD_Li_2019_low-expression,random,0.310053,0.210289,0.222222,0.000000\r
+zero_shot,progen3 (339M),AMIE_PSEAE_Wrenbeck_2017,random,0.506926,0.345776,0.147673,0.015873\r
+zero_shot,progen3 (339M),S22A1_HUMAN_Yee_2023_abundance,random,0.471844,0.325028,0.219164,0.050505\r
+zero_shot,progen3 (339M),GLPA_HUMAN_Elazar_2016,random,0.380231,0.252392,0.240000,0.000000\r
+zero_shot,progen3 (339M),BLAT_ECOLX_Jacquier_2013,random,0.542771,0.396276,0.252525,0.000000\r
+zero_shot,progen3 (339M),DYR_ECOLI_Nguyen_2023,random,0.454148,0.231467,0.047945,0.000000\r
+zero_shot,progen3 (339M),RPC1_LAMBD_Li_2019_high-expression,random,0.346372,0.233895,0.166667,0.000000\r
+zero_shot,progen3 (339M),TPK1_HUMAN_Weile_2017,random,0.188314,0.125865,0.144201,0.000000\r
+zero_shot,progen3 (339M),CAR11_HUMAN_Meitlis_2020_lof,random,0.127523,0.084810,0.133333,0.000000\r
+zero_shot,progen3 (339M),MK01_HUMAN_Brenan_2016,random,0.230207,0.157281,0.110132,0.014493\r
+zero_shot,progen3 (339M),A0A247D711_LISMN_Stadelmann_2021,random,0.052056,0.034338,0.120482,0.000000\r
+zero_shot,progen3 (339M),CALM1_HUMAN_Weile_2017,random,0.218847,0.147086,0.087912,0.000000\r
+zero_shot,progen3 (339M),CAPSD_AAV2S_Sinai_2021,random,0.238702,0.151719,0.130876,0.007075\r
+zero_shot,progen3 (339M),CAR11_HUMAN_Meitlis_2020_gof,random,0.076885,0.051702,0.117647,0.000000\r
+zero_shot,progen3 (339M),KCNE1_HUMAN_Muhammad_2023_function,random,0.204474,0.140257,0.211207,0.041667\r
+zero_shot,progen3 (339M),F7YBW8_MESOW_Aakre_2015,random,0.034207,0.023028,0.071817,0.000000\r
+zero_shot,progen3 (339M),HSP82_YEAST_Flynn_2019,random,0.422059,0.286962,0.140602,0.022556\r
+zero_shot,progen3 (339M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.155002,0.107586,0.100000,0.000000\r
+zero_shot,progen3 (339M),SC6A4_HUMAN_Young_2021,random,0.503137,0.345185,0.240933,0.043103\r
+zero_shot,progen3 (339M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.387883,0.256647,0.046703,0.000000\r
+zero_shot,progen3 (339M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.330368,0.221610,0.162123,0.014286\r
+zero_shot,progen3 (339M),LGK_LIPST_Klesmith_2015,random,0.428593,0.284151,0.238276,0.025316\r
+zero_shot,progen3 (339M),D7PM05_CLYGR_Somermeyer_2022,random,0.068568,0.046556,0.080343,0.000000\r
+zero_shot,progen3 (339M),SHOC2_HUMAN_Kwon_2022,random,0.243986,0.161062,0.110301,0.045455\r
+zero_shot,progen3 (339M),SUMO1_HUMAN_Weile_2017,random,0.420037,0.282199,0.135294,0.000000\r
+zero_shot,progen3 (339M),AACC1_PSEAI_Dandage_2018,random,0.408199,0.277858,0.193370,0.000000\r
+zero_shot,progen3 (339M),CBS_HUMAN_Sun_2020,random,0.369235,0.252247,0.135734,0.027397\r
+zero_shot,progen3 (339M),HSP82_YEAST_Mishra_2016,random,0.511278,0.354543,0.193995,0.000000\r
+zero_shot,progen3 (339M),A4_HUMAN_Seuma_2022,random,0.385754,0.248901,0.070175,0.000000\r
+zero_shot,progen3 (339M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.232384,0.153434,0.176471,0.000000\r
+zero_shot,progen3 (339M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,-0.123980,-0.082133,0.119143,0.013333\r
+zero_shot,progen3 (339M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,-0.117753,-0.077446,0.108434,0.000000\r
+zero_shot,progen3 (339M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.592413,0.419883,0.274628,0.044177\r
+zero_shot,progen3 (339M),OPSD_HUMAN_Wan_2019,random,0.451270,0.294309,0.352941,0.000000\r
+zero_shot,progen3 (339M),PTEN_HUMAN_Mighell_2018,random,0.374016,0.251472,0.130854,0.027397\r
+zero_shot,progen3 (339M),CASP3_HUMAN_Roychowdhury_2020,random,0.454225,0.306390,0.127389,0.000000\r
+zero_shot,progen3 (339M),ADRB2_HUMAN_Jones_2020,random,0.521911,0.358903,0.178205,0.012821\r
+zero_shot,progen3 (339M),SPIKE_SARS2_Starr_2020_binding,random,0.349193,0.258390,0.236220,0.076923\r
+zero_shot,progen3 (339M),SRC_HUMAN_Nguyen_2022,random,0.396972,0.265440,0.080119,0.000000\r
+zero_shot,progen3 (339M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,-0.146877,-0.096954,0.092369,0.013333\r
+zero_shot,progen3 (339M),Q59976_STRSQ_Romero_2015,random,0.633945,0.445316,0.263333,0.033333\r
+zero_shot,progen3 (339M),RL40A_YEAST_Roscoe_2014,random,0.426050,0.284289,0.144928,0.000000\r
+zero_shot,progen3 (339M),SPIKE_SARS2_Starr_2020_expression,random,0.412007,0.286375,0.202632,0.000000\r
+zero_shot,progen3 (339M),CAS9_STRP1_Spencer_2017_positive,random,0.174748,0.115755,0.100985,0.000000\r
+zero_shot,progen3 (339M),MET_HUMAN_Estevam_2023,random,0.497621,0.334078,0.148148,0.018519\r
+zero_shot,progen3 (339M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.641600,0.458619,0.341463,0.064516\r
+zero_shot,progen3 (339M),CCDB_ECOLI_Adkar_2012,random,0.132732,0.075194,0.118644,0.000000\r
+zero_shot,progen3 (339M),DYR_ECOLI_Thompson_2019,random,0.453984,0.307531,0.168776,0.000000\r
+zero_shot,progen3 (339M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.292726,0.195299,0.171965,0.014286\r
+zero_shot,progen3 (339M),UBC9_HUMAN_Weile_2017,random,0.389223,0.264972,0.171206,0.076923\r
+zero_shot,progen3 (339M),PPM1D_HUMAN_Miller_2022,random,0.490640,0.334770,0.172370,0.012658\r
+zero_shot,progen3 (339M),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.402231,0.272830,0.203125,0.000000\r
+zero_shot,progen3 (339M),BLAT_ECOLX_Deng_2012,random,0.381465,0.248970,0.282000,0.100000\r
+zero_shot,progen3 (339M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.345466,0.231751,0.157143,0.000000\r
+zero_shot,progen3 (339M),PRKN_HUMAN_Clausen_2023,random,0.343393,0.234009,0.150685,0.000000\r
+zero_shot,progen3 (339M),RASH_HUMAN_Bandaru_2017,random,0.436804,0.300809,0.082803,0.000000\r
+zero_shot,progen3 (339M),DLG4_HUMAN_Faure_2021,random,0.597983,0.419083,0.279370,0.042857\r
+zero_shot,progen3 (339M),HEM3_HUMAN_Loggerenberg_2023,random,0.375204,0.262076,0.170475,0.017544\r
+zero_shot,progen3 (339M),TADBP_HUMAN_Bolognesi_2019,random,0.251638,0.171288,0.250000,0.000000\r
+zero_shot,progen3 (339M),MTH3_HAEAE_RockahShmuel_2015,random,0.668599,0.491139,0.269663,0.111111\r
+zero_shot,progen3 (339M),PTEN_HUMAN_Matreyek_2021,random,0.230858,0.155178,0.129666,0.039216\r
+zero_shot,progen3 (339M),CCDB_ECOLI_Tripathi_2016,random,0.166684,0.133905,0.077844,0.000000\r
+zero_shot,progen3 (339M),ESTA_BACSU_Nutschel_2020,random,0.304571,0.209116,0.298165,0.181818\r
+zero_shot,progen3 (339M),PAI1_HUMAN_Huttinger_2021,random,0.376734,0.253517,0.211215,0.000000\r
+zero_shot,progen3 (339M),UBE4B_MOUSE_Starita_2013,random,0.386376,0.264489,0.077778,0.000000\r
+zero_shot,progen3 (339M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.464494,0.315249,0.242553,0.041667\r
+zero_shot,progen3 (339M),HIS7_YEAST_Pokusaeva_2019,random,0.445637,0.326946,0.193897,0.024788\r
+zero_shot,progen3 (339M),PPARG_HUMAN_Majithia_2016,random,0.512213,0.340239,0.140919,0.000000\r
+zero_shot,progen3 (339M),OXDA_RHOTO_Vanella_2023_expression,random,0.254857,0.170801,0.135894,0.000000\r
+zero_shot,progen3 (339M),P53_HUMAN_Kotler_2018,random,0.104612,0.069114,0.123810,0.000000\r
+zero_shot,progen3 (339M),R1AB_SARS2_Flynn_2022,random,0.184848,0.122606,0.095986,0.017241\r
+zero_shot,progen3 (339M),ACE2_HUMAN_Chan_2020,random,0.133588,0.087393,0.170404,0.000000\r
+zero_shot,progen3 (339M),BLAT_ECOLX_Firnberg_2014,random,0.516816,0.364014,0.286013,0.041667\r
+zero_shot,progen3 (339M),P84126_THETH_Chan_2017,random,0.487814,0.334569,0.355263,0.187500\r
+zero_shot,progen3 (339M),Q6WV12_9MAXI_Somermeyer_2022,random,-0.004968,-0.003406,0.080866,0.000000\r
+zero_shot,progen3 (339M),SERC_HUMAN_Xie_2023,random,0.528396,0.364400,0.140625,0.050000\r
+zero_shot,progen3 (339M),NCAP_I34A1_Doud_2015,random,0.336400,0.226190,0.237592,0.010526\r
+zero_shot,progen3 (339M),TRPC_SACS2_Chan_2017,random,0.553794,0.379742,0.375000,0.062500\r
+zero_shot,progen3 (339M),PABP_YEAST_Melamed_2013,random,0.637265,0.461761,0.253514,0.039683\r
+zero_shot,progen3 (339M),GFP_AEQVI_Sarkisyan_2016,random,0.162263,0.106762,0.098415,0.005792\r
+zero_shot,progen3 (339M),CCR5_HUMAN_Gill_2023,random,0.360360,0.238172,0.193811,0.016129\r
+zero_shot,progen3 (339M),GDIA_HUMAN_Silverstein_2021,random,0.400043,0.275322,0.163793,0.083333\r
+zero_shot,progen3 (339M),RL40A_YEAST_Mavor_2016,random,0.511784,0.353875,0.158730,0.000000\r
+zero_shot,progen3 (339M),OTC_HUMAN_Lo_2023,random,0.501604,0.356663,0.299363,0.000000\r
+zero_shot,progen3 (339M),TAT_HV1BR_Fernandes_2016,random,0.432809,0.292441,0.107595,0.000000\r
+zero_shot,progen3 (339M),IF1_ECOLI_Kelsic_2016,random,0.496120,0.327574,0.153285,0.000000\r
+zero_shot,progen3 (339M),RNC_ECOLI_Weeks_2023,random,0.594282,0.418143,0.175234,0.046512\r
+zero_shot,progen3 (339M),HMDH_HUMAN_Jiang_2019,random,0.495745,0.338181,0.150059,0.005917\r
+zero_shot,progen3 (339M),KCNH2_HUMAN_Kozek_2020,random,0.518302,0.357889,0.100000,0.000000\r
+zero_shot,progen3 (339M),A4GRB6_PSEAI_Chen_2020,random,0.594698,0.413064,0.227545,0.019608\r
+zero_shot,progen3 (339M),BRCA1_HUMAN_Findlay_2018,random,0.163167,0.108321,0.141304,0.000000\r
+zero_shot,progen3 (339M),Q53Z42_HUMAN_McShan_2019_expression,random,0.389897,0.265309,0.259701,0.058824\r
+zero_shot,progen3 (339M),GCN4_YEAST_Staller_2018,random,0.180007,0.121826,0.094697,0.000000\r
+zero_shot,progen3 (339M),SPG1_STRSG_Wu_2016,random,-0.016206,-0.028284,0.208958,0.028782\r
+zero_shot,progen3 (339M),PHOT_CHLRE_Chen_2023,random,0.522055,0.376197,0.456217,0.210024\r
+zero_shot,progen3 (339M),DLG4_RAT_McLaughlin_2012,random,0.324085,0.216578,0.088608,0.000000\r
+zero_shot,progen3 (339M),GRB2_HUMAN_Faure_2021,random,0.520511,0.356515,0.367051,0.100946\r
+zero_shot,progen3 (339M),MLAC_ECOLI_MacRae_2023,random,0.332651,0.225745,0.167082,0.000000\r
+zero_shot,progen3 (339M),SRC_HUMAN_Ahler_2019,random,0.467589,0.317948,0.068047,0.000000\r
+zero_shot,progen3 (339M),YAP1_HUMAN_Araya_2012,random,0.287552,0.191087,0.133929,0.009901\r
+zero_shot,progen3 (339M),TPMT_HUMAN_Matreyek_2018,random,0.430321,0.294362,0.186301,0.054054\r
+zero_shot,progen3 (339M),MSH2_HUMAN_Jia_2020,random,0.372017,0.222630,0.131940,0.005952\r
+zero_shot,progen3 (339M),SPG1_STRSG_Olson_2014,random,0.179175,0.135465,0.188521,0.046182\r
+zero_shot,progen3 (339M),HXK4_HUMAN_Gersing_2023_abundance,random,0.277532,0.187778,0.152381,0.011905\r
+zero_shot,progen3 (339M),NRAM_I33A0_Jiang_2016,random,0.636906,0.452964,0.500000,0.000000\r
+zero_shot,progen3 (339M),C6KNH7_9INFA_Lee_2018,random,0.389660,0.262970,0.248141,0.055556\r
+zero_shot,progen3 (339M),GAL4_YEAST_Kitzman_2015,random,0.342853,0.221355,0.141667,0.000000\r
+zero_shot,progen3 (339M),RL40A_YEAST_Roscoe_2013,random,0.549511,0.375851,0.141667,0.000000\r
+zero_shot,progen3 (339M),I6TAH8_I68A0_Doud_2015,random,0.322479,0.215665,0.257656,0.042105\r
+zero_shot,progen3 (339M),S22A1_HUMAN_Yee_2023_activity,random,0.481126,0.329529,0.162376,0.000000\r
+zero_shot,progen3 (339M),MTHR_HUMAN_Weile_2021,random,0.458636,0.281800,0.136327,0.000000\r
+zero_shot,progen3 (339M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.588075,0.415014,0.279435,0.031250\r
+zero_shot,progen3 (339M),TRPC_THEMA_Chan_2017,random,0.376627,0.250738,0.282895,0.062500\r
+zero_shot,progen3 (339M),REV_HV1H2_Fernandes_2016,random,0.382554,0.256712,0.093023,0.000000\r
+zero_shot,progen3 (339M),SCN5A_HUMAN_Glazer_2019,random,0.081860,0.054595,0.086957,0.000000\r
+zero_shot,progen3 (339M),ENVZ_ECOLI_Ghose_2023,random,0.151204,0.100815,0.097345,0.083333\r
+zero_shot,progen3 (339M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.439601,0.305892,0.196296,0.000000\r
+zero_shot,progen3 (339M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.257341,0.177886,0.098291,0.000000\r
+zero_shot,progen3 (339M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.127650,0.063184,0.222812,0.289474\r
+zero_shot,progen3 (339M),SYUA_HUMAN_Newberry_2020,random,0.100718,0.069867,0.052000,0.000000\r
+zero_shot,progen3 (339M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.256464,0.168174,0.152239,0.000000\r
+zero_shot,progen3 (339M),Q8WTC7_9CNID_Somermeyer_2022,random,-0.002290,-0.001524,0.084751,0.005952\r
+zero_shot,progen3 (339M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,progen3 (339M),A0A192B1T2_9HIV1_Haddox_2018,random,0.465059,0.316873,0.255962,0.015873\r
+zero_shot,progen3 (339M),A4D664_9INFA_Soh_2019,random,0.351329,0.235653,0.214830,0.027586\r
+zero_shot,progen3 (339M),ANCSZ_Hobbs_2022,random,0.485583,0.333741,0.149893,0.063830\r
+zero_shot,progen3 (339M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,progen3 (339M),ENV_HV1B9_DuenasDecamp_2016,random,0.288492,0.179615,0.315789,0.000000\r
+zero_shot,progen3 (339M),ENV_HV1BR_Haddox_2016,random,0.323907,0.217387,0.192068,0.031008\r
+zero_shot,progen3 (339M),PA_I34A1_Wu_2015,random,0.447477,0.304263,0.263736,0.000000\r
+zero_shot,progen3 (339M),POLG_CXB3N_Mattenberger_2021,random,0.023067,0.013729,0.098601,0.012658\r
+zero_shot,progen3 (339M),POLG_DEN26_Suphatrakul_2023,random,0.442591,0.300494,0.337870,0.118343\r
+zero_shot,progen3 (339M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,progen3 (339M),Q2N0S5_9HIV1_Haddox_2018,random,0.492483,0.337519,0.235664,0.015625\r
+zero_shot,progen3 (339M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,progen3 (339M),Q837P5_ENTFA_Meier_2023,random,0.398778,0.271100,0.240000,0.125000\r
+zero_shot,progen3 (339M),RDRP_I33A0_Li_2023,random,0.375042,0.251623,0.314738,0.090909\r
+zero_shot,progen3 (339M),TPOR_HUMAN_Bridgford_2020,random,0.269584,0.187674,0.228070,0.333333\r
+zero_shot,progen3 (339M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.599859,0.421098,0.254902,0.000000\r
+zero_shot,progen3 (339M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.072013,0.050334,0.105263,0.000000\r
+zero_shot,progen3 (339M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.403598,0.282271,0.125000,0.000000\r
+zero_shot,progen3 (339M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.427422,0.292613,0.150685,0.000000\r
+zero_shot,progen3 (339M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.316392,0.210859,0.252918,0.076923\r
+zero_shot,progen3 (339M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.246129,-0.164770,0.070470,0.000000\r
+zero_shot,progen3 (339M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.356239,0.249325,0.313433,0.071429\r
+zero_shot,progen3 (339M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.183206,0.122525,0.072581,0.000000\r
+zero_shot,progen3 (339M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.346516,0.234972,0.164021,0.000000\r
+zero_shot,progen3 (339M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.395020,0.264981,0.088670,0.000000\r
+zero_shot,progen3 (339M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.320833,0.216071,0.297436,0.150000\r
+zero_shot,progen3 (339M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.544683,0.383899,0.349057,0.090909\r
+zero_shot,progen3 (339M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.433579,0.293769,0.247423,0.000000\r
+zero_shot,progen3 (339M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.080677,0.051607,0.070039,0.019231\r
+zero_shot,progen3 (339M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.292426,0.191443,0.213836,0.187500\r
+zero_shot,progen3 (339M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.617633,0.424956,0.300699,0.000000\r
+zero_shot,progen3 (339M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.398196,0.265871,0.179856,0.000000\r
+zero_shot,progen3 (339M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.407717,0.276950,0.178082,0.000000\r
+zero_shot,progen3 (339M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.440022,0.296456,0.275362,0.000000\r
+zero_shot,progen3 (339M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.609042,0.419117,0.280193,0.000000\r
+zero_shot,progen3 (339M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.244837,0.163312,0.155405,0.000000\r
+zero_shot,progen3 (339M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.163324,0.102373,0.027397,0.000000\r
+zero_shot,progen3 (339M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.224573,0.145991,0.097744,0.000000\r
+zero_shot,progen3 (339M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.167948,0.113231,0.258772,0.304348\r
+zero_shot,progen3 (339M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.584504,0.417736,0.360606,0.030303\r
+zero_shot,progen3 (339M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.385711,0.261006,0.264706,0.000000\r
+zero_shot,progen3 (339M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.288845,0.190329,0.322314,0.027027\r
+zero_shot,progen3 (339M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.761833,0.564558,0.348018,0.043478\r
+zero_shot,progen3 (339M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.081578,0.052799,0.128713,0.000000\r
+zero_shot,progen3 (339M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.538940,0.370494,0.358025,0.111111\r
+zero_shot,progen3 (339M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.256134,0.168481,0.161905,0.090909\r
+zero_shot,progen3 (339M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.136240,0.088187,0.205725,0.089286\r
+zero_shot,progen3 (339M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.463434,0.311089,0.327103,0.030303\r
+zero_shot,progen3 (339M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.744650,0.541544,0.294521,0.133333\r
+zero_shot,progen3 (339M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.672279,0.482262,0.515152,0.041667\r
+zero_shot,progen3 (339M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.470073,0.319800,0.162500,0.031250\r
+zero_shot,progen3 (339M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.365122,0.249439,0.192308,0.000000\r
+zero_shot,progen3 (339M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.314774,0.215140,0.179688,0.230769\r
+zero_shot,progen3 (339M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.210825,0.135898,0.223022,0.107143\r
+zero_shot,progen3 (339M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.505755,0.351592,0.445415,0.043478\r
+zero_shot,progen3 (339M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.623596,0.434036,0.230769,0.000000\r
+zero_shot,progen3 (339M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.201319,0.131889,0.072727,0.030303\r
+zero_shot,progen3 (339M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.360413,0.245747,0.278481,0.125000\r
+zero_shot,progen3 (339M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.318153,0.214672,0.236220,0.000000\r
+zero_shot,progen3 (339M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.356378,0.241973,0.089109,0.000000\r
+zero_shot,progen3 (339M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.648111,0.469476,0.385542,0.040000\r
+zero_shot,progen3 (339M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.116024,0.077466,0.138365,0.000000\r
+zero_shot,progen3 (339M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.256789,0.176403,0.187500,0.000000\r
+zero_shot,progen3 (339M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.603004,0.412668,0.295082,0.052632\r
+zero_shot,progen3 (339M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.285270,0.198319,0.198473,0.000000\r
+zero_shot,progen3 (339M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.260418,0.181804,0.211268,0.000000\r
+zero_shot,progen3 (339M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.499983,0.341168,0.360406,0.000000\r
+zero_shot,progen3 (339M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.257481,0.175399,0.278689,0.076923\r
+zero_shot,progen3 (339M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,-0.091623,-0.057046,0.023585,0.000000\r
+zero_shot,progen3 (339M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.342978,0.227280,0.101266,0.000000\r
+zero_shot,progen3 (339M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.460276,0.311465,0.184932,0.000000\r
+zero_shot,progen3 (339M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.459788,0.327799,0.178295,0.000000\r
+zero_shot,progen3 (339M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.541159,0.383705,0.304348,0.000000\r
+zero_shot,progen3 (339M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.532155,0.377050,0.136054,0.000000\r
+zero_shot,progen3 (339M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.235747,0.163897,0.174757,0.000000\r
+zero_shot,progen3 (339M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.130526,0.089636,0.045113,0.000000\r
+zero_shot,progen3 (339M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.354467,0.238314,0.263158,0.052632\r
+zero_shot,progen3 (3B),ERBB2_HUMAN_Elazar_2016,random,0.557852,0.383535,0.212121,0.000000\r
+zero_shot,progen3 (3B),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.529401,0.362304,0.313433,0.083333\r
+zero_shot,progen3 (3B),AICDA_HUMAN_Gajula_2014_3cycles,random,0.366008,0.248199,0.095238,0.000000\r
+zero_shot,progen3 (3B),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.094662,0.061342,0.086022,0.000000\r
+zero_shot,progen3 (3B),CASP7_HUMAN_Roychowdhury_2020,random,0.556407,0.380710,0.172619,0.000000\r
+zero_shot,progen3 (3B),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.369587,0.250653,0.164444,0.000000\r
+zero_shot,progen3 (3B),OXDA_RHOTO_Vanella_2023_activity,random,0.352914,0.238745,0.179688,0.015625\r
+zero_shot,progen3 (3B),KKA2_KLEPN_Melnikov_2014,random,0.615021,0.424800,0.195565,0.040000\r
+zero_shot,progen3 (3B),BLAT_ECOLX_Stiffler_2015,random,0.499066,0.341959,0.222000,0.040000\r
+zero_shot,progen3 (3B),RASK_HUMAN_Weng_2022_abundance,random,0.351188,0.237286,0.138355,0.019157\r
+zero_shot,progen3 (3B),LYAM1_HUMAN_Elazar_2016,random,0.376809,0.255927,0.250000,0.000000\r
+zero_shot,progen3 (3B),NPC1_HUMAN_Erwood_2022_RPE1,random,0.425739,0.303635,0.285714,0.000000\r
+zero_shot,progen3 (3B),NUD15_HUMAN_Suiter_2020,random,0.568368,0.388322,0.245614,0.034483\r
+zero_shot,progen3 (3B),HXK4_HUMAN_Gersing_2022_activity,random,0.400436,0.269298,0.126021,0.000000\r
+zero_shot,progen3 (3B),F7YBW8_MESOW_Ding_2023,random,0.355223,0.250672,0.191677,0.000000\r
+zero_shot,progen3 (3B),RPC1_LAMBD_Li_2019_low-expression,random,0.506951,0.348637,0.222222,0.000000\r
+zero_shot,progen3 (3B),AMIE_PSEAE_Wrenbeck_2017,random,0.421754,0.296176,0.109149,0.015873\r
+zero_shot,progen3 (3B),S22A1_HUMAN_Yee_2023_abundance,random,0.603206,0.420492,0.249745,0.010101\r
+zero_shot,progen3 (3B),GLPA_HUMAN_Elazar_2016,random,0.360586,0.236601,0.240000,0.000000\r
+zero_shot,progen3 (3B),BLAT_ECOLX_Jacquier_2013,random,0.546622,0.389770,0.262626,0.000000\r
+zero_shot,progen3 (3B),DYR_ECOLI_Nguyen_2023,random,0.380176,0.200173,0.051370,0.000000\r
+zero_shot,progen3 (3B),RPC1_LAMBD_Li_2019_high-expression,random,0.445234,0.295336,0.083333,0.000000\r
+zero_shot,progen3 (3B),TPK1_HUMAN_Weile_2017,random,0.268246,0.180373,0.141066,0.000000\r
+zero_shot,progen3 (3B),CAR11_HUMAN_Meitlis_2020_lof,random,0.356876,0.239841,0.091667,0.000000\r
+zero_shot,progen3 (3B),MK01_HUMAN_Brenan_2016,random,0.067452,0.046510,0.093979,0.057971\r
+zero_shot,progen3 (3B),A0A247D711_LISMN_Stadelmann_2021,random,0.107932,0.070845,0.126506,0.000000\r
+zero_shot,progen3 (3B),CALM1_HUMAN_Weile_2017,random,0.275585,0.185810,0.043956,0.000000\r
+zero_shot,progen3 (3B),CAPSD_AAV2S_Sinai_2021,random,0.243350,0.157929,0.152847,0.011792\r
+zero_shot,progen3 (3B),CAR11_HUMAN_Meitlis_2020_gof,random,0.228045,0.151794,0.067227,0.000000\r
+zero_shot,progen3 (3B),KCNE1_HUMAN_Muhammad_2023_function,random,0.641371,0.455752,0.215517,0.000000\r
+zero_shot,progen3 (3B),F7YBW8_MESOW_Aakre_2015,random,0.392662,0.263752,0.551687,0.380435\r
+zero_shot,progen3 (3B),HSP82_YEAST_Flynn_2019,random,0.408626,0.277240,0.113534,0.015038\r
+zero_shot,progen3 (3B),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.351954,0.243331,0.133333,0.000000\r
+zero_shot,progen3 (3B),SC6A4_HUMAN_Young_2021,random,0.507058,0.349134,0.277202,0.017241\r
+zero_shot,progen3 (3B),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.269460,0.178754,0.068681,0.000000\r
+zero_shot,progen3 (3B),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.257528,0.171368,0.142037,0.000000\r
+zero_shot,progen3 (3B),LGK_LIPST_Klesmith_2015,random,0.513232,0.342126,0.389100,0.037975\r
+zero_shot,progen3 (3B),D7PM05_CLYGR_Somermeyer_2022,random,0.145059,0.098795,0.111746,0.008130\r
+zero_shot,progen3 (3B),SHOC2_HUMAN_Kwon_2022,random,0.247353,0.164580,0.120328,0.027273\r
+zero_shot,progen3 (3B),SUMO1_HUMAN_Weile_2017,random,0.399183,0.268822,0.182353,0.000000\r
+zero_shot,progen3 (3B),AACC1_PSEAI_Dandage_2018,random,0.464068,0.317304,0.215470,0.000000\r
+zero_shot,progen3 (3B),CBS_HUMAN_Sun_2020,random,0.295923,0.204422,0.148199,0.000000\r
+zero_shot,progen3 (3B),HSP82_YEAST_Mishra_2016,random,0.527363,0.364127,0.193995,0.022727\r
+zero_shot,progen3 (3B),A4_HUMAN_Seuma_2022,random,0.343807,0.226813,0.058030,0.000000\r
+zero_shot,progen3 (3B),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.221656,0.152106,0.176471,0.000000\r
+zero_shot,progen3 (3B),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.420350,0.287166,0.153949,0.013333\r
+zero_shot,progen3 (3B),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.417317,0.283389,0.131191,0.000000\r
+zero_shot,progen3 (3B),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.480112,0.329950,0.249698,0.012048\r
+zero_shot,progen3 (3B),OPSD_HUMAN_Wan_2019,random,0.538341,0.359350,0.352941,0.000000\r
+zero_shot,progen3 (3B),PTEN_HUMAN_Mighell_2018,random,0.327820,0.223357,0.150138,0.027397\r
+zero_shot,progen3 (3B),CASP3_HUMAN_Roychowdhury_2020,random,0.562459,0.387019,0.178344,0.062500\r
+zero_shot,progen3 (3B),ADRB2_HUMAN_Jones_2020,random,0.522007,0.359708,0.166667,0.012821\r
+zero_shot,progen3 (3B),SPIKE_SARS2_Starr_2020_binding,random,0.282946,0.223947,0.202100,0.102564\r
+zero_shot,progen3 (3B),SRC_HUMAN_Nguyen_2022,random,0.283323,0.188545,0.086053,0.000000\r
+zero_shot,progen3 (3B),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.473476,0.328730,0.077644,0.000000\r
+zero_shot,progen3 (3B),Q59976_STRSQ_Romero_2015,random,0.675300,0.482350,0.286667,0.100000\r
+zero_shot,progen3 (3B),RL40A_YEAST_Roscoe_2014,random,0.362514,0.243814,0.137681,0.000000\r
+zero_shot,progen3 (3B),SPIKE_SARS2_Starr_2020_expression,random,0.365047,0.250457,0.155263,0.026316\r
+zero_shot,progen3 (3B),CAS9_STRP1_Spencer_2017_positive,random,0.169634,0.113499,0.104680,0.024390\r
+zero_shot,progen3 (3B),MET_HUMAN_Estevam_2023,random,0.500509,0.335956,0.162963,0.000000\r
+zero_shot,progen3 (3B),CP2C9_HUMAN_Amorosi_2021_activity,random,0.591552,0.417269,0.326829,0.080645\r
+zero_shot,progen3 (3B),CCDB_ECOLI_Adkar_2012,random,0.504495,0.342080,0.169492,0.000000\r
+zero_shot,progen3 (3B),DYR_ECOLI_Thompson_2019,random,0.393588,0.264614,0.164557,0.083333\r
+zero_shot,progen3 (3B),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.248744,0.165253,0.072254,0.014286\r
+zero_shot,progen3 (3B),UBC9_HUMAN_Weile_2017,random,0.465629,0.313252,0.120623,0.000000\r
+zero_shot,progen3 (3B),PPM1D_HUMAN_Miller_2022,random,0.543959,0.377289,0.209125,0.012658\r
+zero_shot,progen3 (3B),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.578733,0.411629,0.390625,0.142857\r
+zero_shot,progen3 (3B),BLAT_ECOLX_Deng_2012,random,0.414898,0.277824,0.240000,0.080000\r
+zero_shot,progen3 (3B),VKOR1_HUMAN_Chiasson_2020_activity,random,0.430520,0.291725,0.085714,0.000000\r
+zero_shot,progen3 (3B),PRKN_HUMAN_Clausen_2023,random,0.598718,0.424540,0.166667,0.034091\r
+zero_shot,progen3 (3B),RASH_HUMAN_Bandaru_2017,random,0.381767,0.261043,0.108280,0.031250\r
+zero_shot,progen3 (3B),DLG4_HUMAN_Faure_2021,random,0.568066,0.395445,0.282235,0.042857\r
+zero_shot,progen3 (3B),HEM3_HUMAN_Loggerenberg_2023,random,0.369704,0.263444,0.145870,0.000000\r
+zero_shot,progen3 (3B),TADBP_HUMAN_Bolognesi_2019,random,0.034173,0.021816,0.000000,0.000000\r
+zero_shot,progen3 (3B),MTH3_HAEAE_RockahShmuel_2015,random,0.723212,0.534643,0.331461,0.055556\r
+zero_shot,progen3 (3B),PTEN_HUMAN_Matreyek_2021,random,0.326541,0.220599,0.182711,0.019608\r
+zero_shot,progen3 (3B),CCDB_ECOLI_Tripathi_2016,random,0.513235,0.424176,0.113772,0.000000\r
+zero_shot,progen3 (3B),ESTA_BACSU_Nutschel_2020,random,0.296244,0.204938,0.197248,0.000000\r
+zero_shot,progen3 (3B),PAI1_HUMAN_Huttinger_2021,random,0.404618,0.273186,0.196262,0.000000\r
+zero_shot,progen3 (3B),UBE4B_MOUSE_Starita_2013,random,0.332824,0.225280,0.100000,0.000000\r
+zero_shot,progen3 (3B),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.484910,0.330936,0.246809,0.041667\r
+zero_shot,progen3 (3B),HIS7_YEAST_Pokusaeva_2019,random,0.470681,0.346194,0.191579,0.008263\r
+zero_shot,progen3 (3B),PPARG_HUMAN_Majithia_2016,random,0.541346,0.369345,0.210856,0.010417\r
+zero_shot,progen3 (3B),OXDA_RHOTO_Vanella_2023_expression,random,0.303824,0.206845,0.138848,0.014706\r
+zero_shot,progen3 (3B),P53_HUMAN_Kotler_2018,random,0.479993,0.330323,0.200000,0.000000\r
+zero_shot,progen3 (3B),R1AB_SARS2_Flynn_2022,random,0.146490,0.099441,0.134380,0.000000\r
+zero_shot,progen3 (3B),ACE2_HUMAN_Chan_2020,random,0.238435,0.159331,0.224215,0.000000\r
+zero_shot,progen3 (3B),BLAT_ECOLX_Firnberg_2014,random,0.486849,0.338456,0.215031,0.000000\r
+zero_shot,progen3 (3B),P84126_THETH_Chan_2017,random,0.653998,0.464112,0.434211,0.312500\r
+zero_shot,progen3 (3B),Q6WV12_9MAXI_Somermeyer_2022,random,0.001971,0.001120,0.086915,0.000000\r
+zero_shot,progen3 (3B),SERC_HUMAN_Xie_2023,random,0.519934,0.361155,0.140625,0.050000\r
+zero_shot,progen3 (3B),NCAP_I34A1_Doud_2015,random,0.384516,0.259931,0.275607,0.010526\r
+zero_shot,progen3 (3B),TRPC_SACS2_Chan_2017,random,0.608358,0.426715,0.407895,0.187500\r
+zero_shot,progen3 (3B),PABP_YEAST_Melamed_2013,random,0.674733,0.490128,0.284010,0.060847\r
+zero_shot,progen3 (3B),GFP_AEQVI_Sarkisyan_2016,random,0.632280,0.436896,0.261021,0.034749\r
+zero_shot,progen3 (3B),CCR5_HUMAN_Gill_2023,random,0.348927,0.230789,0.159609,0.016129\r
+zero_shot,progen3 (3B),GDIA_HUMAN_Silverstein_2021,random,0.355504,0.242196,0.112069,0.000000\r
+zero_shot,progen3 (3B),RL40A_YEAST_Mavor_2016,random,0.461561,0.319800,0.206349,0.000000\r
+zero_shot,progen3 (3B),OTC_HUMAN_Lo_2023,random,0.560125,0.394869,0.254777,0.000000\r
+zero_shot,progen3 (3B),TAT_HV1BR_Fernandes_2016,random,0.279426,0.186213,0.120253,0.062500\r
+zero_shot,progen3 (3B),IF1_ECOLI_Kelsic_2016,random,0.506720,0.339758,0.211679,0.000000\r
+zero_shot,progen3 (3B),RNC_ECOLI_Weeks_2023,random,0.438170,0.300793,0.163551,0.000000\r
+zero_shot,progen3 (3B),HMDH_HUMAN_Jiang_2019,random,0.168753,0.114766,0.106168,0.011834\r
+zero_shot,progen3 (3B),KCNH2_HUMAN_Kozek_2020,random,0.539862,0.374070,0.100000,0.000000\r
+zero_shot,progen3 (3B),A4GRB6_PSEAI_Chen_2020,random,0.631768,0.442708,0.263473,0.019608\r
+zero_shot,progen3 (3B),BRCA1_HUMAN_Findlay_2018,random,0.372476,0.251579,0.135870,0.000000\r
+zero_shot,progen3 (3B),Q53Z42_HUMAN_McShan_2019_expression,random,0.473826,0.323332,0.214925,0.088235\r
+zero_shot,progen3 (3B),GCN4_YEAST_Staller_2018,random,0.128935,0.087021,0.068182,0.000000\r
+zero_shot,progen3 (3B),SPG1_STRSG_Wu_2016,random,0.055203,0.011992,0.214850,0.025435\r
+zero_shot,progen3 (3B),PHOT_CHLRE_Chen_2023,random,0.722637,0.527900,0.480511,0.230907\r
+zero_shot,progen3 (3B),DLG4_RAT_McLaughlin_2012,random,0.314270,0.213192,0.101266,0.000000\r
+zero_shot,progen3 (3B),GRB2_HUMAN_Faure_2021,random,0.425915,0.287906,0.269213,0.045741\r
+zero_shot,progen3 (3B),MLAC_ECOLI_MacRae_2023,random,0.307643,0.208465,0.114713,0.000000\r
+zero_shot,progen3 (3B),SRC_HUMAN_Ahler_2019,random,0.347719,0.235147,0.085799,0.000000\r
+zero_shot,progen3 (3B),YAP1_HUMAN_Araya_2012,random,0.232886,0.152077,0.066468,0.000000\r
+zero_shot,progen3 (3B),TPMT_HUMAN_Matreyek_2018,random,0.498657,0.342056,0.197260,0.081081\r
+zero_shot,progen3 (3B),MSH2_HUMAN_Jia_2020,random,0.365802,0.203730,0.146866,0.035714\r
+zero_shot,progen3 (3B),SPG1_STRSG_Olson_2014,random,0.263840,0.184179,0.211613,0.045810\r
+zero_shot,progen3 (3B),HXK4_HUMAN_Gersing_2023_abundance,random,0.314350,0.213628,0.171429,0.011905\r
+zero_shot,progen3 (3B),NRAM_I33A0_Jiang_2016,random,0.626658,0.450794,0.666667,0.000000\r
+zero_shot,progen3 (3B),C6KNH7_9INFA_Lee_2018,random,0.390953,0.263784,0.232342,0.037037\r
+zero_shot,progen3 (3B),GAL4_YEAST_Kitzman_2015,random,0.535043,0.354198,0.108333,0.000000\r
+zero_shot,progen3 (3B),RL40A_YEAST_Roscoe_2013,random,0.527682,0.362169,0.208333,0.000000\r
+zero_shot,progen3 (3B),I6TAH8_I68A0_Doud_2015,random,0.342327,0.230383,0.252376,0.063158\r
+zero_shot,progen3 (3B),S22A1_HUMAN_Yee_2023_activity,random,0.562084,0.386212,0.188119,0.029703\r
+zero_shot,progen3 (3B),MTHR_HUMAN_Weile_2021,random,0.291899,0.180412,0.142743,0.000000\r
+zero_shot,progen3 (3B),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.582894,0.409999,0.265306,0.015625\r
+zero_shot,progen3 (3B),TRPC_THEMA_Chan_2017,random,0.434728,0.293588,0.348684,0.125000\r
+zero_shot,progen3 (3B),REV_HV1H2_Fernandes_2016,random,0.242271,0.162252,0.130233,0.000000\r
+zero_shot,progen3 (3B),SCN5A_HUMAN_Glazer_2019,random,0.079702,0.051952,0.043478,0.000000\r
+zero_shot,progen3 (3B),ENVZ_ECOLI_Ghose_2023,random,0.185042,0.121295,0.088496,0.000000\r
+zero_shot,progen3 (3B),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.469578,0.325286,0.188889,0.074074\r
+zero_shot,progen3 (3B),KCNE1_HUMAN_Muhammad_2023_expression,random,0.162665,0.121860,0.111111,0.000000\r
+zero_shot,progen3 (3B),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.174560,0.104600,0.161804,0.000000\r
+zero_shot,progen3 (3B),SYUA_HUMAN_Newberry_2020,random,0.215467,0.152600,0.040000,0.000000\r
+zero_shot,progen3 (3B),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.270473,0.170683,0.101493,0.029412\r
+zero_shot,progen3 (3B),Q8WTC7_9CNID_Somermeyer_2022,random,0.247737,0.167330,0.187705,0.026786\r
+zero_shot,progen3 (3B),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,progen3 (3B),A0A192B1T2_9HIV1_Haddox_2018,random,0.494878,0.335894,0.289348,0.015873\r
+zero_shot,progen3 (3B),A4D664_9INFA_Soh_2019,random,0.382188,0.256858,0.206514,0.034483\r
+zero_shot,progen3 (3B),ANCSZ_Hobbs_2022,random,0.474053,0.324351,0.102784,0.000000\r
+zero_shot,progen3 (3B),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,progen3 (3B),ENV_HV1B9_DuenasDecamp_2016,random,0.388989,0.236879,0.394737,0.000000\r
+zero_shot,progen3 (3B),ENV_HV1BR_Haddox_2016,random,0.337042,0.226256,0.190513,0.023256\r
+zero_shot,progen3 (3B),PA_I34A1_Wu_2015,random,0.503305,0.345426,0.291209,0.000000\r
+zero_shot,progen3 (3B),POLG_CXB3N_Mattenberger_2021,random,0.381346,0.256343,0.313613,0.075949\r
+zero_shot,progen3 (3B),POLG_DEN26_Suphatrakul_2023,random,0.405206,0.274881,0.276331,0.011834\r
+zero_shot,progen3 (3B),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,progen3 (3B),Q2N0S5_9HIV1_Haddox_2018,random,0.495154,0.340415,0.240377,0.031250\r
+zero_shot,progen3 (3B),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,progen3 (3B),Q837P5_ENTFA_Meier_2023,random,0.386743,0.260039,0.266667,0.125000\r
+zero_shot,progen3 (3B),RDRP_I33A0_Li_2023,random,0.450857,0.305152,0.360533,0.115702\r
+zero_shot,progen3 (3B),TPOR_HUMAN_Bridgford_2020,random,0.396839,0.269399,0.350877,0.500000\r
+zero_shot,progen3 (3B),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.771264,0.563783,0.377451,0.047619\r
+zero_shot,progen3 (3B),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.197116,0.136626,0.157895,0.000000\r
+zero_shot,progen3 (3B),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.295997,0.206913,0.091667,0.000000\r
+zero_shot,progen3 (3B),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.545057,0.380919,0.109589,0.000000\r
+zero_shot,progen3 (3B),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.600446,0.422178,0.346304,0.000000\r
+zero_shot,progen3 (3B),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.121317,-0.090401,0.231544,0.033333\r
+zero_shot,progen3 (3B),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.289562,0.201213,0.305970,0.000000\r
+zero_shot,progen3 (3B),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.266877,0.181343,0.145161,0.000000\r
+zero_shot,progen3 (3B),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.375060,0.251291,0.174603,0.000000\r
+zero_shot,progen3 (3B),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.490357,0.339723,0.192118,0.000000\r
+zero_shot,progen3 (3B),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.416678,0.280779,0.358974,0.100000\r
+zero_shot,progen3 (3B),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.687059,0.476019,0.179245,0.090909\r
+zero_shot,progen3 (3B),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.522302,0.352926,0.226804,0.000000\r
+zero_shot,progen3 (3B),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.213066,0.142220,0.206226,0.076923\r
+zero_shot,progen3 (3B),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.554522,0.381373,0.257862,0.000000\r
+zero_shot,progen3 (3B),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.525335,0.348569,0.293706,0.000000\r
+zero_shot,progen3 (3B),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.386138,0.254905,0.187050,0.000000\r
+zero_shot,progen3 (3B),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.485379,0.337769,0.184932,0.000000\r
+zero_shot,progen3 (3B),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.354305,0.238521,0.260870,0.000000\r
+zero_shot,progen3 (3B),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.635730,0.439296,0.241546,0.047619\r
+zero_shot,progen3 (3B),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.382742,0.235174,0.202703,0.066667\r
+zero_shot,progen3 (3B),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.205226,0.130047,0.013699,0.000000\r
+zero_shot,progen3 (3B),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.336919,0.234884,0.120301,0.000000\r
+zero_shot,progen3 (3B),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.551926,0.392990,0.228070,0.000000\r
+zero_shot,progen3 (3B),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.568975,0.394962,0.363636,0.000000\r
+zero_shot,progen3 (3B),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.550978,0.380242,0.313725,0.090909\r
+zero_shot,progen3 (3B),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.390626,0.258127,0.393939,0.027027\r
+zero_shot,progen3 (3B),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.725260,0.527434,0.334802,0.043478\r
+zero_shot,progen3 (3B),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.201916,0.134897,0.198020,0.000000\r
+zero_shot,progen3 (3B),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.685701,0.484933,0.209877,0.111111\r
+zero_shot,progen3 (3B),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.472203,0.323686,0.228571,0.090909\r
+zero_shot,progen3 (3B),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.212004,0.139160,0.370304,0.017857\r
+zero_shot,progen3 (3B),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.570210,0.395012,0.333333,0.000000\r
+zero_shot,progen3 (3B),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.719325,0.516528,0.287671,0.200000\r
+zero_shot,progen3 (3B),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.609931,0.429166,0.480519,0.000000\r
+zero_shot,progen3 (3B),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.642782,0.453174,0.306250,0.093750\r
+zero_shot,progen3 (3B),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.487547,0.341186,0.230769,0.000000\r
+zero_shot,progen3 (3B),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.558426,0.393234,0.421875,0.153846\r
+zero_shot,progen3 (3B),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.227108,0.120004,0.514388,0.071429\r
+zero_shot,progen3 (3B),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.603261,0.427863,0.432314,0.043478\r
+zero_shot,progen3 (3B),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.664893,0.462303,0.192308,0.062500\r
+zero_shot,progen3 (3B),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.275924,0.185156,0.187879,0.030303\r
+zero_shot,progen3 (3B),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.461090,0.308804,0.303797,0.062500\r
+zero_shot,progen3 (3B),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.471296,0.324987,0.212598,0.076923\r
+zero_shot,progen3 (3B),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.337845,0.242124,0.128713,0.000000\r
+zero_shot,progen3 (3B),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.544714,0.383546,0.309237,0.120000\r
+zero_shot,progen3 (3B),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.191428,0.128008,0.132075,0.000000\r
+zero_shot,progen3 (3B),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.348424,0.233598,0.093750,0.000000\r
+zero_shot,progen3 (3B),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.508712,0.339809,0.218579,0.052632\r
+zero_shot,progen3 (3B),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.309534,0.215667,0.175573,0.071429\r
+zero_shot,progen3 (3B),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.547785,0.386555,0.309859,0.000000\r
+zero_shot,progen3 (3B),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.663322,0.462883,0.360406,0.000000\r
+zero_shot,progen3 (3B),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.276149,0.188406,0.278689,0.076923\r
+zero_shot,progen3 (3B),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.442728,0.303680,0.216981,0.000000\r
+zero_shot,progen3 (3B),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.542990,0.368689,0.139241,0.000000\r
+zero_shot,progen3 (3B),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.490483,0.332285,0.212329,0.000000\r
+zero_shot,progen3 (3B),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.311580,0.218954,0.124031,0.000000\r
+zero_shot,progen3 (3B),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.414854,0.284891,0.108696,0.000000\r
+zero_shot,progen3 (3B),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.625950,0.444439,0.136054,0.000000\r
+zero_shot,progen3 (3B),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.310252,0.211031,0.213592,0.000000\r
+zero_shot,progen3 (3B),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.179645,0.121549,0.120301,0.000000\r
+zero_shot,progen3 (3B),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.498921,0.338276,0.352632,0.052632\r
+zero_shot,progen3 (762M),ERBB2_HUMAN_Elazar_2016,random,0.596534,0.418496,0.151515,0.000000\r
+zero_shot,progen3 (762M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.505765,0.345112,0.338619,0.046296\r
+zero_shot,progen3 (762M),AICDA_HUMAN_Gajula_2014_3cycles,random,-0.227292,-0.147696,0.095238,0.000000\r
+zero_shot,progen3 (762M),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.060553,0.038581,0.118280,0.000000\r
+zero_shot,progen3 (762M),CASP7_HUMAN_Roychowdhury_2020,random,0.560276,0.385323,0.196429,0.000000\r
+zero_shot,progen3 (762M),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.378506,0.254957,0.160000,0.000000\r
+zero_shot,progen3 (762M),OXDA_RHOTO_Vanella_2023_activity,random,0.284615,0.191148,0.148438,0.000000\r
+zero_shot,progen3 (762M),KKA2_KLEPN_Melnikov_2014,random,0.594472,0.411000,0.215726,0.000000\r
+zero_shot,progen3 (762M),BLAT_ECOLX_Stiffler_2015,random,0.541806,0.376777,0.262000,0.040000\r
+zero_shot,progen3 (762M),RASK_HUMAN_Weng_2022_abundance,random,0.233220,0.156137,0.136434,0.015326\r
+zero_shot,progen3 (762M),LYAM1_HUMAN_Elazar_2016,random,0.209683,0.138966,0.138889,0.000000\r
+zero_shot,progen3 (762M),NPC1_HUMAN_Erwood_2022_RPE1,random,0.618856,0.444956,0.142857,0.000000\r
+zero_shot,progen3 (762M),NUD15_HUMAN_Suiter_2020,random,0.457426,0.309703,0.157895,0.000000\r
+zero_shot,progen3 (762M),HXK4_HUMAN_Gersing_2022_activity,random,0.422745,0.285275,0.137690,0.000000\r
+zero_shot,progen3 (762M),F7YBW8_MESOW_Ding_2023,random,0.326303,0.228315,0.162673,0.000000\r
+zero_shot,progen3 (762M),RPC1_LAMBD_Li_2019_low-expression,random,0.338920,0.230332,0.166667,0.000000\r
+zero_shot,progen3 (762M),AMIE_PSEAE_Wrenbeck_2017,random,0.525673,0.360419,0.149278,0.000000\r
+zero_shot,progen3 (762M),S22A1_HUMAN_Yee_2023_abundance,random,0.539570,0.372384,0.255861,0.060606\r
+zero_shot,progen3 (762M),GLPA_HUMAN_Elazar_2016,random,0.326698,0.220378,0.200000,0.000000\r
+zero_shot,progen3 (762M),BLAT_ECOLX_Jacquier_2013,random,0.575294,0.418268,0.252525,0.000000\r
+zero_shot,progen3 (762M),DYR_ECOLI_Nguyen_2023,random,0.359501,0.159470,0.041096,0.000000\r
+zero_shot,progen3 (762M),RPC1_LAMBD_Li_2019_high-expression,random,0.383968,0.258413,0.055556,0.000000\r
+zero_shot,progen3 (762M),TPK1_HUMAN_Weile_2017,random,0.177761,0.118703,0.122257,0.031250\r
+zero_shot,progen3 (762M),CAR11_HUMAN_Meitlis_2020_lof,random,0.122283,0.079689,0.075000,0.000000\r
+zero_shot,progen3 (762M),MK01_HUMAN_Brenan_2016,random,0.179224,0.122765,0.101322,0.000000\r
+zero_shot,progen3 (762M),A0A247D711_LISMN_Stadelmann_2021,random,0.054677,0.035708,0.114458,0.000000\r
+zero_shot,progen3 (762M),CALM1_HUMAN_Weile_2017,random,0.246620,0.165569,0.065934,0.000000\r
+zero_shot,progen3 (762M),CAPSD_AAV2S_Sinai_2021,random,0.207609,0.130587,0.126388,0.004717\r
+zero_shot,progen3 (762M),CAR11_HUMAN_Meitlis_2020_gof,random,0.078994,0.054670,0.063025,0.000000\r
+zero_shot,progen3 (762M),KCNE1_HUMAN_Muhammad_2023_function,random,0.372854,0.256527,0.237069,0.166667\r
+zero_shot,progen3 (762M),F7YBW8_MESOW_Aakre_2015,random,0.241327,0.159025,0.365615,0.369565\r
+zero_shot,progen3 (762M),HSP82_YEAST_Flynn_2019,random,0.419753,0.285566,0.109774,0.022556\r
+zero_shot,progen3 (762M),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.334795,0.232341,0.200000,0.000000\r
+zero_shot,progen3 (762M),SC6A4_HUMAN_Young_2021,random,0.495100,0.339334,0.234888,0.017241\r
+zero_shot,progen3 (762M),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.340632,0.224556,0.063187,0.000000\r
+zero_shot,progen3 (762M),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.343990,0.230177,0.179340,0.028571\r
+zero_shot,progen3 (762M),LGK_LIPST_Klesmith_2015,random,0.457422,0.305511,0.311787,0.025316\r
+zero_shot,progen3 (762M),D7PM05_CLYGR_Somermeyer_2022,random,0.088502,0.059095,0.086460,0.004065\r
+zero_shot,progen3 (762M),SHOC2_HUMAN_Kwon_2022,random,0.219667,0.144375,0.105743,0.018182\r
+zero_shot,progen3 (762M),SUMO1_HUMAN_Weile_2017,random,0.449093,0.303998,0.158824,0.000000\r
+zero_shot,progen3 (762M),AACC1_PSEAI_Dandage_2018,random,0.448335,0.306460,0.237569,0.000000\r
+zero_shot,progen3 (762M),CBS_HUMAN_Sun_2020,random,0.325505,0.224065,0.160665,0.013699\r
+zero_shot,progen3 (762M),HSP82_YEAST_Mishra_2016,random,0.563948,0.394438,0.228637,0.045455\r
+zero_shot,progen3 (762M),A4_HUMAN_Seuma_2022,random,0.356356,0.231154,0.067476,0.000000\r
+zero_shot,progen3 (762M),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.282899,0.191583,0.294118,0.000000\r
+zero_shot,progen3 (762M),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.231117,0.152922,0.091031,0.000000\r
+zero_shot,progen3 (762M),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.255175,0.167772,0.081660,0.000000\r
+zero_shot,progen3 (762M),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.555978,0.394176,0.265782,0.008032\r
+zero_shot,progen3 (762M),OPSD_HUMAN_Wan_2019,random,0.488788,0.323282,0.294118,0.000000\r
+zero_shot,progen3 (762M),PTEN_HUMAN_Mighell_2018,random,0.399993,0.271806,0.146006,0.041096\r
+zero_shot,progen3 (762M),CASP3_HUMAN_Roychowdhury_2020,random,0.526164,0.355732,0.146497,0.000000\r
+zero_shot,progen3 (762M),ADRB2_HUMAN_Jones_2020,random,0.534394,0.368305,0.203846,0.000000\r
+zero_shot,progen3 (762M),SPIKE_SARS2_Starr_2020_binding,random,0.308623,0.233597,0.230971,0.025641\r
+zero_shot,progen3 (762M),SRC_HUMAN_Nguyen_2022,random,0.342772,0.227931,0.071217,0.000000\r
+zero_shot,progen3 (762M),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.359444,0.239504,0.069612,0.000000\r
+zero_shot,progen3 (762M),Q59976_STRSQ_Romero_2015,random,0.650834,0.461496,0.280000,0.033333\r
+zero_shot,progen3 (762M),RL40A_YEAST_Roscoe_2014,random,0.437166,0.295175,0.144928,0.000000\r
+zero_shot,progen3 (762M),SPIKE_SARS2_Starr_2020_expression,random,0.404460,0.282325,0.184211,0.000000\r
+zero_shot,progen3 (762M),CAS9_STRP1_Spencer_2017_positive,random,0.203783,0.135923,0.120690,0.000000\r
+zero_shot,progen3 (762M),MET_HUMAN_Estevam_2023,random,0.526965,0.356186,0.179630,0.018519\r
+zero_shot,progen3 (762M),CP2C9_HUMAN_Amorosi_2021_activity,random,0.654876,0.469210,0.377236,0.112903\r
+zero_shot,progen3 (762M),CCDB_ECOLI_Adkar_2012,random,0.243759,0.153415,0.084746,0.000000\r
+zero_shot,progen3 (762M),DYR_ECOLI_Thompson_2019,random,0.414119,0.277939,0.189873,0.083333\r
+zero_shot,progen3 (762M),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.265939,0.176974,0.150289,0.042857\r
+zero_shot,progen3 (762M),UBC9_HUMAN_Weile_2017,random,0.444582,0.300752,0.128405,0.115385\r
+zero_shot,progen3 (762M),PPM1D_HUMAN_Miller_2022,random,0.573922,0.394684,0.193916,0.037975\r
+zero_shot,progen3 (762M),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.556047,0.384064,0.328125,0.000000\r
+zero_shot,progen3 (762M),BLAT_ECOLX_Deng_2012,random,0.417993,0.276133,0.286000,0.080000\r
+zero_shot,progen3 (762M),VKOR1_HUMAN_Chiasson_2020_activity,random,0.336779,0.223257,0.100000,0.000000\r
+zero_shot,progen3 (762M),PRKN_HUMAN_Clausen_2023,random,0.438265,0.303555,0.194064,0.000000\r
+zero_shot,progen3 (762M),RASH_HUMAN_Bandaru_2017,random,0.439707,0.306216,0.076433,0.000000\r
+zero_shot,progen3 (762M),DLG4_HUMAN_Faure_2021,random,0.670988,0.474884,0.296562,0.057143\r
+zero_shot,progen3 (762M),HEM3_HUMAN_Loggerenberg_2023,random,0.374127,0.263081,0.147627,0.000000\r
+zero_shot,progen3 (762M),TADBP_HUMAN_Bolognesi_2019,random,0.157545,0.104744,0.183333,0.000000\r
+zero_shot,progen3 (762M),MTH3_HAEAE_RockahShmuel_2015,random,0.677021,0.495084,0.314607,0.111111\r
+zero_shot,progen3 (762M),PTEN_HUMAN_Matreyek_2021,random,0.312022,0.210659,0.180747,0.019608\r
+zero_shot,progen3 (762M),CCDB_ECOLI_Tripathi_2016,random,0.319105,0.245811,0.143713,0.058824\r
+zero_shot,progen3 (762M),ESTA_BACSU_Nutschel_2020,random,0.296287,0.202047,0.211009,0.090909\r
+zero_shot,progen3 (762M),PAI1_HUMAN_Huttinger_2021,random,0.401242,0.270711,0.190654,0.018519\r
+zero_shot,progen3 (762M),UBE4B_MOUSE_Starita_2013,random,0.341689,0.231589,0.111111,0.000000\r
+zero_shot,progen3 (762M),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.467956,0.316532,0.225532,0.000000\r
+zero_shot,progen3 (762M),HIS7_YEAST_Pokusaeva_2019,random,0.394791,0.286286,0.187628,0.016123\r
+zero_shot,progen3 (762M),PPARG_HUMAN_Majithia_2016,random,0.736746,0.541419,0.343424,0.010417\r
+zero_shot,progen3 (762M),OXDA_RHOTO_Vanella_2023_expression,random,0.271984,0.183257,0.124077,0.000000\r
+zero_shot,progen3 (762M),P53_HUMAN_Kotler_2018,random,0.389110,0.265569,0.180952,0.000000\r
+zero_shot,progen3 (762M),R1AB_SARS2_Flynn_2022,random,0.053212,0.035100,0.087260,0.017241\r
+zero_shot,progen3 (762M),ACE2_HUMAN_Chan_2020,random,0.149158,0.097050,0.179372,0.000000\r
+zero_shot,progen3 (762M),BLAT_ECOLX_Firnberg_2014,random,0.538663,0.380415,0.233820,0.020833\r
+zero_shot,progen3 (762M),P84126_THETH_Chan_2017,random,0.532632,0.370895,0.322368,0.062500\r
+zero_shot,progen3 (762M),Q6WV12_9MAXI_Somermeyer_2022,random,0.016779,0.010912,0.080548,0.000000\r
+zero_shot,progen3 (762M),SERC_HUMAN_Xie_2023,random,0.514983,0.356975,0.130208,0.050000\r
+zero_shot,progen3 (762M),NCAP_I34A1_Doud_2015,random,0.359209,0.241609,0.255544,0.042105\r
+zero_shot,progen3 (762M),TRPC_SACS2_Chan_2017,random,0.583970,0.404841,0.407895,0.187500\r
+zero_shot,progen3 (762M),PABP_YEAST_Melamed_2013,random,0.642844,0.464741,0.256961,0.034392\r
+zero_shot,progen3 (762M),GFP_AEQVI_Sarkisyan_2016,random,0.368893,0.246413,0.162026,0.021236\r
+zero_shot,progen3 (762M),CCR5_HUMAN_Gill_2023,random,0.378556,0.253697,0.175896,0.000000\r
+zero_shot,progen3 (762M),GDIA_HUMAN_Silverstein_2021,random,0.392720,0.269680,0.163793,0.000000\r
+zero_shot,progen3 (762M),RL40A_YEAST_Mavor_2016,random,0.499158,0.343806,0.150794,0.000000\r
+zero_shot,progen3 (762M),OTC_HUMAN_Lo_2023,random,0.495605,0.354071,0.305732,0.000000\r
+zero_shot,progen3 (762M),TAT_HV1BR_Fernandes_2016,random,0.397802,0.267511,0.120253,0.062500\r
+zero_shot,progen3 (762M),IF1_ECOLI_Kelsic_2016,random,0.487480,0.324529,0.138686,0.000000\r
+zero_shot,progen3 (762M),RNC_ECOLI_Weeks_2023,random,0.506257,0.349798,0.165888,0.023256\r
+zero_shot,progen3 (762M),HMDH_HUMAN_Jiang_2019,random,0.286456,0.197875,0.118031,0.000000\r
+zero_shot,progen3 (762M),KCNH2_HUMAN_Kozek_2020,random,0.521374,0.360000,0.200000,0.000000\r
+zero_shot,progen3 (762M),A4GRB6_PSEAI_Chen_2020,random,0.594262,0.410336,0.205589,0.019608\r
+zero_shot,progen3 (762M),BRCA1_HUMAN_Findlay_2018,random,0.326316,0.219885,0.239130,0.105263\r
+zero_shot,progen3 (762M),Q53Z42_HUMAN_McShan_2019_expression,random,0.420077,0.285613,0.238806,0.000000\r
+zero_shot,progen3 (762M),GCN4_YEAST_Staller_2018,random,0.197598,0.133706,0.075758,0.000000\r
+zero_shot,progen3 (762M),SPG1_STRSG_Wu_2016,random,-0.015298,-0.027597,0.208423,0.036145\r
+zero_shot,progen3 (762M),PHOT_CHLRE_Chen_2023,random,0.551312,0.389416,0.450128,0.193317\r
+zero_shot,progen3 (762M),DLG4_RAT_McLaughlin_2012,random,0.269367,0.181553,0.082278,0.000000\r
+zero_shot,progen3 (762M),GRB2_HUMAN_Faure_2021,random,0.425183,0.288079,0.310241,0.048896\r
+zero_shot,progen3 (762M),MLAC_ECOLI_MacRae_2023,random,0.334395,0.224666,0.142145,0.000000\r
+zero_shot,progen3 (762M),SRC_HUMAN_Ahler_2019,random,0.411348,0.277488,0.071006,0.000000\r
+zero_shot,progen3 (762M),YAP1_HUMAN_Araya_2012,random,0.241247,0.159412,0.089286,0.000000\r
+zero_shot,progen3 (762M),TPMT_HUMAN_Matreyek_2018,random,0.485114,0.333795,0.169863,0.027027\r
+zero_shot,progen3 (762M),MSH2_HUMAN_Jia_2020,random,0.403260,0.239296,0.145672,0.023810\r
+zero_shot,progen3 (762M),SPG1_STRSG_Olson_2014,random,0.182065,0.133117,0.196454,0.046741\r
+zero_shot,progen3 (762M),HXK4_HUMAN_Gersing_2023_abundance,random,0.294160,0.198607,0.170238,0.023810\r
+zero_shot,progen3 (762M),NRAM_I33A0_Jiang_2016,random,0.624045,0.435790,0.500000,0.000000\r
+zero_shot,progen3 (762M),C6KNH7_9INFA_Lee_2018,random,0.371239,0.250519,0.241636,0.037037\r
+zero_shot,progen3 (762M),GAL4_YEAST_Kitzman_2015,random,0.370844,0.242023,0.150000,0.000000\r
+zero_shot,progen3 (762M),RL40A_YEAST_Roscoe_2013,random,0.581555,0.401554,0.208333,0.000000\r
+zero_shot,progen3 (762M),I6TAH8_I68A0_Doud_2015,random,0.343425,0.229789,0.244984,0.031579\r
+zero_shot,progen3 (762M),S22A1_HUMAN_Yee_2023_activity,random,0.559733,0.385400,0.213861,0.019802\r
+zero_shot,progen3 (762M),MTHR_HUMAN_Weile_2021,random,0.296600,0.176895,0.116279,0.008000\r
+zero_shot,progen3 (762M),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.596654,0.422158,0.284144,0.015625\r
+zero_shot,progen3 (762M),TRPC_THEMA_Chan_2017,random,0.455618,0.313639,0.328947,0.062500\r
+zero_shot,progen3 (762M),REV_HV1H2_Fernandes_2016,random,0.382315,0.254000,0.097674,0.000000\r
+zero_shot,progen3 (762M),SCN5A_HUMAN_Glazer_2019,random,0.046775,0.027478,0.086957,0.000000\r
+zero_shot,progen3 (762M),ENVZ_ECOLI_Ghose_2023,random,0.182999,0.121963,0.115044,0.083333\r
+zero_shot,progen3 (762M),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.445615,0.309181,0.233333,0.000000\r
+zero_shot,progen3 (762M),KCNE1_HUMAN_Muhammad_2023_expression,random,0.174612,0.115521,0.047009,0.000000\r
+zero_shot,progen3 (762M),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.127196,0.063158,0.214854,0.078947\r
+zero_shot,progen3 (762M),SYUA_HUMAN_Newberry_2020,random,0.124886,0.084210,0.052000,0.000000\r
+zero_shot,progen3 (762M),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.293405,0.191776,0.161194,0.000000\r
+zero_shot,progen3 (762M),Q8WTC7_9CNID_Somermeyer_2022,random,0.029410,0.019199,0.109221,0.005952\r
+zero_shot,progen3 (762M),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,progen3 (762M),A0A192B1T2_9HIV1_Haddox_2018,random,0.474068,0.323309,0.271860,0.007937\r
+zero_shot,progen3 (762M),A4D664_9INFA_Soh_2019,random,0.363441,0.244256,0.209286,0.020690\r
+zero_shot,progen3 (762M),ANCSZ_Hobbs_2022,random,0.482013,0.330182,0.147752,0.021277\r
+zero_shot,progen3 (762M),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,progen3 (762M),ENV_HV1B9_DuenasDecamp_2016,random,0.362634,0.222681,0.342105,0.000000\r
+zero_shot,progen3 (762M),ENV_HV1BR_Haddox_2016,random,0.340610,0.228848,0.185070,0.023256\r
+zero_shot,progen3 (762M),PA_I34A1_Wu_2015,random,0.465763,0.317383,0.247253,0.000000\r
+zero_shot,progen3 (762M),POLG_CXB3N_Mattenberger_2021,random,0.227167,0.151699,0.173028,0.012658\r
+zero_shot,progen3 (762M),POLG_DEN26_Suphatrakul_2023,random,0.399006,0.270825,0.277515,0.082840\r
+zero_shot,progen3 (762M),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,progen3 (762M),Q2N0S5_9HIV1_Haddox_2018,random,0.501670,0.343035,0.219167,0.023438\r
+zero_shot,progen3 (762M),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,progen3 (762M),Q837P5_ENTFA_Meier_2023,random,0.421990,0.286992,0.306667,0.125000\r
+zero_shot,progen3 (762M),RDRP_I33A0_Li_2023,random,0.389801,0.261727,0.358868,0.107438\r
+zero_shot,progen3 (762M),TPOR_HUMAN_Bridgford_2020,random,0.215025,0.150418,0.157895,0.333333\r
+zero_shot,progen3 (762M),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.665947,0.466108,0.362745,0.095238\r
+zero_shot,progen3 (762M),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.187290,0.124565,0.070175,0.000000\r
+zero_shot,progen3 (762M),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.290456,0.202401,0.108333,0.000000\r
+zero_shot,progen3 (762M),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.545352,0.378911,0.178082,0.000000\r
+zero_shot,progen3 (762M),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.407892,0.268923,0.381323,0.000000\r
+zero_shot,progen3 (762M),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.203354,-0.134783,0.053691,0.000000\r
+zero_shot,progen3 (762M),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.341642,0.241227,0.335821,0.071429\r
+zero_shot,progen3 (762M),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.187029,0.125163,0.088710,0.000000\r
+zero_shot,progen3 (762M),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.373388,0.251426,0.232804,0.000000\r
+zero_shot,progen3 (762M),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.325747,0.212168,0.078818,0.000000\r
+zero_shot,progen3 (762M),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.408673,0.278397,0.323077,0.150000\r
+zero_shot,progen3 (762M),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.667962,0.465351,0.273585,0.090909\r
+zero_shot,progen3 (762M),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.420290,0.279686,0.195876,0.000000\r
+zero_shot,progen3 (762M),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.014270,0.009590,0.081712,0.000000\r
+zero_shot,progen3 (762M),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.268658,0.178490,0.182390,0.062500\r
+zero_shot,progen3 (762M),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.407115,0.279017,0.293706,0.000000\r
+zero_shot,progen3 (762M),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.387277,0.254688,0.179856,0.000000\r
+zero_shot,progen3 (762M),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.379166,0.256043,0.198630,0.000000\r
+zero_shot,progen3 (762M),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.391794,0.265834,0.289855,0.000000\r
+zero_shot,progen3 (762M),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.658602,0.461929,0.328502,0.047619\r
+zero_shot,progen3 (762M),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.356136,0.241563,0.297297,0.000000\r
+zero_shot,progen3 (762M),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.256173,0.162154,0.006849,0.000000\r
+zero_shot,progen3 (762M),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.295588,0.198041,0.112782,0.000000\r
+zero_shot,progen3 (762M),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.519799,0.371556,0.285088,0.173913\r
+zero_shot,progen3 (762M),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.609962,0.435865,0.360606,0.090909\r
+zero_shot,progen3 (762M),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.495462,0.334109,0.186275,0.000000\r
+zero_shot,progen3 (762M),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.334658,0.224216,0.388430,0.054054\r
+zero_shot,progen3 (762M),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.756856,0.549664,0.330396,0.043478\r
+zero_shot,progen3 (762M),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.151156,0.100984,0.128713,0.090909\r
+zero_shot,progen3 (762M),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.672357,0.480425,0.271605,0.222222\r
+zero_shot,progen3 (762M),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.324641,0.215008,0.133333,0.090909\r
+zero_shot,progen3 (762M),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.270668,0.183536,0.280859,0.000000\r
+zero_shot,progen3 (762M),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.411855,0.273325,0.264798,0.090909\r
+zero_shot,progen3 (762M),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.742241,0.539502,0.294521,0.066667\r
+zero_shot,progen3 (762M),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.583931,0.406700,0.454545,0.041667\r
+zero_shot,progen3 (762M),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.425015,0.293316,0.256250,0.000000\r
+zero_shot,progen3 (762M),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.371932,0.254291,0.240385,0.000000\r
+zero_shot,progen3 (762M),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.392560,0.276199,0.242188,0.153846\r
+zero_shot,progen3 (762M),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.095993,0.038936,0.406475,0.035714\r
+zero_shot,progen3 (762M),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.575595,0.400731,0.366812,0.043478\r
+zero_shot,progen3 (762M),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.594104,0.415730,0.237179,0.000000\r
+zero_shot,progen3 (762M),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.318664,0.214928,0.254545,0.030303\r
+zero_shot,progen3 (762M),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.319585,0.216429,0.246835,0.187500\r
+zero_shot,progen3 (762M),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.355701,0.239623,0.212598,0.000000\r
+zero_shot,progen3 (762M),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.355852,0.248485,0.118812,0.000000\r
+zero_shot,progen3 (762M),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.592992,0.424594,0.361446,0.040000\r
+zero_shot,progen3 (762M),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.146326,0.097693,0.213836,0.125000\r
+zero_shot,progen3 (762M),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.271975,0.186012,0.171875,0.000000\r
+zero_shot,progen3 (762M),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.604491,0.411547,0.316940,0.105263\r
+zero_shot,progen3 (762M),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.365760,0.254281,0.236641,0.071429\r
+zero_shot,progen3 (762M),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.486614,0.336285,0.394366,0.000000\r
+zero_shot,progen3 (762M),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.587932,0.402295,0.350254,0.000000\r
+zero_shot,progen3 (762M),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.264088,0.180243,0.270492,0.000000\r
+zero_shot,progen3 (762M),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.074220,0.054626,0.066038,0.000000\r
+zero_shot,progen3 (762M),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.483313,0.324470,0.158228,0.000000\r
+zero_shot,progen3 (762M),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.520137,0.352130,0.260274,0.000000\r
+zero_shot,progen3 (762M),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.431484,0.303735,0.124031,0.000000\r
+zero_shot,progen3 (762M),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.523705,0.367374,0.217391,0.000000\r
+zero_shot,progen3 (762M),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.531796,0.377092,0.142857,0.000000\r
+zero_shot,progen3 (762M),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.275798,0.191687,0.165049,0.000000\r
+zero_shot,progen3 (762M),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.140475,0.094247,0.045113,0.000000\r
+zero_shot,progen3 (762M),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.314284,0.208879,0.131579,0.000000\r
+zero_shot,prosst (2048),ERBB2_HUMAN_Elazar_2016,random,0.626090,0.456629,0.272727,0.000000\r
+zero_shot,prosst (2048),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.472324,0.325411,0.154851,0.009259\r
+zero_shot,prosst (2048),AICDA_HUMAN_Gajula_2014_3cycles,random,0.148227,0.105139,0.238095,0.333333\r
+zero_shot,prosst (2048),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.050912,0.034204,0.107527,0.000000\r
+zero_shot,prosst (2048),CASP7_HUMAN_Roychowdhury_2020,random,0.495167,0.339659,0.130952,0.000000\r
+zero_shot,prosst (2048),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.225526,0.153430,0.128889,0.000000\r
+zero_shot,prosst (2048),OXDA_RHOTO_Vanella_2023_activity,random,0.356526,0.241992,0.159375,0.015625\r
+zero_shot,prosst (2048),KKA2_KLEPN_Melnikov_2014,random,0.536503,0.370815,0.201613,0.040000\r
+zero_shot,prosst (2048),BLAT_ECOLX_Stiffler_2015,random,0.738337,0.538201,0.282000,0.000000\r
+zero_shot,prosst (2048),RASK_HUMAN_Weng_2022_abundance,random,0.385191,0.263953,0.188701,0.061303\r
+zero_shot,prosst (2048),LYAM1_HUMAN_Elazar_2016,random,0.402816,0.276624,0.388889,0.000000\r
+zero_shot,prosst (2048),NPC1_HUMAN_Erwood_2022_RPE1,random,0.634505,0.442908,0.142857,0.000000\r
+zero_shot,prosst (2048),NUD15_HUMAN_Suiter_2020,random,0.645665,0.452601,0.185965,0.000000\r
+zero_shot,prosst (2048),HXK4_HUMAN_Gersing_2022_activity,random,0.481533,0.323969,0.141190,0.058140\r
+zero_shot,prosst (2048),F7YBW8_MESOW_Ding_2023,random,0.689113,0.488022,0.411097,0.075000\r
+zero_shot,prosst (2048),RPC1_LAMBD_Li_2019_low-expression,random,0.602465,0.414212,0.250000,0.000000\r
+zero_shot,prosst (2048),AMIE_PSEAE_Wrenbeck_2017,random,0.473453,0.330943,0.146067,0.000000\r
+zero_shot,prosst (2048),S22A1_HUMAN_Yee_2023_abundance,random,0.630753,0.447064,0.231397,0.010101\r
+zero_shot,prosst (2048),GLPA_HUMAN_Elazar_2016,random,0.543664,0.372633,0.360000,0.000000\r
+zero_shot,prosst (2048),BLAT_ECOLX_Jacquier_2013,random,0.665298,0.483917,0.222222,0.000000\r
+zero_shot,prosst (2048),DYR_ECOLI_Nguyen_2023,random,0.479524,0.316492,0.202055,0.000000\r
+zero_shot,prosst (2048),RPC1_LAMBD_Li_2019_high-expression,random,0.536245,0.362409,0.166667,0.000000\r
+zero_shot,prosst (2048),TPK1_HUMAN_Weile_2017,random,0.249428,0.167543,0.131661,0.062500\r
+zero_shot,prosst (2048),CAR11_HUMAN_Meitlis_2020_lof,random,0.441109,0.297426,0.104167,0.000000\r
+zero_shot,prosst (2048),MK01_HUMAN_Brenan_2016,random,0.220412,0.148942,0.101322,0.043478\r
+zero_shot,prosst (2048),A0A247D711_LISMN_Stadelmann_2021,random,0.468740,0.323183,0.168675,0.000000\r
+zero_shot,prosst (2048),CALM1_HUMAN_Weile_2017,random,0.196636,0.131550,0.082418,0.000000\r
+zero_shot,prosst (2048),CAPSD_AAV2S_Sinai_2021,random,0.307461,0.212224,0.107489,0.000000\r
+zero_shot,prosst (2048),CAR11_HUMAN_Meitlis_2020_gof,random,0.322787,0.214678,0.071429,0.000000\r
+zero_shot,prosst (2048),KCNE1_HUMAN_Muhammad_2023_function,random,0.266903,0.183051,0.193966,0.000000\r
+zero_shot,prosst (2048),F7YBW8_MESOW_Aakre_2015,random,0.087457,0.056521,0.059848,0.000000\r
+zero_shot,prosst (2048),HSP82_YEAST_Flynn_2019,random,0.339778,0.229342,0.121805,0.000000\r
+zero_shot,prosst (2048),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.319272,0.220390,0.133333,0.000000\r
+zero_shot,prosst (2048),SC6A4_HUMAN_Young_2021,random,0.490710,0.334674,0.155440,0.000000\r
+zero_shot,prosst (2048),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.535593,0.366710,0.197802,0.000000\r
+zero_shot,prosst (2048),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.230333,0.152506,0.114778,0.000000\r
+zero_shot,prosst (2048),LGK_LIPST_Klesmith_2015,random,0.455997,0.308981,0.181242,0.012658\r
+zero_shot,prosst (2048),D7PM05_CLYGR_Somermeyer_2022,random,0.533100,0.382530,0.222675,0.012195\r
+zero_shot,prosst (2048),SHOC2_HUMAN_Kwon_2022,random,0.342547,0.232566,0.165907,0.036364\r
+zero_shot,prosst (2048),SUMO1_HUMAN_Weile_2017,random,0.462007,0.311537,0.188235,0.000000\r
+zero_shot,prosst (2048),AACC1_PSEAI_Dandage_2018,random,0.373399,0.254522,0.187845,0.052632\r
+zero_shot,prosst (2048),CBS_HUMAN_Sun_2020,random,0.282764,0.194632,0.109418,0.000000\r
+zero_shot,prosst (2048),HSP82_YEAST_Mishra_2016,random,0.428823,0.292088,0.115473,0.000000\r
+zero_shot,prosst (2048),A4_HUMAN_Seuma_2022,random,0.456633,0.312784,0.163968,0.013423\r
+zero_shot,prosst (2048),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.267000,0.196937,0.235294,0.000000\r
+zero_shot,prosst (2048),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.335744,0.224312,0.074967,0.000000\r
+zero_shot,prosst (2048),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.364735,0.242618,0.078983,0.000000\r
+zero_shot,prosst (2048),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.682868,0.483162,0.265380,0.052209\r
+zero_shot,prosst (2048),OPSD_HUMAN_Wan_2019,random,0.598050,0.407687,0.235294,0.500000\r
+zero_shot,prosst (2048),PTEN_HUMAN_Mighell_2018,random,0.503349,0.350225,0.169421,0.027397\r
+zero_shot,prosst (2048),CASP3_HUMAN_Roychowdhury_2020,random,0.508546,0.350086,0.216561,0.000000\r
+zero_shot,prosst (2048),ADRB2_HUMAN_Jones_2020,random,0.508587,0.348339,0.148718,0.025641\r
+zero_shot,prosst (2048),SPIKE_SARS2_Starr_2020_binding,random,0.476138,0.386885,0.238845,0.025641\r
+zero_shot,prosst (2048),SRC_HUMAN_Nguyen_2022,random,0.526023,0.361990,0.201780,0.147059\r
+zero_shot,prosst (2048),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.296711,0.196890,0.049531,0.000000\r
+zero_shot,prosst (2048),Q59976_STRSQ_Romero_2015,random,0.560807,0.387720,0.203333,0.033333\r
+zero_shot,prosst (2048),RL40A_YEAST_Roscoe_2014,random,0.700915,0.501090,0.210145,0.000000\r
+zero_shot,prosst (2048),SPIKE_SARS2_Starr_2020_expression,random,0.589418,0.423624,0.205263,0.026316\r
+zero_shot,prosst (2048),CAS9_STRP1_Spencer_2017_positive,random,0.163306,0.109679,0.119458,0.024390\r
+zero_shot,prosst (2048),MET_HUMAN_Estevam_2023,random,0.565889,0.380379,0.155556,0.000000\r
+zero_shot,prosst (2048),CP2C9_HUMAN_Amorosi_2021_activity,random,0.622775,0.439258,0.230894,0.032258\r
+zero_shot,prosst (2048),CCDB_ECOLI_Adkar_2012,random,0.413813,0.275728,0.127119,0.000000\r
+zero_shot,prosst (2048),DYR_ECOLI_Thompson_2019,random,0.440762,0.308006,0.172996,0.041667\r
+zero_shot,prosst (2048),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.358439,0.242182,0.124277,0.000000\r
+zero_shot,prosst (2048),UBC9_HUMAN_Weile_2017,random,0.412152,0.280500,0.136187,0.076923\r
+zero_shot,prosst (2048),PPM1D_HUMAN_Miller_2022,random,0.497691,0.340921,0.133080,0.000000\r
+zero_shot,prosst (2048),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.655048,0.464352,0.265625,0.000000\r
+zero_shot,prosst (2048),BLAT_ECOLX_Deng_2012,random,0.495208,0.329673,0.262000,0.020000\r
+zero_shot,prosst (2048),VKOR1_HUMAN_Chiasson_2020_activity,random,0.277818,0.191057,0.114286,0.000000\r
+zero_shot,prosst (2048),PRKN_HUMAN_Clausen_2023,random,0.610841,0.433446,0.162100,0.000000\r
+zero_shot,prosst (2048),RASH_HUMAN_Bandaru_2017,random,0.607874,0.428458,0.187898,0.062500\r
+zero_shot,prosst (2048),DLG4_HUMAN_Faure_2021,random,0.740701,0.530564,0.328080,0.042857\r
+zero_shot,prosst (2048),HEM3_HUMAN_Loggerenberg_2023,random,0.370047,0.259554,0.133568,0.000000\r
+zero_shot,prosst (2048),TADBP_HUMAN_Bolognesi_2019,random,0.567348,0.411627,0.566667,0.000000\r
+zero_shot,prosst (2048),MTH3_HAEAE_RockahShmuel_2015,random,0.533657,0.381902,0.185393,0.166667\r
+zero_shot,prosst (2048),PTEN_HUMAN_Matreyek_2021,random,0.483951,0.333805,0.141454,0.039216\r
+zero_shot,prosst (2048),CCDB_ECOLI_Tripathi_2016,random,0.454440,0.375488,0.161677,0.117647\r
+zero_shot,prosst (2048),ESTA_BACSU_Nutschel_2020,random,0.329871,0.223601,0.247706,0.181818\r
+zero_shot,prosst (2048),PAI1_HUMAN_Huttinger_2021,random,0.425440,0.291074,0.231776,0.000000\r
+zero_shot,prosst (2048),UBE4B_MOUSE_Starita_2013,random,0.444985,0.309669,0.177778,0.111111\r
+zero_shot,prosst (2048),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.367212,0.247918,0.144681,0.000000\r
+zero_shot,prosst (2048),HIS7_YEAST_Pokusaeva_2019,random,0.504463,0.380178,0.204337,0.022773\r
+zero_shot,prosst (2048),PPARG_HUMAN_Majithia_2016,random,0.491714,0.327888,0.076200,0.000000\r
+zero_shot,prosst (2048),OXDA_RHOTO_Vanella_2023_expression,random,0.405947,0.278165,0.144756,0.044118\r
+zero_shot,prosst (2048),P53_HUMAN_Kotler_2018,random,0.594748,0.414102,0.200000,0.000000\r
+zero_shot,prosst (2048),R1AB_SARS2_Flynn_2022,random,0.426922,0.300129,0.150087,0.017241\r
+zero_shot,prosst (2048),ACE2_HUMAN_Chan_2020,random,0.241748,0.161864,0.116592,0.000000\r
+zero_shot,prosst (2048),BLAT_ECOLX_Firnberg_2014,random,0.741277,0.551240,0.283925,0.000000\r
+zero_shot,prosst (2048),P84126_THETH_Chan_2017,random,0.682944,0.481186,0.348684,0.000000\r
+zero_shot,prosst (2048),Q6WV12_9MAXI_Somermeyer_2022,random,0.192562,0.136738,0.059217,0.000000\r
+zero_shot,prosst (2048),SERC_HUMAN_Xie_2023,random,0.464777,0.321067,0.166667,0.000000\r
+zero_shot,prosst (2048),NCAP_I34A1_Doud_2015,random,0.290749,0.196197,0.157339,0.031579\r
+zero_shot,prosst (2048),TRPC_SACS2_Chan_2017,random,0.602875,0.423307,0.355263,0.062500\r
+zero_shot,prosst (2048),PABP_YEAST_Melamed_2013,random,0.705588,0.515525,0.236542,0.029101\r
+zero_shot,prosst (2048),GFP_AEQVI_Sarkisyan_2016,random,0.692441,0.485420,0.253867,0.032819\r
+zero_shot,prosst (2048),CCR5_HUMAN_Gill_2023,random,0.366361,0.238583,0.149837,0.032258\r
+zero_shot,prosst (2048),GDIA_HUMAN_Silverstein_2021,random,0.414049,0.285606,0.103448,0.000000\r
+zero_shot,prosst (2048),RL40A_YEAST_Mavor_2016,random,0.603746,0.425764,0.111111,0.000000\r
+zero_shot,prosst (2048),OTC_HUMAN_Lo_2023,random,0.613601,0.448350,0.343949,0.062500\r
+zero_shot,prosst (2048),TAT_HV1BR_Fernandes_2016,random,0.372149,0.256485,0.151899,0.000000\r
+zero_shot,prosst (2048),IF1_ECOLI_Kelsic_2016,random,0.477284,0.304451,0.167883,0.000000\r
+zero_shot,prosst (2048),RNC_ECOLI_Weeks_2023,random,0.540092,0.372740,0.147196,0.023256\r
+zero_shot,prosst (2048),HMDH_HUMAN_Jiang_2019,random,0.313016,0.211840,0.120996,0.005917\r
+zero_shot,prosst (2048),KCNH2_HUMAN_Kozek_2020,random,0.678216,0.484422,0.150000,0.000000\r
+zero_shot,prosst (2048),A4GRB6_PSEAI_Chen_2020,random,0.647797,0.463504,0.199601,0.000000\r
+zero_shot,prosst (2048),BRCA1_HUMAN_Findlay_2018,random,0.488482,0.336728,0.125000,0.000000\r
+zero_shot,prosst (2048),Q53Z42_HUMAN_McShan_2019_expression,random,0.582081,0.413828,0.373134,0.205882\r
+zero_shot,prosst (2048),GCN4_YEAST_Staller_2018,random,0.228531,0.150968,0.185606,0.000000\r
+zero_shot,prosst (2048),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,prosst (2048),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,prosst (2048),DLG4_RAT_McLaughlin_2012,random,0.520756,0.359405,0.107595,0.000000\r
+zero_shot,prosst (2048),GRB2_HUMAN_Faure_2021,random,0.735006,0.528386,0.430172,0.047319\r
+zero_shot,prosst (2048),MLAC_ECOLI_MacRae_2023,random,0.312163,0.213356,0.134663,0.024390\r
+zero_shot,prosst (2048),SRC_HUMAN_Ahler_2019,random,0.621371,0.437209,0.245562,0.088235\r
+zero_shot,prosst (2048),YAP1_HUMAN_Araya_2012,random,0.534767,0.369459,0.299603,0.079208\r
+zero_shot,prosst (2048),TPMT_HUMAN_Matreyek_2018,random,0.542696,0.381787,0.142466,0.027027\r
+zero_shot,prosst (2048),MSH2_HUMAN_Jia_2020,random,0.421646,0.233030,0.118209,0.000000\r
+zero_shot,prosst (2048),SPG1_STRSG_Olson_2014,random,0.703505,0.538040,0.341062,0.060149\r
+zero_shot,prosst (2048),HXK4_HUMAN_Gersing_2023_abundance,random,0.397947,0.272838,0.147619,0.011905\r
+zero_shot,prosst (2048),NRAM_I33A0_Jiang_2016,random,0.556696,0.393623,0.233333,0.333333\r
+zero_shot,prosst (2048),C6KNH7_9INFA_Lee_2018,random,0.422572,0.289468,0.129182,0.000000\r
+zero_shot,prosst (2048),GAL4_YEAST_Kitzman_2015,random,0.565900,0.376008,0.216667,0.000000\r
+zero_shot,prosst (2048),RL40A_YEAST_Roscoe_2013,random,0.693315,0.493087,0.183333,0.000000\r
+zero_shot,prosst (2048),I6TAH8_I68A0_Doud_2015,random,0.258499,0.173570,0.146779,0.031579\r
+zero_shot,prosst (2048),S22A1_HUMAN_Yee_2023_activity,random,0.566666,0.395127,0.187129,0.019802\r
+zero_shot,prosst (2048),MTHR_HUMAN_Weile_2021,random,0.417434,0.261133,0.125902,0.008000\r
+zero_shot,prosst (2048),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.625654,0.443383,0.213501,0.031250\r
+zero_shot,prosst (2048),TRPC_THEMA_Chan_2017,random,0.485489,0.329096,0.289474,0.062500\r
+zero_shot,prosst (2048),REV_HV1H2_Fernandes_2016,random,0.319883,0.212791,0.074419,0.000000\r
+zero_shot,prosst (2048),SCN5A_HUMAN_Glazer_2019,random,0.114519,0.074623,0.130435,0.000000\r
+zero_shot,prosst (2048),ENVZ_ECOLI_Ghose_2023,random,0.250544,0.165410,0.079646,0.000000\r
+zero_shot,prosst (2048),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.605439,0.434385,0.255556,0.074074\r
+zero_shot,prosst (2048),KCNE1_HUMAN_Muhammad_2023_expression,random,0.226693,0.155519,0.162393,0.083333\r
+zero_shot,prosst (2048),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.252162,0.160791,0.241379,0.026316\r
+zero_shot,prosst (2048),SYUA_HUMAN_Newberry_2020,random,0.413384,0.280855,0.144000,0.000000\r
+zero_shot,prosst (2048),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.420885,0.281799,0.235821,0.058824\r
+zero_shot,prosst (2048),Q8WTC7_9CNID_Somermeyer_2022,random,0.288438,0.201728,0.142346,0.002976\r
+zero_shot,prosst (2048),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,prosst (2048),A0A192B1T2_9HIV1_Haddox_2018,random,0.432646,0.294853,0.163752,0.007937\r
+zero_shot,prosst (2048),A4D664_9INFA_Soh_2019,random,0.310210,0.208800,0.134442,0.000000\r
+zero_shot,prosst (2048),ANCSZ_Hobbs_2022,random,0.575774,0.402007,0.167024,0.042553\r
+zero_shot,prosst (2048),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,prosst (2048),ENV_HV1B9_DuenasDecamp_2016,random,0.260305,0.189815,0.052632,0.000000\r
+zero_shot,prosst (2048),ENV_HV1BR_Haddox_2016,random,0.284155,0.190480,0.126750,0.007752\r
+zero_shot,prosst (2048),PA_I34A1_Wu_2015,random,0.278021,0.187498,0.142857,0.000000\r
+zero_shot,prosst (2048),POLG_CXB3N_Mattenberger_2021,random,0.205051,0.138491,0.144402,0.000000\r
+zero_shot,prosst (2048),POLG_DEN26_Suphatrakul_2023,random,0.388559,0.268165,0.128402,0.000000\r
+zero_shot,prosst (2048),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,prosst (2048),Q2N0S5_9HIV1_Haddox_2018,random,0.470361,0.322706,0.150825,0.015625\r
+zero_shot,prosst (2048),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,prosst (2048),Q837P5_ENTFA_Meier_2023,random,0.553249,0.386134,0.160000,0.000000\r
+zero_shot,prosst (2048),RDRP_I33A0_Li_2023,random,0.287218,0.193361,0.135720,0.000000\r
+zero_shot,prosst (2048),TPOR_HUMAN_Bridgford_2020,random,0.490770,0.338954,0.333333,0.500000\r
+zero_shot,prosst (2048),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.863309,0.658476,0.377451,0.000000\r
+zero_shot,prosst (2048),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.201409,0.141194,0.228070,0.000000\r
+zero_shot,prosst (2048),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.636763,0.456089,0.266667,0.000000\r
+zero_shot,prosst (2048),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.638116,0.462343,0.342466,0.000000\r
+zero_shot,prosst (2048),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.839267,0.649701,0.591440,0.192308\r
+zero_shot,prosst (2048),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.462345,0.322255,0.476510,0.166667\r
+zero_shot,prosst (2048),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.534680,0.377241,0.276119,0.000000\r
+zero_shot,prosst (2048),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.579807,0.412924,0.185484,0.076923\r
+zero_shot,prosst (2048),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.582266,0.405948,0.296296,0.000000\r
+zero_shot,prosst (2048),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.831160,0.618208,0.330049,0.000000\r
+zero_shot,prosst (2048),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.593553,0.414934,0.353846,0.100000\r
+zero_shot,prosst (2048),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.642266,0.451956,0.113208,0.090909\r
+zero_shot,prosst (2048),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.514433,0.349939,0.494845,0.400000\r
+zero_shot,prosst (2048),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.787167,0.592642,0.747082,0.288462\r
+zero_shot,prosst (2048),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.729763,0.531476,0.446541,0.250000\r
+zero_shot,prosst (2048),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.788617,0.581553,0.440559,0.000000\r
+zero_shot,prosst (2048),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.684469,0.487513,0.258993,0.000000\r
+zero_shot,prosst (2048),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.710325,0.506047,0.226027,0.000000\r
+zero_shot,prosst (2048),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.537461,0.370945,0.347826,0.095238\r
+zero_shot,prosst (2048),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.868667,0.671559,0.338164,0.047619\r
+zero_shot,prosst (2048),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.615166,0.424511,0.364865,0.000000\r
+zero_shot,prosst (2048),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.578885,0.404114,0.445205,0.300000\r
+zero_shot,prosst (2048),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.538705,0.382231,0.090226,0.000000\r
+zero_shot,prosst (2048),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.789876,0.590741,0.491228,0.217391\r
+zero_shot,prosst (2048),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.748464,0.552900,0.469697,0.121212\r
+zero_shot,prosst (2048),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.635289,0.452735,0.284314,0.000000\r
+zero_shot,prosst (2048),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.514569,0.357935,0.553719,0.270270\r
+zero_shot,prosst (2048),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.844920,0.641328,0.374449,0.086957\r
+zero_shot,prosst (2048),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.694646,0.508886,0.405941,0.181818\r
+zero_shot,prosst (2048),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.749842,0.551813,0.345679,0.111111\r
+zero_shot,prosst (2048),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.659355,0.476224,0.304762,0.090909\r
+zero_shot,prosst (2048),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.361694,0.244727,0.583184,0.017857\r
+zero_shot,prosst (2048),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.764336,0.563309,0.554517,0.121212\r
+zero_shot,prosst (2048),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.748052,0.544451,0.335616,0.000000\r
+zero_shot,prosst (2048),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.743605,0.553609,0.571429,0.416667\r
+zero_shot,prosst (2048),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.852818,0.664097,0.521875,0.156250\r
+zero_shot,prosst (2048),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.712680,0.522857,0.365385,0.181818\r
+zero_shot,prosst (2048),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.535821,0.353985,0.351562,0.153846\r
+zero_shot,prosst (2048),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.702504,0.519877,0.615108,0.250000\r
+zero_shot,prosst (2048),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.635207,0.461509,0.528384,0.086957\r
+zero_shot,prosst (2048),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.807373,0.601191,0.294872,0.000000\r
+zero_shot,prosst (2048),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.679005,0.480402,0.424242,0.151515\r
+zero_shot,prosst (2048),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.660514,0.469586,0.373418,0.437500\r
+zero_shot,prosst (2048),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.596949,0.416258,0.259843,0.000000\r
+zero_shot,prosst (2048),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.381514,0.283863,0.178218,0.090909\r
+zero_shot,prosst (2048),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.670425,0.483561,0.457831,0.040000\r
+zero_shot,prosst (2048),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.665142,0.478005,0.364780,0.125000\r
+zero_shot,prosst (2048),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.730586,0.535011,0.328125,0.142857\r
+zero_shot,prosst (2048),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.537559,0.367847,0.349727,0.157895\r
+zero_shot,prosst (2048),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.570942,0.412270,0.297710,0.071429\r
+zero_shot,prosst (2048),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.670775,0.483065,0.267606,0.000000\r
+zero_shot,prosst (2048),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.845800,0.636894,0.431472,0.050000\r
+zero_shot,prosst (2048),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.597328,0.429700,0.434426,0.153846\r
+zero_shot,prosst (2048),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.790881,0.582437,0.419811,0.136364\r
+zero_shot,prosst (2048),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.737046,0.525203,0.310127,0.125000\r
+zero_shot,prosst (2048),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.717627,0.506929,0.253425,0.000000\r
+zero_shot,prosst (2048),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.626546,0.463674,0.294574,0.076923\r
+zero_shot,prosst (2048),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.669765,0.478070,0.315217,0.200000\r
+zero_shot,prosst (2048),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.809241,0.616570,0.251701,0.000000\r
+zero_shot,prosst (2048),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.674367,0.488963,0.310680,0.090909\r
+zero_shot,prosst (2048),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.478020,0.333947,0.360902,0.285714\r
+zero_shot,prosst (2048),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.783878,0.584845,0.542105,0.210526\r
+zero_shot,prosst (1024),ERBB2_HUMAN_Elazar_2016,random,0.690591,0.492345,0.303030,0.250000\r
+zero_shot,prosst (1024),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.345620,0.236679,0.174440,0.027778\r
+zero_shot,prosst (1024),AICDA_HUMAN_Gajula_2014_3cycles,random,0.020522,0.016689,0.095238,0.333333\r
+zero_shot,prosst (1024),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.140767,0.094896,0.182796,0.000000\r
+zero_shot,prosst (1024),CASP7_HUMAN_Roychowdhury_2020,random,0.400244,0.271733,0.130952,0.000000\r
+zero_shot,prosst (1024),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.180347,0.122656,0.106667,0.000000\r
+zero_shot,prosst (1024),OXDA_RHOTO_Vanella_2023_activity,random,0.214995,0.144389,0.125000,0.015625\r
+zero_shot,prosst (1024),KKA2_KLEPN_Melnikov_2014,random,0.543698,0.373755,0.187500,0.060000\r
+zero_shot,prosst (1024),BLAT_ECOLX_Stiffler_2015,random,0.739808,0.535678,0.356000,0.120000\r
+zero_shot,prosst (1024),RASK_HUMAN_Weng_2022_abundance,random,0.406534,0.279029,0.164489,0.022989\r
+zero_shot,prosst (1024),LYAM1_HUMAN_Elazar_2016,random,0.462539,0.320228,0.277778,0.000000\r
+zero_shot,prosst (1024),NPC1_HUMAN_Erwood_2022_RPE1,random,0.801459,0.623144,0.428571,0.000000\r
+zero_shot,prosst (1024),NUD15_HUMAN_Suiter_2020,random,0.633805,0.445239,0.189474,0.000000\r
+zero_shot,prosst (1024),HXK4_HUMAN_Gersing_2022_activity,random,0.287011,0.192955,0.135356,0.011628\r
+zero_shot,prosst (1024),F7YBW8_MESOW_Ding_2023,random,0.688750,0.487235,0.435057,0.087500\r
+zero_shot,prosst (1024),RPC1_LAMBD_Li_2019_low-expression,random,0.599283,0.414636,0.194444,0.000000\r
+zero_shot,prosst (1024),AMIE_PSEAE_Wrenbeck_2017,random,0.396857,0.276450,0.181380,0.031746\r
+zero_shot,prosst (1024),S22A1_HUMAN_Yee_2023_abundance,random,0.475993,0.327430,0.190622,0.000000\r
+zero_shot,prosst (1024),GLPA_HUMAN_Elazar_2016,random,0.552878,0.378990,0.440000,0.000000\r
+zero_shot,prosst (1024),BLAT_ECOLX_Jacquier_2013,random,0.706391,0.515327,0.181818,0.000000\r
+zero_shot,prosst (1024),DYR_ECOLI_Nguyen_2023,random,0.338664,0.220857,0.140411,0.000000\r
+zero_shot,prosst (1024),RPC1_LAMBD_Li_2019_high-expression,random,0.571560,0.390769,0.194444,0.000000\r
+zero_shot,prosst (1024),TPK1_HUMAN_Weile_2017,random,0.257997,0.173037,0.141066,0.000000\r
+zero_shot,prosst (1024),CAR11_HUMAN_Meitlis_2020_lof,random,0.412040,0.278379,0.141667,0.000000\r
+zero_shot,prosst (1024),MK01_HUMAN_Brenan_2016,random,0.186502,0.126644,0.095448,0.014493\r
+zero_shot,prosst (1024),A0A247D711_LISMN_Stadelmann_2021,random,0.469596,0.324109,0.102410,0.000000\r
+zero_shot,prosst (1024),CALM1_HUMAN_Weile_2017,random,0.199367,0.134012,0.087912,0.000000\r
+zero_shot,prosst (1024),CAPSD_AAV2S_Sinai_2021,random,0.446881,0.308697,0.158753,0.004717\r
+zero_shot,prosst (1024),CAR11_HUMAN_Meitlis_2020_gof,random,0.308172,0.205511,0.105042,0.000000\r
+zero_shot,prosst (1024),KCNE1_HUMAN_Muhammad_2023_function,random,0.322907,0.222660,0.193966,0.000000\r
+zero_shot,prosst (1024),F7YBW8_MESOW_Aakre_2015,random,0.388091,0.255276,0.573449,0.152174\r
+zero_shot,prosst (1024),HSP82_YEAST_Flynn_2019,random,0.214212,0.143106,0.113534,0.007519\r
+zero_shot,prosst (1024),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.355145,0.247086,0.233333,0.000000\r
+zero_shot,prosst (1024),SC6A4_HUMAN_Young_2021,random,0.343972,0.230319,0.129534,0.017241\r
+zero_shot,prosst (1024),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.541809,0.369356,0.137363,0.027027\r
+zero_shot,prosst (1024),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.160237,0.106990,0.109039,0.000000\r
+zero_shot,prosst (1024),LGK_LIPST_Klesmith_2015,random,0.375037,0.253440,0.162231,0.000000\r
+zero_shot,prosst (1024),D7PM05_CLYGR_Somermeyer_2022,random,0.594818,0.426892,0.298940,0.052846\r
+zero_shot,prosst (1024),SHOC2_HUMAN_Kwon_2022,random,0.295219,0.199684,0.115770,0.027273\r
+zero_shot,prosst (1024),SUMO1_HUMAN_Weile_2017,random,0.566804,0.391757,0.158824,0.058824\r
+zero_shot,prosst (1024),AACC1_PSEAI_Dandage_2018,random,0.434814,0.296355,0.193370,0.000000\r
+zero_shot,prosst (1024),CBS_HUMAN_Sun_2020,random,0.160650,0.111319,0.113573,0.013699\r
+zero_shot,prosst (1024),HSP82_YEAST_Mishra_2016,random,0.248289,0.167730,0.080831,0.000000\r
+zero_shot,prosst (1024),A4_HUMAN_Seuma_2022,random,0.347831,0.235677,0.118163,0.000000\r
+zero_shot,prosst (1024),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.295278,0.227706,0.176471,0.000000\r
+zero_shot,prosst (1024),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.446209,0.305464,0.151272,0.013333\r
+zero_shot,prosst (1024),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.474580,0.323802,0.140562,0.000000\r
+zero_shot,prosst (1024),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.661538,0.464061,0.240450,0.024096\r
+zero_shot,prosst (1024),OPSD_HUMAN_Wan_2019,random,0.549221,0.374723,0.176471,0.000000\r
+zero_shot,prosst (1024),PTEN_HUMAN_Mighell_2018,random,0.442848,0.303987,0.158402,0.000000\r
+zero_shot,prosst (1024),CASP3_HUMAN_Roychowdhury_2020,random,0.387677,0.264779,0.140127,0.000000\r
+zero_shot,prosst (1024),ADRB2_HUMAN_Jones_2020,random,0.400789,0.270870,0.120513,0.025641\r
+zero_shot,prosst (1024),SPIKE_SARS2_Starr_2020_binding,random,0.496532,0.360625,0.257218,0.051282\r
+zero_shot,prosst (1024),SRC_HUMAN_Nguyen_2022,random,0.534400,0.366294,0.130564,0.000000\r
+zero_shot,prosst (1024),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.471485,0.326488,0.120482,0.013333\r
+zero_shot,prosst (1024),Q59976_STRSQ_Romero_2015,random,0.426418,0.285960,0.203333,0.033333\r
+zero_shot,prosst (1024),RL40A_YEAST_Roscoe_2014,random,0.644825,0.451594,0.181159,0.000000\r
+zero_shot,prosst (1024),SPIKE_SARS2_Starr_2020_expression,random,0.533657,0.380461,0.242105,0.026316\r
+zero_shot,prosst (1024),CAS9_STRP1_Spencer_2017_positive,random,0.132057,0.088502,0.137931,0.036585\r
+zero_shot,prosst (1024),MET_HUMAN_Estevam_2023,random,0.516869,0.347154,0.133333,0.000000\r
+zero_shot,prosst (1024),CP2C9_HUMAN_Amorosi_2021_activity,random,0.521946,0.363725,0.221138,0.048387\r
+zero_shot,prosst (1024),CCDB_ECOLI_Adkar_2012,random,0.643833,0.459852,0.194915,0.000000\r
+zero_shot,prosst (1024),DYR_ECOLI_Thompson_2019,random,0.440229,0.305785,0.202532,0.000000\r
+zero_shot,prosst (1024),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.299079,0.202631,0.135838,0.000000\r
+zero_shot,prosst (1024),UBC9_HUMAN_Weile_2017,random,0.378564,0.256921,0.167315,0.000000\r
+zero_shot,prosst (1024),PPM1D_HUMAN_Miller_2022,random,0.302632,0.207222,0.124208,0.012658\r
+zero_shot,prosst (1024),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.465545,0.329878,0.250000,0.000000\r
+zero_shot,prosst (1024),BLAT_ECOLX_Deng_2012,random,0.523885,0.353759,0.294000,0.100000\r
+zero_shot,prosst (1024),VKOR1_HUMAN_Chiasson_2020_activity,random,0.298607,0.200318,0.114286,0.000000\r
+zero_shot,prosst (1024),PRKN_HUMAN_Clausen_2023,random,0.550310,0.388622,0.208904,0.000000\r
+zero_shot,prosst (1024),RASH_HUMAN_Bandaru_2017,random,0.590948,0.413623,0.200637,0.031250\r
+zero_shot,prosst (1024),DLG4_HUMAN_Faure_2021,random,0.674049,0.475740,0.253582,0.085714\r
+zero_shot,prosst (1024),HEM3_HUMAN_Loggerenberg_2023,random,0.306428,0.212416,0.131810,0.000000\r
+zero_shot,prosst (1024),TADBP_HUMAN_Bolognesi_2019,random,0.527843,0.374045,0.383333,0.250000\r
+zero_shot,prosst (1024),MTH3_HAEAE_RockahShmuel_2015,random,0.406894,0.285907,0.191011,0.111111\r
+zero_shot,prosst (1024),PTEN_HUMAN_Matreyek_2021,random,0.504766,0.350759,0.157171,0.039216\r
+zero_shot,prosst (1024),CCDB_ECOLI_Tripathi_2016,random,0.514968,0.428932,0.131737,0.000000\r
+zero_shot,prosst (1024),ESTA_BACSU_Nutschel_2020,random,0.456972,0.316532,0.307339,0.227273\r
+zero_shot,prosst (1024),PAI1_HUMAN_Huttinger_2021,random,0.318781,0.215645,0.171963,0.037037\r
+zero_shot,prosst (1024),UBE4B_MOUSE_Starita_2013,random,0.488334,0.343982,0.177778,0.222222\r
+zero_shot,prosst (1024),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.338858,0.225999,0.187234,0.041667\r
+zero_shot,prosst (1024),HIS7_YEAST_Pokusaeva_2019,random,0.474220,0.355786,0.195147,0.025191\r
+zero_shot,prosst (1024),PPARG_HUMAN_Majithia_2016,random,0.264612,0.162533,0.073069,0.000000\r
+zero_shot,prosst (1024),OXDA_RHOTO_Vanella_2023_expression,random,0.398376,0.272438,0.174298,0.000000\r
+zero_shot,prosst (1024),P53_HUMAN_Kotler_2018,random,0.670700,0.470855,0.190476,0.000000\r
+zero_shot,prosst (1024),R1AB_SARS2_Flynn_2022,random,0.367493,0.251708,0.109948,0.017241\r
+zero_shot,prosst (1024),ACE2_HUMAN_Chan_2020,random,0.248422,0.165134,0.107623,0.000000\r
+zero_shot,prosst (1024),BLAT_ECOLX_Firnberg_2014,random,0.748572,0.546219,0.373695,0.062500\r
+zero_shot,prosst (1024),P84126_THETH_Chan_2017,random,0.692888,0.494878,0.407895,0.125000\r
+zero_shot,prosst (1024),Q6WV12_9MAXI_Somermeyer_2022,random,0.396021,0.269672,0.130213,0.000000\r
+zero_shot,prosst (1024),SERC_HUMAN_Xie_2023,random,0.322660,0.217432,0.098958,0.050000\r
+zero_shot,prosst (1024),NCAP_I34A1_Doud_2015,random,0.249405,0.168271,0.180570,0.010526\r
+zero_shot,prosst (1024),TRPC_SACS2_Chan_2017,random,0.668894,0.471808,0.467105,0.250000\r
+zero_shot,prosst (1024),PABP_YEAST_Melamed_2013,random,0.688016,0.500681,0.220896,0.015873\r
+zero_shot,prosst (1024),GFP_AEQVI_Sarkisyan_2016,random,0.705088,0.491365,0.251933,0.030888\r
+zero_shot,prosst (1024),CCR5_HUMAN_Gill_2023,random,0.308234,0.197132,0.131922,0.000000\r
+zero_shot,prosst (1024),GDIA_HUMAN_Silverstein_2021,random,0.399046,0.274291,0.146552,0.083333\r
+zero_shot,prosst (1024),RL40A_YEAST_Mavor_2016,random,0.593317,0.413437,0.206349,0.000000\r
+zero_shot,prosst (1024),OTC_HUMAN_Lo_2023,random,0.491725,0.348477,0.280255,0.062500\r
+zero_shot,prosst (1024),TAT_HV1BR_Fernandes_2016,random,0.510927,0.350390,0.139241,0.000000\r
+zero_shot,prosst (1024),IF1_ECOLI_Kelsic_2016,random,0.522758,0.344723,0.255474,0.000000\r
+zero_shot,prosst (1024),RNC_ECOLI_Weeks_2023,random,0.316766,0.215068,0.135514,0.046512\r
+zero_shot,prosst (1024),HMDH_HUMAN_Jiang_2019,random,0.144985,0.095727,0.095492,0.000000\r
+zero_shot,prosst (1024),KCNH2_HUMAN_Kozek_2020,random,0.652725,0.458090,0.200000,0.000000\r
+zero_shot,prosst (1024),A4GRB6_PSEAI_Chen_2020,random,0.666226,0.476237,0.217565,0.019608\r
+zero_shot,prosst (1024),BRCA1_HUMAN_Findlay_2018,random,0.425719,0.289833,0.108696,0.000000\r
+zero_shot,prosst (1024),Q53Z42_HUMAN_McShan_2019_expression,random,0.475251,0.330444,0.256716,0.058824\r
+zero_shot,prosst (1024),GCN4_YEAST_Staller_2018,random,0.218916,0.144311,0.189394,0.000000\r
+zero_shot,prosst (1024),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,prosst (1024),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,prosst (1024),DLG4_RAT_McLaughlin_2012,random,0.536479,0.376708,0.164557,0.000000\r
+zero_shot,prosst (1024),GRB2_HUMAN_Faure_2021,random,0.693786,0.492448,0.391195,0.044164\r
+zero_shot,prosst (1024),MLAC_ECOLI_MacRae_2023,random,0.277879,0.186903,0.077307,0.000000\r
+zero_shot,prosst (1024),SRC_HUMAN_Ahler_2019,random,0.613388,0.428500,0.153846,0.000000\r
+zero_shot,prosst (1024),YAP1_HUMAN_Araya_2012,random,0.545263,0.375804,0.256944,0.039604\r
+zero_shot,prosst (1024),TPMT_HUMAN_Matreyek_2018,random,0.510804,0.355876,0.189041,0.000000\r
+zero_shot,prosst (1024),MSH2_HUMAN_Jia_2020,random,0.351171,0.195309,0.129552,0.011905\r
+zero_shot,prosst (1024),SPG1_STRSG_Olson_2014,random,0.758138,0.584829,0.423245,0.093482\r
+zero_shot,prosst (1024),HXK4_HUMAN_Gersing_2023_abundance,random,0.320644,0.217585,0.138095,0.000000\r
+zero_shot,prosst (1024),NRAM_I33A0_Jiang_2016,random,0.595406,0.439857,0.300000,0.000000\r
+zero_shot,prosst (1024),C6KNH7_9INFA_Lee_2018,random,0.357539,0.243996,0.184944,0.027778\r
+zero_shot,prosst (1024),GAL4_YEAST_Kitzman_2015,random,0.537202,0.363341,0.191667,0.000000\r
+zero_shot,prosst (1024),RL40A_YEAST_Roscoe_2013,random,0.680916,0.481498,0.291667,0.083333\r
+zero_shot,prosst (1024),I6TAH8_I68A0_Doud_2015,random,0.231283,0.155015,0.203801,0.042105\r
+zero_shot,prosst (1024),S22A1_HUMAN_Yee_2023_activity,random,0.423204,0.288717,0.156436,0.019802\r
+zero_shot,prosst (1024),MTHR_HUMAN_Weile_2021,random,0.299032,0.185137,0.099439,0.016000\r
+zero_shot,prosst (1024),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.544775,0.381194,0.213501,0.015625\r
+zero_shot,prosst (1024),TRPC_THEMA_Chan_2017,random,0.608992,0.421561,0.328947,0.062500\r
+zero_shot,prosst (1024),REV_HV1H2_Fernandes_2016,random,0.409579,0.277993,0.120930,0.000000\r
+zero_shot,prosst (1024),SCN5A_HUMAN_Glazer_2019,random,0.418886,0.280267,0.173913,0.000000\r
+zero_shot,prosst (1024),ENVZ_ECOLI_Ghose_2023,random,0.225698,0.150242,0.061947,0.000000\r
+zero_shot,prosst (1024),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.514252,0.358672,0.188889,0.074074\r
+zero_shot,prosst (1024),KCNE1_HUMAN_Muhammad_2023_expression,random,0.184089,0.126087,0.076923,0.041667\r
+zero_shot,prosst (1024),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.239445,0.151135,0.185676,0.000000\r
+zero_shot,prosst (1024),SYUA_HUMAN_Newberry_2020,random,0.341870,0.232589,0.056000,0.000000\r
+zero_shot,prosst (1024),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.423131,0.284815,0.161194,0.029412\r
+zero_shot,prosst (1024),Q8WTC7_9CNID_Somermeyer_2022,random,0.434086,0.300233,0.201731,0.065476\r
+zero_shot,prosst (1024),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,prosst (1024),A0A192B1T2_9HIV1_Haddox_2018,random,0.377581,0.255364,0.177266,0.000000\r
+zero_shot,prosst (1024),A4D664_9INFA_Soh_2019,random,0.204478,0.137770,0.118503,0.006897\r
+zero_shot,prosst (1024),ANCSZ_Hobbs_2022,random,0.576259,0.402256,0.201285,0.021277\r
+zero_shot,prosst (1024),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,prosst (1024),ENV_HV1B9_DuenasDecamp_2016,random,0.386806,0.263686,0.078947,0.000000\r
+zero_shot,prosst (1024),ENV_HV1BR_Haddox_2016,random,0.240070,0.161280,0.118974,0.015504\r
+zero_shot,prosst (1024),PA_I34A1_Wu_2015,random,0.241454,0.162757,0.120879,0.052632\r
+zero_shot,prosst (1024),POLG_CXB3N_Mattenberger_2021,random,0.067217,0.046814,0.090331,0.012658\r
+zero_shot,prosst (1024),POLG_DEN26_Suphatrakul_2023,random,0.189481,0.127327,0.140237,0.000000\r
+zero_shot,prosst (1024),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,prosst (1024),Q2N0S5_9HIV1_Haddox_2018,random,0.416255,0.284887,0.164179,0.007812\r
+zero_shot,prosst (1024),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,prosst (1024),Q837P5_ENTFA_Meier_2023,random,0.464628,0.318051,0.106667,0.000000\r
+zero_shot,prosst (1024),RDRP_I33A0_Li_2023,random,0.183091,0.122278,0.126561,0.016529\r
+zero_shot,prosst (1024),TPOR_HUMAN_Bridgford_2020,random,0.546683,0.381354,0.333333,0.333333\r
+zero_shot,prosst (1024),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.838618,0.627699,0.362745,0.000000\r
+zero_shot,prosst (1024),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.469887,0.326108,0.271930,0.250000\r
+zero_shot,prosst (1024),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.699095,0.515707,0.425000,0.166667\r
+zero_shot,prosst (1024),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.683852,0.499477,0.520548,0.250000\r
+zero_shot,prosst (1024),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.826804,0.635598,0.396887,0.230769\r
+zero_shot,prosst (1024),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.531293,0.371400,0.369128,0.133333\r
+zero_shot,prosst (1024),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.661207,0.480816,0.328358,0.071429\r
+zero_shot,prosst (1024),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.588059,0.421439,0.161290,0.000000\r
+zero_shot,prosst (1024),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.579945,0.402645,0.280423,0.000000\r
+zero_shot,prosst (1024),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.814040,0.602068,0.344828,0.047619\r
+zero_shot,prosst (1024),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.669792,0.481492,0.461538,0.300000\r
+zero_shot,prosst (1024),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.741720,0.521452,0.188679,0.000000\r
+zero_shot,prosst (1024),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.539642,0.372201,0.360825,0.000000\r
+zero_shot,prosst (1024),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.768512,0.565630,0.494163,0.115385\r
+zero_shot,prosst (1024),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.650907,0.457302,0.320755,0.062500\r
+zero_shot,prosst (1024),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.777112,0.575074,0.384615,0.000000\r
+zero_shot,prosst (1024),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.719996,0.532993,0.201439,0.000000\r
+zero_shot,prosst (1024),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.711597,0.520698,0.356164,0.200000\r
+zero_shot,prosst (1024),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.515497,0.353755,0.299517,0.047619\r
+zero_shot,prosst (1024),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.850073,0.651350,0.285024,0.000000\r
+zero_shot,prosst (1024),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.722614,0.525282,0.378378,0.066667\r
+zero_shot,prosst (1024),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.558382,0.392634,0.345890,0.133333\r
+zero_shot,prosst (1024),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.433510,0.296987,0.052632,0.000000\r
+zero_shot,prosst (1024),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.747911,0.552562,0.482456,0.173913\r
+zero_shot,prosst (1024),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.685948,0.499467,0.430303,0.121212\r
+zero_shot,prosst (1024),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.600878,0.422136,0.274510,0.000000\r
+zero_shot,prosst (1024),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.470909,0.326846,0.523416,0.162162\r
+zero_shot,prosst (1024),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.852894,0.653309,0.436123,0.043478\r
+zero_shot,prosst (1024),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.622547,0.451613,0.237624,0.000000\r
+zero_shot,prosst (1024),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.687361,0.489136,0.234568,0.000000\r
+zero_shot,prosst (1024),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.650879,0.471764,0.266667,0.090909\r
+zero_shot,prosst (1024),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.352522,0.235042,0.130590,0.000000\r
+zero_shot,prosst (1024),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.678227,0.491036,0.442368,0.090909\r
+zero_shot,prosst (1024),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.793956,0.592977,0.321918,0.200000\r
+zero_shot,prosst (1024),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.767027,0.571418,0.545455,0.291667\r
+zero_shot,prosst (1024),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.744855,0.549871,0.415625,0.093750\r
+zero_shot,prosst (1024),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.704880,0.519468,0.298077,0.090909\r
+zero_shot,prosst (1024),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.640447,0.454185,0.421875,0.230769\r
+zero_shot,prosst (1024),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.719424,0.530521,0.568345,0.285714\r
+zero_shot,prosst (1024),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.618284,0.429604,0.414847,0.000000\r
+zero_shot,prosst (1024),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.684376,0.482878,0.173077,0.000000\r
+zero_shot,prosst (1024),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.583298,0.404354,0.257576,0.060606\r
+zero_shot,prosst (1024),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.522335,0.368203,0.354430,0.187500\r
+zero_shot,prosst (1024),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.617742,0.433979,0.244094,0.000000\r
+zero_shot,prosst (1024),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.597548,0.434409,0.198020,0.090909\r
+zero_shot,prosst (1024),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.595824,0.419520,0.421687,0.120000\r
+zero_shot,prosst (1024),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.604446,0.421047,0.264151,0.000000\r
+zero_shot,prosst (1024),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.626955,0.443732,0.265625,0.000000\r
+zero_shot,prosst (1024),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.717882,0.510560,0.420765,0.210526\r
+zero_shot,prosst (1024),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.546218,0.393610,0.358779,0.071429\r
+zero_shot,prosst (1024),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.615876,0.441634,0.338028,0.000000\r
+zero_shot,prosst (1024),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.834060,0.629990,0.314721,0.000000\r
+zero_shot,prosst (1024),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.523508,0.371482,0.319672,0.076923\r
+zero_shot,prosst (1024),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.762363,0.550043,0.254717,0.090909\r
+zero_shot,prosst (1024),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.674813,0.467814,0.303797,0.000000\r
+zero_shot,prosst (1024),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.762557,0.556810,0.287671,0.066667\r
+zero_shot,prosst (1024),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.615566,0.443508,0.248062,0.076923\r
+zero_shot,prosst (1024),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.625419,0.442838,0.195652,0.100000\r
+zero_shot,prosst (1024),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.779565,0.586912,0.238095,0.000000\r
+zero_shot,prosst (1024),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.607152,0.431296,0.300971,0.090909\r
+zero_shot,prosst (1024),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.287198,0.194188,0.210526,0.142857\r
+zero_shot,prosst (1024),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.558789,0.386264,0.226316,0.052632\r
+zero_shot,prosst (128),ERBB2_HUMAN_Elazar_2016,random,0.591340,0.436958,0.272727,0.000000\r
+zero_shot,prosst (128),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.314618,0.214112,0.159515,0.009259\r
+zero_shot,prosst (128),AICDA_HUMAN_Gajula_2014_3cycles,random,0.073879,0.047841,0.047619,0.000000\r
+zero_shot,prosst (128),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.167934,0.112242,0.182796,0.000000\r
+zero_shot,prosst (128),CASP7_HUMAN_Roychowdhury_2020,random,0.366302,0.249976,0.154762,0.000000\r
+zero_shot,prosst (128),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.109078,0.073691,0.062222,0.000000\r
+zero_shot,prosst (128),OXDA_RHOTO_Vanella_2023_activity,random,0.191774,0.128363,0.132812,0.015625\r
+zero_shot,prosst (128),KKA2_KLEPN_Melnikov_2014,random,0.511492,0.350412,0.159274,0.000000\r
+zero_shot,prosst (128),BLAT_ECOLX_Stiffler_2015,random,0.692762,0.491894,0.292000,0.020000\r
+zero_shot,prosst (128),RASK_HUMAN_Weng_2022_abundance,random,0.427408,0.295033,0.204458,0.030651\r
+zero_shot,prosst (128),LYAM1_HUMAN_Elazar_2016,random,0.523691,0.361279,0.222222,0.000000\r
+zero_shot,prosst (128),NPC1_HUMAN_Erwood_2022_RPE1,random,0.807268,0.606759,0.285714,0.000000\r
+zero_shot,prosst (128),NUD15_HUMAN_Suiter_2020,random,0.588653,0.410767,0.182456,0.000000\r
+zero_shot,prosst (128),HXK4_HUMAN_Gersing_2022_activity,random,0.326505,0.219506,0.157526,0.000000\r
+zero_shot,prosst (128),F7YBW8_MESOW_Ding_2023,random,0.710511,0.507951,0.506936,0.075000\r
+zero_shot,prosst (128),RPC1_LAMBD_Li_2019_low-expression,random,0.609744,0.425185,0.277778,0.000000\r
+zero_shot,prosst (128),AMIE_PSEAE_Wrenbeck_2017,random,0.385404,0.263953,0.162119,0.015873\r
+zero_shot,prosst (128),S22A1_HUMAN_Yee_2023_abundance,random,0.464700,0.318356,0.192661,0.030303\r
+zero_shot,prosst (128),GLPA_HUMAN_Elazar_2016,random,0.555146,0.388960,0.400000,0.000000\r
+zero_shot,prosst (128),BLAT_ECOLX_Jacquier_2013,random,0.671672,0.484395,0.171717,0.000000\r
+zero_shot,prosst (128),DYR_ECOLI_Nguyen_2023,random,0.366983,0.224826,0.116438,0.033333\r
+zero_shot,prosst (128),RPC1_LAMBD_Li_2019_high-expression,random,0.541333,0.366414,0.166667,0.000000\r
+zero_shot,prosst (128),TPK1_HUMAN_Weile_2017,random,0.255864,0.172222,0.141066,0.062500\r
+zero_shot,prosst (128),CAR11_HUMAN_Meitlis_2020_lof,random,0.374217,0.249525,0.166667,0.000000\r
+zero_shot,prosst (128),MK01_HUMAN_Brenan_2016,random,0.161374,0.110462,0.092511,0.014493\r
+zero_shot,prosst (128),A0A247D711_LISMN_Stadelmann_2021,random,0.456270,0.312594,0.156627,0.000000\r
+zero_shot,prosst (128),CALM1_HUMAN_Weile_2017,random,0.206516,0.138310,0.104396,0.000000\r
+zero_shot,prosst (128),CAPSD_AAV2S_Sinai_2021,random,0.574361,0.402276,0.227498,0.011792\r
+zero_shot,prosst (128),CAR11_HUMAN_Meitlis_2020_gof,random,0.269649,0.180275,0.130252,0.000000\r
+zero_shot,prosst (128),KCNE1_HUMAN_Muhammad_2023_function,random,0.327762,0.226810,0.163793,0.125000\r
+zero_shot,prosst (128),F7YBW8_MESOW_Aakre_2015,random,0.406553,0.269421,0.621328,0.358696\r
+zero_shot,prosst (128),HSP82_YEAST_Flynn_2019,random,0.199324,0.132697,0.124812,0.007519\r
+zero_shot,prosst (128),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.331738,0.232158,0.166667,0.000000\r
+zero_shot,prosst (128),SC6A4_HUMAN_Young_2021,random,0.337937,0.226036,0.095855,0.000000\r
+zero_shot,prosst (128),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.504714,0.340909,0.126374,0.027027\r
+zero_shot,prosst (128),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.131806,0.087707,0.104735,0.000000\r
+zero_shot,prosst (128),LGK_LIPST_Klesmith_2015,random,0.353068,0.237007,0.159696,0.000000\r
+zero_shot,prosst (128),D7PM05_CLYGR_Somermeyer_2022,random,0.578801,0.415783,0.294046,0.020325\r
+zero_shot,prosst (128),SHOC2_HUMAN_Kwon_2022,random,0.311998,0.210699,0.138560,0.018182\r
+zero_shot,prosst (128),SUMO1_HUMAN_Weile_2017,random,0.516995,0.353616,0.182353,0.058824\r
+zero_shot,prosst (128),AACC1_PSEAI_Dandage_2018,random,0.412523,0.279366,0.193370,0.052632\r
+zero_shot,prosst (128),CBS_HUMAN_Sun_2020,random,0.170713,0.117141,0.127424,0.027397\r
+zero_shot,prosst (128),HSP82_YEAST_Mishra_2016,random,0.252396,0.170419,0.090069,0.000000\r
+zero_shot,prosst (128),A4_HUMAN_Seuma_2022,random,0.419513,0.285662,0.142375,0.000000\r
+zero_shot,prosst (128),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.461989,0.334911,0.470588,0.000000\r
+zero_shot,prosst (128),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.406323,0.276307,0.159304,0.013333\r
+zero_shot,prosst (128),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.419847,0.283822,0.129853,0.000000\r
+zero_shot,prosst (128),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.668461,0.472183,0.279855,0.028112\r
+zero_shot,prosst (128),OPSD_HUMAN_Wan_2019,random,0.503932,0.345307,0.176471,0.000000\r
+zero_shot,prosst (128),PTEN_HUMAN_Mighell_2018,random,0.402891,0.276785,0.170799,0.041096\r
+zero_shot,prosst (128),CASP3_HUMAN_Roychowdhury_2020,random,0.348794,0.235369,0.095541,0.000000\r
+zero_shot,prosst (128),ADRB2_HUMAN_Jones_2020,random,0.400863,0.270518,0.134615,0.012821\r
+zero_shot,prosst (128),SPIKE_SARS2_Starr_2020_binding,random,0.434275,0.330968,0.230971,0.000000\r
+zero_shot,prosst (128),SRC_HUMAN_Nguyen_2022,random,0.491883,0.333042,0.127596,0.000000\r
+zero_shot,prosst (128),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.366374,0.249032,0.097724,0.013333\r
+zero_shot,prosst (128),Q59976_STRSQ_Romero_2015,random,0.378422,0.250981,0.156667,0.000000\r
+zero_shot,prosst (128),RL40A_YEAST_Roscoe_2014,random,0.597288,0.411081,0.152174,0.000000\r
+zero_shot,prosst (128),SPIKE_SARS2_Starr_2020_expression,random,0.492806,0.352078,0.234211,0.000000\r
+zero_shot,prosst (128),CAS9_STRP1_Spencer_2017_positive,random,0.126122,0.084221,0.108374,0.036585\r
+zero_shot,prosst (128),MET_HUMAN_Estevam_2023,random,0.492294,0.328981,0.153704,0.018519\r
+zero_shot,prosst (128),CP2C9_HUMAN_Amorosi_2021_activity,random,0.533665,0.370410,0.247154,0.032258\r
+zero_shot,prosst (128),CCDB_ECOLI_Adkar_2012,random,0.618987,0.432369,0.135593,0.000000\r
+zero_shot,prosst (128),DYR_ECOLI_Thompson_2019,random,0.343944,0.233950,0.156118,0.000000\r
+zero_shot,prosst (128),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.298028,0.201556,0.140173,0.028571\r
+zero_shot,prosst (128),UBC9_HUMAN_Weile_2017,random,0.395558,0.269859,0.159533,0.000000\r
+zero_shot,prosst (128),PPM1D_HUMAN_Miller_2022,random,0.217431,0.151377,0.100127,0.000000\r
+zero_shot,prosst (128),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.468498,0.317595,0.156250,0.000000\r
+zero_shot,prosst (128),BLAT_ECOLX_Deng_2012,random,0.526746,0.352736,0.308000,0.160000\r
+zero_shot,prosst (128),VKOR1_HUMAN_Chiasson_2020_activity,random,0.300448,0.203138,0.114286,0.000000\r
+zero_shot,prosst (128),PRKN_HUMAN_Clausen_2023,random,0.524503,0.370218,0.222603,0.034091\r
+zero_shot,prosst (128),RASH_HUMAN_Bandaru_2017,random,0.526399,0.364525,0.136943,0.031250\r
+zero_shot,prosst (128),DLG4_HUMAN_Faure_2021,random,0.653692,0.461686,0.290831,0.071429\r
+zero_shot,prosst (128),HEM3_HUMAN_Loggerenberg_2023,random,0.256333,0.177157,0.112478,0.017544\r
+zero_shot,prosst (128),TADBP_HUMAN_Bolognesi_2019,random,0.554324,0.395793,0.450000,0.333333\r
+zero_shot,prosst (128),MTH3_HAEAE_RockahShmuel_2015,random,0.381116,0.268501,0.224719,0.055556\r
+zero_shot,prosst (128),PTEN_HUMAN_Matreyek_2021,random,0.463996,0.319839,0.157171,0.019608\r
+zero_shot,prosst (128),CCDB_ECOLI_Tripathi_2016,random,0.503042,0.415968,0.251497,0.000000\r
+zero_shot,prosst (128),ESTA_BACSU_Nutschel_2020,random,0.393712,0.273816,0.270642,0.136364\r
+zero_shot,prosst (128),PAI1_HUMAN_Huttinger_2021,random,0.320051,0.215860,0.157009,0.018519\r
+zero_shot,prosst (128),UBE4B_MOUSE_Starita_2013,random,0.405253,0.281059,0.211111,0.222222\r
+zero_shot,prosst (128),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.315404,0.212227,0.204255,0.041667\r
+zero_shot,prosst (128),HIS7_YEAST_Pokusaeva_2019,random,0.413482,0.309830,0.207764,0.037485\r
+zero_shot,prosst (128),PPARG_HUMAN_Majithia_2016,random,0.233739,0.146536,0.072025,0.000000\r
+zero_shot,prosst (128),OXDA_RHOTO_Vanella_2023_expression,random,0.349546,0.237237,0.131462,0.029412\r
+zero_shot,prosst (128),P53_HUMAN_Kotler_2018,random,0.622766,0.431593,0.228571,0.090909\r
+zero_shot,prosst (128),R1AB_SARS2_Flynn_2022,random,0.300144,0.203964,0.111693,0.000000\r
+zero_shot,prosst (128),ACE2_HUMAN_Chan_2020,random,0.173274,0.116580,0.107623,0.000000\r
+zero_shot,prosst (128),BLAT_ECOLX_Firnberg_2014,random,0.696362,0.501924,0.359081,0.083333\r
+zero_shot,prosst (128),P84126_THETH_Chan_2017,random,0.669520,0.476709,0.434211,0.062500\r
+zero_shot,prosst (128),Q6WV12_9MAXI_Somermeyer_2022,random,0.429041,0.293131,0.155365,0.015873\r
+zero_shot,prosst (128),SERC_HUMAN_Xie_2023,random,0.311319,0.209038,0.098958,0.000000\r
+zero_shot,prosst (128),NCAP_I34A1_Doud_2015,random,0.255843,0.171969,0.162619,0.021053\r
+zero_shot,prosst (128),TRPC_SACS2_Chan_2017,random,0.651268,0.455323,0.401316,0.000000\r
+zero_shot,prosst (128),PABP_YEAST_Melamed_2013,random,0.666155,0.480337,0.220101,0.015873\r
+zero_shot,prosst (128),GFP_AEQVI_Sarkisyan_2016,random,0.670432,0.466636,0.255220,0.048263\r
+zero_shot,prosst (128),CCR5_HUMAN_Gill_2023,random,0.286948,0.182283,0.128664,0.000000\r
+zero_shot,prosst (128),GDIA_HUMAN_Silverstein_2021,random,0.323649,0.220538,0.112069,0.000000\r
+zero_shot,prosst (128),RL40A_YEAST_Mavor_2016,random,0.548836,0.384375,0.238095,0.000000\r
+zero_shot,prosst (128),OTC_HUMAN_Lo_2023,random,0.450458,0.315575,0.229299,0.000000\r
+zero_shot,prosst (128),TAT_HV1BR_Fernandes_2016,random,0.480683,0.332096,0.164557,0.000000\r
+zero_shot,prosst (128),IF1_ECOLI_Kelsic_2016,random,0.549955,0.361104,0.197080,0.000000\r
+zero_shot,prosst (128),RNC_ECOLI_Weeks_2023,random,0.293476,0.198200,0.151869,0.000000\r
+zero_shot,prosst (128),HMDH_HUMAN_Jiang_2019,random,0.137382,0.090950,0.089561,0.005917\r
+zero_shot,prosst (128),KCNH2_HUMAN_Kozek_2020,random,0.666251,0.473568,0.250000,0.000000\r
+zero_shot,prosst (128),A4GRB6_PSEAI_Chen_2020,random,0.612956,0.433218,0.225549,0.019608\r
+zero_shot,prosst (128),BRCA1_HUMAN_Findlay_2018,random,0.402601,0.275615,0.141304,0.000000\r
+zero_shot,prosst (128),Q53Z42_HUMAN_McShan_2019_expression,random,0.476564,0.331094,0.295522,0.088235\r
+zero_shot,prosst (128),GCN4_YEAST_Staller_2018,random,0.233744,0.154538,0.219697,0.000000\r
+zero_shot,prosst (128),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,prosst (128),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,prosst (128),DLG4_RAT_McLaughlin_2012,random,0.542487,0.383212,0.196203,0.000000\r
+zero_shot,prosst (128),GRB2_HUMAN_Faure_2021,random,0.627410,0.436020,0.330125,0.053628\r
+zero_shot,prosst (128),MLAC_ECOLI_MacRae_2023,random,0.198905,0.134908,0.104738,0.024390\r
+zero_shot,prosst (128),SRC_HUMAN_Ahler_2019,random,0.585970,0.405284,0.156805,0.000000\r
+zero_shot,prosst (128),YAP1_HUMAN_Araya_2012,random,0.557058,0.386364,0.292659,0.049505\r
+zero_shot,prosst (128),TPMT_HUMAN_Matreyek_2018,random,0.419083,0.287012,0.158904,0.027027\r
+zero_shot,prosst (128),MSH2_HUMAN_Jia_2020,random,0.342886,0.189737,0.120597,0.023810\r
+zero_shot,prosst (128),SPG1_STRSG_Olson_2014,random,0.749670,0.577137,0.432985,0.121974\r
+zero_shot,prosst (128),HXK4_HUMAN_Gersing_2023_abundance,random,0.314679,0.213557,0.155952,0.011905\r
+zero_shot,prosst (128),NRAM_I33A0_Jiang_2016,random,0.570406,0.403656,0.200000,0.000000\r
+zero_shot,prosst (128),C6KNH7_9INFA_Lee_2018,random,0.283807,0.191494,0.168216,0.064815\r
+zero_shot,prosst (128),GAL4_YEAST_Kitzman_2015,random,0.501345,0.334820,0.141667,0.000000\r
+zero_shot,prosst (128),RL40A_YEAST_Roscoe_2013,random,0.630998,0.445492,0.300000,0.083333\r
+zero_shot,prosst (128),I6TAH8_I68A0_Doud_2015,random,0.238794,0.158917,0.173178,0.021053\r
+zero_shot,prosst (128),S22A1_HUMAN_Yee_2023_activity,random,0.394446,0.266819,0.142574,0.009901\r
+zero_shot,prosst (128),MTHR_HUMAN_Weile_2021,random,0.271073,0.166544,0.121091,0.008000\r
+zero_shot,prosst (128),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.512423,0.355418,0.196232,0.015625\r
+zero_shot,prosst (128),TRPC_THEMA_Chan_2017,random,0.633898,0.448090,0.388158,0.125000\r
+zero_shot,prosst (128),REV_HV1H2_Fernandes_2016,random,0.384847,0.259783,0.079070,0.000000\r
+zero_shot,prosst (128),SCN5A_HUMAN_Glazer_2019,random,0.242717,0.160902,0.130435,0.000000\r
+zero_shot,prosst (128),ENVZ_ECOLI_Ghose_2023,random,0.248437,0.167042,0.061947,0.000000\r
+zero_shot,prosst (128),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.501167,0.346693,0.151852,0.037037\r
+zero_shot,prosst (128),KCNE1_HUMAN_Muhammad_2023_expression,random,0.140052,0.097835,0.051282,0.000000\r
+zero_shot,prosst (128),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.251906,0.154564,0.257294,0.131579\r
+zero_shot,prosst (128),SYUA_HUMAN_Newberry_2020,random,0.320384,0.215239,0.048000,0.000000\r
+zero_shot,prosst (128),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.442946,0.296777,0.232836,0.117647\r
+zero_shot,prosst (128),Q8WTC7_9CNID_Somermeyer_2022,random,0.368807,0.251817,0.161444,0.029762\r
+zero_shot,prosst (128),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,prosst (128),A0A192B1T2_9HIV1_Haddox_2018,random,0.349856,0.235493,0.148649,0.000000\r
+zero_shot,prosst (128),A4D664_9INFA_Soh_2019,random,0.180297,0.121347,0.129591,0.013793\r
+zero_shot,prosst (128),ANCSZ_Hobbs_2022,random,0.554188,0.386658,0.175589,0.063830\r
+zero_shot,prosst (128),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,prosst (128),ENV_HV1B9_DuenasDecamp_2016,random,0.510324,0.321773,0.342105,0.250000\r
+zero_shot,prosst (128),ENV_HV1BR_Haddox_2016,random,0.224597,0.150463,0.131415,0.007752\r
+zero_shot,prosst (128),PA_I34A1_Wu_2015,random,0.220374,0.146895,0.115385,0.000000\r
+zero_shot,prosst (128),POLG_CXB3N_Mattenberger_2021,random,0.077418,0.053302,0.082697,0.025316\r
+zero_shot,prosst (128),POLG_DEN26_Suphatrakul_2023,random,0.159683,0.108365,0.119527,0.005917\r
+zero_shot,prosst (128),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,prosst (128),Q2N0S5_9HIV1_Haddox_2018,random,0.374739,0.253415,0.148468,0.023438\r
+zero_shot,prosst (128),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,prosst (128),Q837P5_ENTFA_Meier_2023,random,0.557647,0.390010,0.146667,0.000000\r
+zero_shot,prosst (128),RDRP_I33A0_Li_2023,random,0.168108,0.112065,0.122398,0.008264\r
+zero_shot,prosst (128),TPOR_HUMAN_Bridgford_2020,random,0.483611,0.331189,0.315789,0.500000\r
+zero_shot,prosst (128),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.807861,0.597120,0.279412,0.000000\r
+zero_shot,prosst (128),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.372934,0.251288,0.157895,0.000000\r
+zero_shot,prosst (128),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.569993,0.403556,0.266667,0.083333\r
+zero_shot,prosst (128),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.655267,0.479324,0.342466,0.000000\r
+zero_shot,prosst (128),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.745777,0.553235,0.385214,0.076923\r
+zero_shot,prosst (128),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.497585,0.344259,0.335570,0.200000\r
+zero_shot,prosst (128),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.614543,0.444226,0.305970,0.000000\r
+zero_shot,prosst (128),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.509165,0.353912,0.096774,0.000000\r
+zero_shot,prosst (128),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.533094,0.371453,0.259259,0.000000\r
+zero_shot,prosst (128),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.782814,0.571383,0.295567,0.095238\r
+zero_shot,prosst (128),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.666877,0.481581,0.338462,0.050000\r
+zero_shot,prosst (128),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.701730,0.481374,0.113208,0.090909\r
+zero_shot,prosst (128),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.583887,0.415943,0.360825,0.200000\r
+zero_shot,prosst (128),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.736695,0.544780,0.624514,0.192308\r
+zero_shot,prosst (128),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.638724,0.446161,0.301887,0.125000\r
+zero_shot,prosst (128),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.824972,0.624274,0.419580,0.000000\r
+zero_shot,prosst (128),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.700810,0.521177,0.287770,0.000000\r
+zero_shot,prosst (128),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.679568,0.490472,0.226027,0.000000\r
+zero_shot,prosst (128),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.575725,0.402624,0.318841,0.047619\r
+zero_shot,prosst (128),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.844518,0.640241,0.318841,0.047619\r
+zero_shot,prosst (128),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.678444,0.484946,0.304054,0.000000\r
+zero_shot,prosst (128),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.485911,0.331274,0.325342,0.166667\r
+zero_shot,prosst (128),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.468295,0.326638,0.105263,0.000000\r
+zero_shot,prosst (128),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.669817,0.483090,0.394737,0.043478\r
+zero_shot,prosst (128),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.711774,0.521542,0.445455,0.151515\r
+zero_shot,prosst (128),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.643014,0.457677,0.333333,0.181818\r
+zero_shot,prosst (128),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.415301,0.284989,0.446281,0.216216\r
+zero_shot,prosst (128),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.869053,0.676031,0.440529,0.130435\r
+zero_shot,prosst (128),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.615969,0.442443,0.356436,0.090909\r
+zero_shot,prosst (128),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.677354,0.477299,0.308642,0.111111\r
+zero_shot,prosst (128),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.678622,0.492006,0.314286,0.090909\r
+zero_shot,prosst (128),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.326613,0.213078,0.373882,0.089286\r
+zero_shot,prosst (128),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.435336,0.296090,0.327103,0.000000\r
+zero_shot,prosst (128),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.727957,0.525115,0.246575,0.133333\r
+zero_shot,prosst (128),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.725815,0.530306,0.489177,0.000000\r
+zero_shot,prosst (128),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.763858,0.562096,0.421875,0.156250\r
+zero_shot,prosst (128),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.672064,0.494703,0.346154,0.363636\r
+zero_shot,prosst (128),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.592689,0.423712,0.320312,0.307692\r
+zero_shot,prosst (128),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.636786,0.458815,0.561151,0.142857\r
+zero_shot,prosst (128),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.634582,0.444929,0.436681,0.086957\r
+zero_shot,prosst (128),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.683894,0.479166,0.211538,0.000000\r
+zero_shot,prosst (128),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.518423,0.351254,0.193939,0.060606\r
+zero_shot,prosst (128),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.601488,0.423362,0.335443,0.187500\r
+zero_shot,prosst (128),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.629731,0.443751,0.251969,0.000000\r
+zero_shot,prosst (128),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.620167,0.440501,0.257426,0.000000\r
+zero_shot,prosst (128),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.702807,0.509225,0.409639,0.040000\r
+zero_shot,prosst (128),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.606967,0.435350,0.352201,0.125000\r
+zero_shot,prosst (128),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.597738,0.419171,0.203125,0.000000\r
+zero_shot,prosst (128),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.656236,0.460470,0.377049,0.157895\r
+zero_shot,prosst (128),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.532938,0.376789,0.198473,0.000000\r
+zero_shot,prosst (128),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.516589,0.356400,0.126761,0.000000\r
+zero_shot,prosst (128),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.826076,0.617736,0.335025,0.050000\r
+zero_shot,prosst (128),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.516419,0.365312,0.262295,0.076923\r
+zero_shot,prosst (128),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.781512,0.567484,0.316038,0.090909\r
+zero_shot,prosst (128),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.611825,0.421467,0.151899,0.000000\r
+zero_shot,prosst (128),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.758397,0.548475,0.171233,0.000000\r
+zero_shot,prosst (128),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.655426,0.480408,0.317829,0.076923\r
+zero_shot,prosst (128),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.707892,0.518111,0.326087,0.100000\r
+zero_shot,prosst (128),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.775007,0.582614,0.224490,0.266667\r
+zero_shot,prosst (128),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.665540,0.476883,0.330097,0.000000\r
+zero_shot,prosst (128),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.248235,0.165639,0.180451,0.142857\r
+zero_shot,prosst (128),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.467867,0.323359,0.210526,0.000000\r
+zero_shot,prosst (20),ERBB2_HUMAN_Elazar_2016,random,0.666014,0.473732,0.333333,0.000000\r
+zero_shot,prosst (20),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.304189,0.206018,0.135261,0.009259\r
+zero_shot,prosst (20),AICDA_HUMAN_Gajula_2014_3cycles,random,0.356319,0.235868,0.238095,0.333333\r
+zero_shot,prosst (20),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.138682,0.091335,0.129032,0.000000\r
+zero_shot,prosst (20),CASP7_HUMAN_Roychowdhury_2020,random,0.334878,0.227027,0.107143,0.000000\r
+zero_shot,prosst (20),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.116141,0.078047,0.075556,0.000000\r
+zero_shot,prosst (20),OXDA_RHOTO_Vanella_2023_activity,random,0.177776,0.117982,0.118750,0.015625\r
+zero_shot,prosst (20),KKA2_KLEPN_Melnikov_2014,random,0.444481,0.303111,0.173387,0.020000\r
+zero_shot,prosst (20),BLAT_ECOLX_Stiffler_2015,random,0.662654,0.473681,0.288000,0.020000\r
+zero_shot,prosst (20),RASK_HUMAN_Weng_2022_abundance,random,0.443811,0.305539,0.192160,0.057471\r
+zero_shot,prosst (20),LYAM1_HUMAN_Elazar_2016,random,0.457597,0.316711,0.250000,0.000000\r
+zero_shot,prosst (20),NPC1_HUMAN_Erwood_2022_RPE1,random,0.770257,0.580133,0.571429,0.000000\r
+zero_shot,prosst (20),NUD15_HUMAN_Suiter_2020,random,0.537808,0.368389,0.133333,0.000000\r
+zero_shot,prosst (20),HXK4_HUMAN_Gersing_2022_activity,random,0.248844,0.167051,0.123687,0.011628\r
+zero_shot,prosst (20),F7YBW8_MESOW_Ding_2023,random,0.692596,0.488881,0.369483,0.037500\r
+zero_shot,prosst (20),RPC1_LAMBD_Li_2019_low-expression,random,0.509534,0.343850,0.166667,0.000000\r
+zero_shot,prosst (20),AMIE_PSEAE_Wrenbeck_2017,random,0.378853,0.262031,0.147673,0.000000\r
+zero_shot,prosst (20),S22A1_HUMAN_Yee_2023_abundance,random,0.408261,0.279315,0.151886,0.030303\r
+zero_shot,prosst (20),GLPA_HUMAN_Elazar_2016,random,0.548035,0.382670,0.280000,0.000000\r
+zero_shot,prosst (20),BLAT_ECOLX_Jacquier_2013,random,0.639104,0.463013,0.181818,0.000000\r
+zero_shot,prosst (20),DYR_ECOLI_Nguyen_2023,random,0.332538,0.232220,0.178082,0.033333\r
+zero_shot,prosst (20),RPC1_LAMBD_Li_2019_high-expression,random,0.508404,0.344729,0.138889,0.000000\r
+zero_shot,prosst (20),TPK1_HUMAN_Weile_2017,random,0.251693,0.168468,0.175549,0.000000\r
+zero_shot,prosst (20),CAR11_HUMAN_Meitlis_2020_lof,random,0.326985,0.220137,0.162500,0.041667\r
+zero_shot,prosst (20),MK01_HUMAN_Brenan_2016,random,0.167779,0.114240,0.121880,0.000000\r
+zero_shot,prosst (20),A0A247D711_LISMN_Stadelmann_2021,random,0.417319,0.286509,0.138554,0.000000\r
+zero_shot,prosst (20),CALM1_HUMAN_Weile_2017,random,0.195589,0.131309,0.104396,0.000000\r
+zero_shot,prosst (20),CAPSD_AAV2S_Sinai_2021,random,0.407556,0.280198,0.184030,0.016509\r
+zero_shot,prosst (20),CAR11_HUMAN_Meitlis_2020_gof,random,0.251558,0.168727,0.138655,0.000000\r
+zero_shot,prosst (20),KCNE1_HUMAN_Muhammad_2023_function,random,0.339450,0.235634,0.202586,0.041667\r
+zero_shot,prosst (20),F7YBW8_MESOW_Aakre_2015,random,0.444458,0.300063,0.670294,0.293478\r
+zero_shot,prosst (20),HSP82_YEAST_Flynn_2019,random,0.154451,0.102826,0.096992,0.000000\r
+zero_shot,prosst (20),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.309825,0.215857,0.133333,0.000000\r
+zero_shot,prosst (20),SC6A4_HUMAN_Young_2021,random,0.311088,0.208734,0.111399,0.000000\r
+zero_shot,prosst (20),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.470675,0.322354,0.156593,0.000000\r
+zero_shot,prosst (20),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.076347,0.050680,0.088953,0.000000\r
+zero_shot,prosst (20),LGK_LIPST_Klesmith_2015,random,0.327620,0.220259,0.144487,0.012658\r
+zero_shot,prosst (20),D7PM05_CLYGR_Somermeyer_2022,random,0.590639,0.421571,0.294861,0.024390\r
+zero_shot,prosst (20),SHOC2_HUMAN_Kwon_2022,random,0.305408,0.205443,0.120328,0.018182\r
+zero_shot,prosst (20),SUMO1_HUMAN_Weile_2017,random,0.485578,0.331700,0.194118,0.000000\r
+zero_shot,prosst (20),AACC1_PSEAI_Dandage_2018,random,0.369023,0.248342,0.171271,0.052632\r
+zero_shot,prosst (20),CBS_HUMAN_Sun_2020,random,0.140847,0.097549,0.098338,0.000000\r
+zero_shot,prosst (20),HSP82_YEAST_Mishra_2016,random,0.180842,0.120628,0.073903,0.000000\r
+zero_shot,prosst (20),A4_HUMAN_Seuma_2022,random,0.350497,0.238055,0.092443,0.000000\r
+zero_shot,prosst (20),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.352688,0.259589,0.411765,0.000000\r
+zero_shot,prosst (20),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.321246,0.215388,0.113788,0.000000\r
+zero_shot,prosst (20),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.350258,0.234610,0.121821,0.013333\r
+zero_shot,prosst (20),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.534856,0.370774,0.202252,0.032129\r
+zero_shot,prosst (20),OPSD_HUMAN_Wan_2019,random,0.499621,0.337620,0.235294,0.000000\r
+zero_shot,prosst (20),PTEN_HUMAN_Mighell_2018,random,0.379521,0.258708,0.151515,0.013699\r
+zero_shot,prosst (20),CASP3_HUMAN_Roychowdhury_2020,random,0.312420,0.212312,0.146497,0.000000\r
+zero_shot,prosst (20),ADRB2_HUMAN_Jones_2020,random,0.362917,0.244844,0.134615,0.025641\r
+zero_shot,prosst (20),SPIKE_SARS2_Starr_2020_binding,random,0.413585,0.309881,0.220472,0.000000\r
+zero_shot,prosst (20),SRC_HUMAN_Nguyen_2022,random,0.443071,0.298785,0.127596,0.000000\r
+zero_shot,prosst (20),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.297499,0.200247,0.088353,0.000000\r
+zero_shot,prosst (20),Q59976_STRSQ_Romero_2015,random,0.355235,0.233414,0.156667,0.000000\r
+zero_shot,prosst (20),RL40A_YEAST_Roscoe_2014,random,0.586687,0.404271,0.181159,0.000000\r
+zero_shot,prosst (20),SPIKE_SARS2_Starr_2020_expression,random,0.482946,0.344640,0.252632,0.026316\r
+zero_shot,prosst (20),CAS9_STRP1_Spencer_2017_positive,random,0.114222,0.076517,0.109606,0.024390\r
+zero_shot,prosst (20),MET_HUMAN_Estevam_2023,random,0.440560,0.293345,0.144444,0.018519\r
+zero_shot,prosst (20),CP2C9_HUMAN_Amorosi_2021_activity,random,0.499146,0.347504,0.196748,0.048387\r
+zero_shot,prosst (20),CCDB_ECOLI_Adkar_2012,random,0.602536,0.412057,0.194915,0.000000\r
+zero_shot,prosst (20),DYR_ECOLI_Thompson_2019,random,0.313546,0.213435,0.130802,0.000000\r
+zero_shot,prosst (20),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.205547,0.139210,0.119942,0.014286\r
+zero_shot,prosst (20),UBC9_HUMAN_Weile_2017,random,0.339005,0.230840,0.155642,0.076923\r
+zero_shot,prosst (20),PPM1D_HUMAN_Miller_2022,random,0.178043,0.123416,0.100127,0.012658\r
+zero_shot,prosst (20),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.493297,0.340018,0.187500,0.000000\r
+zero_shot,prosst (20),BLAT_ECOLX_Deng_2012,random,0.490850,0.330375,0.284000,0.100000\r
+zero_shot,prosst (20),VKOR1_HUMAN_Chiasson_2020_activity,random,0.287299,0.191700,0.142857,0.000000\r
+zero_shot,prosst (20),PRKN_HUMAN_Clausen_2023,random,0.467988,0.325874,0.191781,0.000000\r
+zero_shot,prosst (20),RASH_HUMAN_Bandaru_2017,random,0.560772,0.398393,0.210191,0.000000\r
+zero_shot,prosst (20),DLG4_HUMAN_Faure_2021,random,0.662005,0.467669,0.305158,0.042857\r
+zero_shot,prosst (20),HEM3_HUMAN_Loggerenberg_2023,random,0.269525,0.185541,0.130053,0.000000\r
+zero_shot,prosst (20),TADBP_HUMAN_Bolognesi_2019,random,0.521152,0.369349,0.466667,0.250000\r
+zero_shot,prosst (20),MTH3_HAEAE_RockahShmuel_2015,random,0.367683,0.257860,0.191011,0.055556\r
+zero_shot,prosst (20),PTEN_HUMAN_Matreyek_2021,random,0.412152,0.281107,0.149312,0.019608\r
+zero_shot,prosst (20),CCDB_ECOLI_Tripathi_2016,random,0.477500,0.394892,0.131737,0.000000\r
+zero_shot,prosst (20),ESTA_BACSU_Nutschel_2020,random,0.306985,0.212234,0.206422,0.136364\r
+zero_shot,prosst (20),PAI1_HUMAN_Huttinger_2021,random,0.284294,0.190673,0.158879,0.018519\r
+zero_shot,prosst (20),UBE4B_MOUSE_Starita_2013,random,0.375541,0.257091,0.155556,0.111111\r
+zero_shot,prosst (20),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.299603,0.201172,0.204255,0.000000\r
+zero_shot,prosst (20),HIS7_YEAST_Pokusaeva_2019,random,0.419187,0.309153,0.167936,0.011487\r
+zero_shot,prosst (20),PPARG_HUMAN_Majithia_2016,random,0.248672,0.155736,0.069937,0.000000\r
+zero_shot,prosst (20),OXDA_RHOTO_Vanella_2023_expression,random,0.297243,0.198930,0.087149,0.000000\r
+zero_shot,prosst (20),P53_HUMAN_Kotler_2018,random,0.588461,0.406563,0.238095,0.000000\r
+zero_shot,prosst (20),R1AB_SARS2_Flynn_2022,random,0.258009,0.173797,0.120419,0.017241\r
+zero_shot,prosst (20),ACE2_HUMAN_Chan_2020,random,0.183730,0.123665,0.134529,0.000000\r
+zero_shot,prosst (20),BLAT_ECOLX_Firnberg_2014,random,0.675122,0.486741,0.342380,0.062500\r
+zero_shot,prosst (20),P84126_THETH_Chan_2017,random,0.623211,0.433941,0.296053,0.250000\r
+zero_shot,prosst (20),Q6WV12_9MAXI_Somermeyer_2022,random,0.376197,0.256078,0.131168,0.003175\r
+zero_shot,prosst (20),SERC_HUMAN_Xie_2023,random,0.279256,0.189725,0.125000,0.000000\r
+zero_shot,prosst (20),NCAP_I34A1_Doud_2015,random,0.232593,0.156511,0.161563,0.031579\r
+zero_shot,prosst (20),TRPC_SACS2_Chan_2017,random,0.613239,0.423555,0.328947,0.000000\r
+zero_shot,prosst (20),PABP_YEAST_Melamed_2013,random,0.626133,0.448347,0.206577,0.010582\r
+zero_shot,prosst (20),GFP_AEQVI_Sarkisyan_2016,random,0.655653,0.452723,0.231245,0.021236\r
+zero_shot,prosst (20),CCR5_HUMAN_Gill_2023,random,0.316764,0.201468,0.148208,0.016129\r
+zero_shot,prosst (20),GDIA_HUMAN_Silverstein_2021,random,0.305767,0.209136,0.137931,0.083333\r
+zero_shot,prosst (20),RL40A_YEAST_Mavor_2016,random,0.566635,0.396820,0.214286,0.000000\r
+zero_shot,prosst (20),OTC_HUMAN_Lo_2023,random,0.382677,0.266782,0.210191,0.000000\r
+zero_shot,prosst (20),TAT_HV1BR_Fernandes_2016,random,0.401606,0.272604,0.145570,0.062500\r
+zero_shot,prosst (20),IF1_ECOLI_Kelsic_2016,random,0.484806,0.316475,0.204380,0.071429\r
+zero_shot,prosst (20),RNC_ECOLI_Weeks_2023,random,0.283084,0.191143,0.133178,0.023256\r
+zero_shot,prosst (20),HMDH_HUMAN_Jiang_2019,random,0.056258,0.037635,0.087189,0.005917\r
+zero_shot,prosst (20),KCNH2_HUMAN_Kozek_2020,random,0.686215,0.485829,0.150000,0.000000\r
+zero_shot,prosst (20),A4GRB6_PSEAI_Chen_2020,random,0.550833,0.384918,0.171657,0.000000\r
+zero_shot,prosst (20),BRCA1_HUMAN_Findlay_2018,random,0.399079,0.271457,0.152174,0.000000\r
+zero_shot,prosst (20),Q53Z42_HUMAN_McShan_2019_expression,random,0.421482,0.291706,0.265672,0.029412\r
+zero_shot,prosst (20),GCN4_YEAST_Staller_2018,random,0.222800,0.147505,0.227273,0.000000\r
+zero_shot,prosst (20),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,prosst (20),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,prosst (20),DLG4_RAT_McLaughlin_2012,random,0.496824,0.347242,0.113924,0.000000\r
+zero_shot,prosst (20),GRB2_HUMAN_Faure_2021,random,0.624770,0.435801,0.330440,0.037855\r
+zero_shot,prosst (20),MLAC_ECOLI_MacRae_2023,random,0.229407,0.154835,0.089776,0.000000\r
+zero_shot,prosst (20),SRC_HUMAN_Ahler_2019,random,0.544012,0.376253,0.162722,0.000000\r
+zero_shot,prosst (20),YAP1_HUMAN_Araya_2012,random,0.568617,0.393960,0.252976,0.049505\r
+zero_shot,prosst (20),TPMT_HUMAN_Matreyek_2018,random,0.453032,0.311823,0.147945,0.054054\r
+zero_shot,prosst (20),MSH2_HUMAN_Jia_2020,random,0.291011,0.161457,0.112836,0.000000\r
+zero_shot,prosst (20),SPG1_STRSG_Olson_2014,random,0.718170,0.539884,0.433674,0.157356\r
+zero_shot,prosst (20),HXK4_HUMAN_Gersing_2023_abundance,random,0.277480,0.186630,0.130952,0.000000\r
+zero_shot,prosst (20),NRAM_I33A0_Jiang_2016,random,0.483544,0.343412,0.233333,0.333333\r
+zero_shot,prosst (20),C6KNH7_9INFA_Lee_2018,random,0.263947,0.177355,0.147770,0.018519\r
+zero_shot,prosst (20),GAL4_YEAST_Kitzman_2015,random,0.521891,0.347353,0.133333,0.000000\r
+zero_shot,prosst (20),RL40A_YEAST_Roscoe_2013,random,0.604578,0.418911,0.266667,0.000000\r
+zero_shot,prosst (20),I6TAH8_I68A0_Doud_2015,random,0.214511,0.143961,0.174234,0.031579\r
+zero_shot,prosst (20),S22A1_HUMAN_Yee_2023_activity,random,0.354125,0.238961,0.136634,0.019802\r
+zero_shot,prosst (20),MTHR_HUMAN_Weile_2021,random,0.295051,0.182513,0.111468,0.024000\r
+zero_shot,prosst (20),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.474065,0.329017,0.191523,0.000000\r
+zero_shot,prosst (20),TRPC_THEMA_Chan_2017,random,0.563442,0.390008,0.355263,0.062500\r
+zero_shot,prosst (20),REV_HV1H2_Fernandes_2016,random,0.373623,0.253011,0.120930,0.000000\r
+zero_shot,prosst (20),SCN5A_HUMAN_Glazer_2019,random,0.260220,0.175803,0.130435,0.000000\r
+zero_shot,prosst (20),ENVZ_ECOLI_Ghose_2023,random,0.171872,0.113989,0.053097,0.000000\r
+zero_shot,prosst (20),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.502621,0.350135,0.155556,0.111111\r
+zero_shot,prosst (20),KCNE1_HUMAN_Muhammad_2023_expression,random,0.182240,0.125876,0.047009,0.000000\r
+zero_shot,prosst (20),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.273062,0.171255,0.236074,0.026316\r
+zero_shot,prosst (20),SYUA_HUMAN_Newberry_2020,random,0.276968,0.181592,0.044000,0.000000\r
+zero_shot,prosst (20),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.349129,0.232883,0.197015,0.029412\r
+zero_shot,prosst (20),Q8WTC7_9CNID_Somermeyer_2022,random,0.355632,0.244542,0.149806,0.000000\r
+zero_shot,prosst (20),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,prosst (20),A0A192B1T2_9HIV1_Haddox_2018,random,0.341050,0.230690,0.164547,0.031746\r
+zero_shot,prosst (20),A4D664_9INFA_Soh_2019,random,0.178162,0.119394,0.106722,0.000000\r
+zero_shot,prosst (20),ANCSZ_Hobbs_2022,random,0.472585,0.323896,0.137045,0.021277\r
+zero_shot,prosst (20),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,prosst (20),ENV_HV1B9_DuenasDecamp_2016,random,0.424922,0.280595,0.263158,0.000000\r
+zero_shot,prosst (20),ENV_HV1BR_Haddox_2016,random,0.212854,0.143768,0.137636,0.000000\r
+zero_shot,prosst (20),PA_I34A1_Wu_2015,random,0.240505,0.160670,0.120879,0.000000\r
+zero_shot,prosst (20),POLG_CXB3N_Mattenberger_2021,random,0.079555,0.054673,0.116412,0.006329\r
+zero_shot,prosst (20),POLG_DEN26_Suphatrakul_2023,random,0.178214,0.120417,0.137870,0.011834\r
+zero_shot,prosst (20),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,prosst (20),Q2N0S5_9HIV1_Haddox_2018,random,0.343206,0.231926,0.132757,0.000000\r
+zero_shot,prosst (20),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,prosst (20),Q837P5_ENTFA_Meier_2023,random,0.479934,0.332113,0.213333,0.000000\r
+zero_shot,prosst (20),RDRP_I33A0_Li_2023,random,0.176059,0.117634,0.131557,0.008264\r
+zero_shot,prosst (20),TPOR_HUMAN_Bridgford_2020,random,0.477372,0.331798,0.350877,0.666667\r
+zero_shot,prosst (20),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.758237,0.549130,0.303922,0.047619\r
+zero_shot,prosst (20),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.285399,0.191404,0.149123,0.083333\r
+zero_shot,prosst (20),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.648230,0.469072,0.266667,0.083333\r
+zero_shot,prosst (20),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.521517,0.371540,0.287671,0.000000\r
+zero_shot,prosst (20),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.563804,0.392824,0.140078,0.038462\r
+zero_shot,prosst (20),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.314348,0.211124,0.063758,0.000000\r
+zero_shot,prosst (20),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.594702,0.427875,0.350746,0.000000\r
+zero_shot,prosst (20),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.505169,0.352746,0.129032,0.000000\r
+zero_shot,prosst (20),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.314380,0.215700,0.179894,0.000000\r
+zero_shot,prosst (20),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.775213,0.561891,0.270936,0.000000\r
+zero_shot,prosst (20),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.596663,0.420579,0.251282,0.050000\r
+zero_shot,prosst (20),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.751308,0.534265,0.150943,0.000000\r
+zero_shot,prosst (20),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.595737,0.414064,0.412371,0.200000\r
+zero_shot,prosst (20),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.795551,0.602880,0.618677,0.230769\r
+zero_shot,prosst (20),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.560465,0.385413,0.251572,0.125000\r
+zero_shot,prosst (20),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.675396,0.480517,0.384615,0.000000\r
+zero_shot,prosst (20),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.619295,0.441623,0.309353,0.071429\r
+zero_shot,prosst (20),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.656586,0.469509,0.280822,0.266667\r
+zero_shot,prosst (20),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.495266,0.340445,0.169082,0.000000\r
+zero_shot,prosst (20),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.815725,0.601891,0.265700,0.047619\r
+zero_shot,prosst (20),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.649768,0.452387,0.337838,0.000000\r
+zero_shot,prosst (20),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.456972,0.310241,0.267123,0.100000\r
+zero_shot,prosst (20),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.470885,0.325362,0.090226,0.000000\r
+zero_shot,prosst (20),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.746606,0.556516,0.495614,0.130435\r
+zero_shot,prosst (20),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.708954,0.521622,0.445455,0.060606\r
+zero_shot,prosst (20),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.571824,0.400847,0.274510,0.000000\r
+zero_shot,prosst (20),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.460373,0.316588,0.407713,0.054054\r
+zero_shot,prosst (20),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.865345,0.667543,0.440529,0.086957\r
+zero_shot,prosst (20),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.586807,0.415973,0.267327,0.000000\r
+zero_shot,prosst (20),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.485572,0.337387,0.197531,0.000000\r
+zero_shot,prosst (20),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.610742,0.440097,0.266667,0.090909\r
+zero_shot,prosst (20),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.514517,0.353465,0.282648,0.160714\r
+zero_shot,prosst (20),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.582341,0.408330,0.383178,0.060606\r
+zero_shot,prosst (20),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.729880,0.529385,0.280822,0.133333\r
+zero_shot,prosst (20),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.729798,0.532750,0.506494,0.083333\r
+zero_shot,prosst (20),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.778010,0.577959,0.431250,0.218750\r
+zero_shot,prosst (20),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.647703,0.470182,0.307692,0.090909\r
+zero_shot,prosst (20),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.695786,0.500516,0.390625,0.461538\r
+zero_shot,prosst (20),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.737601,0.543148,0.546763,0.285714\r
+zero_shot,prosst (20),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.296462,0.197150,0.244541,0.000000\r
+zero_shot,prosst (20),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.632440,0.437097,0.173077,0.000000\r
+zero_shot,prosst (20),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.380064,0.251734,0.187879,0.030303\r
+zero_shot,prosst (20),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.304269,0.229035,0.107595,0.062500\r
+zero_shot,prosst (20),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.642859,0.458755,0.299213,0.076923\r
+zero_shot,prosst (20),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.623189,0.446114,0.168317,0.000000\r
+zero_shot,prosst (20),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.749267,0.549291,0.473896,0.080000\r
+zero_shot,prosst (20),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.493584,0.337333,0.188679,0.062500\r
+zero_shot,prosst (20),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.614528,0.437254,0.218750,0.000000\r
+zero_shot,prosst (20),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.685903,0.480391,0.360656,0.263158\r
+zero_shot,prosst (20),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.508065,0.356618,0.221374,0.000000\r
+zero_shot,prosst (20),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.536026,0.381643,0.267606,0.000000\r
+zero_shot,prosst (20),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.784723,0.573129,0.284264,0.000000\r
+zero_shot,prosst (20),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.554926,0.398779,0.336066,0.076923\r
+zero_shot,prosst (20),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.737905,0.525072,0.183962,0.090909\r
+zero_shot,prosst (20),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.595447,0.406016,0.196203,0.187500\r
+zero_shot,prosst (20),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.761408,0.549641,0.232877,0.000000\r
+zero_shot,prosst (20),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.677952,0.499452,0.279070,0.076923\r
+zero_shot,prosst (20),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.601813,0.424555,0.293478,0.000000\r
+zero_shot,prosst (20),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.769228,0.568691,0.278912,0.000000\r
+zero_shot,prosst (20),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.509220,0.363224,0.339806,0.090909\r
+zero_shot,prosst (20),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.238954,0.161706,0.195489,0.285714\r
+zero_shot,prosst (20),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.557646,0.388142,0.221053,0.000000\r
+zero_shot,prosst (4096),ERBB2_HUMAN_Elazar_2016,random,0.558423,0.394786,0.212121,0.000000\r
+zero_shot,prosst (4096),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.368088,0.251090,0.192164,0.037037\r
+zero_shot,prosst (4096),AICDA_HUMAN_Gajula_2014_3cycles,random,0.153181,0.099947,0.095238,0.000000\r
+zero_shot,prosst (4096),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.145457,0.097492,0.118280,0.000000\r
+zero_shot,prosst (4096),CASP7_HUMAN_Roychowdhury_2020,random,0.420273,0.285701,0.136905,0.058824\r
+zero_shot,prosst (4096),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.157266,0.106489,0.120000,0.000000\r
+zero_shot,prosst (4096),OXDA_RHOTO_Vanella_2023_activity,random,0.218714,0.146454,0.154688,0.031250\r
+zero_shot,prosst (4096),KKA2_KLEPN_Melnikov_2014,random,0.553690,0.382155,0.217742,0.020000\r
+zero_shot,prosst (4096),BLAT_ECOLX_Stiffler_2015,random,0.744613,0.537233,0.346000,0.040000\r
+zero_shot,prosst (4096),RASK_HUMAN_Weng_2022_abundance,random,0.401392,0.274379,0.161414,0.022989\r
+zero_shot,prosst (4096),LYAM1_HUMAN_Elazar_2016,random,0.597918,0.416928,0.222222,0.000000\r
+zero_shot,prosst (4096),NPC1_HUMAN_Erwood_2022_RPE1,random,0.828821,0.633385,0.285714,0.000000\r
+zero_shot,prosst (4096),NUD15_HUMAN_Suiter_2020,random,0.644521,0.450304,0.238596,0.034483\r
+zero_shot,prosst (4096),HXK4_HUMAN_Gersing_2022_activity,random,0.313355,0.210653,0.133022,0.011628\r
+zero_shot,prosst (4096),F7YBW8_MESOW_Ding_2023,random,0.712998,0.510911,0.519546,0.100000\r
+zero_shot,prosst (4096),RPC1_LAMBD_Li_2019_low-expression,random,0.597597,0.410403,0.194444,0.000000\r
+zero_shot,prosst (4096),AMIE_PSEAE_Wrenbeck_2017,random,0.428473,0.295753,0.157303,0.047619\r
+zero_shot,prosst (4096),S22A1_HUMAN_Yee_2023_abundance,random,0.483988,0.333855,0.185525,0.010101\r
+zero_shot,prosst (4096),GLPA_HUMAN_Elazar_2016,random,0.682290,0.493944,0.400000,0.000000\r
+zero_shot,prosst (4096),BLAT_ECOLX_Jacquier_2013,random,0.708907,0.517885,0.151515,0.100000\r
+zero_shot,prosst (4096),DYR_ECOLI_Nguyen_2023,random,0.443672,0.289230,0.109589,0.000000\r
+zero_shot,prosst (4096),RPC1_LAMBD_Li_2019_high-expression,random,0.550021,0.371494,0.055556,0.250000\r
+zero_shot,prosst (4096),TPK1_HUMAN_Weile_2017,random,0.291067,0.196663,0.144201,0.031250\r
+zero_shot,prosst (4096),CAR11_HUMAN_Meitlis_2020_lof,random,0.407168,0.273423,0.129167,0.000000\r
+zero_shot,prosst (4096),MK01_HUMAN_Brenan_2016,random,0.159676,0.108474,0.085169,0.014493\r
+zero_shot,prosst (4096),A0A247D711_LISMN_Stadelmann_2021,random,0.482056,0.334732,0.174699,0.000000\r
+zero_shot,prosst (4096),CALM1_HUMAN_Weile_2017,random,0.239033,0.161256,0.120879,0.000000\r
+zero_shot,prosst (4096),CAPSD_AAV2S_Sinai_2021,random,0.546131,0.384719,0.174581,0.007075\r
+zero_shot,prosst (4096),CAR11_HUMAN_Meitlis_2020_gof,random,0.280784,0.186441,0.092437,0.000000\r
+zero_shot,prosst (4096),KCNE1_HUMAN_Muhammad_2023_function,random,0.260307,0.177960,0.159483,0.000000\r
+zero_shot,prosst (4096),F7YBW8_MESOW_Aakre_2015,random,0.431064,0.288677,0.625680,0.413043\r
+zero_shot,prosst (4096),HSP82_YEAST_Flynn_2019,random,0.203242,0.135788,0.123308,0.015038\r
+zero_shot,prosst (4096),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.308801,0.216223,0.133333,0.000000\r
+zero_shot,prosst (4096),SC6A4_HUMAN_Young_2021,random,0.348415,0.233675,0.128670,0.000000\r
+zero_shot,prosst (4096),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.537774,0.367070,0.195055,0.054054\r
+zero_shot,prosst (4096),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.184406,0.122558,0.109039,0.014286\r
+zero_shot,prosst (4096),LGK_LIPST_Klesmith_2015,random,0.390603,0.264390,0.200253,0.037975\r
+zero_shot,prosst (4096),D7PM05_CLYGR_Somermeyer_2022,random,0.604697,0.435144,0.310359,0.024390\r
+zero_shot,prosst (4096),SHOC2_HUMAN_Kwon_2022,random,0.306396,0.206576,0.123063,0.009091\r
+zero_shot,prosst (4096),SUMO1_HUMAN_Weile_2017,random,0.528039,0.359018,0.188235,0.058824\r
+zero_shot,prosst (4096),AACC1_PSEAI_Dandage_2018,random,0.402098,0.273638,0.176796,0.000000\r
+zero_shot,prosst (4096),CBS_HUMAN_Sun_2020,random,0.151713,0.105908,0.106648,0.013699\r
+zero_shot,prosst (4096),HSP82_YEAST_Mishra_2016,random,0.229723,0.154356,0.076212,0.000000\r
+zero_shot,prosst (4096),A4_HUMAN_Seuma_2022,random,0.343488,0.233091,0.088394,0.000000\r
+zero_shot,prosst (4096),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.628456,0.447964,0.588235,0.000000\r
+zero_shot,prosst (4096),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.416456,0.283688,0.136546,0.013333\r
+zero_shot,prosst (4096),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.436206,0.296066,0.132530,0.013333\r
+zero_shot,prosst (4096),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.643643,0.450094,0.254524,0.024096\r
+zero_shot,prosst (4096),OPSD_HUMAN_Wan_2019,random,0.455798,0.308204,0.235294,0.000000\r
+zero_shot,prosst (4096),PTEN_HUMAN_Mighell_2018,random,0.406980,0.277804,0.158402,0.000000\r
+zero_shot,prosst (4096),CASP3_HUMAN_Roychowdhury_2020,random,0.384873,0.257986,0.159236,0.000000\r
+zero_shot,prosst (4096),ADRB2_HUMAN_Jones_2020,random,0.421100,0.286768,0.143590,0.025641\r
+zero_shot,prosst (4096),SPIKE_SARS2_Starr_2020_binding,random,0.503600,0.375423,0.207349,0.000000\r
+zero_shot,prosst (4096),SRC_HUMAN_Nguyen_2022,random,0.524710,0.359251,0.189911,0.058824\r
+zero_shot,prosst (4096),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.434364,0.297936,0.104418,0.000000\r
+zero_shot,prosst (4096),Q59976_STRSQ_Romero_2015,random,0.415068,0.286119,0.173333,0.000000\r
+zero_shot,prosst (4096),RL40A_YEAST_Roscoe_2014,random,0.628450,0.436374,0.130435,0.071429\r
+zero_shot,prosst (4096),SPIKE_SARS2_Starr_2020_expression,random,0.563356,0.395506,0.178947,0.000000\r
+zero_shot,prosst (4096),CAS9_STRP1_Spencer_2017_positive,random,0.135051,0.090748,0.118227,0.024390\r
+zero_shot,prosst (4096),MET_HUMAN_Estevam_2023,random,0.514589,0.345163,0.155556,0.018519\r
+zero_shot,prosst (4096),CP2C9_HUMAN_Amorosi_2021_activity,random,0.577994,0.407167,0.252033,0.048387\r
+zero_shot,prosst (4096),CCDB_ECOLI_Adkar_2012,random,0.605215,0.417137,0.127119,0.000000\r
+zero_shot,prosst (4096),DYR_ECOLI_Thompson_2019,random,0.445131,0.303892,0.151899,0.000000\r
+zero_shot,prosst (4096),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.347645,0.236321,0.180636,0.014286\r
+zero_shot,prosst (4096),UBC9_HUMAN_Weile_2017,random,0.433353,0.294080,0.202335,0.076923\r
+zero_shot,prosst (4096),PPM1D_HUMAN_Miller_2022,random,0.271013,0.184828,0.111534,0.000000\r
+zero_shot,prosst (4096),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.489565,0.337243,0.234375,0.000000\r
+zero_shot,prosst (4096),BLAT_ECOLX_Deng_2012,random,0.546841,0.368704,0.322000,0.100000\r
+zero_shot,prosst (4096),VKOR1_HUMAN_Chiasson_2020_activity,random,0.356035,0.237758,0.100000,0.000000\r
+zero_shot,prosst (4096),PRKN_HUMAN_Clausen_2023,random,0.527545,0.373289,0.236301,0.045455\r
+zero_shot,prosst (4096),RASH_HUMAN_Bandaru_2017,random,0.572857,0.398286,0.162420,0.062500\r
+zero_shot,prosst (4096),DLG4_HUMAN_Faure_2021,random,0.700824,0.499297,0.320917,0.042857\r
+zero_shot,prosst (4096),HEM3_HUMAN_Loggerenberg_2023,random,0.309985,0.215080,0.130053,0.017544\r
+zero_shot,prosst (4096),TADBP_HUMAN_Bolognesi_2019,random,0.589080,0.425095,0.550000,0.166667\r
+zero_shot,prosst (4096),MTH3_HAEAE_RockahShmuel_2015,random,0.439831,0.311871,0.219101,0.000000\r
+zero_shot,prosst (4096),PTEN_HUMAN_Matreyek_2021,random,0.456351,0.314978,0.143418,0.019608\r
+zero_shot,prosst (4096),CCDB_ECOLI_Tripathi_2016,random,0.519253,0.430495,0.149701,0.000000\r
+zero_shot,prosst (4096),ESTA_BACSU_Nutschel_2020,random,0.437081,0.302415,0.279817,0.090909\r
+zero_shot,prosst (4096),PAI1_HUMAN_Huttinger_2021,random,0.323781,0.217376,0.153271,0.037037\r
+zero_shot,prosst (4096),UBE4B_MOUSE_Starita_2013,random,0.440853,0.305554,0.177778,0.111111\r
+zero_shot,prosst (4096),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.352279,0.235302,0.191489,0.000000\r
+zero_shot,prosst (4096),HIS7_YEAST_Pokusaeva_2019,random,0.440001,0.330101,0.183033,0.018339\r
+zero_shot,prosst (4096),PPARG_HUMAN_Majithia_2016,random,0.287506,0.178909,0.079332,0.000000\r
+zero_shot,prosst (4096),OXDA_RHOTO_Vanella_2023_expression,random,0.365857,0.247568,0.125554,0.014706\r
+zero_shot,prosst (4096),P53_HUMAN_Kotler_2018,random,0.655679,0.457396,0.180952,0.090909\r
+zero_shot,prosst (4096),R1AB_SARS2_Flynn_2022,random,0.371559,0.254644,0.106457,0.017241\r
+zero_shot,prosst (4096),ACE2_HUMAN_Chan_2020,random,0.229461,0.153193,0.094170,0.000000\r
+zero_shot,prosst (4096),BLAT_ECOLX_Firnberg_2014,random,0.754498,0.551903,0.386221,0.104167\r
+zero_shot,prosst (4096),P84126_THETH_Chan_2017,random,0.687539,0.492649,0.394737,0.062500\r
+zero_shot,prosst (4096),Q6WV12_9MAXI_Somermeyer_2022,random,0.458658,0.313254,0.143266,0.003175\r
+zero_shot,prosst (4096),SERC_HUMAN_Xie_2023,random,0.355509,0.240556,0.130208,0.000000\r
+zero_shot,prosst (4096),NCAP_I34A1_Doud_2015,random,0.263832,0.177550,0.185850,0.021053\r
+zero_shot,prosst (4096),TRPC_SACS2_Chan_2017,random,0.679273,0.479052,0.342105,0.125000\r
+zero_shot,prosst (4096),PABP_YEAST_Melamed_2013,random,0.697812,0.513547,0.226465,0.013228\r
+zero_shot,prosst (4096),GFP_AEQVI_Sarkisyan_2016,random,0.709597,0.496363,0.270302,0.028958\r
+zero_shot,prosst (4096),CCR5_HUMAN_Gill_2023,random,0.328079,0.210521,0.169381,0.048387\r
+zero_shot,prosst (4096),GDIA_HUMAN_Silverstein_2021,random,0.335223,0.227962,0.129310,0.000000\r
+zero_shot,prosst (4096),RL40A_YEAST_Mavor_2016,random,0.569217,0.396445,0.182540,0.000000\r
+zero_shot,prosst (4096),OTC_HUMAN_Lo_2023,random,0.492463,0.348766,0.261146,0.000000\r
+zero_shot,prosst (4096),TAT_HV1BR_Fernandes_2016,random,0.504540,0.342950,0.120253,0.000000\r
+zero_shot,prosst (4096),IF1_ECOLI_Kelsic_2016,random,0.510027,0.330315,0.204380,0.071429\r
+zero_shot,prosst (4096),RNC_ECOLI_Weeks_2023,random,0.324253,0.220355,0.142523,0.023256\r
+zero_shot,prosst (4096),HMDH_HUMAN_Jiang_2019,random,0.167082,0.111933,0.116251,0.005917\r
+zero_shot,prosst (4096),KCNH2_HUMAN_Kozek_2020,random,0.732341,0.530553,0.200000,0.000000\r
+zero_shot,prosst (4096),A4GRB6_PSEAI_Chen_2020,random,0.626435,0.443248,0.241517,0.000000\r
+zero_shot,prosst (4096),BRCA1_HUMAN_Findlay_2018,random,0.398297,0.273072,0.125000,0.000000\r
+zero_shot,prosst (4096),Q53Z42_HUMAN_McShan_2019_expression,random,0.485097,0.338554,0.265672,0.029412\r
+zero_shot,prosst (4096),GCN4_YEAST_Staller_2018,random,0.218847,0.144609,0.193182,0.000000\r
+zero_shot,prosst (4096),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,prosst (4096),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,prosst (4096),DLG4_RAT_McLaughlin_2012,random,0.533510,0.370169,0.151899,0.000000\r
+zero_shot,prosst (4096),GRB2_HUMAN_Faure_2021,random,0.717957,0.515351,0.468203,0.096215\r
+zero_shot,prosst (4096),MLAC_ECOLI_MacRae_2023,random,0.271983,0.181686,0.107232,0.000000\r
+zero_shot,prosst (4096),SRC_HUMAN_Ahler_2019,random,0.617615,0.431877,0.218935,0.058824\r
+zero_shot,prosst (4096),YAP1_HUMAN_Araya_2012,random,0.578660,0.405602,0.345238,0.118812\r
+zero_shot,prosst (4096),TPMT_HUMAN_Matreyek_2018,random,0.494930,0.345302,0.150685,0.027027\r
+zero_shot,prosst (4096),MSH2_HUMAN_Jia_2020,random,0.341169,0.186358,0.130149,0.011905\r
+zero_shot,prosst (4096),SPG1_STRSG_Olson_2014,random,0.743644,0.573130,0.403356,0.107449\r
+zero_shot,prosst (4096),HXK4_HUMAN_Gersing_2023_abundance,random,0.368697,0.250333,0.163095,0.000000\r
+zero_shot,prosst (4096),NRAM_I33A0_Jiang_2016,random,0.542111,0.392945,0.200000,0.000000\r
+zero_shot,prosst (4096),C6KNH7_9INFA_Lee_2018,random,0.313124,0.212722,0.177509,0.055556\r
+zero_shot,prosst (4096),GAL4_YEAST_Kitzman_2015,random,0.492736,0.331862,0.191667,0.000000\r
+zero_shot,prosst (4096),RL40A_YEAST_Roscoe_2013,random,0.653082,0.458067,0.250000,0.000000\r
+zero_shot,prosst (4096),I6TAH8_I68A0_Doud_2015,random,0.263407,0.177751,0.205913,0.042105\r
+zero_shot,prosst (4096),S22A1_HUMAN_Yee_2023_activity,random,0.417326,0.284116,0.147525,0.009901\r
+zero_shot,prosst (4096),MTHR_HUMAN_Weile_2021,random,0.295939,0.181617,0.109864,0.000000\r
+zero_shot,prosst (4096),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.565484,0.396573,0.210361,0.015625\r
+zero_shot,prosst (4096),TRPC_THEMA_Chan_2017,random,0.581395,0.400924,0.315789,0.125000\r
+zero_shot,prosst (4096),REV_HV1H2_Fernandes_2016,random,0.399624,0.269496,0.116279,0.000000\r
+zero_shot,prosst (4096),SCN5A_HUMAN_Glazer_2019,random,0.408778,0.279946,0.130435,0.000000\r
+zero_shot,prosst (4096),ENVZ_ECOLI_Ghose_2023,random,0.228677,0.152377,0.141593,0.000000\r
+zero_shot,prosst (4096),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.551674,0.386860,0.181481,0.074074\r
+zero_shot,prosst (4096),KCNE1_HUMAN_Muhammad_2023_expression,random,0.252689,0.173660,0.089744,0.041667\r
+zero_shot,prosst (4096),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.246640,0.154112,0.225464,0.026316\r
+zero_shot,prosst (4096),SYUA_HUMAN_Newberry_2020,random,0.264464,0.175540,0.052000,0.000000\r
+zero_shot,prosst (4096),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.420748,0.282542,0.194030,0.029412\r
+zero_shot,prosst (4096),Q8WTC7_9CNID_Somermeyer_2022,random,0.459457,0.317525,0.199343,0.032738\r
+zero_shot,prosst (4096),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,prosst (4096),A0A192B1T2_9HIV1_Haddox_2018,random,0.389224,0.262551,0.164547,0.015873\r
+zero_shot,prosst (4096),A4D664_9INFA_Soh_2019,random,0.201041,0.136151,0.139986,0.013793\r
+zero_shot,prosst (4096),ANCSZ_Hobbs_2022,random,0.566771,0.397984,0.160600,0.042553\r
+zero_shot,prosst (4096),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,prosst (4096),ENV_HV1B9_DuenasDecamp_2016,random,0.560210,0.371982,0.289474,0.000000\r
+zero_shot,prosst (4096),ENV_HV1BR_Haddox_2016,random,0.253336,0.170330,0.144635,0.007752\r
+zero_shot,prosst (4096),PA_I34A1_Wu_2015,random,0.229579,0.154078,0.142857,0.052632\r
+zero_shot,prosst (4096),POLG_CXB3N_Mattenberger_2021,random,0.100499,0.068309,0.104326,0.000000\r
+zero_shot,prosst (4096),POLG_DEN26_Suphatrakul_2023,random,0.193287,0.129995,0.100592,0.000000\r
+zero_shot,prosst (4096),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,prosst (4096),Q2N0S5_9HIV1_Haddox_2018,random,0.414586,0.282335,0.159466,0.023438\r
+zero_shot,prosst (4096),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,prosst (4096),Q837P5_ENTFA_Meier_2023,random,0.431918,0.299037,0.093333,0.000000\r
+zero_shot,prosst (4096),RDRP_I33A0_Li_2023,random,0.168041,0.111810,0.130724,0.008264\r
+zero_shot,prosst (4096),TPOR_HUMAN_Bridgford_2020,random,0.413191,0.278678,0.210526,0.500000\r
+zero_shot,prosst (4096),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.830698,0.615774,0.343137,0.000000\r
+zero_shot,prosst (4096),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.340789,0.236585,0.307018,0.583333\r
+zero_shot,prosst (4096),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.606280,0.430982,0.258333,0.083333\r
+zero_shot,prosst (4096),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.663824,0.479914,0.342466,0.000000\r
+zero_shot,prosst (4096),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.837373,0.646197,0.412451,0.076923\r
+zero_shot,prosst (4096),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.566239,0.394816,0.342282,0.033333\r
+zero_shot,prosst (4096),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.568243,0.402400,0.320896,0.000000\r
+zero_shot,prosst (4096),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.511132,0.355516,0.080645,0.000000\r
+zero_shot,prosst (4096),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.592110,0.405126,0.227513,0.000000\r
+zero_shot,prosst (4096),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.774063,0.563285,0.344828,0.142857\r
+zero_shot,prosst (4096),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.591934,0.417571,0.251282,0.050000\r
+zero_shot,prosst (4096),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.704937,0.493919,0.150943,0.090909\r
+zero_shot,prosst (4096),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.552777,0.378320,0.319588,0.100000\r
+zero_shot,prosst (4096),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.789293,0.592849,0.688716,0.173077\r
+zero_shot,prosst (4096),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.633028,0.441150,0.339623,0.312500\r
+zero_shot,prosst (4096),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.774966,0.569497,0.398601,0.000000\r
+zero_shot,prosst (4096),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.664535,0.474254,0.294964,0.000000\r
+zero_shot,prosst (4096),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.723908,0.521440,0.219178,0.000000\r
+zero_shot,prosst (4096),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.545535,0.377069,0.304348,0.238095\r
+zero_shot,prosst (4096),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.851989,0.649943,0.265700,0.047619\r
+zero_shot,prosst (4096),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.710491,0.513307,0.378378,0.133333\r
+zero_shot,prosst (4096),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.600063,0.418891,0.339041,0.233333\r
+zero_shot,prosst (4096),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.442083,0.308786,0.112782,0.000000\r
+zero_shot,prosst (4096),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.693824,0.500614,0.390351,0.173913\r
+zero_shot,prosst (4096),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.680124,0.494730,0.487879,0.151515\r
+zero_shot,prosst (4096),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.589163,0.410695,0.294118,0.090909\r
+zero_shot,prosst (4096),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.451007,0.312080,0.537190,0.135135\r
+zero_shot,prosst (4096),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.878032,0.686301,0.484581,0.043478\r
+zero_shot,prosst (4096),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.672192,0.487244,0.346535,0.090909\r
+zero_shot,prosst (4096),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.735249,0.528775,0.283951,0.000000\r
+zero_shot,prosst (4096),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.622470,0.446066,0.352381,0.090909\r
+zero_shot,prosst (4096),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.387790,0.261109,0.461538,0.017857\r
+zero_shot,prosst (4096),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.735372,0.542754,0.507788,0.181818\r
+zero_shot,prosst (4096),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.764044,0.565277,0.342466,0.133333\r
+zero_shot,prosst (4096),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.750935,0.556906,0.558442,0.166667\r
+zero_shot,prosst (4096),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.781169,0.580913,0.465625,0.062500\r
+zero_shot,prosst (4096),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.690459,0.503620,0.278846,0.272727\r
+zero_shot,prosst (4096),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.703484,0.502448,0.437500,0.307692\r
+zero_shot,prosst (4096),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.655620,0.475141,0.604317,0.285714\r
+zero_shot,prosst (4096),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.602376,0.431065,0.493450,0.000000\r
+zero_shot,prosst (4096),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.712686,0.509205,0.237179,0.000000\r
+zero_shot,prosst (4096),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.589527,0.405938,0.275758,0.121212\r
+zero_shot,prosst (4096),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.684465,0.501099,0.411392,0.125000\r
+zero_shot,prosst (4096),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.636752,0.451709,0.236220,0.076923\r
+zero_shot,prosst (4096),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.632846,0.451813,0.217822,0.000000\r
+zero_shot,prosst (4096),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.688105,0.493820,0.449799,0.080000\r
+zero_shot,prosst (4096),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.612295,0.428543,0.339623,0.062500\r
+zero_shot,prosst (4096),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.669519,0.483822,0.312500,0.142857\r
+zero_shot,prosst (4096),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.567415,0.406985,0.409836,0.210526\r
+zero_shot,prosst (4096),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.540339,0.384310,0.213740,0.071429\r
+zero_shot,prosst (4096),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.673291,0.493763,0.408451,0.000000\r
+zero_shot,prosst (4096),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.823046,0.613096,0.380711,0.050000\r
+zero_shot,prosst (4096),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.511651,0.360494,0.245902,0.076923\r
+zero_shot,prosst (4096),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.808246,0.596962,0.320755,0.045455\r
+zero_shot,prosst (4096),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.713958,0.500097,0.215190,0.000000\r
+zero_shot,prosst (4096),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.797685,0.590549,0.315068,0.133333\r
+zero_shot,prosst (4096),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.603023,0.434220,0.209302,0.076923\r
+zero_shot,prosst (4096),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.679089,0.487726,0.271739,0.000000\r
+zero_shot,prosst (4096),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.802233,0.608210,0.204082,0.066667\r
+zero_shot,prosst (4096),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.634207,0.454996,0.320388,0.090909\r
+zero_shot,prosst (4096),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.360122,0.244359,0.218045,0.142857\r
+zero_shot,prosst (4096),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.734894,0.533641,0.452632,0.105263\r
+zero_shot,prosst (512),ERBB2_HUMAN_Elazar_2016,random,0.606063,0.444736,0.272727,0.000000\r
+zero_shot,prosst (512),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.338042,0.230145,0.182836,0.009259\r
+zero_shot,prosst (512),AICDA_HUMAN_Gajula_2014_3cycles,random,0.284760,0.195166,0.238095,0.333333\r
+zero_shot,prosst (512),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.181611,0.123101,0.193548,0.000000\r
+zero_shot,prosst (512),CASP7_HUMAN_Roychowdhury_2020,random,0.381929,0.257923,0.142857,0.000000\r
+zero_shot,prosst (512),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.154933,0.104803,0.137778,0.043478\r
+zero_shot,prosst (512),OXDA_RHOTO_Vanella_2023_activity,random,0.170920,0.113674,0.107813,0.000000\r
+zero_shot,prosst (512),KKA2_KLEPN_Melnikov_2014,random,0.522351,0.357500,0.183468,0.020000\r
+zero_shot,prosst (512),BLAT_ECOLX_Stiffler_2015,random,0.685746,0.487891,0.330000,0.060000\r
+zero_shot,prosst (512),RASK_HUMAN_Weng_2022_abundance,random,0.390192,0.267574,0.181783,0.015326\r
+zero_shot,prosst (512),LYAM1_HUMAN_Elazar_2016,random,0.494669,0.342917,0.222222,0.000000\r
+zero_shot,prosst (512),NPC1_HUMAN_Erwood_2022_RPE1,random,0.765313,0.561700,0.285714,0.000000\r
+zero_shot,prosst (512),NUD15_HUMAN_Suiter_2020,random,0.609329,0.422425,0.217544,0.034483\r
+zero_shot,prosst (512),HXK4_HUMAN_Gersing_2022_activity,random,0.306823,0.205904,0.141190,0.000000\r
+zero_shot,prosst (512),F7YBW8_MESOW_Ding_2023,random,0.718786,0.514875,0.496847,0.087500\r
+zero_shot,prosst (512),RPC1_LAMBD_Li_2019_low-expression,random,0.528154,0.358567,0.194444,0.000000\r
+zero_shot,prosst (512),AMIE_PSEAE_Wrenbeck_2017,random,0.373889,0.257356,0.130016,0.015873\r
+zero_shot,prosst (512),S22A1_HUMAN_Yee_2023_abundance,random,0.465730,0.320907,0.183486,0.030303\r
+zero_shot,prosst (512),GLPA_HUMAN_Elazar_2016,random,0.550156,0.382402,0.440000,0.000000\r
+zero_shot,prosst (512),BLAT_ECOLX_Jacquier_2013,random,0.655011,0.473002,0.151515,0.000000\r
+zero_shot,prosst (512),DYR_ECOLI_Nguyen_2023,random,0.335015,0.200131,0.143836,0.000000\r
+zero_shot,prosst (512),RPC1_LAMBD_Li_2019_high-expression,random,0.462152,0.314969,0.138889,0.000000\r
+zero_shot,prosst (512),TPK1_HUMAN_Weile_2017,random,0.249050,0.167605,0.178683,0.031250\r
+zero_shot,prosst (512),CAR11_HUMAN_Meitlis_2020_lof,random,0.409671,0.278869,0.145833,0.000000\r
+zero_shot,prosst (512),MK01_HUMAN_Brenan_2016,random,0.176427,0.119390,0.101322,0.000000\r
+zero_shot,prosst (512),A0A247D711_LISMN_Stadelmann_2021,random,0.435094,0.300810,0.150602,0.000000\r
+zero_shot,prosst (512),CALM1_HUMAN_Weile_2017,random,0.224825,0.150575,0.104396,0.000000\r
+zero_shot,prosst (512),CAPSD_AAV2S_Sinai_2021,random,0.368337,0.252537,0.138672,0.014151\r
+zero_shot,prosst (512),CAR11_HUMAN_Meitlis_2020_gof,random,0.293257,0.197096,0.138655,0.000000\r
+zero_shot,prosst (512),KCNE1_HUMAN_Muhammad_2023_function,random,0.280161,0.193405,0.159483,0.041667\r
+zero_shot,prosst (512),F7YBW8_MESOW_Aakre_2015,random,0.443880,0.298352,0.644178,0.358696\r
+zero_shot,prosst (512),HSP82_YEAST_Flynn_2019,random,0.229872,0.154197,0.117293,0.015038\r
+zero_shot,prosst (512),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.285735,0.199693,0.133333,0.000000\r
+zero_shot,prosst (512),SC6A4_HUMAN_Young_2021,random,0.356158,0.239835,0.129534,0.008621\r
+zero_shot,prosst (512),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.527561,0.361403,0.186813,0.000000\r
+zero_shot,prosst (512),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.150725,0.099657,0.113343,0.014286\r
+zero_shot,prosst (512),LGK_LIPST_Klesmith_2015,random,0.336377,0.227035,0.166033,0.012658\r
+zero_shot,prosst (512),D7PM05_CLYGR_Somermeyer_2022,random,0.594435,0.427051,0.267537,0.012195\r
+zero_shot,prosst (512),SHOC2_HUMAN_Kwon_2022,random,0.322101,0.217219,0.129444,0.009091\r
+zero_shot,prosst (512),SUMO1_HUMAN_Weile_2017,random,0.540069,0.367732,0.211765,0.000000\r
+zero_shot,prosst (512),AACC1_PSEAI_Dandage_2018,random,0.427038,0.289307,0.254144,0.105263\r
+zero_shot,prosst (512),CBS_HUMAN_Sun_2020,random,0.191196,0.131323,0.131579,0.000000\r
+zero_shot,prosst (512),HSP82_YEAST_Mishra_2016,random,0.258946,0.173504,0.090069,0.000000\r
+zero_shot,prosst (512),A4_HUMAN_Seuma_2022,random,0.415665,0.281141,0.093117,0.000000\r
+zero_shot,prosst (512),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.343240,0.243439,0.470588,0.000000\r
+zero_shot,prosst (512),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.422788,0.288927,0.137885,0.026667\r
+zero_shot,prosst (512),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.442370,0.301124,0.137885,0.026667\r
+zero_shot,prosst (512),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.619398,0.435352,0.256534,0.028112\r
+zero_shot,prosst (512),OPSD_HUMAN_Wan_2019,random,0.541151,0.370436,0.117647,0.000000\r
+zero_shot,prosst (512),PTEN_HUMAN_Mighell_2018,random,0.442566,0.305021,0.151515,0.027397\r
+zero_shot,prosst (512),CASP3_HUMAN_Roychowdhury_2020,random,0.372356,0.252147,0.152866,0.000000\r
+zero_shot,prosst (512),ADRB2_HUMAN_Jones_2020,random,0.410509,0.277372,0.126923,0.025641\r
+zero_shot,prosst (512),SPIKE_SARS2_Starr_2020_binding,random,0.433312,0.306433,0.204724,0.000000\r
+zero_shot,prosst (512),SRC_HUMAN_Nguyen_2022,random,0.509177,0.348429,0.172107,0.000000\r
+zero_shot,prosst (512),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.441300,0.302896,0.099063,0.000000\r
+zero_shot,prosst (512),Q59976_STRSQ_Romero_2015,random,0.373572,0.255315,0.166667,0.000000\r
+zero_shot,prosst (512),RL40A_YEAST_Roscoe_2014,random,0.624586,0.429675,0.086957,0.000000\r
+zero_shot,prosst (512),SPIKE_SARS2_Starr_2020_expression,random,0.476778,0.340783,0.236842,0.000000\r
+zero_shot,prosst (512),CAS9_STRP1_Spencer_2017_positive,random,0.132767,0.089025,0.125616,0.024390\r
+zero_shot,prosst (512),MET_HUMAN_Estevam_2023,random,0.490545,0.326651,0.140741,0.018519\r
+zero_shot,prosst (512),CP2C9_HUMAN_Amorosi_2021_activity,random,0.521973,0.362138,0.219512,0.016129\r
+zero_shot,prosst (512),CCDB_ECOLI_Adkar_2012,random,0.632436,0.431354,0.127119,0.000000\r
+zero_shot,prosst (512),DYR_ECOLI_Thompson_2019,random,0.359201,0.248531,0.189873,0.083333\r
+zero_shot,prosst (512),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.272349,0.184216,0.147399,0.014286\r
+zero_shot,prosst (512),UBC9_HUMAN_Weile_2017,random,0.413175,0.285439,0.221790,0.000000\r
+zero_shot,prosst (512),PPM1D_HUMAN_Miller_2022,random,0.249748,0.171758,0.111534,0.000000\r
+zero_shot,prosst (512),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.478396,0.326955,0.187500,0.000000\r
+zero_shot,prosst (512),BLAT_ECOLX_Deng_2012,random,0.506259,0.336025,0.298000,0.120000\r
+zero_shot,prosst (512),VKOR1_HUMAN_Chiasson_2020_activity,random,0.341182,0.228406,0.100000,0.000000\r
+zero_shot,prosst (512),PRKN_HUMAN_Clausen_2023,random,0.482260,0.340307,0.212329,0.000000\r
+zero_shot,prosst (512),RASH_HUMAN_Bandaru_2017,random,0.551643,0.384635,0.187898,0.031250\r
+zero_shot,prosst (512),DLG4_HUMAN_Faure_2021,random,0.667110,0.472804,0.310888,0.028571\r
+zero_shot,prosst (512),HEM3_HUMAN_Loggerenberg_2023,random,0.300886,0.209509,0.126538,0.017544\r
+zero_shot,prosst (512),TADBP_HUMAN_Bolognesi_2019,random,0.567156,0.405432,0.491667,0.250000\r
+zero_shot,prosst (512),MTH3_HAEAE_RockahShmuel_2015,random,0.429956,0.303126,0.235955,0.111111\r
+zero_shot,prosst (512),PTEN_HUMAN_Matreyek_2021,random,0.470523,0.326349,0.147348,0.058824\r
+zero_shot,prosst (512),CCDB_ECOLI_Tripathi_2016,random,0.497378,0.413116,0.167665,0.000000\r
+zero_shot,prosst (512),ESTA_BACSU_Nutschel_2020,random,0.398571,0.276150,0.266055,0.136364\r
+zero_shot,prosst (512),PAI1_HUMAN_Huttinger_2021,random,0.307088,0.207667,0.170093,0.074074\r
+zero_shot,prosst (512),UBE4B_MOUSE_Starita_2013,random,0.454208,0.317461,0.155556,0.000000\r
+zero_shot,prosst (512),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.333541,0.222899,0.178723,0.083333\r
+zero_shot,prosst (512),HIS7_YEAST_Pokusaeva_2019,random,0.415308,0.308706,0.165780,0.017533\r
+zero_shot,prosst (512),PPARG_HUMAN_Majithia_2016,random,0.337634,0.218580,0.104384,0.000000\r
+zero_shot,prosst (512),OXDA_RHOTO_Vanella_2023_expression,random,0.359085,0.244044,0.137371,0.014706\r
+zero_shot,prosst (512),P53_HUMAN_Kotler_2018,random,0.645857,0.449292,0.247619,0.090909\r
+zero_shot,prosst (512),R1AB_SARS2_Flynn_2022,random,0.310355,0.211280,0.094241,0.000000\r
+zero_shot,prosst (512),ACE2_HUMAN_Chan_2020,random,0.270035,0.181035,0.076233,0.000000\r
+zero_shot,prosst (512),BLAT_ECOLX_Firnberg_2014,random,0.702731,0.508024,0.382046,0.041667\r
+zero_shot,prosst (512),P84126_THETH_Chan_2017,random,0.679397,0.483186,0.434211,0.312500\r
+zero_shot,prosst (512),Q6WV12_9MAXI_Somermeyer_2022,random,0.451540,0.309066,0.151862,0.019048\r
+zero_shot,prosst (512),SERC_HUMAN_Xie_2023,random,0.304915,0.206365,0.114583,0.050000\r
+zero_shot,prosst (512),NCAP_I34A1_Doud_2015,random,0.241801,0.162973,0.163675,0.010526\r
+zero_shot,prosst (512),TRPC_SACS2_Chan_2017,random,0.630662,0.442953,0.375000,0.187500\r
+zero_shot,prosst (512),PABP_YEAST_Melamed_2013,random,0.669513,0.485666,0.216653,0.015873\r
+zero_shot,prosst (512),GFP_AEQVI_Sarkisyan_2016,random,0.671254,0.465468,0.238399,0.023166\r
+zero_shot,prosst (512),CCR5_HUMAN_Gill_2023,random,0.315803,0.203784,0.151466,0.016129\r
+zero_shot,prosst (512),GDIA_HUMAN_Silverstein_2021,random,0.322947,0.222693,0.163793,0.083333\r
+zero_shot,prosst (512),RL40A_YEAST_Mavor_2016,random,0.601826,0.423395,0.206349,0.000000\r
+zero_shot,prosst (512),OTC_HUMAN_Lo_2023,random,0.485254,0.342241,0.286624,0.000000\r
+zero_shot,prosst (512),TAT_HV1BR_Fernandes_2016,random,0.454401,0.311959,0.120253,0.000000\r
+zero_shot,prosst (512),IF1_ECOLI_Kelsic_2016,random,0.558948,0.374057,0.248175,0.000000\r
+zero_shot,prosst (512),RNC_ECOLI_Weeks_2023,random,0.304041,0.206991,0.126168,0.023256\r
+zero_shot,prosst (512),HMDH_HUMAN_Jiang_2019,random,0.160970,0.107272,0.112100,0.017751\r
+zero_shot,prosst (512),KCNH2_HUMAN_Kozek_2020,random,0.710286,0.501709,0.100000,0.000000\r
+zero_shot,prosst (512),A4GRB6_PSEAI_Chen_2020,random,0.617125,0.433850,0.211577,0.019608\r
+zero_shot,prosst (512),BRCA1_HUMAN_Findlay_2018,random,0.422775,0.289652,0.130435,0.000000\r
+zero_shot,prosst (512),Q53Z42_HUMAN_McShan_2019_expression,random,0.463531,0.322281,0.286567,0.029412\r
+zero_shot,prosst (512),GCN4_YEAST_Staller_2018,random,0.232865,0.153757,0.212121,0.000000\r
+zero_shot,prosst (512),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,prosst (512),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,prosst (512),DLG4_RAT_McLaughlin_2012,random,0.520626,0.365361,0.075949,0.000000\r
+zero_shot,prosst (512),GRB2_HUMAN_Faure_2021,random,0.680154,0.479281,0.360739,0.044164\r
+zero_shot,prosst (512),MLAC_ECOLI_MacRae_2023,random,0.298100,0.201593,0.124688,0.024390\r
+zero_shot,prosst (512),SRC_HUMAN_Ahler_2019,random,0.609267,0.427203,0.221893,0.000000\r
+zero_shot,prosst (512),YAP1_HUMAN_Araya_2012,random,0.576644,0.402896,0.323413,0.079208\r
+zero_shot,prosst (512),TPMT_HUMAN_Matreyek_2018,random,0.473846,0.328928,0.186301,0.000000\r
+zero_shot,prosst (512),MSH2_HUMAN_Jia_2020,random,0.342067,0.184840,0.127761,0.017857\r
+zero_shot,prosst (512),SPG1_STRSG_Olson_2014,random,0.754697,0.584158,0.381679,0.063315\r
+zero_shot,prosst (512),HXK4_HUMAN_Gersing_2023_abundance,random,0.312889,0.212405,0.132143,0.011905\r
+zero_shot,prosst (512),NRAM_I33A0_Jiang_2016,random,0.580089,0.420875,0.166667,0.000000\r
+zero_shot,prosst (512),C6KNH7_9INFA_Lee_2018,random,0.328293,0.223489,0.197955,0.055556\r
+zero_shot,prosst (512),GAL4_YEAST_Kitzman_2015,random,0.485203,0.324153,0.175000,0.000000\r
+zero_shot,prosst (512),RL40A_YEAST_Roscoe_2013,random,0.661115,0.468937,0.250000,0.083333\r
+zero_shot,prosst (512),I6TAH8_I68A0_Doud_2015,random,0.229184,0.153453,0.189018,0.042105\r
+zero_shot,prosst (512),S22A1_HUMAN_Yee_2023_activity,random,0.389094,0.263487,0.140594,0.009901\r
+zero_shot,prosst (512),MTHR_HUMAN_Weile_2021,random,0.300723,0.184525,0.111468,0.000000\r
+zero_shot,prosst (512),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.527365,0.365760,0.202512,0.000000\r
+zero_shot,prosst (512),TRPC_THEMA_Chan_2017,random,0.529770,0.365982,0.348684,0.062500\r
+zero_shot,prosst (512),REV_HV1H2_Fernandes_2016,random,0.380045,0.257947,0.106977,0.000000\r
+zero_shot,prosst (512),SCN5A_HUMAN_Glazer_2019,random,0.347877,0.233242,0.217391,0.333333\r
+zero_shot,prosst (512),ENVZ_ECOLI_Ghose_2023,random,0.202459,0.134915,0.088496,0.000000\r
+zero_shot,prosst (512),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.497341,0.345835,0.200000,0.074074\r
+zero_shot,prosst (512),KCNE1_HUMAN_Muhammad_2023_expression,random,0.201709,0.139782,0.072650,0.000000\r
+zero_shot,prosst (512),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.211687,0.132844,0.172414,0.000000\r
+zero_shot,prosst (512),SYUA_HUMAN_Newberry_2020,random,0.229491,0.149024,0.024000,0.000000\r
+zero_shot,prosst (512),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.421326,0.282063,0.223881,0.058824\r
+zero_shot,prosst (512),Q8WTC7_9CNID_Somermeyer_2022,random,0.370377,0.253577,0.174575,0.035714\r
+zero_shot,prosst (512),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,prosst (512),A0A192B1T2_9HIV1_Haddox_2018,random,0.364555,0.247142,0.171701,0.015873\r
+zero_shot,prosst (512),A4D664_9INFA_Soh_2019,random,0.184122,0.123396,0.116424,0.013793\r
+zero_shot,prosst (512),ANCSZ_Hobbs_2022,random,0.576156,0.402341,0.171306,0.042553\r
+zero_shot,prosst (512),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,prosst (512),ENV_HV1B9_DuenasDecamp_2016,random,0.517672,0.334441,0.210526,0.000000\r
+zero_shot,prosst (512),ENV_HV1BR_Haddox_2016,random,0.227166,0.152536,0.125194,0.000000\r
+zero_shot,prosst (512),PA_I34A1_Wu_2015,random,0.229512,0.154551,0.137363,0.000000\r
+zero_shot,prosst (512),POLG_CXB3N_Mattenberger_2021,random,0.066199,0.046351,0.089059,0.006329\r
+zero_shot,prosst (512),POLG_DEN26_Suphatrakul_2023,random,0.171833,0.115938,0.131953,0.000000\r
+zero_shot,prosst (512),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,prosst (512),Q2N0S5_9HIV1_Haddox_2018,random,0.388098,0.264789,0.172820,0.007812\r
+zero_shot,prosst (512),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,prosst (512),Q837P5_ENTFA_Meier_2023,random,0.484797,0.334015,0.093333,0.000000\r
+zero_shot,prosst (512),RDRP_I33A0_Li_2023,random,0.160644,0.107245,0.128226,0.000000\r
+zero_shot,prosst (512),TPOR_HUMAN_Bridgford_2020,random,0.525838,0.364226,0.403509,0.500000\r
+zero_shot,prosst (512),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.769848,0.560269,0.397059,0.047619\r
+zero_shot,prosst (512),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.366010,0.250470,0.254386,0.000000\r
+zero_shot,prosst (512),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.639928,0.459770,0.283333,0.166667\r
+zero_shot,prosst (512),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.632288,0.454527,0.301370,0.000000\r
+zero_shot,prosst (512),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.806259,0.608921,0.396887,0.269231\r
+zero_shot,prosst (512),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.493275,0.334340,0.164430,0.000000\r
+zero_shot,prosst (512),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.648137,0.476247,0.425373,0.071429\r
+zero_shot,prosst (512),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.527229,0.368265,0.185484,0.076923\r
+zero_shot,prosst (512),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.549393,0.380185,0.232804,0.000000\r
+zero_shot,prosst (512),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.788472,0.573796,0.275862,0.047619\r
+zero_shot,prosst (512),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.627157,0.447336,0.364103,0.050000\r
+zero_shot,prosst (512),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.585416,0.414164,0.075472,0.000000\r
+zero_shot,prosst (512),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.566197,0.392072,0.329897,0.300000\r
+zero_shot,prosst (512),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.802044,0.606190,0.612840,0.173077\r
+zero_shot,prosst (512),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.716054,0.510008,0.333333,0.125000\r
+zero_shot,prosst (512),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.813385,0.611559,0.405594,0.000000\r
+zero_shot,prosst (512),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.688189,0.492033,0.266187,0.000000\r
+zero_shot,prosst (512),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.641195,0.452460,0.184932,0.066667\r
+zero_shot,prosst (512),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.547348,0.379957,0.285024,0.238095\r
+zero_shot,prosst (512),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.845365,0.643074,0.222222,0.095238\r
+zero_shot,prosst (512),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.647681,0.454041,0.358108,0.066667\r
+zero_shot,prosst (512),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.532980,0.363370,0.311644,0.100000\r
+zero_shot,prosst (512),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.464756,0.323393,0.127820,0.000000\r
+zero_shot,prosst (512),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.624870,0.440284,0.372807,0.086957\r
+zero_shot,prosst (512),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.726427,0.537613,0.518182,0.121212\r
+zero_shot,prosst (512),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.673056,0.486509,0.401961,0.090909\r
+zero_shot,prosst (512),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.426746,0.291889,0.515152,0.162162\r
+zero_shot,prosst (512),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.859911,0.661688,0.427313,0.130435\r
+zero_shot,prosst (512),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.643501,0.464940,0.198020,0.000000\r
+zero_shot,prosst (512),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.710471,0.507081,0.345679,0.111111\r
+zero_shot,prosst (512),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.614308,0.440419,0.238095,0.090909\r
+zero_shot,prosst (512),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.342565,0.231753,0.373882,0.107143\r
+zero_shot,prosst (512),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.574946,0.396040,0.395639,0.090909\r
+zero_shot,prosst (512),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.730729,0.532314,0.321918,0.133333\r
+zero_shot,prosst (512),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.743064,0.549398,0.580087,0.083333\r
+zero_shot,prosst (512),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.748392,0.548526,0.431250,0.031250\r
+zero_shot,prosst (512),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.697961,0.517058,0.365385,0.090909\r
+zero_shot,prosst (512),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.642965,0.449247,0.312500,0.153846\r
+zero_shot,prosst (512),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.690590,0.503583,0.571942,0.214286\r
+zero_shot,prosst (512),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.631620,0.443851,0.406114,0.043478\r
+zero_shot,prosst (512),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.679371,0.486632,0.230769,0.000000\r
+zero_shot,prosst (512),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.573084,0.392861,0.251515,0.060606\r
+zero_shot,prosst (512),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.536135,0.376378,0.341772,0.187500\r
+zero_shot,prosst (512),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.611939,0.431689,0.212598,0.000000\r
+zero_shot,prosst (512),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.652319,0.472160,0.148515,0.000000\r
+zero_shot,prosst (512),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.689331,0.493183,0.425703,0.080000\r
+zero_shot,prosst (512),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.549003,0.374632,0.264151,0.000000\r
+zero_shot,prosst (512),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.593864,0.410010,0.203125,0.000000\r
+zero_shot,prosst (512),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.612979,0.431132,0.349727,0.263158\r
+zero_shot,prosst (512),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.534183,0.376324,0.305344,0.071429\r
+zero_shot,prosst (512),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.610554,0.429020,0.338028,0.000000\r
+zero_shot,prosst (512),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.770676,0.560488,0.335025,0.100000\r
+zero_shot,prosst (512),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.480568,0.333445,0.237705,0.000000\r
+zero_shot,prosst (512),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.772089,0.556530,0.231132,0.136364\r
+zero_shot,prosst (512),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.638671,0.437388,0.164557,0.000000\r
+zero_shot,prosst (512),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.768765,0.557273,0.212329,0.000000\r
+zero_shot,prosst (512),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.637419,0.461668,0.232558,0.076923\r
+zero_shot,prosst (512),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.690385,0.493611,0.260870,0.200000\r
+zero_shot,prosst (512),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.807742,0.619008,0.306122,0.000000\r
+zero_shot,prosst (512),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.611080,0.434455,0.310680,0.090909\r
+zero_shot,prosst (512),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.339279,0.232038,0.300752,0.285714\r
+zero_shot,prosst (512),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.484984,0.329569,0.152632,0.000000\r
+zero_shot,rsalor,ERBB2_HUMAN_Elazar_2016,random,0.373163,0.258407,0.151515,0.000000\r
+zero_shot,rsalor,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.544903,0.380531,0.281716,0.092593\r
+zero_shot,rsalor,AICDA_HUMAN_Gajula_2014_3cycles,random,0.397804,0.272242,0.238095,0.000000\r
+zero_shot,rsalor,A0A1I9GEU1_NEIME_Kennouche_2019,random,-0.031200,-0.022086,0.086022,0.000000\r
+zero_shot,rsalor,CASP7_HUMAN_Roychowdhury_2020,random,0.614921,0.427460,0.250000,0.000000\r
+zero_shot,rsalor,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.222411,0.148906,0.137778,0.000000\r
+zero_shot,rsalor,OXDA_RHOTO_Vanella_2023_activity,random,0.380427,0.258798,0.165625,0.000000\r
+zero_shot,rsalor,KKA2_KLEPN_Melnikov_2014,random,0.606854,0.422735,0.185484,0.000000\r
+zero_shot,rsalor,BLAT_ECOLX_Stiffler_2015,random,0.711817,0.519202,0.278000,0.040000\r
+zero_shot,rsalor,RASK_HUMAN_Weng_2022_abundance,random,0.317842,0.216146,0.167948,0.045977\r
+zero_shot,rsalor,LYAM1_HUMAN_Elazar_2016,random,0.301842,0.198445,0.138889,0.000000\r
+zero_shot,rsalor,NPC1_HUMAN_Erwood_2022_RPE1,random,0.745344,0.552483,0.285714,0.000000\r
+zero_shot,rsalor,NUD15_HUMAN_Suiter_2020,random,0.600703,0.418625,0.249123,0.000000\r
+zero_shot,rsalor,HXK4_HUMAN_Gersing_2022_activity,random,0.509440,0.347293,0.165694,0.081395\r
+zero_shot,rsalor,F7YBW8_MESOW_Ding_2023,random,0.536168,0.367986,0.264817,0.012500\r
+zero_shot,rsalor,RPC1_LAMBD_Li_2019_low-expression,random,0.437739,0.298342,0.222222,0.000000\r
+zero_shot,rsalor,AMIE_PSEAE_Wrenbeck_2017,random,0.560926,0.408417,0.133226,0.031746\r
+zero_shot,rsalor,S22A1_HUMAN_Yee_2023_abundance,random,0.581313,0.402194,0.288481,0.050505\r
+zero_shot,rsalor,GLPA_HUMAN_Elazar_2016,random,0.337228,0.205923,0.320000,0.000000\r
+zero_shot,rsalor,BLAT_ECOLX_Jacquier_2013,random,0.659079,0.485146,0.232323,0.000000\r
+zero_shot,rsalor,DYR_ECOLI_Nguyen_2023,random,0.527021,0.347912,0.195205,0.000000\r
+zero_shot,rsalor,RPC1_LAMBD_Li_2019_high-expression,random,0.456120,0.306874,0.166667,0.000000\r
+zero_shot,rsalor,TPK1_HUMAN_Weile_2017,random,0.232154,0.156066,0.119122,0.000000\r
+zero_shot,rsalor,CAR11_HUMAN_Meitlis_2020_lof,random,0.506811,0.355500,0.083333,0.000000\r
+zero_shot,rsalor,MK01_HUMAN_Brenan_2016,random,0.210377,0.141086,0.069016,0.000000\r
+zero_shot,rsalor,A0A247D711_LISMN_Stadelmann_2021,random,0.408753,0.335323,0.174699,0.058824\r
+zero_shot,rsalor,CALM1_HUMAN_Weile_2017,random,0.170015,0.113276,0.071429,0.000000\r
+zero_shot,rsalor,CAPSD_AAV2S_Sinai_2021,random,0.549812,0.380540,0.285849,0.037736\r
+zero_shot,rsalor,CAR11_HUMAN_Meitlis_2020_gof,random,0.356919,0.247323,0.063025,0.000000\r
+zero_shot,rsalor,KCNE1_HUMAN_Muhammad_2023_function,random,0.434390,0.317926,0.172414,0.000000\r
+zero_shot,rsalor,F7YBW8_MESOW_Aakre_2015,random,0.283016,0.187068,0.335147,0.173913\r
+zero_shot,rsalor,HSP82_YEAST_Flynn_2019,random,0.357366,0.241878,0.118797,0.007519\r
+zero_shot,rsalor,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.379180,0.269990,0.200000,0.000000\r
+zero_shot,rsalor,SC6A4_HUMAN_Young_2021,random,0.518431,0.354251,0.175302,0.017241\r
+zero_shot,rsalor,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.428198,0.281862,0.107143,0.000000\r
+zero_shot,rsalor,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.329636,0.220737,0.164993,0.028571\r
+zero_shot,rsalor,LGK_LIPST_Klesmith_2015,random,0.494014,0.324241,0.282636,0.012658\r
+zero_shot,rsalor,D7PM05_CLYGR_Somermeyer_2022,random,0.669537,0.486775,0.345165,0.044715\r
+zero_shot,rsalor,SHOC2_HUMAN_Kwon_2022,random,0.333249,0.223823,0.133090,0.018182\r
+zero_shot,rsalor,SUMO1_HUMAN_Weile_2017,random,0.529734,0.364312,0.164706,0.000000\r
+zero_shot,rsalor,AACC1_PSEAI_Dandage_2018,random,0.485246,0.333350,0.204420,0.052632\r
+zero_shot,rsalor,CBS_HUMAN_Sun_2020,random,0.347393,0.239754,0.166205,0.013699\r
+zero_shot,rsalor,HSP82_YEAST_Mishra_2016,random,0.438676,0.300225,0.152425,0.022727\r
+zero_shot,rsalor,A4_HUMAN_Seuma_2022,random,0.365815,0.250268,0.074899,0.000000\r
+zero_shot,rsalor,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.594819,0.446282,0.352941,0.000000\r
+zero_shot,rsalor,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.423296,0.304579,0.111111,0.000000\r
+zero_shot,rsalor,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.447849,0.320479,0.111111,0.000000\r
+zero_shot,rsalor,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.533224,0.370421,0.238440,0.044177\r
+zero_shot,rsalor,OPSD_HUMAN_Wan_2019,random,0.512704,0.353672,0.352941,0.000000\r
+zero_shot,rsalor,PTEN_HUMAN_Mighell_2018,random,0.530898,0.373269,0.185950,0.068493\r
+zero_shot,rsalor,CASP3_HUMAN_Roychowdhury_2020,random,0.582447,0.402346,0.165605,0.000000\r
+zero_shot,rsalor,ADRB2_HUMAN_Jones_2020,random,0.505712,0.348493,0.169231,0.012821\r
+zero_shot,rsalor,SPIKE_SARS2_Starr_2020_binding,random,0.344426,0.283598,0.217848,0.025641\r
+zero_shot,rsalor,SRC_HUMAN_Nguyen_2022,random,0.413647,0.275851,0.097923,0.000000\r
+zero_shot,rsalor,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.532439,0.386921,0.081660,0.000000\r
+zero_shot,rsalor,Q59976_STRSQ_Romero_2015,random,0.622891,0.435627,0.180000,0.033333\r
+zero_shot,rsalor,RL40A_YEAST_Roscoe_2014,random,0.362415,0.246215,0.115942,0.000000\r
+zero_shot,rsalor,SPIKE_SARS2_Starr_2020_expression,random,0.463818,0.348309,0.234211,0.078947\r
+zero_shot,rsalor,CAS9_STRP1_Spencer_2017_positive,random,0.182455,0.126429,0.118227,0.000000\r
+zero_shot,rsalor,MET_HUMAN_Estevam_2023,random,0.517305,0.347812,0.162963,0.000000\r
+zero_shot,rsalor,CP2C9_HUMAN_Amorosi_2021_activity,random,0.664396,0.476364,0.380488,0.064516\r
+zero_shot,rsalor,CCDB_ECOLI_Adkar_2012,random,0.470160,0.360740,0.084746,0.000000\r
+zero_shot,rsalor,DYR_ECOLI_Thompson_2019,random,0.419671,0.287543,0.126582,0.000000\r
+zero_shot,rsalor,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.366506,0.252517,0.130058,0.000000\r
+zero_shot,rsalor,UBC9_HUMAN_Weile_2017,random,0.442646,0.302207,0.167315,0.115385\r
+zero_shot,rsalor,PPM1D_HUMAN_Miller_2022,random,0.602135,0.423809,0.178707,0.000000\r
+zero_shot,rsalor,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.682956,0.478332,0.453125,0.142857\r
+zero_shot,rsalor,BLAT_ECOLX_Deng_2012,random,0.487332,0.328737,0.292000,0.040000\r
+zero_shot,rsalor,VKOR1_HUMAN_Chiasson_2020_activity,random,0.394699,0.280726,0.157143,0.000000\r
+zero_shot,rsalor,PRKN_HUMAN_Clausen_2023,random,0.655377,0.489297,0.212329,0.056818\r
+zero_shot,rsalor,RASH_HUMAN_Bandaru_2017,random,0.445423,0.304838,0.136943,0.000000\r
+zero_shot,rsalor,DLG4_HUMAN_Faure_2021,random,0.665779,0.467916,0.313754,0.085714\r
+zero_shot,rsalor,HEM3_HUMAN_Loggerenberg_2023,random,0.428339,0.303009,0.161687,0.000000\r
+zero_shot,rsalor,TADBP_HUMAN_Bolognesi_2019,random,0.134887,0.093486,0.058333,0.000000\r
+zero_shot,rsalor,MTH3_HAEAE_RockahShmuel_2015,random,0.578810,0.413773,0.275281,0.000000\r
+zero_shot,rsalor,PTEN_HUMAN_Matreyek_2021,random,0.473941,0.328414,0.178782,0.000000\r
+zero_shot,rsalor,CCDB_ECOLI_Tripathi_2016,random,0.379578,0.351856,0.131737,0.000000\r
+zero_shot,rsalor,ESTA_BACSU_Nutschel_2020,random,0.445314,0.308462,0.211009,0.136364\r
+zero_shot,rsalor,PAI1_HUMAN_Huttinger_2021,random,0.431494,0.294383,0.229907,0.074074\r
+zero_shot,rsalor,UBE4B_MOUSE_Starita_2013,random,0.402147,0.277496,0.122222,0.000000\r
+zero_shot,rsalor,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.464857,0.315432,0.217021,0.000000\r
+zero_shot,rsalor,HIS7_YEAST_Pokusaeva_2019,random,0.458231,0.331118,0.180272,0.005844\r
+zero_shot,rsalor,PPARG_HUMAN_Majithia_2016,random,0.681483,0.484601,0.206681,0.000000\r
+zero_shot,rsalor,OXDA_RHOTO_Vanella_2023_expression,random,0.292664,0.198851,0.121123,0.000000\r
+zero_shot,rsalor,P53_HUMAN_Kotler_2018,random,0.684282,0.482060,0.323810,0.181818\r
+zero_shot,rsalor,R1AB_SARS2_Flynn_2022,random,0.568565,0.447697,0.162304,0.017241\r
+zero_shot,rsalor,ACE2_HUMAN_Chan_2020,random,0.275160,0.188353,0.143498,0.000000\r
+zero_shot,rsalor,BLAT_ECOLX_Firnberg_2014,random,0.706369,0.516701,0.321503,0.000000\r
+zero_shot,rsalor,P84126_THETH_Chan_2017,random,0.474529,0.329641,0.296053,0.000000\r
+zero_shot,rsalor,Q6WV12_9MAXI_Somermeyer_2022,random,0.500837,0.345119,0.140720,0.006349\r
+zero_shot,rsalor,SERC_HUMAN_Xie_2023,random,0.499502,0.342048,0.140625,0.100000\r
+zero_shot,rsalor,NCAP_I34A1_Doud_2015,random,0.303007,0.204350,0.225977,0.052632\r
+zero_shot,rsalor,TRPC_SACS2_Chan_2017,random,0.567946,0.389965,0.453947,0.062500\r
+zero_shot,rsalor,PABP_YEAST_Melamed_2013,random,0.618703,0.440919,0.289844,0.044974\r
+zero_shot,rsalor,GFP_AEQVI_Sarkisyan_2016,random,0.726908,0.512035,0.299884,0.030888\r
+zero_shot,rsalor,CCR5_HUMAN_Gill_2023,random,0.339837,0.227884,0.157980,0.016129\r
+zero_shot,rsalor,GDIA_HUMAN_Silverstein_2021,random,0.426748,0.295683,0.120690,0.000000\r
+zero_shot,rsalor,RL40A_YEAST_Mavor_2016,random,0.217200,0.145207,0.103175,0.000000\r
+zero_shot,rsalor,OTC_HUMAN_Lo_2023,random,0.554968,0.398656,0.324841,0.000000\r
+zero_shot,rsalor,TAT_HV1BR_Fernandes_2016,random,0.403605,0.289245,0.139241,0.000000\r
+zero_shot,rsalor,IF1_ECOLI_Kelsic_2016,random,0.427511,0.295912,0.175182,0.000000\r
+zero_shot,rsalor,RNC_ECOLI_Weeks_2023,random,0.544721,0.378232,0.149533,0.023256\r
+zero_shot,rsalor,HMDH_HUMAN_Jiang_2019,random,0.455113,0.318900,0.132266,0.017751\r
+zero_shot,rsalor,KCNH2_HUMAN_Kozek_2020,random,0.301270,0.197479,0.100000,0.000000\r
+zero_shot,rsalor,A4GRB6_PSEAI_Chen_2020,random,0.717101,0.524963,0.241517,0.156863\r
+zero_shot,rsalor,BRCA1_HUMAN_Findlay_2018,random,0.486604,0.337575,0.206522,0.052632\r
+zero_shot,rsalor,Q53Z42_HUMAN_McShan_2019_expression,random,0.605840,0.425652,0.265672,0.147059\r
+zero_shot,rsalor,GCN4_YEAST_Staller_2018,random,0.222438,0.146235,0.204545,0.000000\r
+zero_shot,rsalor,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,rsalor,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,rsalor,DLG4_RAT_McLaughlin_2012,random,0.527681,0.362263,0.202532,0.000000\r
+zero_shot,rsalor,GRB2_HUMAN_Faure_2021,random,0.619306,0.432465,0.382673,0.110410\r
+zero_shot,rsalor,MLAC_ECOLI_MacRae_2023,random,0.283535,0.203669,0.127182,0.000000\r
+zero_shot,rsalor,SRC_HUMAN_Ahler_2019,random,0.513914,0.347316,0.115385,0.000000\r
+zero_shot,rsalor,YAP1_HUMAN_Araya_2012,random,0.544299,0.376852,0.260913,0.000000\r
+zero_shot,rsalor,TPMT_HUMAN_Matreyek_2018,random,0.544096,0.388396,0.194521,0.000000\r
+zero_shot,rsalor,MSH2_HUMAN_Jia_2020,random,0.434273,0.263732,0.138507,0.035714\r
+zero_shot,rsalor,SPG1_STRSG_Olson_2014,random,0.317827,0.228007,0.205244,0.007449\r
+zero_shot,rsalor,HXK4_HUMAN_Gersing_2023_abundance,random,0.354211,0.240867,0.167857,0.023810\r
+zero_shot,rsalor,NRAM_I33A0_Jiang_2016,random,0.568543,0.382747,0.366667,0.000000\r
+zero_shot,rsalor,C6KNH7_9INFA_Lee_2018,random,0.521972,0.365979,0.261152,0.018519\r
+zero_shot,rsalor,GAL4_YEAST_Kitzman_2015,random,0.374021,0.254432,0.266667,0.000000\r
+zero_shot,rsalor,RL40A_YEAST_Roscoe_2013,random,0.244681,0.164782,0.141667,0.000000\r
+zero_shot,rsalor,I6TAH8_I68A0_Doud_2015,random,0.286958,0.190280,0.206969,0.042105\r
+zero_shot,rsalor,S22A1_HUMAN_Yee_2023_activity,random,0.564852,0.395739,0.206931,0.009901\r
+zero_shot,rsalor,MTHR_HUMAN_Weile_2021,random,0.310117,0.189648,0.121893,0.016000\r
+zero_shot,rsalor,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.620245,0.439186,0.279435,0.015625\r
+zero_shot,rsalor,TRPC_THEMA_Chan_2017,random,0.364862,0.238905,0.315789,0.062500\r
+zero_shot,rsalor,REV_HV1H2_Fernandes_2016,random,0.304423,0.213967,0.116279,0.045455\r
+zero_shot,rsalor,SCN5A_HUMAN_Glazer_2019,random,0.199007,0.134082,0.086957,0.333333\r
+zero_shot,rsalor,ENVZ_ECOLI_Ghose_2023,random,0.135067,0.089694,0.150442,0.000000\r
+zero_shot,rsalor,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.429484,0.286016,0.218519,0.000000\r
+zero_shot,rsalor,KCNE1_HUMAN_Muhammad_2023_expression,random,0.101910,0.072021,0.085470,0.000000\r
+zero_shot,rsalor,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.248488,0.171032,0.140584,0.052632\r
+zero_shot,rsalor,SYUA_HUMAN_Newberry_2020,random,0.011178,0.006133,0.028000,0.000000\r
+zero_shot,rsalor,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.338204,0.222106,0.164179,0.058824\r
+zero_shot,rsalor,Q8WTC7_9CNID_Somermeyer_2022,random,0.437059,0.300584,0.201432,0.047619\r
+zero_shot,rsalor,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,rsalor,A0A192B1T2_9HIV1_Haddox_2018,random,0.539984,0.373226,0.286169,0.007937\r
+zero_shot,rsalor,A4D664_9INFA_Soh_2019,random,0.310474,0.214436,0.191268,0.006897\r
+zero_shot,rsalor,ANCSZ_Hobbs_2022,random,0.576342,0.406943,0.211991,0.021277\r
+zero_shot,rsalor,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,rsalor,ENV_HV1B9_DuenasDecamp_2016,random,0.332504,0.214983,0.289474,0.000000\r
+zero_shot,rsalor,ENV_HV1BR_Haddox_2016,random,0.290138,0.195973,0.174184,0.046512\r
+zero_shot,rsalor,PA_I34A1_Wu_2015,random,0.390146,0.261467,0.225275,0.000000\r
+zero_shot,rsalor,POLG_CXB3N_Mattenberger_2021,random,0.391287,0.260309,0.258270,0.012658\r
+zero_shot,rsalor,POLG_DEN26_Suphatrakul_2023,random,0.602069,0.417582,0.366272,0.071006\r
+zero_shot,rsalor,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,rsalor,Q2N0S5_9HIV1_Haddox_2018,random,0.560881,0.393287,0.259230,0.039062\r
+zero_shot,rsalor,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,rsalor,Q837P5_ENTFA_Meier_2023,random,0.246489,0.174636,0.160000,0.125000\r
+zero_shot,rsalor,RDRP_I33A0_Li_2023,random,0.326121,0.216646,0.258951,0.057851\r
+zero_shot,rsalor,TPOR_HUMAN_Bridgford_2020,random,0.259427,0.160343,0.210526,0.000000\r
+zero_shot,rsalor,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.830862,0.608906,0.313725,0.000000\r
+zero_shot,rsalor,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.333292,0.224720,0.096491,0.083333\r
+zero_shot,rsalor,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.557807,0.393887,0.216667,0.000000\r
+zero_shot,rsalor,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.423453,0.331236,0.109589,0.000000\r
+zero_shot,rsalor,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.725415,0.509485,0.536965,0.038462\r
+zero_shot,rsalor,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.453059,0.247992,0.406040,0.100000\r
+zero_shot,rsalor,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.381351,0.270895,0.126866,0.000000\r
+zero_shot,rsalor,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.558870,0.418624,0.185484,0.230769\r
+zero_shot,rsalor,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.530000,0.357763,0.201058,0.052632\r
+zero_shot,rsalor,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.511160,0.379388,0.152709,0.000000\r
+zero_shot,rsalor,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.464126,0.254184,0.215385,0.050000\r
+zero_shot,rsalor,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.790595,0.578450,0.349057,0.090909\r
+zero_shot,rsalor,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.560875,0.399553,0.432990,0.200000\r
+zero_shot,rsalor,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.619584,0.463682,0.686770,0.153846\r
+zero_shot,rsalor,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.702932,0.494221,0.377358,0.250000\r
+zero_shot,rsalor,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.667497,0.474683,0.279720,0.000000\r
+zero_shot,rsalor,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.576291,0.373853,0.215827,0.000000\r
+zero_shot,rsalor,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.561383,0.406641,0.191781,0.066667\r
+zero_shot,rsalor,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.469457,0.308095,0.246377,0.047619\r
+zero_shot,rsalor,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.738099,0.544340,0.256039,0.047619\r
+zero_shot,rsalor,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.615411,0.395157,0.290541,0.066667\r
+zero_shot,rsalor,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.584464,0.404743,0.407534,0.200000\r
+zero_shot,rsalor,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.462404,0.317476,0.090226,0.000000\r
+zero_shot,rsalor,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.644248,0.429094,0.293860,0.043478\r
+zero_shot,rsalor,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.608463,0.384454,0.366667,0.060606\r
+zero_shot,rsalor,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.672632,0.480633,0.392157,0.090909\r
+zero_shot,rsalor,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.482914,0.325985,0.468320,0.054054\r
+zero_shot,rsalor,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.810779,0.594893,0.365639,0.043478\r
+zero_shot,rsalor,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.449606,0.351939,0.168317,0.090909\r
+zero_shot,rsalor,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.717283,0.524907,0.358025,0.222222\r
+zero_shot,rsalor,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.410078,0.326880,0.133333,0.000000\r
+zero_shot,rsalor,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.379002,0.233597,0.681574,0.035714\r
+zero_shot,rsalor,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.688449,0.495346,0.464174,0.151515\r
+zero_shot,rsalor,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.762856,0.560949,0.294521,0.200000\r
+zero_shot,rsalor,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.631258,0.437568,0.497835,0.041667\r
+zero_shot,rsalor,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.767037,0.561365,0.540625,0.156250\r
+zero_shot,rsalor,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.608410,0.454145,0.298077,0.181818\r
+zero_shot,rsalor,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.580847,0.397110,0.312500,0.153846\r
+zero_shot,rsalor,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.728580,0.454762,0.550360,0.107143\r
+zero_shot,rsalor,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.689370,0.494086,0.484716,0.086957\r
+zero_shot,rsalor,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.752251,0.542615,0.250000,0.000000\r
+zero_shot,rsalor,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.288985,0.190117,0.263636,0.121212\r
+zero_shot,rsalor,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.565984,0.395103,0.246835,0.062500\r
+zero_shot,rsalor,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.480973,0.323304,0.125984,0.000000\r
+zero_shot,rsalor,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.397121,0.287063,0.198020,0.000000\r
+zero_shot,rsalor,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.587081,0.413916,0.421687,0.040000\r
+zero_shot,rsalor,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.523034,0.367002,0.289308,0.062500\r
+zero_shot,rsalor,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.596543,0.427047,0.265625,0.142857\r
+zero_shot,rsalor,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.577450,0.395654,0.295082,0.210526\r
+zero_shot,rsalor,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.430071,0.309597,0.167939,0.071429\r
+zero_shot,rsalor,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.707941,0.536952,0.394366,0.000000\r
+zero_shot,rsalor,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.805213,0.569255,0.365482,0.000000\r
+zero_shot,rsalor,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.387891,0.302051,0.123967,0.076923\r
+zero_shot,rsalor,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.784158,0.569008,0.353774,0.045455\r
+zero_shot,rsalor,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.593095,0.446484,0.145570,0.000000\r
+zero_shot,rsalor,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.598670,0.500019,0.171233,0.000000\r
+zero_shot,rsalor,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.549869,0.407748,0.224806,0.076923\r
+zero_shot,rsalor,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.539721,0.372965,0.184783,0.200000\r
+zero_shot,rsalor,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.708752,0.534166,0.197279,0.000000\r
+zero_shot,rsalor,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.495712,0.410523,0.213592,0.090909\r
+zero_shot,rsalor,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.368308,0.240912,0.172932,0.285714\r
+zero_shot,rsalor,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.694710,0.516493,0.436842,0.105263\r
+zero_shot,s3f (S2F),ERBB2_HUMAN_Elazar_2016,random,0.393009,0.272044,0.181818,0.000000\r
+zero_shot,s3f (S2F),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.517145,0.353782,0.262127,0.055556\r
+zero_shot,s3f (S2F),AICDA_HUMAN_Gajula_2014_3cycles,random,0.374735,0.256451,0.238095,0.333333\r
+zero_shot,s3f (S2F),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.048158,0.032777,0.075269,0.000000\r
+zero_shot,s3f (S2F),CASP7_HUMAN_Roychowdhury_2020,random,0.601466,0.414221,0.226190,0.000000\r
+zero_shot,s3f (S2F),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.263945,0.179052,0.133333,0.043478\r
+zero_shot,s3f (S2F),OXDA_RHOTO_Vanella_2023_activity,random,0.371209,0.253016,0.221875,0.031250\r
+zero_shot,s3f (S2F),KKA2_KLEPN_Melnikov_2014,random,0.593024,0.409696,0.225806,0.060000\r
+zero_shot,s3f (S2F),BLAT_ECOLX_Stiffler_2015,random,0.748958,0.542415,0.340000,0.080000\r
+zero_shot,s3f (S2F),RASK_HUMAN_Weng_2022_abundance,random,0.319153,0.216468,0.160646,0.015326\r
+zero_shot,s3f (S2F),LYAM1_HUMAN_Elazar_2016,random,0.336523,0.230219,0.277778,0.000000\r
+zero_shot,s3f (S2F),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,s3f (S2F),NUD15_HUMAN_Suiter_2020,random,0.585936,0.406082,0.224561,0.000000\r
+zero_shot,s3f (S2F),HXK4_HUMAN_Gersing_2022_activity,random,0.501197,0.339182,0.172695,0.069767\r
+zero_shot,s3f (S2F),F7YBW8_MESOW_Ding_2023,random,0.434715,0.298976,0.192938,0.012500\r
+zero_shot,s3f (S2F),RPC1_LAMBD_Li_2019_low-expression,random,0.510354,0.340008,0.250000,0.000000\r
+zero_shot,s3f (S2F),AMIE_PSEAE_Wrenbeck_2017,random,0.555027,0.384934,0.221509,0.015873\r
+zero_shot,s3f (S2F),S22A1_HUMAN_Yee_2023_abundance,random,0.598418,0.418784,0.273191,0.080808\r
+zero_shot,s3f (S2F),GLPA_HUMAN_Elazar_2016,random,0.461659,0.320107,0.280000,0.000000\r
+zero_shot,s3f (S2F),BLAT_ECOLX_Jacquier_2013,random,0.710567,0.531787,0.292929,0.000000\r
+zero_shot,s3f (S2F),DYR_ECOLI_Nguyen_2023,random,0.547955,0.366692,0.191781,0.000000\r
+zero_shot,s3f (S2F),RPC1_LAMBD_Li_2019_high-expression,random,0.517375,0.350981,0.222222,0.000000\r
+zero_shot,s3f (S2F),TPK1_HUMAN_Weile_2017,random,0.295298,0.197580,0.141066,0.000000\r
+zero_shot,s3f (S2F),CAR11_HUMAN_Meitlis_2020_lof,random,0.510618,0.349952,0.141667,0.000000\r
+zero_shot,s3f (S2F),MK01_HUMAN_Brenan_2016,random,0.158815,0.104862,0.066079,0.000000\r
+zero_shot,s3f (S2F),A0A247D711_LISMN_Stadelmann_2021,random,0.328543,0.225976,0.108434,0.000000\r
+zero_shot,s3f (S2F),CALM1_HUMAN_Weile_2017,random,0.196229,0.130622,0.071429,0.000000\r
+zero_shot,s3f (S2F),CAPSD_AAV2S_Sinai_2021,random,0.408799,0.279784,0.169383,0.011792\r
+zero_shot,s3f (S2F),CAR11_HUMAN_Meitlis_2020_gof,random,0.336509,0.225572,0.105042,0.000000\r
+zero_shot,s3f (S2F),KCNE1_HUMAN_Muhammad_2023_function,random,0.535440,0.371239,0.198276,0.000000\r
+zero_shot,s3f (S2F),F7YBW8_MESOW_Aakre_2015,random,0.157873,0.103892,0.237214,0.086957\r
+zero_shot,s3f (S2F),HSP82_YEAST_Flynn_2019,random,0.309230,0.209726,0.154135,0.015038\r
+zero_shot,s3f (S2F),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.454392,0.319298,0.133333,0.000000\r
+zero_shot,s3f (S2F),SC6A4_HUMAN_Young_2021,random,0.531942,0.365244,0.205527,0.034483\r
+zero_shot,s3f (S2F),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.435290,0.286871,0.107143,0.000000\r
+zero_shot,s3f (S2F),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.376479,0.251432,0.157819,0.014286\r
+zero_shot,s3f (S2F),LGK_LIPST_Klesmith_2015,random,0.526263,0.356622,0.339670,0.037975\r
+zero_shot,s3f (S2F),D7PM05_CLYGR_Somermeyer_2022,random,0.329835,0.230126,0.159054,0.020325\r
+zero_shot,s3f (S2F),SHOC2_HUMAN_Kwon_2022,random,0.392842,0.264854,0.140383,0.009091\r
+zero_shot,s3f (S2F),SUMO1_HUMAN_Weile_2017,random,0.509498,0.346612,0.158824,0.000000\r
+zero_shot,s3f (S2F),AACC1_PSEAI_Dandage_2018,random,0.522804,0.360967,0.248619,0.000000\r
+zero_shot,s3f (S2F),CBS_HUMAN_Sun_2020,random,0.335581,0.231741,0.152355,0.000000\r
+zero_shot,s3f (S2F),HSP82_YEAST_Mishra_2016,random,0.447781,0.309576,0.152425,0.000000\r
+zero_shot,s3f (S2F),A4_HUMAN_Seuma_2022,random,0.404365,0.270422,0.056005,0.000000\r
+zero_shot,s3f (S2F),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.375668,0.254856,0.352941,0.000000\r
+zero_shot,s3f (S2F),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.426635,0.289771,0.135207,0.000000\r
+zero_shot,s3f (S2F),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.450146,0.304047,0.109772,0.000000\r
+zero_shot,s3f (S2F),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.619446,0.435455,0.267793,0.004016\r
+zero_shot,s3f (S2F),OPSD_HUMAN_Wan_2019,random,0.495563,0.342498,0.294118,0.000000\r
+zero_shot,s3f (S2F),PTEN_HUMAN_Mighell_2018,random,0.507480,0.351055,0.161157,0.013699\r
+zero_shot,s3f (S2F),CASP3_HUMAN_Roychowdhury_2020,random,0.591366,0.409152,0.152866,0.000000\r
+zero_shot,s3f (S2F),ADRB2_HUMAN_Jones_2020,random,0.511337,0.349775,0.175641,0.012821\r
+zero_shot,s3f (S2F),SPIKE_SARS2_Starr_2020_binding,random,0.300105,0.218176,0.183727,0.000000\r
+zero_shot,s3f (S2F),SRC_HUMAN_Nguyen_2022,random,0.435335,0.290609,0.112760,0.029412\r
+zero_shot,s3f (S2F),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.447672,0.304912,0.105756,0.000000\r
+zero_shot,s3f (S2F),Q59976_STRSQ_Romero_2015,random,0.550386,0.379129,0.223333,0.033333\r
+zero_shot,s3f (S2F),RL40A_YEAST_Roscoe_2014,random,0.546308,0.376019,0.137681,0.000000\r
+zero_shot,s3f (S2F),SPIKE_SARS2_Starr_2020_expression,random,0.428488,0.310972,0.268421,0.052632\r
+zero_shot,s3f (S2F),CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,s3f (S2F),MET_HUMAN_Estevam_2023,random,0.555311,0.372869,0.162963,0.055556\r
+zero_shot,s3f (S2F),CP2C9_HUMAN_Amorosi_2021_activity,random,0.676568,0.488709,0.370732,0.064516\r
+zero_shot,s3f (S2F),CCDB_ECOLI_Adkar_2012,random,0.443924,0.308043,0.161017,0.083333\r
+zero_shot,s3f (S2F),DYR_ECOLI_Thompson_2019,random,0.442398,0.303603,0.156118,0.000000\r
+zero_shot,s3f (S2F),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.335865,0.226951,0.182081,0.014286\r
+zero_shot,s3f (S2F),UBC9_HUMAN_Weile_2017,random,0.447375,0.304586,0.190661,0.000000\r
+zero_shot,s3f (S2F),PPM1D_HUMAN_Miller_2022,random,0.600523,0.416624,0.193916,0.025316\r
+zero_shot,s3f (S2F),NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,s3f (S2F),BLAT_ECOLX_Deng_2012,random,0.563577,0.388291,0.334000,0.100000\r
+zero_shot,s3f (S2F),VKOR1_HUMAN_Chiasson_2020_activity,random,0.410067,0.278852,0.171429,0.000000\r
+zero_shot,s3f (S2F),PRKN_HUMAN_Clausen_2023,random,0.609509,0.432589,0.257991,0.034091\r
+zero_shot,s3f (S2F),RASH_HUMAN_Bandaru_2017,random,0.475358,0.324150,0.117834,0.031250\r
+zero_shot,s3f (S2F),DLG4_HUMAN_Faure_2021,random,0.552509,0.381156,0.297994,0.042857\r
+zero_shot,s3f (S2F),HEM3_HUMAN_Loggerenberg_2023,random,0.380807,0.268564,0.165202,0.017544\r
+zero_shot,s3f (S2F),TADBP_HUMAN_Bolognesi_2019,random,0.181138,0.126169,0.108333,0.000000\r
+zero_shot,s3f (S2F),MTH3_HAEAE_RockahShmuel_2015,random,0.544233,0.389768,0.196629,0.055556\r
+zero_shot,s3f (S2F),PTEN_HUMAN_Matreyek_2021,random,0.474165,0.328484,0.196464,0.098039\r
+zero_shot,s3f (S2F),CCDB_ECOLI_Tripathi_2016,random,0.451277,0.379444,0.101796,0.000000\r
+zero_shot,s3f (S2F),ESTA_BACSU_Nutschel_2020,random,0.384252,0.262399,0.284404,0.045455\r
+zero_shot,s3f (S2F),PAI1_HUMAN_Huttinger_2021,random,0.471677,0.322417,0.200000,0.018519\r
+zero_shot,s3f (S2F),UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,s3f (S2F),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.440232,0.298579,0.212766,0.000000\r
+zero_shot,s3f (S2F),HIS7_YEAST_Pokusaeva_2019,random,0.463959,0.336802,0.201435,0.011286\r
+zero_shot,s3f (S2F),PPARG_HUMAN_Majithia_2016,random,0.629996,0.437871,0.211900,0.000000\r
+zero_shot,s3f (S2F),OXDA_RHOTO_Vanella_2023_expression,random,0.345964,0.237635,0.166913,0.029412\r
+zero_shot,s3f (S2F),P53_HUMAN_Kotler_2018,random,0.656786,0.457782,0.257143,0.090909\r
+zero_shot,s3f (S2F),R1AB_SARS2_Flynn_2022,random,0.278130,0.185862,0.076789,0.000000\r
+zero_shot,s3f (S2F),ACE2_HUMAN_Chan_2020,random,0.221987,0.152830,0.107623,0.000000\r
+zero_shot,s3f (S2F),BLAT_ECOLX_Firnberg_2014,random,0.760928,0.557488,0.382046,0.062500\r
+zero_shot,s3f (S2F),P84126_THETH_Chan_2017,random,0.560707,0.387741,0.388158,0.312500\r
+zero_shot,s3f (S2F),Q6WV12_9MAXI_Somermeyer_2022,random,0.118160,0.080066,0.131805,0.012698\r
+zero_shot,s3f (S2F),SERC_HUMAN_Xie_2023,random,0.550587,0.379023,0.088542,0.100000\r
+zero_shot,s3f (S2F),NCAP_I34A1_Doud_2015,random,0.193322,0.129889,0.110876,0.031579\r
+zero_shot,s3f (S2F),TRPC_SACS2_Chan_2017,random,0.619113,0.428700,0.447368,0.062500\r
+zero_shot,s3f (S2F),PABP_YEAST_Melamed_2013,random,0.684667,0.496864,0.236807,0.015873\r
+zero_shot,s3f (S2F),GFP_AEQVI_Sarkisyan_2016,random,0.554141,0.379026,0.209397,0.040541\r
+zero_shot,s3f (S2F),CCR5_HUMAN_Gill_2023,random,0.339324,0.222324,0.130293,0.032258\r
+zero_shot,s3f (S2F),GDIA_HUMAN_Silverstein_2021,random,0.408631,0.278892,0.129310,0.000000\r
+zero_shot,s3f (S2F),RL40A_YEAST_Mavor_2016,random,0.490626,0.334769,0.166667,0.000000\r
+zero_shot,s3f (S2F),OTC_HUMAN_Lo_2023,random,0.579820,0.419480,0.382166,0.000000\r
+zero_shot,s3f (S2F),TAT_HV1BR_Fernandes_2016,random,0.132503,0.090133,0.113924,0.000000\r
+zero_shot,s3f (S2F),IF1_ECOLI_Kelsic_2016,random,0.545039,0.370116,0.233577,0.000000\r
+zero_shot,s3f (S2F),RNC_ECOLI_Weeks_2023,random,0.560033,0.387172,0.163551,0.023256\r
+zero_shot,s3f (S2F),HMDH_HUMAN_Jiang_2019,random,0.500100,0.342636,0.145314,0.011834\r
+zero_shot,s3f (S2F),KCNH2_HUMAN_Kozek_2020,random,0.425666,0.287839,0.100000,0.000000\r
+zero_shot,s3f (S2F),A4GRB6_PSEAI_Chen_2020,random,0.746251,0.537430,0.297405,0.117647\r
+zero_shot,s3f (S2F),BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,s3f (S2F),Q53Z42_HUMAN_McShan_2019_expression,random,0.553192,0.387150,0.283582,0.117647\r
+zero_shot,s3f (S2F),GCN4_YEAST_Staller_2018,random,0.192737,0.126633,0.193182,0.037037\r
+zero_shot,s3f (S2F),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,s3f (S2F),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,s3f (S2F),DLG4_RAT_McLaughlin_2012,random,0.505081,0.342976,0.094937,0.000000\r
+zero_shot,s3f (S2F),GRB2_HUMAN_Faure_2021,random,0.635659,0.447089,0.424649,0.113565\r
+zero_shot,s3f (S2F),MLAC_ECOLI_MacRae_2023,random,0.281492,0.188917,0.119701,0.000000\r
+zero_shot,s3f (S2F),SRC_HUMAN_Ahler_2019,random,0.521206,0.353045,0.130178,0.000000\r
+zero_shot,s3f (S2F),YAP1_HUMAN_Araya_2012,random,0.448112,0.302122,0.188492,0.029703\r
+zero_shot,s3f (S2F),TPMT_HUMAN_Matreyek_2018,random,0.544868,0.379116,0.197260,0.027027\r
+zero_shot,s3f (S2F),MSH2_HUMAN_Jia_2020,random,0.401955,0.229290,0.157612,0.041667\r
+zero_shot,s3f (S2F),SPG1_STRSG_Olson_2014,random,0.400473,0.295576,0.236121,0.042086\r
+zero_shot,s3f (S2F),HXK4_HUMAN_Gersing_2023_abundance,random,0.386947,0.263469,0.157143,0.011905\r
+zero_shot,s3f (S2F),NRAM_I33A0_Jiang_2016,random,0.344731,0.248232,0.333333,0.000000\r
+zero_shot,s3f (S2F),C6KNH7_9INFA_Lee_2018,random,0.523468,0.360460,0.263941,0.009259\r
+zero_shot,s3f (S2F),GAL4_YEAST_Kitzman_2015,random,0.653723,0.449771,0.225000,0.083333\r
+zero_shot,s3f (S2F),RL40A_YEAST_Roscoe_2013,random,0.581378,0.396513,0.175000,0.000000\r
+zero_shot,s3f (S2F),I6TAH8_I68A0_Doud_2015,random,0.123716,0.083771,0.123548,0.000000\r
+zero_shot,s3f (S2F),S22A1_HUMAN_Yee_2023_activity,random,0.550365,0.381559,0.191089,0.009901\r
+zero_shot,s3f (S2F),MTHR_HUMAN_Weile_2021,random,0.359370,0.219689,0.113873,0.008000\r
+zero_shot,s3f (S2F),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.636216,0.452113,0.321821,0.000000\r
+zero_shot,s3f (S2F),TRPC_THEMA_Chan_2017,random,0.460697,0.314106,0.328947,0.062500\r
+zero_shot,s3f (S2F),REV_HV1H2_Fernandes_2016,random,0.262994,0.177314,0.111628,0.000000\r
+zero_shot,s3f (S2F),SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,s3f (S2F),ENVZ_ECOLI_Ghose_2023,random,0.179841,0.118004,0.097345,0.000000\r
+zero_shot,s3f (S2F),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.514728,0.350740,0.188889,0.037037\r
+zero_shot,s3f (S2F),KCNE1_HUMAN_Muhammad_2023_expression,random,0.060651,0.044914,0.076923,0.083333\r
+zero_shot,s3f (S2F),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.252609,0.150576,0.251989,0.078947\r
+zero_shot,s3f (S2F),SYUA_HUMAN_Newberry_2020,random,0.089067,0.058222,0.032000,0.000000\r
+zero_shot,s3f (S2F),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.332783,0.218331,0.167164,0.058824\r
+zero_shot,s3f (S2F),Q8WTC7_9CNID_Somermeyer_2022,random,0.154123,0.105879,0.171889,0.062500\r
+zero_shot,s3f (S2F),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,s3f (S2F),A0A192B1T2_9HIV1_Haddox_2018,random,0.296339,0.200912,0.153418,0.031746\r
+zero_shot,s3f (S2F),A4D664_9INFA_Soh_2019,random,0.226277,0.151453,0.137214,0.027586\r
+zero_shot,s3f (S2F),ANCSZ_Hobbs_2022,random,0.599339,0.422907,0.261242,0.042553\r
+zero_shot,s3f (S2F),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,s3f (S2F),ENV_HV1B9_DuenasDecamp_2016,random,0.352315,0.222710,0.289474,0.000000\r
+zero_shot,s3f (S2F),ENV_HV1BR_Haddox_2016,random,0.213389,0.143503,0.136858,0.000000\r
+zero_shot,s3f (S2F),PA_I34A1_Wu_2015,random,0.177260,0.119492,0.087912,0.000000\r
+zero_shot,s3f (S2F),POLG_CXB3N_Mattenberger_2021,random,0.405260,0.274628,0.244275,0.012658\r
+zero_shot,s3f (S2F),POLG_DEN26_Suphatrakul_2023,random,0.262472,0.176175,0.151479,0.005917\r
+zero_shot,s3f (S2F),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,s3f (S2F),Q2N0S5_9HIV1_Haddox_2018,random,0.338734,0.230607,0.172820,0.031250\r
+zero_shot,s3f (S2F),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,s3f (S2F),Q837P5_ENTFA_Meier_2023,random,0.408998,0.279743,0.213333,0.000000\r
+zero_shot,s3f (S2F),RDRP_I33A0_Li_2023,random,0.325124,0.219736,0.215654,0.024793\r
+zero_shot,s3f (S2F),TPOR_HUMAN_Bridgford_2020,random,0.381435,0.259812,0.298246,0.333333\r
+zero_shot,s3f (S2F),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.836083,0.627154,0.406863,0.000000\r
+zero_shot,s3f (S2F),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.297430,0.209019,0.201754,0.250000\r
+zero_shot,s3f (S2F),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.422198,0.293009,0.100000,0.000000\r
+zero_shot,s3f (S2F),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.666764,0.478841,0.260274,0.000000\r
+zero_shot,s3f (S2F),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.607801,0.428753,0.536965,0.153846\r
+zero_shot,s3f (S2F),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.314982,0.211993,0.389262,0.033333\r
+zero_shot,s3f (S2F),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.542149,0.386986,0.291045,0.000000\r
+zero_shot,s3f (S2F),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.494232,0.348209,0.250000,0.076923\r
+zero_shot,s3f (S2F),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.541010,0.361034,0.232804,0.000000\r
+zero_shot,s3f (S2F),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.704820,0.496080,0.256158,0.095238\r
+zero_shot,s3f (S2F),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.513415,0.354759,0.384615,0.150000\r
+zero_shot,s3f (S2F),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.757018,0.546028,0.320755,0.181818\r
+zero_shot,s3f (S2F),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.382598,0.262344,0.360825,0.200000\r
+zero_shot,s3f (S2F),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.572721,0.398194,0.338521,0.115385\r
+zero_shot,s3f (S2F),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.707263,0.504408,0.396226,0.187500\r
+zero_shot,s3f (S2F),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.342489,0.243162,0.293706,0.133333\r
+zero_shot,s3f (S2F),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.568127,0.396617,0.266187,0.000000\r
+zero_shot,s3f (S2F),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.513336,0.370682,0.184932,0.000000\r
+zero_shot,s3f (S2F),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.511109,0.348604,0.367150,0.047619\r
+zero_shot,s3f (S2F),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.732456,0.528929,0.241546,0.000000\r
+zero_shot,s3f (S2F),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.553290,0.368127,0.290541,0.066667\r
+zero_shot,s3f (S2F),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.513168,0.352679,0.349315,0.133333\r
+zero_shot,s3f (S2F),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.374665,0.258297,0.150376,0.000000\r
+zero_shot,s3f (S2F),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.687657,0.487083,0.438596,0.217391\r
+zero_shot,s3f (S2F),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.552215,0.375588,0.248485,0.000000\r
+zero_shot,s3f (S2F),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.522595,0.356632,0.264706,0.000000\r
+zero_shot,s3f (S2F),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.411852,0.278243,0.413223,0.027027\r
+zero_shot,s3f (S2F),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.782553,0.573296,0.466960,0.086957\r
+zero_shot,s3f (S2F),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.481352,0.335572,0.257426,0.090909\r
+zero_shot,s3f (S2F),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.552111,0.390606,0.345679,0.000000\r
+zero_shot,s3f (S2F),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.625205,0.441142,0.209524,0.090909\r
+zero_shot,s3f (S2F),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.323138,0.216682,0.622540,0.178571\r
+zero_shot,s3f (S2F),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.657425,0.468609,0.470405,0.090909\r
+zero_shot,s3f (S2F),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.732199,0.526867,0.335616,0.133333\r
+zero_shot,s3f (S2F),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.694571,0.503998,0.545455,0.000000\r
+zero_shot,s3f (S2F),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.805412,0.611115,0.590625,0.125000\r
+zero_shot,s3f (S2F),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.720624,0.523610,0.288462,0.090909\r
+zero_shot,s3f (S2F),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.534478,0.350760,0.335938,0.230769\r
+zero_shot,s3f (S2F),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.618845,0.437255,0.568345,0.142857\r
+zero_shot,s3f (S2F),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.693782,0.501883,0.484716,0.086957\r
+zero_shot,s3f (S2F),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.689320,0.490278,0.301282,0.000000\r
+zero_shot,s3f (S2F),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.507834,0.346343,0.381818,0.151515\r
+zero_shot,s3f (S2F),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.509793,0.350092,0.322785,0.125000\r
+zero_shot,s3f (S2F),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.542774,0.371505,0.181102,0.000000\r
+zero_shot,s3f (S2F),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.339110,0.243651,0.158416,0.000000\r
+zero_shot,s3f (S2F),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.628615,0.451610,0.457831,0.120000\r
+zero_shot,s3f (S2F),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.604877,0.431353,0.308176,0.125000\r
+zero_shot,s3f (S2F),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.316451,0.219146,0.140625,0.000000\r
+zero_shot,s3f (S2F),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.643595,0.448306,0.371585,0.210526\r
+zero_shot,s3f (S2F),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.312481,0.215420,0.068702,0.000000\r
+zero_shot,s3f (S2F),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.642003,0.458647,0.366197,0.000000\r
+zero_shot,s3f (S2F),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.819642,0.604364,0.375635,0.150000\r
+zero_shot,s3f (S2F),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.496166,0.349334,0.319672,0.153846\r
+zero_shot,s3f (S2F),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.705249,0.496498,0.273585,0.090909\r
+zero_shot,s3f (S2F),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.708251,0.498962,0.284810,0.000000\r
+zero_shot,s3f (S2F),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.598046,0.408517,0.246575,0.066667\r
+zero_shot,s3f (S2F),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.579330,0.423195,0.294574,0.076923\r
+zero_shot,s3f (S2F),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.496649,0.342807,0.206522,0.100000\r
+zero_shot,s3f (S2F),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.630312,0.451362,0.197279,0.000000\r
+zero_shot,s3f (S2F),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.628885,0.453811,0.330097,0.000000\r
+zero_shot,s3f (S2F),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.311009,0.212142,0.210526,0.285714\r
+zero_shot,s3f (S2F),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.648213,0.451017,0.405263,0.105263\r
+zero_shot,s3f (S3F),ERBB2_HUMAN_Elazar_2016,random,0.417096,0.280464,0.121212,0.000000\r
+zero_shot,s3f (S3F),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.557780,0.384621,0.270522,0.055556\r
+zero_shot,s3f (S3F),AICDA_HUMAN_Gajula_2014_3cycles,random,0.342029,0.231418,0.238095,0.333333\r
+zero_shot,s3f (S3F),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.054988,0.036861,0.096774,0.000000\r
+zero_shot,s3f (S3F),CASP7_HUMAN_Roychowdhury_2020,random,0.622990,0.432607,0.202381,0.000000\r
+zero_shot,s3f (S3F),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.219838,0.148773,0.137778,0.043478\r
+zero_shot,s3f (S3F),OXDA_RHOTO_Vanella_2023_activity,random,0.387415,0.264576,0.220312,0.046875\r
+zero_shot,s3f (S3F),KKA2_KLEPN_Melnikov_2014,random,0.600432,0.416535,0.237903,0.020000\r
+zero_shot,s3f (S3F),BLAT_ECOLX_Stiffler_2015,random,0.745303,0.540850,0.334000,0.040000\r
+zero_shot,s3f (S3F),RASK_HUMAN_Weng_2022_abundance,random,0.261599,0.178679,0.176403,0.015326\r
+zero_shot,s3f (S3F),LYAM1_HUMAN_Elazar_2016,random,0.370586,0.253126,0.250000,0.000000\r
+zero_shot,s3f (S3F),NPC1_HUMAN_Erwood_2022_RPE1,random,,,,\r
+zero_shot,s3f (S3F),NUD15_HUMAN_Suiter_2020,random,0.616531,0.429100,0.245614,0.034483\r
+zero_shot,s3f (S3F),HXK4_HUMAN_Gersing_2022_activity,random,0.499246,0.337637,0.170362,0.081395\r
+zero_shot,s3f (S3F),F7YBW8_MESOW_Ding_2023,random,0.473915,0.325511,0.214376,0.050000\r
+zero_shot,s3f (S3F),RPC1_LAMBD_Li_2019_low-expression,random,0.479468,0.319821,0.222222,0.000000\r
+zero_shot,s3f (S3F),AMIE_PSEAE_Wrenbeck_2017,random,0.541289,0.377822,0.211878,0.000000\r
+zero_shot,s3f (S3F),S22A1_HUMAN_Yee_2023_abundance,random,0.615496,0.431071,0.277268,0.030303\r
+zero_shot,s3f (S3F),GLPA_HUMAN_Elazar_2016,random,0.483195,0.340515,0.360000,0.000000\r
+zero_shot,s3f (S3F),BLAT_ECOLX_Jacquier_2013,random,0.703709,0.528874,0.272727,0.000000\r
+zero_shot,s3f (S3F),DYR_ECOLI_Nguyen_2023,random,0.538736,0.356856,0.198630,0.000000\r
+zero_shot,s3f (S3F),RPC1_LAMBD_Li_2019_high-expression,random,0.499410,0.340366,0.222222,0.000000\r
+zero_shot,s3f (S3F),TPK1_HUMAN_Weile_2017,random,0.275949,0.184959,0.156740,0.000000\r
+zero_shot,s3f (S3F),CAR11_HUMAN_Meitlis_2020_lof,random,0.519733,0.355126,0.116667,0.000000\r
+zero_shot,s3f (S3F),MK01_HUMAN_Brenan_2016,random,0.178662,0.119389,0.070485,0.000000\r
+zero_shot,s3f (S3F),A0A247D711_LISMN_Stadelmann_2021,random,0.366836,0.251188,0.144578,0.000000\r
+zero_shot,s3f (S3F),CALM1_HUMAN_Weile_2017,random,0.186822,0.124075,0.087912,0.000000\r
+zero_shot,s3f (S3F),CAPSD_AAV2S_Sinai_2021,random,0.381068,0.260026,0.174344,0.007075\r
+zero_shot,s3f (S3F),CAR11_HUMAN_Meitlis_2020_gof,random,0.349696,0.234439,0.088235,0.000000\r
+zero_shot,s3f (S3F),KCNE1_HUMAN_Muhammad_2023_function,random,0.557708,0.388797,0.193966,0.000000\r
+zero_shot,s3f (S3F),F7YBW8_MESOW_Aakre_2015,random,0.164397,0.107963,0.235038,0.108696\r
+zero_shot,s3f (S3F),HSP82_YEAST_Flynn_2019,random,0.294633,0.199703,0.149624,0.007519\r
+zero_shot,s3f (S3F),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.479361,0.336423,0.133333,0.000000\r
+zero_shot,s3f (S3F),SC6A4_HUMAN_Young_2021,random,0.532084,0.365606,0.217617,0.017241\r
+zero_shot,s3f (S3F),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.452616,0.298342,0.082418,0.000000\r
+zero_shot,s3f (S3F),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.369700,0.246899,0.164993,0.057143\r
+zero_shot,s3f (S3F),LGK_LIPST_Klesmith_2015,random,0.541986,0.368427,0.365019,0.025316\r
+zero_shot,s3f (S3F),D7PM05_CLYGR_Somermeyer_2022,random,0.402801,0.282935,0.178630,0.028455\r
+zero_shot,s3f (S3F),SHOC2_HUMAN_Kwon_2022,random,0.411179,0.277804,0.144029,0.018182\r
+zero_shot,s3f (S3F),SUMO1_HUMAN_Weile_2017,random,0.527453,0.357920,0.152941,0.000000\r
+zero_shot,s3f (S3F),AACC1_PSEAI_Dandage_2018,random,0.530200,0.365624,0.226519,0.000000\r
+zero_shot,s3f (S3F),CBS_HUMAN_Sun_2020,random,0.335356,0.231133,0.144044,0.000000\r
+zero_shot,s3f (S3F),HSP82_YEAST_Mishra_2016,random,0.420492,0.288586,0.150115,0.000000\r
+zero_shot,s3f (S3F),A4_HUMAN_Seuma_2022,random,0.421561,0.284505,0.074224,0.000000\r
+zero_shot,s3f (S3F),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.150696,0.105604,0.294118,0.000000\r
+zero_shot,s3f (S3F),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.444819,0.303772,0.164659,0.040000\r
+zero_shot,s3f (S3F),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.471375,0.320717,0.135207,0.026667\r
+zero_shot,s3f (S3F),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.642971,0.457002,0.309208,0.008032\r
+zero_shot,s3f (S3F),OPSD_HUMAN_Wan_2019,random,0.561000,0.382262,0.294118,0.000000\r
+zero_shot,s3f (S3F),PTEN_HUMAN_Mighell_2018,random,0.531675,0.369423,0.152893,0.013699\r
+zero_shot,s3f (S3F),CASP3_HUMAN_Roychowdhury_2020,random,0.600228,0.416635,0.171975,0.000000\r
+zero_shot,s3f (S3F),ADRB2_HUMAN_Jones_2020,random,0.512162,0.350404,0.178205,0.000000\r
+zero_shot,s3f (S3F),SPIKE_SARS2_Starr_2020_binding,random,0.376972,0.270445,0.199475,0.000000\r
+zero_shot,s3f (S3F),SRC_HUMAN_Nguyen_2022,random,0.453313,0.304079,0.094955,0.029412\r
+zero_shot,s3f (S3F),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.467407,0.321842,0.111111,0.013333\r
+zero_shot,s3f (S3F),Q59976_STRSQ_Romero_2015,random,0.560859,0.389423,0.246667,0.033333\r
+zero_shot,s3f (S3F),RL40A_YEAST_Roscoe_2014,random,0.533852,0.367647,0.144928,0.000000\r
+zero_shot,s3f (S3F),SPIKE_SARS2_Starr_2020_expression,random,0.493643,0.348131,0.286842,0.000000\r
+zero_shot,s3f (S3F),CAS9_STRP1_Spencer_2017_positive,random,,,,\r
+zero_shot,s3f (S3F),MET_HUMAN_Estevam_2023,random,0.572390,0.385833,0.183333,0.037037\r
+zero_shot,s3f (S3F),CP2C9_HUMAN_Amorosi_2021_activity,random,0.690463,0.499097,0.401626,0.064516\r
+zero_shot,s3f (S3F),CCDB_ECOLI_Adkar_2012,random,0.434825,0.302706,0.161017,0.083333\r
+zero_shot,s3f (S3F),DYR_ECOLI_Thompson_2019,random,0.460024,0.317001,0.143460,0.000000\r
+zero_shot,s3f (S3F),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.345685,0.233668,0.173410,0.000000\r
+zero_shot,s3f (S3F),UBC9_HUMAN_Weile_2017,random,0.451770,0.308215,0.163424,0.000000\r
+zero_shot,s3f (S3F),PPM1D_HUMAN_Miller_2022,random,0.599793,0.417254,0.196451,0.012658\r
+zero_shot,s3f (S3F),NPC1_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,s3f (S3F),BLAT_ECOLX_Deng_2012,random,0.560937,0.389287,0.328000,0.140000\r
+zero_shot,s3f (S3F),VKOR1_HUMAN_Chiasson_2020_activity,random,0.402432,0.273285,0.200000,0.000000\r
+zero_shot,s3f (S3F),PRKN_HUMAN_Clausen_2023,random,0.635404,0.451184,0.271689,0.068182\r
+zero_shot,s3f (S3F),RASH_HUMAN_Bandaru_2017,random,0.477818,0.328719,0.127389,0.031250\r
+zero_shot,s3f (S3F),DLG4_HUMAN_Faure_2021,random,0.576988,0.403080,0.283668,0.042857\r
+zero_shot,s3f (S3F),HEM3_HUMAN_Loggerenberg_2023,random,0.392490,0.275508,0.173989,0.035088\r
+zero_shot,s3f (S3F),TADBP_HUMAN_Bolognesi_2019,random,-0.063447,-0.045058,0.016667,0.000000\r
+zero_shot,s3f (S3F),MTH3_HAEAE_RockahShmuel_2015,random,0.571609,0.408351,0.207865,0.055556\r
+zero_shot,s3f (S3F),PTEN_HUMAN_Matreyek_2021,random,0.472783,0.328649,0.176817,0.078431\r
+zero_shot,s3f (S3F),CCDB_ECOLI_Tripathi_2016,random,0.432089,0.367495,0.095808,0.000000\r
+zero_shot,s3f (S3F),ESTA_BACSU_Nutschel_2020,random,0.433056,0.298692,0.325688,0.045455\r
+zero_shot,s3f (S3F),PAI1_HUMAN_Huttinger_2021,random,0.484805,0.331963,0.226168,0.018519\r
+zero_shot,s3f (S3F),UBE4B_MOUSE_Starita_2013,random,,,,\r
+zero_shot,s3f (S3F),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.460703,0.313257,0.221277,0.000000\r
+zero_shot,s3f (S3F),HIS7_YEAST_Pokusaeva_2019,random,0.516412,0.378367,0.204499,0.016929\r
+zero_shot,s3f (S3F),PPARG_HUMAN_Majithia_2016,random,0.654192,0.457648,0.207724,0.072917\r
+zero_shot,s3f (S3F),OXDA_RHOTO_Vanella_2023_expression,random,0.358841,0.246473,0.174298,0.044118\r
+zero_shot,s3f (S3F),P53_HUMAN_Kotler_2018,random,0.654778,0.453768,0.190476,0.000000\r
+zero_shot,s3f (S3F),R1AB_SARS2_Flynn_2022,random,0.316975,0.212987,0.109948,0.000000\r
+zero_shot,s3f (S3F),ACE2_HUMAN_Chan_2020,random,0.241475,0.166169,0.112108,0.000000\r
+zero_shot,s3f (S3F),BLAT_ECOLX_Firnberg_2014,random,0.756978,0.554906,0.371608,0.041667\r
+zero_shot,s3f (S3F),P84126_THETH_Chan_2017,random,0.541589,0.372281,0.401316,0.375000\r
+zero_shot,s3f (S3F),Q6WV12_9MAXI_Somermeyer_2022,random,0.173229,0.117246,0.138173,0.012698\r
+zero_shot,s3f (S3F),SERC_HUMAN_Xie_2023,random,0.541818,0.371784,0.114583,0.100000\r
+zero_shot,s3f (S3F),NCAP_I34A1_Doud_2015,random,0.248451,0.166932,0.127772,0.031579\r
+zero_shot,s3f (S3F),TRPC_SACS2_Chan_2017,random,0.621676,0.428896,0.394737,0.000000\r
+zero_shot,s3f (S3F),PABP_YEAST_Melamed_2013,random,0.715404,0.527608,0.248740,0.023810\r
+zero_shot,s3f (S3F),GFP_AEQVI_Sarkisyan_2016,random,0.640230,0.444744,0.250193,0.036680\r
+zero_shot,s3f (S3F),CCR5_HUMAN_Gill_2023,random,0.328724,0.215593,0.140065,0.032258\r
+zero_shot,s3f (S3F),GDIA_HUMAN_Silverstein_2021,random,0.402105,0.273615,0.137931,0.000000\r
+zero_shot,s3f (S3F),RL40A_YEAST_Mavor_2016,random,0.481007,0.325265,0.150794,0.000000\r
+zero_shot,s3f (S3F),OTC_HUMAN_Lo_2023,random,0.597609,0.435985,0.394904,0.000000\r
+zero_shot,s3f (S3F),TAT_HV1BR_Fernandes_2016,random,0.137085,0.092106,0.101266,0.000000\r
+zero_shot,s3f (S3F),IF1_ECOLI_Kelsic_2016,random,0.575861,0.396955,0.262774,0.000000\r
+zero_shot,s3f (S3F),RNC_ECOLI_Weeks_2023,random,0.555076,0.382231,0.156542,0.023256\r
+zero_shot,s3f (S3F),HMDH_HUMAN_Jiang_2019,random,0.492957,0.337502,0.167853,0.005917\r
+zero_shot,s3f (S3F),KCNH2_HUMAN_Kozek_2020,random,0.431466,0.285628,0.050000,0.000000\r
+zero_shot,s3f (S3F),A4GRB6_PSEAI_Chen_2020,random,0.757787,0.547945,0.301397,0.098039\r
+zero_shot,s3f (S3F),BRCA1_HUMAN_Findlay_2018,random,,,,\r
+zero_shot,s3f (S3F),Q53Z42_HUMAN_McShan_2019_expression,random,0.566368,0.398385,0.325373,0.058824\r
+zero_shot,s3f (S3F),GCN4_YEAST_Staller_2018,random,0.192677,0.126499,0.219697,0.000000\r
+zero_shot,s3f (S3F),SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,s3f (S3F),PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,s3f (S3F),DLG4_RAT_McLaughlin_2012,random,0.542596,0.369796,0.101266,0.000000\r
+zero_shot,s3f (S3F),GRB2_HUMAN_Faure_2021,random,0.632072,0.443626,0.423544,0.110410\r
+zero_shot,s3f (S3F),MLAC_ECOLI_MacRae_2023,random,0.308326,0.205400,0.119701,0.000000\r
+zero_shot,s3f (S3F),SRC_HUMAN_Ahler_2019,random,0.540956,0.367763,0.103550,0.000000\r
+zero_shot,s3f (S3F),YAP1_HUMAN_Araya_2012,random,0.463306,0.315400,0.216270,0.000000\r
+zero_shot,s3f (S3F),TPMT_HUMAN_Matreyek_2018,random,0.559874,0.391495,0.191781,0.000000\r
+zero_shot,s3f (S3F),MSH2_HUMAN_Jia_2020,random,0.410000,0.236003,0.148657,0.047619\r
+zero_shot,s3f (S3F),SPG1_STRSG_Olson_2014,random,0.424483,0.313616,0.239995,0.041527\r
+zero_shot,s3f (S3F),HXK4_HUMAN_Gersing_2023_abundance,random,0.397640,0.272003,0.169048,0.011905\r
+zero_shot,s3f (S3F),NRAM_I33A0_Jiang_2016,random,0.342415,0.246379,0.233333,0.000000\r
+zero_shot,s3f (S3F),C6KNH7_9INFA_Lee_2018,random,0.554868,0.384451,0.261152,0.018519\r
+zero_shot,s3f (S3F),GAL4_YEAST_Kitzman_2015,random,0.653505,0.451414,0.241667,0.083333\r
+zero_shot,s3f (S3F),RL40A_YEAST_Roscoe_2013,random,0.571454,0.385379,0.116667,0.000000\r
+zero_shot,s3f (S3F),I6TAH8_I68A0_Doud_2015,random,0.164058,0.111331,0.124604,0.000000\r
+zero_shot,s3f (S3F),S22A1_HUMAN_Yee_2023_activity,random,0.574485,0.400128,0.201980,0.000000\r
+zero_shot,s3f (S3F),MTHR_HUMAN_Weile_2021,random,0.354076,0.216898,0.113873,0.008000\r
+zero_shot,s3f (S3F),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.644426,0.459882,0.312402,0.015625\r
+zero_shot,s3f (S3F),TRPC_THEMA_Chan_2017,random,0.453541,0.308713,0.355263,0.062500\r
+zero_shot,s3f (S3F),REV_HV1H2_Fernandes_2016,random,0.309188,0.210375,0.102326,0.000000\r
+zero_shot,s3f (S3F),SCN5A_HUMAN_Glazer_2019,random,,,,\r
+zero_shot,s3f (S3F),ENVZ_ECOLI_Ghose_2023,random,0.170775,0.111726,0.070796,0.000000\r
+zero_shot,s3f (S3F),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.513888,0.351195,0.181481,0.000000\r
+zero_shot,s3f (S3F),KCNE1_HUMAN_Muhammad_2023_expression,random,0.064800,0.047873,0.081197,0.041667\r
+zero_shot,s3f (S3F),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.289285,0.176280,0.259947,0.052632\r
+zero_shot,s3f (S3F),SYUA_HUMAN_Newberry_2020,random,0.119259,0.078564,0.044000,0.000000\r
+zero_shot,s3f (S3F),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.336244,0.223202,0.197015,0.058824\r
+zero_shot,s3f (S3F),Q8WTC7_9CNID_Somermeyer_2022,random,0.195940,0.134209,0.179349,0.062500\r
+zero_shot,s3f (S3F),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,s3f (S3F),A0A192B1T2_9HIV1_Haddox_2018,random,0.358398,0.243090,0.165342,0.023810\r
+zero_shot,s3f (S3F),A4D664_9INFA_Soh_2019,random,0.235282,0.157357,0.134442,0.020690\r
+zero_shot,s3f (S3F),ANCSZ_Hobbs_2022,random,0.587587,0.415578,0.246253,0.106383\r
+zero_shot,s3f (S3F),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,s3f (S3F),ENV_HV1B9_DuenasDecamp_2016,random,0.294304,0.173684,0.289474,0.000000\r
+zero_shot,s3f (S3F),ENV_HV1BR_Haddox_2016,random,0.237554,0.159534,0.132193,0.015504\r
+zero_shot,s3f (S3F),PA_I34A1_Wu_2015,random,0.209614,0.141222,0.093407,0.000000\r
+zero_shot,s3f (S3F),POLG_CXB3N_Mattenberger_2021,random,0.409877,0.278379,0.234733,0.044304\r
+zero_shot,s3f (S3F),POLG_DEN26_Suphatrakul_2023,random,0.327033,0.220592,0.169822,0.017751\r
+zero_shot,s3f (S3F),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,s3f (S3F),Q2N0S5_9HIV1_Haddox_2018,random,0.404295,0.276747,0.177533,0.046875\r
+zero_shot,s3f (S3F),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,s3f (S3F),Q837P5_ENTFA_Meier_2023,random,0.376389,0.256723,0.253333,0.000000\r
+zero_shot,s3f (S3F),RDRP_I33A0_Li_2023,random,0.328928,0.222047,0.220649,0.033058\r
+zero_shot,s3f (S3F),TPOR_HUMAN_Bridgford_2020,random,0.367958,0.251007,0.403509,0.000000\r
+zero_shot,s3f (S3F),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.862131,0.661290,0.406863,0.000000\r
+zero_shot,s3f (S3F),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.319737,0.224250,0.201754,0.250000\r
+zero_shot,s3f (S3F),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.460761,0.317671,0.100000,0.000000\r
+zero_shot,s3f (S3F),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.668996,0.490964,0.273973,0.000000\r
+zero_shot,s3f (S3F),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.652487,0.472801,0.564202,0.115385\r
+zero_shot,s3f (S3F),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.339527,0.229563,0.409396,0.033333\r
+zero_shot,s3f (S3F),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.585802,0.421405,0.350746,0.000000\r
+zero_shot,s3f (S3F),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.603067,0.428414,0.266129,0.153846\r
+zero_shot,s3f (S3F),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.546458,0.365781,0.238095,0.105263\r
+zero_shot,s3f (S3F),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.695148,0.487932,0.305419,0.095238\r
+zero_shot,s3f (S3F),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.596281,0.422511,0.466667,0.400000\r
+zero_shot,s3f (S3F),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.788207,0.586856,0.396226,0.272727\r
+zero_shot,s3f (S3F),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.478424,0.323644,0.288660,0.000000\r
+zero_shot,s3f (S3F),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.636854,0.451527,0.326848,0.096154\r
+zero_shot,s3f (S3F),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.748922,0.543796,0.377358,0.312500\r
+zero_shot,s3f (S3F),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.334245,0.243473,0.286713,0.133333\r
+zero_shot,s3f (S3F),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.585513,0.411267,0.280576,0.000000\r
+zero_shot,s3f (S3F),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.528874,0.385679,0.198630,0.000000\r
+zero_shot,s3f (S3F),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.526136,0.363070,0.386473,0.095238\r
+zero_shot,s3f (S3F),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.722141,0.516907,0.198068,0.000000\r
+zero_shot,s3f (S3F),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.610854,0.414425,0.337838,0.066667\r
+zero_shot,s3f (S3F),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.511423,0.351353,0.339041,0.200000\r
+zero_shot,s3f (S3F),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.385441,0.265817,0.112782,0.000000\r
+zero_shot,s3f (S3F),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.738490,0.531550,0.429825,0.217391\r
+zero_shot,s3f (S3F),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.528655,0.357034,0.190909,0.000000\r
+zero_shot,s3f (S3F),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.544553,0.371568,0.264706,0.000000\r
+zero_shot,s3f (S3F),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.449465,0.307408,0.385675,0.027027\r
+zero_shot,s3f (S3F),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.810462,0.601479,0.471366,0.086957\r
+zero_shot,s3f (S3F),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.543696,0.386024,0.297030,0.090909\r
+zero_shot,s3f (S3F),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.709115,0.522100,0.432099,0.000000\r
+zero_shot,s3f (S3F),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.660828,0.473966,0.266667,0.181818\r
+zero_shot,s3f (S3F),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.378991,0.259549,0.651163,0.196429\r
+zero_shot,s3f (S3F),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.694885,0.506072,0.485981,0.151515\r
+zero_shot,s3f (S3F),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.746425,0.540231,0.301370,0.200000\r
+zero_shot,s3f (S3F),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.707833,0.516699,0.567100,0.083333\r
+zero_shot,s3f (S3F),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.826778,0.634199,0.596875,0.156250\r
+zero_shot,s3f (S3F),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.747532,0.554013,0.298077,0.090909\r
+zero_shot,s3f (S3F),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.556182,0.376637,0.328125,0.307692\r
+zero_shot,s3f (S3F),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.594954,0.417501,0.571942,0.107143\r
+zero_shot,s3f (S3F),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.704110,0.505023,0.532751,0.086957\r
+zero_shot,s3f (S3F),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.709947,0.514045,0.320513,0.000000\r
+zero_shot,s3f (S3F),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.471972,0.323629,0.403030,0.090909\r
+zero_shot,s3f (S3F),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.506792,0.350561,0.291139,0.125000\r
+zero_shot,s3f (S3F),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.547793,0.377678,0.173228,0.000000\r
+zero_shot,s3f (S3F),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.392182,0.277677,0.168317,0.000000\r
+zero_shot,s3f (S3F),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.677415,0.491161,0.441767,0.080000\r
+zero_shot,s3f (S3F),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.648763,0.471737,0.389937,0.125000\r
+zero_shot,s3f (S3F),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.366990,0.254259,0.140625,0.000000\r
+zero_shot,s3f (S3F),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.686981,0.482483,0.404372,0.263158\r
+zero_shot,s3f (S3F),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.351212,0.244238,0.099237,0.000000\r
+zero_shot,s3f (S3F),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.701883,0.507114,0.338028,0.000000\r
+zero_shot,s3f (S3F),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.838835,0.631605,0.411168,0.100000\r
+zero_shot,s3f (S3F),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.548996,0.392717,0.344262,0.230769\r
+zero_shot,s3f (S3F),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.690459,0.490650,0.292453,0.090909\r
+zero_shot,s3f (S3F),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.726471,0.516332,0.316456,0.000000\r
+zero_shot,s3f (S3F),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.658863,0.451375,0.273973,0.066667\r
+zero_shot,s3f (S3F),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.628004,0.462799,0.325581,0.076923\r
+zero_shot,s3f (S3F),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.534602,0.375055,0.217391,0.100000\r
+zero_shot,s3f (S3F),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.698187,0.509357,0.190476,0.000000\r
+zero_shot,s3f (S3F),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.651720,0.474657,0.330097,0.000000\r
+zero_shot,s3f (S3F),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.349730,0.237150,0.225564,0.285714\r
+zero_shot,s3f (S3F),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.672124,0.474304,0.447368,0.105263\r
+zero_shot,structuredca,ERBB2_HUMAN_Elazar_2016,random,0.442920,0.305765,0.181818,0.000000\r
+zero_shot,structuredca,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.538083,0.369881,0.287313,0.064815\r
+zero_shot,structuredca,AICDA_HUMAN_Gajula_2014_3cycles,random,0.471197,0.322505,0.238095,0.000000\r
+zero_shot,structuredca,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.017082,0.009818,0.139785,0.000000\r
+zero_shot,structuredca,CASP7_HUMAN_Roychowdhury_2020,random,0.640787,0.445303,0.261905,0.058824\r
+zero_shot,structuredca,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.332720,0.223328,0.133333,0.043478\r
+zero_shot,structuredca,OXDA_RHOTO_Vanella_2023_activity,random,0.368349,0.248225,0.210938,0.046875\r
+zero_shot,structuredca,KKA2_KLEPN_Melnikov_2014,random,0.620657,0.429538,0.207661,0.000000\r
+zero_shot,structuredca,BLAT_ECOLX_Stiffler_2015,random,0.755634,0.552705,0.390000,0.020000\r
+zero_shot,structuredca,RASK_HUMAN_Weng_2022_abundance,random,0.336200,0.229247,0.181015,0.026820\r
+zero_shot,structuredca,LYAM1_HUMAN_Elazar_2016,random,0.288140,0.194886,0.138889,0.000000\r
+zero_shot,structuredca,NPC1_HUMAN_Erwood_2022_RPE1,random,0.672571,0.496160,0.714286,0.000000\r
+zero_shot,structuredca,NUD15_HUMAN_Suiter_2020,random,0.556426,0.382855,0.231579,0.000000\r
+zero_shot,structuredca,HXK4_HUMAN_Gersing_2022_activity,random,0.494209,0.334873,0.159860,0.046512\r
+zero_shot,structuredca,F7YBW8_MESOW_Ding_2023,random,0.500412,0.341914,0.240858,0.012500\r
+zero_shot,structuredca,RPC1_LAMBD_Li_2019_low-expression,random,0.383822,0.260790,0.222222,0.000000\r
+zero_shot,structuredca,AMIE_PSEAE_Wrenbeck_2017,random,0.535398,0.368751,0.131621,0.015873\r
+zero_shot,structuredca,S22A1_HUMAN_Yee_2023_abundance,random,0.626941,0.438887,0.282365,0.030303\r
+zero_shot,structuredca,GLPA_HUMAN_Elazar_2016,random,0.326318,0.194829,0.360000,0.000000\r
+zero_shot,structuredca,BLAT_ECOLX_Jacquier_2013,random,0.720055,0.542995,0.303030,0.000000\r
+zero_shot,structuredca,DYR_ECOLI_Nguyen_2023,random,0.516523,0.308602,0.140411,0.033333\r
+zero_shot,structuredca,RPC1_LAMBD_Li_2019_high-expression,random,0.426545,0.287754,0.111111,0.000000\r
+zero_shot,structuredca,TPK1_HUMAN_Weile_2017,random,0.241767,0.162180,0.125392,0.000000\r
+zero_shot,structuredca,CAR11_HUMAN_Meitlis_2020_lof,random,0.429359,0.293747,0.087500,0.000000\r
+zero_shot,structuredca,MK01_HUMAN_Brenan_2016,random,0.216214,0.144394,0.088106,0.000000\r
+zero_shot,structuredca,A0A247D711_LISMN_Stadelmann_2021,random,0.432898,0.341102,0.174699,0.000000\r
+zero_shot,structuredca,CALM1_HUMAN_Weile_2017,random,0.199840,0.133133,0.065934,0.000000\r
+zero_shot,structuredca,CAPSD_AAV2S_Sinai_2021,random,0.509731,0.350832,0.272384,0.044811\r
+zero_shot,structuredca,CAR11_HUMAN_Meitlis_2020_gof,random,0.297923,0.198866,0.067227,0.000000\r
+zero_shot,structuredca,KCNE1_HUMAN_Muhammad_2023_function,random,0.521870,0.367165,0.224138,0.083333\r
+zero_shot,structuredca,F7YBW8_MESOW_Aakre_2015,random,0.232581,0.153113,0.251360,0.119565\r
+zero_shot,structuredca,HSP82_YEAST_Flynn_2019,random,0.387305,0.263308,0.121805,0.037594\r
+zero_shot,structuredca,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.380410,0.268053,0.133333,0.000000\r
+zero_shot,structuredca,SC6A4_HUMAN_Young_2021,random,0.530370,0.364426,0.227979,0.034483\r
+zero_shot,structuredca,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.428851,0.286120,0.101648,0.000000\r
+zero_shot,structuredca,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.346209,0.230758,0.133429,0.028571\r
+zero_shot,structuredca,LGK_LIPST_Klesmith_2015,random,0.540132,0.360480,0.433460,0.063291\r
+zero_shot,structuredca,D7PM05_CLYGR_Somermeyer_2022,random,0.666143,0.484383,0.392333,0.069106\r
+zero_shot,structuredca,SHOC2_HUMAN_Kwon_2022,random,0.384081,0.257243,0.149499,0.009091\r
+zero_shot,structuredca,SUMO1_HUMAN_Weile_2017,random,0.511547,0.349181,0.182353,0.000000\r
+zero_shot,structuredca,AACC1_PSEAI_Dandage_2018,random,0.465221,0.318863,0.248619,0.000000\r
+zero_shot,structuredca,CBS_HUMAN_Sun_2020,random,0.361917,0.248925,0.159280,0.013699\r
+zero_shot,structuredca,HSP82_YEAST_Mishra_2016,random,0.476132,0.328459,0.161663,0.022727\r
+zero_shot,structuredca,A4_HUMAN_Seuma_2022,random,0.314756,0.213976,0.123482,0.000000\r
+zero_shot,structuredca,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.581561,0.443079,0.294118,0.000000\r
+zero_shot,structuredca,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.399241,0.271115,0.072289,0.000000\r
+zero_shot,structuredca,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.451470,0.306830,0.097724,0.000000\r
+zero_shot,structuredca,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.613609,0.428478,0.288701,0.032129\r
+zero_shot,structuredca,OPSD_HUMAN_Wan_2019,random,0.497905,0.336524,0.294118,0.000000\r
+zero_shot,structuredca,PTEN_HUMAN_Mighell_2018,random,0.522818,0.361949,0.174931,0.054795\r
+zero_shot,structuredca,CASP3_HUMAN_Roychowdhury_2020,random,0.626042,0.437857,0.159236,0.062500\r
+zero_shot,structuredca,ADRB2_HUMAN_Jones_2020,random,0.519845,0.354481,0.185897,0.038462\r
+zero_shot,structuredca,SPIKE_SARS2_Starr_2020_binding,random,0.374293,0.278109,0.246719,0.051282\r
+zero_shot,structuredca,SRC_HUMAN_Nguyen_2022,random,0.418372,0.280847,0.074184,0.000000\r
+zero_shot,structuredca,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.478077,0.327673,0.073628,0.013333\r
+zero_shot,structuredca,Q59976_STRSQ_Romero_2015,random,0.664368,0.473508,0.233333,0.100000\r
+zero_shot,structuredca,RL40A_YEAST_Roscoe_2014,random,0.465068,0.317919,0.137681,0.000000\r
+zero_shot,structuredca,SPIKE_SARS2_Starr_2020_expression,random,0.533384,0.363145,0.252632,0.105263\r
+zero_shot,structuredca,CAS9_STRP1_Spencer_2017_positive,random,0.176319,0.118219,0.115764,0.000000\r
+zero_shot,structuredca,MET_HUMAN_Estevam_2023,random,0.542086,0.365121,0.174074,0.037037\r
+zero_shot,structuredca,CP2C9_HUMAN_Amorosi_2021_activity,random,0.686977,0.496891,0.386992,0.048387\r
+zero_shot,structuredca,CCDB_ECOLI_Adkar_2012,random,0.495367,0.346836,0.101695,0.000000\r
+zero_shot,structuredca,DYR_ECOLI_Thompson_2019,random,0.444382,0.304521,0.139241,0.000000\r
+zero_shot,structuredca,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.320506,0.215928,0.117052,0.014286\r
+zero_shot,structuredca,UBC9_HUMAN_Weile_2017,random,0.493762,0.336309,0.171206,0.115385\r
+zero_shot,structuredca,PPM1D_HUMAN_Miller_2022,random,0.592540,0.411295,0.176172,0.012658\r
+zero_shot,structuredca,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.696045,0.491304,0.406250,0.000000\r
+zero_shot,structuredca,BLAT_ECOLX_Deng_2012,random,0.563093,0.386650,0.336000,0.120000\r
+zero_shot,structuredca,VKOR1_HUMAN_Chiasson_2020_activity,random,0.395351,0.269957,0.200000,0.000000\r
+zero_shot,structuredca,PRKN_HUMAN_Clausen_2023,random,0.623875,0.441789,0.221461,0.056818\r
+zero_shot,structuredca,RASH_HUMAN_Bandaru_2017,random,0.502241,0.344508,0.124204,0.000000\r
+zero_shot,structuredca,DLG4_HUMAN_Faure_2021,random,0.628442,0.441775,0.351003,0.085714\r
+zero_shot,structuredca,HEM3_HUMAN_Loggerenberg_2023,random,0.417751,0.295130,0.184534,0.000000\r
+zero_shot,structuredca,TADBP_HUMAN_Bolognesi_2019,random,0.035021,0.021881,0.016667,0.000000\r
+zero_shot,structuredca,MTH3_HAEAE_RockahShmuel_2015,random,0.635920,0.457063,0.331461,0.000000\r
+zero_shot,structuredca,PTEN_HUMAN_Matreyek_2021,random,0.466438,0.323339,0.161100,0.019608\r
+zero_shot,structuredca,CCDB_ECOLI_Tripathi_2016,random,0.443510,0.379355,0.155689,0.000000\r
+zero_shot,structuredca,ESTA_BACSU_Nutschel_2020,random,0.409973,0.286138,0.261468,0.136364\r
+zero_shot,structuredca,PAI1_HUMAN_Huttinger_2021,random,0.447863,0.305451,0.224299,0.055556\r
+zero_shot,structuredca,UBE4B_MOUSE_Starita_2013,random,0.444802,0.310239,0.122222,0.000000\r
+zero_shot,structuredca,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.453987,0.307892,0.251064,0.000000\r
+zero_shot,structuredca,HIS7_YEAST_Pokusaeva_2019,random,0.493734,0.359663,0.203834,0.015719\r
+zero_shot,structuredca,PPARG_HUMAN_Majithia_2016,random,0.668867,0.468506,0.207724,0.000000\r
+zero_shot,structuredca,OXDA_RHOTO_Vanella_2023_expression,random,0.296012,0.201993,0.149188,0.014706\r
+zero_shot,structuredca,P53_HUMAN_Kotler_2018,random,0.664920,0.464901,0.295238,0.000000\r
+zero_shot,structuredca,R1AB_SARS2_Flynn_2022,random,0.609168,0.448986,0.186736,0.017241\r
+zero_shot,structuredca,ACE2_HUMAN_Chan_2020,random,0.220002,0.146147,0.139013,0.000000\r
+zero_shot,structuredca,BLAT_ECOLX_Firnberg_2014,random,0.754764,0.553977,0.411273,0.020833\r
+zero_shot,structuredca,P84126_THETH_Chan_2017,random,0.510034,0.353643,0.375000,0.000000\r
+zero_shot,structuredca,Q6WV12_9MAXI_Somermeyer_2022,random,0.466811,0.319967,0.138173,0.003175\r
+zero_shot,structuredca,SERC_HUMAN_Xie_2023,random,0.548643,0.377726,0.135417,0.100000\r
+zero_shot,structuredca,NCAP_I34A1_Doud_2015,random,0.346936,0.232328,0.247096,0.021053\r
+zero_shot,structuredca,TRPC_SACS2_Chan_2017,random,0.584808,0.406980,0.500000,0.062500\r
+zero_shot,structuredca,PABP_YEAST_Melamed_2013,random,0.629238,0.450241,0.271016,0.023810\r
+zero_shot,structuredca,GFP_AEQVI_Sarkisyan_2016,random,0.694983,0.486948,0.292923,0.059846\r
+zero_shot,structuredca,CCR5_HUMAN_Gill_2023,random,0.345736,0.227505,0.164495,0.000000\r
+zero_shot,structuredca,GDIA_HUMAN_Silverstein_2021,random,0.444620,0.308289,0.129310,0.000000\r
+zero_shot,structuredca,RL40A_YEAST_Mavor_2016,random,0.396656,0.266331,0.174603,0.000000\r
+zero_shot,structuredca,OTC_HUMAN_Lo_2023,random,0.564415,0.404272,0.356688,0.000000\r
+zero_shot,structuredca,TAT_HV1BR_Fernandes_2016,random,0.353308,0.253148,0.139241,0.062500\r
+zero_shot,structuredca,IF1_ECOLI_Kelsic_2016,random,0.586087,0.401566,0.240876,0.000000\r
+zero_shot,structuredca,RNC_ECOLI_Weeks_2023,random,0.578833,0.401123,0.163551,0.046512\r
+zero_shot,structuredca,HMDH_HUMAN_Jiang_2019,random,0.400700,0.277319,0.123369,0.005917\r
+zero_shot,structuredca,KCNH2_HUMAN_Kozek_2020,random,0.269423,0.177241,0.050000,0.000000\r
+zero_shot,structuredca,A4GRB6_PSEAI_Chen_2020,random,0.667652,0.470702,0.237525,0.039216\r
+zero_shot,structuredca,BRCA1_HUMAN_Findlay_2018,random,0.552150,0.386097,0.179348,0.000000\r
+zero_shot,structuredca,Q53Z42_HUMAN_McShan_2019_expression,random,0.584893,0.411304,0.316418,0.117647\r
+zero_shot,structuredca,GCN4_YEAST_Staller_2018,random,0.234407,0.154874,0.193182,0.000000\r
+zero_shot,structuredca,SPG1_STRSG_Wu_2016,random,,,,\r
+zero_shot,structuredca,PHOT_CHLRE_Chen_2023,random,,,,\r
+zero_shot,structuredca,DLG4_RAT_McLaughlin_2012,random,0.518109,0.359249,0.170886,0.062500\r
+zero_shot,structuredca,GRB2_HUMAN_Faure_2021,random,0.598949,0.417781,0.378570,0.080442\r
+zero_shot,structuredca,MLAC_ECOLI_MacRae_2023,random,0.379437,0.257736,0.157107,0.000000\r
+zero_shot,structuredca,SRC_HUMAN_Ahler_2019,random,0.505346,0.345245,0.103550,0.000000\r
+zero_shot,structuredca,YAP1_HUMAN_Araya_2012,random,0.465409,0.317196,0.207341,0.000000\r
+zero_shot,structuredca,TPMT_HUMAN_Matreyek_2018,random,0.523493,0.362086,0.197260,0.027027\r
+zero_shot,structuredca,MSH2_HUMAN_Jia_2020,random,0.440743,0.257648,0.154030,0.011905\r
+zero_shot,structuredca,SPG1_STRSG_Olson_2014,random,0.374716,0.264222,0.234333,0.011546\r
+zero_shot,structuredca,HXK4_HUMAN_Gersing_2023_abundance,random,0.361622,0.246372,0.167857,0.023810\r
+zero_shot,structuredca,NRAM_I33A0_Jiang_2016,random,0.623850,0.435251,0.533333,0.000000\r
+zero_shot,structuredca,C6KNH7_9INFA_Lee_2018,random,0.536563,0.370606,0.308550,0.092593\r
+zero_shot,structuredca,GAL4_YEAST_Kitzman_2015,random,0.588829,0.397900,0.191667,0.000000\r
+zero_shot,structuredca,RL40A_YEAST_Roscoe_2013,random,0.439023,0.295607,0.166667,0.000000\r
+zero_shot,structuredca,I6TAH8_I68A0_Doud_2015,random,0.383722,0.255657,0.278775,0.052632\r
+zero_shot,structuredca,S22A1_HUMAN_Yee_2023_activity,random,0.589191,0.408570,0.193069,0.009901\r
+zero_shot,structuredca,MTHR_HUMAN_Weile_2021,random,0.306328,0.184253,0.121091,0.008000\r
+zero_shot,structuredca,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.622447,0.443130,0.293564,0.031250\r
+zero_shot,structuredca,TRPC_THEMA_Chan_2017,random,0.418310,0.277008,0.328947,0.187500\r
+zero_shot,structuredca,REV_HV1H2_Fernandes_2016,random,0.236981,0.165576,0.125581,0.045455\r
+zero_shot,structuredca,SCN5A_HUMAN_Glazer_2019,random,0.237198,0.155387,0.130435,0.000000\r
+zero_shot,structuredca,ENVZ_ECOLI_Ghose_2023,random,0.133346,0.091049,0.088496,0.083333\r
+zero_shot,structuredca,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.422648,0.284246,0.200000,0.037037\r
+zero_shot,structuredca,KCNE1_HUMAN_Muhammad_2023_expression,random,0.063292,0.040660,0.051282,0.000000\r
+zero_shot,structuredca,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.213601,0.141190,0.124668,0.052632\r
+zero_shot,structuredca,SYUA_HUMAN_Newberry_2020,random,0.109990,0.075208,0.024000,0.000000\r
+zero_shot,structuredca,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.357290,0.233175,0.155224,0.058824\r
+zero_shot,structuredca,Q8WTC7_9CNID_Somermeyer_2022,random,0.370237,0.253195,0.202626,0.014881\r
+zero_shot,structuredca,A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,structuredca,A0A192B1T2_9HIV1_Haddox_2018,random,0.525419,0.352331,0.271860,0.015873\r
+zero_shot,structuredca,A4D664_9INFA_Soh_2019,random,0.411053,0.279210,0.219681,0.006897\r
+zero_shot,structuredca,ANCSZ_Hobbs_2022,random,0.561528,0.390532,0.184154,0.106383\r
+zero_shot,structuredca,BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,structuredca,ENV_HV1B9_DuenasDecamp_2016,random,0.397282,0.225357,0.394737,0.000000\r
+zero_shot,structuredca,ENV_HV1BR_Haddox_2016,random,0.275285,0.183527,0.185848,0.031008\r
+zero_shot,structuredca,PA_I34A1_Wu_2015,random,0.446851,0.301120,0.192308,0.000000\r
+zero_shot,structuredca,POLG_CXB3N_Mattenberger_2021,random,0.434625,0.289403,0.323791,0.044304\r
+zero_shot,structuredca,POLG_DEN26_Suphatrakul_2023,random,0.602433,0.413456,0.388166,0.053254\r
+zero_shot,structuredca,POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,structuredca,Q2N0S5_9HIV1_Haddox_2018,random,0.546782,0.374800,0.251375,0.031250\r
+zero_shot,structuredca,Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,structuredca,Q837P5_ENTFA_Meier_2023,random,0.306868,0.208650,0.200000,0.000000\r
+zero_shot,structuredca,RDRP_I33A0_Li_2023,random,0.386984,0.262117,0.282265,0.066116\r
+zero_shot,structuredca,TPOR_HUMAN_Bridgford_2020,random,0.290084,0.191672,0.245614,0.000000\r
+zero_shot,structuredca,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.836425,0.623788,0.308824,0.000000\r
+zero_shot,structuredca,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.073195,0.049730,0.166667,0.083333\r
+zero_shot,structuredca,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.406532,0.278642,0.058333,0.000000\r
+zero_shot,structuredca,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.420566,0.317534,0.260274,0.000000\r
+zero_shot,structuredca,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.700019,0.498387,0.482490,0.153846\r
+zero_shot,structuredca,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.453718,0.279974,0.439597,0.066667\r
+zero_shot,structuredca,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.343556,0.226372,0.134328,0.000000\r
+zero_shot,structuredca,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.440085,0.314144,0.177419,0.230769\r
+zero_shot,structuredca,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.536520,0.363838,0.280423,0.052632\r
+zero_shot,structuredca,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.649902,0.459121,0.221675,0.000000\r
+zero_shot,structuredca,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.384706,0.200683,0.205128,0.000000\r
+zero_shot,structuredca,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.759793,0.542763,0.292453,0.090909\r
+zero_shot,structuredca,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.522063,0.366132,0.402062,0.200000\r
+zero_shot,structuredca,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.504700,0.308404,0.616732,0.134615\r
+zero_shot,structuredca,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.667551,0.462642,0.308176,0.250000\r
+zero_shot,structuredca,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.636593,0.443067,0.314685,0.000000\r
+zero_shot,structuredca,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.483925,0.306894,0.165468,0.000000\r
+zero_shot,structuredca,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.621791,0.439941,0.198630,0.066667\r
+zero_shot,structuredca,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.413166,0.278887,0.347826,0.047619\r
+zero_shot,structuredca,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.737350,0.534318,0.188406,0.000000\r
+zero_shot,structuredca,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.552887,0.369409,0.297297,0.066667\r
+zero_shot,structuredca,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.550500,0.368564,0.356164,0.200000\r
+zero_shot,structuredca,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.488903,0.336427,0.127820,0.000000\r
+zero_shot,structuredca,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.665386,0.436423,0.368421,0.000000\r
+zero_shot,structuredca,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.532262,0.359290,0.372727,0.000000\r
+zero_shot,structuredca,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.555195,0.377129,0.343137,0.090909\r
+zero_shot,structuredca,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.483095,0.328197,0.421488,0.081081\r
+zero_shot,structuredca,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.814369,0.601842,0.312775,0.130435\r
+zero_shot,structuredca,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.380872,0.315112,0.198020,0.090909\r
+zero_shot,structuredca,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.688959,0.495392,0.283951,0.111111\r
+zero_shot,structuredca,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.410378,0.305138,0.171429,0.000000\r
+zero_shot,structuredca,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.470447,0.328078,0.652952,0.107143\r
+zero_shot,structuredca,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.698793,0.502789,0.420561,0.090909\r
+zero_shot,structuredca,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.716778,0.513358,0.301370,0.266667\r
+zero_shot,structuredca,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.590384,0.389965,0.389610,0.041667\r
+zero_shot,structuredca,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.774638,0.573792,0.525000,0.093750\r
+zero_shot,structuredca,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.629526,0.452361,0.259615,0.090909\r
+zero_shot,structuredca,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.560538,0.375503,0.312500,0.230769\r
+zero_shot,structuredca,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.704536,0.479109,0.564748,0.071429\r
+zero_shot,structuredca,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.676714,0.485125,0.480349,0.086957\r
+zero_shot,structuredca,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.746732,0.535811,0.250000,0.000000\r
+zero_shot,structuredca,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.412427,0.278712,0.260606,0.181818\r
+zero_shot,structuredca,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.420735,0.281513,0.234177,0.062500\r
+zero_shot,structuredca,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.472674,0.324863,0.125984,0.000000\r
+zero_shot,structuredca,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.335173,0.239364,0.168317,0.000000\r
+zero_shot,structuredca,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.617990,0.433503,0.373494,0.040000\r
+zero_shot,structuredca,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.571889,0.394854,0.396226,0.125000\r
+zero_shot,structuredca,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.367784,0.256753,0.234375,0.000000\r
+zero_shot,structuredca,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.546698,0.370782,0.333333,0.105263\r
+zero_shot,structuredca,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.366386,0.250778,0.145038,0.000000\r
+zero_shot,structuredca,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.627857,0.466025,0.309859,0.000000\r
+zero_shot,structuredca,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.788973,0.568479,0.345178,0.000000\r
+zero_shot,structuredca,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.395600,0.287228,0.163934,0.000000\r
+zero_shot,structuredca,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.799412,0.580756,0.419811,0.090909\r
+zero_shot,structuredca,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.520015,0.398727,0.170886,0.000000\r
+zero_shot,structuredca,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.559345,0.457720,0.157534,0.066667\r
+zero_shot,structuredca,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.536984,0.392461,0.178295,0.076923\r
+zero_shot,structuredca,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.465275,0.324291,0.173913,0.200000\r
+zero_shot,structuredca,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.638660,0.477829,0.129252,0.000000\r
+zero_shot,structuredca,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.454719,0.333546,0.252427,0.000000\r
+zero_shot,structuredca,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.308846,0.204517,0.218045,0.214286\r
+zero_shot,structuredca,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.635987,0.443058,0.289474,0.052632\r
+zero_shot,tranception (Large),ERBB2_HUMAN_Elazar_2016,random,0.521435,0.354162,0.181818,0.000000\r
+zero_shot,tranception (Large),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.522885,0.358077,0.307836,0.074074\r
+zero_shot,tranception (Large),AICDA_HUMAN_Gajula_2014_3cycles,random,0.337358,0.226133,0.142857,0.000000\r
+zero_shot,tranception (Large),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.100147,0.065269,0.096774,0.000000\r
+zero_shot,tranception (Large),CASP7_HUMAN_Roychowdhury_2020,random,0.521264,0.356335,0.136905,0.000000\r
+zero_shot,tranception (Large),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.340960,0.230211,0.151111,0.000000\r
+zero_shot,tranception (Large),OXDA_RHOTO_Vanella_2023_activity,random,0.292675,0.195877,0.134585,0.000000\r
+zero_shot,tranception (Large),KKA2_KLEPN_Melnikov_2014,random,0.583472,0.405028,0.195565,0.000000\r
+zero_shot,tranception (Large),BLAT_ECOLX_Stiffler_2015,random,0.475212,0.324982,0.264000,0.020000\r
+zero_shot,tranception (Large),RASK_HUMAN_Weng_2022_abundance,random,0.397594,0.273935,0.169485,0.030651\r
+zero_shot,tranception (Large),LYAM1_HUMAN_Elazar_2016,random,0.343319,0.232211,0.222222,0.000000\r
+zero_shot,tranception (Large),NPC1_HUMAN_Erwood_2022_RPE1,random,0.603284,0.442623,0.285714,0.000000\r
+zero_shot,tranception (Large),NUD15_HUMAN_Suiter_2020,random,0.574948,0.399591,0.305263,0.172414\r
+zero_shot,tranception (Large),HXK4_HUMAN_Gersing_2022_activity,random,0.370097,0.249157,0.148191,0.000000\r
+zero_shot,tranception (Large),F7YBW8_MESOW_Ding_2023,random,0.577265,0.399537,0.296343,0.012500\r
+zero_shot,tranception (Large),RPC1_LAMBD_Li_2019_low-expression,random,0.462598,0.312690,0.194444,0.000000\r
+zero_shot,tranception (Large),AMIE_PSEAE_Wrenbeck_2017,random,0.398632,0.277977,0.112360,0.015873\r
+zero_shot,tranception (Large),S22A1_HUMAN_Yee_2023_abundance,random,0.590077,0.410499,0.254082,0.040816\r
+zero_shot,tranception (Large),GLPA_HUMAN_Elazar_2016,random,0.413537,0.277952,0.360000,0.000000\r
+zero_shot,tranception (Large),BLAT_ECOLX_Jacquier_2013,random,0.509680,0.372527,0.242424,0.000000\r
+zero_shot,tranception (Large),DYR_ECOLI_Nguyen_2023,random,0.331701,0.152827,0.065068,0.033333\r
+zero_shot,tranception (Large),RPC1_LAMBD_Li_2019_high-expression,random,0.457258,0.310379,0.111111,0.000000\r
+zero_shot,tranception (Large),TPK1_HUMAN_Weile_2017,random,0.300713,0.200825,0.137931,0.000000\r
+zero_shot,tranception (Large),CAR11_HUMAN_Meitlis_2020_lof,random,0.194731,0.130194,0.075000,0.000000\r
+zero_shot,tranception (Large),MK01_HUMAN_Brenan_2016,random,0.003590,0.003624,0.089574,0.000000\r
+zero_shot,tranception (Large),A0A247D711_LISMN_Stadelmann_2021,random,0.057657,0.037930,0.084337,0.000000\r
+zero_shot,tranception (Large),CALM1_HUMAN_Weile_2017,random,0.290392,0.196091,0.038462,0.000000\r
+zero_shot,tranception (Large),CAPSD_AAV2S_Sinai_2021,random,0.493283,0.339738,0.263170,0.044811\r
+zero_shot,tranception (Large),CAR11_HUMAN_Meitlis_2020_gof,random,0.124348,0.084649,0.054622,0.000000\r
+zero_shot,tranception (Large),KCNE1_HUMAN_Muhammad_2023_function,random,0.616736,0.430638,0.215517,0.041667\r
+zero_shot,tranception (Large),F7YBW8_MESOW_Aakre_2015,random,0.445094,0.301909,0.690968,0.597826\r
+zero_shot,tranception (Large),HSP82_YEAST_Flynn_2019,random,0.393172,0.266678,0.119549,0.015038\r
+zero_shot,tranception (Large),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.360069,0.248551,0.133333,0.000000\r
+zero_shot,tranception (Large),SC6A4_HUMAN_Young_2021,random,0.491431,0.336282,0.289292,0.034483\r
+zero_shot,tranception (Large),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.279588,0.184384,0.060440,0.000000\r
+zero_shot,tranception (Large),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.234756,0.155870,0.137733,0.000000\r
+zero_shot,tranception (Large),LGK_LIPST_Klesmith_2015,random,0.567962,0.386081,0.471483,0.075949\r
+zero_shot,tranception (Large),D7PM05_CLYGR_Somermeyer_2022,random,0.158126,0.108543,0.103716,0.016327\r
+zero_shot,tranception (Large),SHOC2_HUMAN_Kwon_2022,random,0.375416,0.250972,0.143118,0.009091\r
+zero_shot,tranception (Large),SUMO1_HUMAN_Weile_2017,random,0.328512,0.220654,0.176471,0.000000\r
+zero_shot,tranception (Large),AACC1_PSEAI_Dandage_2018,random,0.417532,0.283769,0.226519,0.105263\r
+zero_shot,tranception (Large),CBS_HUMAN_Sun_2020,random,0.267426,0.184571,0.150970,0.000000\r
+zero_shot,tranception (Large),HSP82_YEAST_Mishra_2016,random,0.505241,0.349748,0.191686,0.022727\r
+zero_shot,tranception (Large),A4_HUMAN_Seuma_2022,random,0.367655,0.250161,0.172740,0.006711\r
+zero_shot,tranception (Large),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.341489,0.234668,0.176471,0.000000\r
+zero_shot,tranception (Large),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.359831,0.241098,0.062918,0.000000\r
+zero_shot,tranception (Large),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.354945,0.235286,0.072289,0.000000\r
+zero_shot,tranception (Large),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.499404,0.346279,0.255730,0.036145\r
+zero_shot,tranception (Large),OPSD_HUMAN_Wan_2019,random,0.484885,0.331412,0.117647,0.000000\r
+zero_shot,tranception (Large),PTEN_HUMAN_Mighell_2018,random,0.298639,0.202297,0.151515,0.027397\r
+zero_shot,tranception (Large),CASP3_HUMAN_Roychowdhury_2020,random,0.520180,0.355958,0.171975,0.062500\r
+zero_shot,tranception (Large),ADRB2_HUMAN_Jones_2020,random,0.506073,0.347265,0.180769,0.000000\r
+zero_shot,tranception (Large),SPIKE_SARS2_Starr_2020_binding,random,0.293838,0.239225,0.233596,0.128205\r
+zero_shot,tranception (Large),SRC_HUMAN_Nguyen_2022,random,0.282274,0.188161,0.083086,0.000000\r
+zero_shot,tranception (Large),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.407538,0.280847,0.057564,0.000000\r
+zero_shot,tranception (Large),Q59976_STRSQ_Romero_2015,random,0.631077,0.447413,0.296667,0.033333\r
+zero_shot,tranception (Large),RL40A_YEAST_Roscoe_2014,random,0.351032,0.236647,0.108696,0.000000\r
+zero_shot,tranception (Large),SPIKE_SARS2_Starr_2020_expression,random,0.365922,0.258419,0.213158,0.052632\r
+zero_shot,tranception (Large),CAS9_STRP1_Spencer_2017_positive,random,0.165535,0.111043,0.128079,0.000000\r
+zero_shot,tranception (Large),MET_HUMAN_Estevam_2023,random,0.524734,0.355443,0.196296,0.037037\r
+zero_shot,tranception (Large),CP2C9_HUMAN_Amorosi_2021_activity,random,0.571653,0.404591,0.334959,0.129032\r
+zero_shot,tranception (Large),CCDB_ECOLI_Adkar_2012,random,0.328329,0.211154,0.144068,0.000000\r
+zero_shot,tranception (Large),DYR_ECOLI_Thompson_2019,random,0.347097,0.233413,0.194093,0.125000\r
+zero_shot,tranception (Large),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.235354,0.155712,0.085260,0.014286\r
+zero_shot,tranception (Large),UBC9_HUMAN_Weile_2017,random,0.428425,0.286154,0.128405,0.000000\r
+zero_shot,tranception (Large),PPM1D_HUMAN_Miller_2022,random,0.535988,0.369257,0.204056,0.012658\r
+zero_shot,tranception (Large),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.577344,0.404829,0.390625,0.142857\r
+zero_shot,tranception (Large),BLAT_ECOLX_Deng_2012,random,0.379561,0.252794,0.246000,0.040000\r
+zero_shot,tranception (Large),VKOR1_HUMAN_Chiasson_2020_activity,random,0.371419,0.245040,0.100000,0.000000\r
+zero_shot,tranception (Large),PRKN_HUMAN_Clausen_2023,random,0.592522,0.415223,0.166667,0.034091\r
+zero_shot,tranception (Large),RASH_HUMAN_Bandaru_2017,random,0.376763,0.255293,0.079618,0.000000\r
+zero_shot,tranception (Large),DLG4_HUMAN_Faure_2021,random,0.578141,0.404655,0.286533,0.042857\r
+zero_shot,tranception (Large),HEM3_HUMAN_Loggerenberg_2023,random,0.367656,0.262791,0.165202,0.000000\r
+zero_shot,tranception (Large),TADBP_HUMAN_Bolognesi_2019,random,0.121376,0.078887,0.000000,0.000000\r
+zero_shot,tranception (Large),MTH3_HAEAE_RockahShmuel_2015,random,0.664057,0.484849,0.292135,0.111111\r
+zero_shot,tranception (Large),PTEN_HUMAN_Matreyek_2021,random,0.343119,0.231979,0.182711,0.000000\r
+zero_shot,tranception (Large),CCDB_ECOLI_Tripathi_2016,random,0.412248,0.334655,0.107784,0.000000\r
+zero_shot,tranception (Large),ESTA_BACSU_Nutschel_2020,random,0.253886,0.175732,0.165138,0.000000\r
+zero_shot,tranception (Large),PAI1_HUMAN_Huttinger_2021,random,0.383447,0.257474,0.183178,0.018519\r
+zero_shot,tranception (Large),UBE4B_MOUSE_Starita_2013,random,0.259959,0.174523,0.088889,0.000000\r
+zero_shot,tranception (Large),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.519687,0.355141,0.229787,0.041667\r
+zero_shot,tranception (Large),HIS7_YEAST_Pokusaeva_2019,random,0.551596,0.416192,0.197162,0.019549\r
+zero_shot,tranception (Large),PPARG_HUMAN_Majithia_2016,random,0.582931,0.405679,0.274530,0.010417\r
+zero_shot,tranception (Large),OXDA_RHOTO_Vanella_2023_expression,random,0.245902,0.166723,0.134615,0.014706\r
+zero_shot,tranception (Large),P53_HUMAN_Kotler_2018,random,0.420444,0.285961,0.228571,0.090909\r
+zero_shot,tranception (Large),R1AB_SARS2_Flynn_2022,random,0.215603,0.144150,0.150087,0.137931\r
+zero_shot,tranception (Large),ACE2_HUMAN_Chan_2020,random,0.133267,0.087328,0.170404,0.043478\r
+zero_shot,tranception (Large),BLAT_ECOLX_Firnberg_2014,random,0.476202,0.329964,0.235908,0.000000\r
+zero_shot,tranception (Large),P84126_THETH_Chan_2017,random,0.535188,0.368371,0.355263,0.062500\r
+zero_shot,tranception (Large),Q6WV12_9MAXI_Somermeyer_2022,random,0.014334,0.009501,0.115397,0.000000\r
+zero_shot,tranception (Large),SERC_HUMAN_Xie_2023,random,0.519272,0.355756,0.156250,0.050000\r
+zero_shot,tranception (Large),NCAP_I34A1_Doud_2015,random,0.415330,0.281334,0.285111,0.021053\r
+zero_shot,tranception (Large),TRPC_SACS2_Chan_2017,random,0.557549,0.383160,0.342105,0.062500\r
+zero_shot,tranception (Large),PABP_YEAST_Melamed_2013,random,0.626893,0.453582,0.260408,0.031746\r
+zero_shot,tranception (Large),GFP_AEQVI_Sarkisyan_2016,random,0.629020,0.433514,0.248840,0.025097\r
+zero_shot,tranception (Large),CCR5_HUMAN_Gill_2023,random,0.374261,0.247869,0.167752,0.000000\r
+zero_shot,tranception (Large),GDIA_HUMAN_Silverstein_2021,random,0.355571,0.242004,0.112069,0.000000\r
+zero_shot,tranception (Large),RL40A_YEAST_Mavor_2016,random,0.369627,0.249086,0.119048,0.000000\r
+zero_shot,tranception (Large),OTC_HUMAN_Lo_2023,random,0.557781,0.397961,0.280255,0.000000\r
+zero_shot,tranception (Large),TAT_HV1BR_Fernandes_2016,random,0.202795,0.133996,0.145570,0.062500\r
+zero_shot,tranception (Large),IF1_ECOLI_Kelsic_2016,random,0.543475,0.371324,0.211679,0.000000\r
+zero_shot,tranception (Large),RNC_ECOLI_Weeks_2023,random,0.430445,0.294749,0.149533,0.023256\r
+zero_shot,tranception (Large),HMDH_HUMAN_Jiang_2019,random,0.219690,0.150316,0.119359,0.000000\r
+zero_shot,tranception (Large),KCNH2_HUMAN_Kozek_2020,random,0.510673,0.355075,0.100000,0.000000\r
+zero_shot,tranception (Large),A4GRB6_PSEAI_Chen_2020,random,0.629533,0.435943,0.215569,0.000000\r
+zero_shot,tranception (Large),BRCA1_HUMAN_Findlay_2018,random,0.409067,0.277487,0.179348,0.000000\r
+zero_shot,tranception (Large),Q53Z42_HUMAN_McShan_2019_expression,random,0.406066,0.272067,0.176119,0.029412\r
+zero_shot,tranception (Large),GCN4_YEAST_Staller_2018,random,0.265354,0.174694,0.223485,0.000000\r
+zero_shot,tranception (Large),SPG1_STRSG_Wu_2016,random,0.005870,-0.018038,0.242568,0.044846\r
+zero_shot,tranception (Large),PHOT_CHLRE_Chen_2023,random,0.602106,0.429020,0.442070,0.236277\r
+zero_shot,tranception (Large),DLG4_RAT_McLaughlin_2012,random,0.306675,0.207040,0.107595,0.000000\r
+zero_shot,tranception (Large),GRB2_HUMAN_Faure_2021,random,0.405072,0.273244,0.244911,0.023659\r
+zero_shot,tranception (Large),MLAC_ECOLI_MacRae_2023,random,0.295510,0.200008,0.134663,0.000000\r
+zero_shot,tranception (Large),SRC_HUMAN_Ahler_2019,random,0.348159,0.234521,0.082840,0.000000\r
+zero_shot,tranception (Large),YAP1_HUMAN_Araya_2012,random,0.217897,0.144220,0.092262,0.000000\r
+zero_shot,tranception (Large),TPMT_HUMAN_Matreyek_2018,random,0.411161,0.278896,0.175342,0.027027\r
+zero_shot,tranception (Large),MSH2_HUMAN_Jia_2020,random,0.342085,0.190643,0.155224,0.041667\r
+zero_shot,tranception (Large),SPG1_STRSG_Olson_2014,random,0.263666,0.193605,0.185843,0.030726\r
+zero_shot,tranception (Large),HXK4_HUMAN_Gersing_2023_abundance,random,0.317255,0.215039,0.192857,0.023810\r
+zero_shot,tranception (Large),NRAM_I33A0_Jiang_2016,random,0.551314,0.386256,0.600000,0.000000\r
+zero_shot,tranception (Large),C6KNH7_9INFA_Lee_2018,random,0.392500,0.264690,0.256506,0.037037\r
+zero_shot,tranception (Large),GAL4_YEAST_Kitzman_2015,random,0.326518,0.214621,0.100000,0.000000\r
+zero_shot,tranception (Large),RL40A_YEAST_Roscoe_2013,random,0.427196,0.289636,0.150000,0.000000\r
+zero_shot,tranception (Large),I6TAH8_I68A0_Doud_2015,random,0.336795,0.226918,0.252376,0.031579\r
+zero_shot,tranception (Large),S22A1_HUMAN_Yee_2023_activity,random,0.567772,0.389170,0.203960,0.009901\r
+zero_shot,tranception (Large),MTHR_HUMAN_Weile_2021,random,0.235156,0.141532,0.125201,0.008000\r
+zero_shot,tranception (Large),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.569397,0.399149,0.276295,0.031250\r
+zero_shot,tranception (Large),TRPC_THEMA_Chan_2017,random,0.447767,0.305218,0.361842,0.187500\r
+zero_shot,tranception (Large),REV_HV1H2_Fernandes_2016,random,0.240394,0.160369,0.111628,0.000000\r
+zero_shot,tranception (Large),SCN5A_HUMAN_Glazer_2019,random,0.069676,0.043861,0.173913,0.000000\r
+zero_shot,tranception (Large),ENVZ_ECOLI_Ghose_2023,random,0.192957,0.127458,0.061947,0.000000\r
+zero_shot,tranception (Large),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.505052,0.353931,0.140741,0.037037\r
+zero_shot,tranception (Large),KCNE1_HUMAN_Muhammad_2023_expression,random,0.097576,0.067525,0.094017,0.000000\r
+zero_shot,tranception (Large),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.122988,0.063199,0.164894,0.052632\r
+zero_shot,tranception (Large),SYUA_HUMAN_Newberry_2020,random,0.180975,0.124402,0.036000,0.000000\r
+zero_shot,tranception (Large),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.198303,0.120733,0.077612,0.000000\r
+zero_shot,tranception (Large),Q8WTC7_9CNID_Somermeyer_2022,random,0.302957,0.204936,0.190391,0.035714\r
+zero_shot,tranception (Large),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,tranception (Large),A0A192B1T2_9HIV1_Haddox_2018,random,0.514047,0.350801,0.286963,0.015873\r
+zero_shot,tranception (Large),A4D664_9INFA_Soh_2019,random,0.403628,0.272375,0.234927,0.034483\r
+zero_shot,tranception (Large),ANCSZ_Hobbs_2022,random,0.475172,0.324163,0.137045,0.021277\r
+zero_shot,tranception (Large),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,tranception (Large),ENV_HV1B9_DuenasDecamp_2016,random,0.442395,0.280191,0.421053,0.000000\r
+zero_shot,tranception (Large),ENV_HV1BR_Haddox_2016,random,0.358307,0.239776,0.225505,0.046512\r
+zero_shot,tranception (Large),PA_I34A1_Wu_2015,random,0.540633,0.375006,0.302198,0.000000\r
+zero_shot,tranception (Large),POLG_CXB3N_Mattenberger_2021,random,0.354882,0.238336,0.315086,0.075949\r
+zero_shot,tranception (Large),POLG_DEN26_Suphatrakul_2023,random,,,,\r
+zero_shot,tranception (Large),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,tranception (Large),Q2N0S5_9HIV1_Haddox_2018,random,0.405620,0.275664,0.206599,0.015625\r
+zero_shot,tranception (Large),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,tranception (Large),Q837P5_ENTFA_Meier_2023,random,0.509179,0.351674,0.280000,0.000000\r
+zero_shot,tranception (Large),RDRP_I33A0_Li_2023,random,0.460494,0.313030,0.398002,0.099174\r
+zero_shot,tranception (Large),TPOR_HUMAN_Bridgford_2020,random,0.419156,0.277878,0.280702,0.000000\r
+zero_shot,tranception (Large),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.611544,0.422830,0.235294,0.000000\r
+zero_shot,tranception (Large),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.013194,0.010786,0.166667,0.000000\r
+zero_shot,tranception (Large),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.306473,0.210751,0.100000,0.000000\r
+zero_shot,tranception (Large),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.463846,0.321946,0.082192,0.000000\r
+zero_shot,tranception (Large),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.520967,0.361098,0.319066,0.038462\r
+zero_shot,tranception (Large),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.273952,-0.187103,0.114094,0.000000\r
+zero_shot,tranception (Large),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.384770,0.267522,0.291045,0.000000\r
+zero_shot,tranception (Large),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.230174,0.156970,0.145161,0.000000\r
+zero_shot,tranception (Large),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.148787,0.100444,0.174603,0.000000\r
+zero_shot,tranception (Large),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.424435,0.283141,0.147783,0.000000\r
+zero_shot,tranception (Large),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.298592,0.200809,0.287179,0.100000\r
+zero_shot,tranception (Large),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.670046,0.471656,0.283019,0.090909\r
+zero_shot,tranception (Large),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.500343,0.345112,0.164948,0.000000\r
+zero_shot,tranception (Large),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.052720,0.035250,0.087719,0.038462\r
+zero_shot,tranception (Large),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.368105,0.248208,0.207547,0.187500\r
+zero_shot,tranception (Large),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.509372,0.335771,0.223776,0.000000\r
+zero_shot,tranception (Large),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.372980,0.234208,0.179856,0.071429\r
+zero_shot,tranception (Large),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.401831,0.270289,0.191781,0.000000\r
+zero_shot,tranception (Large),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.299019,0.199913,0.241546,0.095238\r
+zero_shot,tranception (Large),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.703601,0.494447,0.285024,0.000000\r
+zero_shot,tranception (Large),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.334317,0.210375,0.216216,0.000000\r
+zero_shot,tranception (Large),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.252789,0.162196,0.047945,0.033333\r
+zero_shot,tranception (Large),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.362207,0.248883,0.233083,0.214286\r
+zero_shot,tranception (Large),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.567484,0.399889,0.254386,0.000000\r
+zero_shot,tranception (Large),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.546295,0.382676,0.357576,0.060606\r
+zero_shot,tranception (Large),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.475645,0.327234,0.205882,0.000000\r
+zero_shot,tranception (Large),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.255512,0.163192,0.449036,0.027027\r
+zero_shot,tranception (Large),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.805050,0.595839,0.365639,0.043478\r
+zero_shot,tranception (Large),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.031361,0.020551,0.079208,0.000000\r
+zero_shot,tranception (Large),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.667133,0.475037,0.209877,0.000000\r
+zero_shot,tranception (Large),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.121954,0.080616,0.133333,0.090909\r
+zero_shot,tranception (Large),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.230547,0.152851,0.332737,0.053571\r
+zero_shot,tranception (Large),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.548305,0.377541,0.348910,0.090909\r
+zero_shot,tranception (Large),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.716039,0.511956,0.301370,0.066667\r
+zero_shot,tranception (Large),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.544203,0.376979,0.428571,0.041667\r
+zero_shot,tranception (Large),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.575586,0.402169,0.321875,0.062500\r
+zero_shot,tranception (Large),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.485670,0.334867,0.240385,0.000000\r
+zero_shot,tranception (Large),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.337729,0.231025,0.210938,0.153846\r
+zero_shot,tranception (Large),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.108082,0.034324,0.464029,0.071429\r
+zero_shot,tranception (Large),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.540693,0.377273,0.344978,0.000000\r
+zero_shot,tranception (Large),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.645441,0.451564,0.269231,0.000000\r
+zero_shot,tranception (Large),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.282167,0.186285,0.127273,0.000000\r
+zero_shot,tranception (Large),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.431151,0.291063,0.259494,0.062500\r
+zero_shot,tranception (Large),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.324258,0.218933,0.244094,0.000000\r
+zero_shot,tranception (Large),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.228699,0.165185,0.079208,0.000000\r
+zero_shot,tranception (Large),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.577810,0.396894,0.333333,0.000000\r
+zero_shot,tranception (Large),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.213368,0.142951,0.176101,0.000000\r
+zero_shot,tranception (Large),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.349352,0.236345,0.140625,0.000000\r
+zero_shot,tranception (Large),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.481267,0.318695,0.163934,0.052632\r
+zero_shot,tranception (Large),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.310928,0.214167,0.190840,0.071429\r
+zero_shot,tranception (Large),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.517968,0.360342,0.323944,0.000000\r
+zero_shot,tranception (Large),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.643668,0.449339,0.352041,0.000000\r
+zero_shot,tranception (Large),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.187410,0.125802,0.213115,0.000000\r
+zero_shot,tranception (Large),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.033706,0.029543,0.047170,0.045455\r
+zero_shot,tranception (Large),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.430525,0.292532,0.132911,0.000000\r
+zero_shot,tranception (Large),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.462212,0.304749,0.136986,0.066667\r
+zero_shot,tranception (Large),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.429988,0.300791,0.131783,0.000000\r
+zero_shot,tranception (Large),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.439863,0.302113,0.206522,0.100000\r
+zero_shot,tranception (Large),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.506110,0.352390,0.108844,0.000000\r
+zero_shot,tranception (Large),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.224787,0.155775,0.126214,0.000000\r
+zero_shot,tranception (Large),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.134212,0.088687,0.067669,0.000000\r
+zero_shot,tranception (Large),YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.503061,0.336454,0.394737,0.000000\r
+zero_shot,tranception (Medium),ERBB2_HUMAN_Elazar_2016,random,0.469042,0.328142,0.060606,0.000000\r
+zero_shot,tranception (Medium),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.525016,0.359439,0.319030,0.092593\r
+zero_shot,tranception (Medium),AICDA_HUMAN_Gajula_2014_3cycles,random,0.045704,0.036623,0.095238,0.000000\r
+zero_shot,tranception (Medium),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.055896,0.037062,0.107527,0.000000\r
+zero_shot,tranception (Medium),CASP7_HUMAN_Roychowdhury_2020,random,0.542658,0.373797,0.190476,0.000000\r
+zero_shot,tranception (Medium),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.340080,0.229287,0.164444,0.043478\r
+zero_shot,tranception (Medium),OXDA_RHOTO_Vanella_2023_activity,random,0.213875,0.142560,0.131455,0.000000\r
+zero_shot,tranception (Medium),KKA2_KLEPN_Melnikov_2014,random,0.481979,0.329194,0.167339,0.000000\r
+zero_shot,tranception (Medium),BLAT_ECOLX_Stiffler_2015,random,0.522045,0.360733,0.290000,0.020000\r
+zero_shot,tranception (Medium),RASK_HUMAN_Weng_2022_abundance,random,0.323879,0.220323,0.159493,0.022989\r
+zero_shot,tranception (Medium),LYAM1_HUMAN_Elazar_2016,random,0.436482,0.301149,0.333333,0.000000\r
+zero_shot,tranception (Medium),NPC1_HUMAN_Erwood_2022_RPE1,random,0.377016,0.268817,0.428571,0.000000\r
+zero_shot,tranception (Medium),NUD15_HUMAN_Suiter_2020,random,0.422725,0.283708,0.119298,0.000000\r
+zero_shot,tranception (Medium),HXK4_HUMAN_Gersing_2022_activity,random,0.426221,0.287466,0.138856,0.011628\r
+zero_shot,tranception (Medium),F7YBW8_MESOW_Ding_2023,random,0.547090,0.381478,0.465909,0.200000\r
+zero_shot,tranception (Medium),RPC1_LAMBD_Li_2019_low-expression,random,0.322316,0.216671,0.250000,0.000000\r
+zero_shot,tranception (Medium),AMIE_PSEAE_Wrenbeck_2017,random,0.467398,0.317919,0.136437,0.000000\r
+zero_shot,tranception (Medium),S22A1_HUMAN_Yee_2023_abundance,random,0.595453,0.416319,0.258163,0.010204\r
+zero_shot,tranception (Medium),GLPA_HUMAN_Elazar_2016,random,0.372210,0.248177,0.320000,0.000000\r
+zero_shot,tranception (Medium),BLAT_ECOLX_Jacquier_2013,random,0.549877,0.402653,0.202020,0.000000\r
+zero_shot,tranception (Medium),DYR_ECOLI_Nguyen_2023,random,0.342924,0.158584,0.051370,0.000000\r
+zero_shot,tranception (Medium),RPC1_LAMBD_Li_2019_high-expression,random,0.338450,0.228685,0.138889,0.000000\r
+zero_shot,tranception (Medium),TPK1_HUMAN_Weile_2017,random,0.213301,0.142316,0.144654,0.000000\r
+zero_shot,tranception (Medium),CAR11_HUMAN_Meitlis_2020_lof,random,0.263946,0.174356,0.079167,0.000000\r
+zero_shot,tranception (Medium),MK01_HUMAN_Brenan_2016,random,0.058407,0.040145,0.101322,0.000000\r
+zero_shot,tranception (Medium),A0A247D711_LISMN_Stadelmann_2021,random,0.022744,0.015210,0.108434,0.000000\r
+zero_shot,tranception (Medium),CALM1_HUMAN_Weile_2017,random,0.252323,0.170287,0.076923,0.000000\r
+zero_shot,tranception (Medium),CAPSD_AAV2S_Sinai_2021,random,0.265632,0.176023,0.141772,0.002370\r
+zero_shot,tranception (Medium),CAR11_HUMAN_Meitlis_2020_gof,random,0.147404,0.097870,0.079832,0.000000\r
+zero_shot,tranception (Medium),KCNE1_HUMAN_Muhammad_2023_function,random,0.377126,0.261549,0.241379,0.083333\r
+zero_shot,tranception (Medium),F7YBW8_MESOW_Aakre_2015,random,-0.130237,-0.082372,0.053319,0.000000\r
+zero_shot,tranception (Medium),HSP82_YEAST_Flynn_2019,random,0.395042,0.267702,0.128571,0.030075\r
+zero_shot,tranception (Medium),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.336108,0.232982,0.200000,0.000000\r
+zero_shot,tranception (Medium),SC6A4_HUMAN_Young_2021,random,0.511727,0.352548,0.294728,0.000000\r
+zero_shot,tranception (Medium),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.335137,0.221168,0.057692,0.000000\r
+zero_shot,tranception (Medium),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.294220,0.195587,0.164993,0.014286\r
+zero_shot,tranception (Medium),LGK_LIPST_Klesmith_2015,random,0.406879,0.269364,0.244613,0.050633\r
+zero_shot,tranception (Medium),D7PM05_CLYGR_Somermeyer_2022,random,0.126079,0.086247,0.097631,0.004082\r
+zero_shot,tranception (Medium),SHOC2_HUMAN_Kwon_2022,random,0.309673,0.206869,0.142206,0.036364\r
+zero_shot,tranception (Medium),SUMO1_HUMAN_Weile_2017,random,0.473418,0.319654,0.176471,0.000000\r
+zero_shot,tranception (Medium),AACC1_PSEAI_Dandage_2018,random,0.245980,0.165224,0.176796,0.000000\r
+zero_shot,tranception (Medium),CBS_HUMAN_Sun_2020,random,0.286025,0.197642,0.141274,0.000000\r
+zero_shot,tranception (Medium),HSP82_YEAST_Mishra_2016,random,0.510518,0.352959,0.175520,0.022727\r
+zero_shot,tranception (Medium),A4_HUMAN_Seuma_2022,random,0.270509,0.183920,0.145749,0.006711\r
+zero_shot,tranception (Medium),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.212567,0.152663,0.117647,0.000000\r
+zero_shot,tranception (Medium),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.452938,0.310124,0.153949,0.000000\r
+zero_shot,tranception (Medium),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.449520,0.306952,0.137885,0.000000\r
+zero_shot,tranception (Medium),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.589508,0.414480,0.267390,0.020080\r
+zero_shot,tranception (Medium),OPSD_HUMAN_Wan_2019,random,0.530142,0.352106,0.235294,0.000000\r
+zero_shot,tranception (Medium),PTEN_HUMAN_Mighell_2018,random,0.403204,0.275037,0.134986,0.041096\r
+zero_shot,tranception (Medium),CASP3_HUMAN_Roychowdhury_2020,random,0.482113,0.327152,0.140127,0.125000\r
+zero_shot,tranception (Medium),ADRB2_HUMAN_Jones_2020,random,0.530858,0.365587,0.166667,0.000000\r
+zero_shot,tranception (Medium),SPIKE_SARS2_Starr_2020_binding,random,0.274032,0.219636,0.225722,0.076923\r
+zero_shot,tranception (Medium),SRC_HUMAN_Nguyen_2022,random,0.343065,0.229034,0.077151,0.000000\r
+zero_shot,tranception (Medium),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.611996,0.417453,0.099063,0.000000\r
+zero_shot,tranception (Medium),Q59976_STRSQ_Romero_2015,random,0.647416,0.462019,0.283333,0.033333\r
+zero_shot,tranception (Medium),RL40A_YEAST_Roscoe_2014,random,0.430838,0.290055,0.130435,0.000000\r
+zero_shot,tranception (Medium),SPIKE_SARS2_Starr_2020_expression,random,0.334160,0.231889,0.176316,0.052632\r
+zero_shot,tranception (Medium),CAS9_STRP1_Spencer_2017_positive,random,0.047909,0.031978,0.099751,0.000000\r
+zero_shot,tranception (Medium),MET_HUMAN_Estevam_2023,random,0.500772,0.339268,0.177778,0.037037\r
+zero_shot,tranception (Medium),CP2C9_HUMAN_Amorosi_2021_activity,random,0.605141,0.431428,0.359350,0.112903\r
+zero_shot,tranception (Medium),CCDB_ECOLI_Adkar_2012,random,0.051580,0.039064,0.076271,0.000000\r
+zero_shot,tranception (Medium),DYR_ECOLI_Thompson_2019,random,0.348099,0.232170,0.118143,0.083333\r
+zero_shot,tranception (Medium),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.251999,0.166222,0.072254,0.000000\r
+zero_shot,tranception (Medium),UBC9_HUMAN_Weile_2017,random,0.403088,0.270297,0.112840,0.076923\r
+zero_shot,tranception (Medium),PPM1D_HUMAN_Miller_2022,random,0.525642,0.362031,0.187579,0.025316\r
+zero_shot,tranception (Medium),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.552733,0.387639,0.296875,0.000000\r
+zero_shot,tranception (Medium),BLAT_ECOLX_Deng_2012,random,0.410867,0.273245,0.296000,0.060000\r
+zero_shot,tranception (Medium),VKOR1_HUMAN_Chiasson_2020_activity,random,0.137204,0.088900,0.057143,0.000000\r
+zero_shot,tranception (Medium),PRKN_HUMAN_Clausen_2023,random,0.550523,0.383260,0.204571,0.011364\r
+zero_shot,tranception (Medium),RASH_HUMAN_Bandaru_2017,random,0.438837,0.303224,0.085987,0.000000\r
+zero_shot,tranception (Medium),DLG4_HUMAN_Faure_2021,random,0.634742,0.446979,0.308023,0.042857\r
+zero_shot,tranception (Medium),HEM3_HUMAN_Loggerenberg_2023,random,0.376046,0.264313,0.193322,0.000000\r
+zero_shot,tranception (Medium),TADBP_HUMAN_Bolognesi_2019,random,0.273517,0.188165,0.266667,0.083333\r
+zero_shot,tranception (Medium),MTH3_HAEAE_RockahShmuel_2015,random,0.492780,0.351510,0.174157,0.000000\r
+zero_shot,tranception (Medium),PTEN_HUMAN_Matreyek_2021,random,0.427245,0.291674,0.210216,0.019608\r
+zero_shot,tranception (Medium),CCDB_ECOLI_Tripathi_2016,random,0.122732,0.103055,0.101796,0.000000\r
+zero_shot,tranception (Medium),ESTA_BACSU_Nutschel_2020,random,0.269006,0.182523,0.229358,0.181818\r
+zero_shot,tranception (Medium),PAI1_HUMAN_Huttinger_2021,random,0.373998,0.251471,0.196262,0.018519\r
+zero_shot,tranception (Medium),UBE4B_MOUSE_Starita_2013,random,0.091471,0.061275,0.077778,0.000000\r
+zero_shot,tranception (Medium),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.494226,0.337015,0.225532,0.000000\r
+zero_shot,tranception (Medium),HIS7_YEAST_Pokusaeva_2019,random,0.437683,0.316061,0.212385,0.032252\r
+zero_shot,tranception (Medium),PPARG_HUMAN_Majithia_2016,random,0.674175,0.479645,0.268548,0.020833\r
+zero_shot,tranception (Medium),OXDA_RHOTO_Vanella_2023_expression,random,0.210850,0.140784,0.113905,0.000000\r
+zero_shot,tranception (Medium),P53_HUMAN_Kotler_2018,random,0.467562,0.320523,0.228571,0.000000\r
+zero_shot,tranception (Medium),R1AB_SARS2_Flynn_2022,random,0.220473,0.146034,0.113438,0.068966\r
+zero_shot,tranception (Medium),ACE2_HUMAN_Chan_2020,random,0.119762,0.076457,0.189189,0.043478\r
+zero_shot,tranception (Medium),BLAT_ECOLX_Firnberg_2014,random,0.524474,0.367656,0.290188,0.020833\r
+zero_shot,tranception (Medium),P84126_THETH_Chan_2017,random,0.498795,0.344107,0.315789,0.000000\r
+zero_shot,tranception (Medium),Q6WV12_9MAXI_Somermeyer_2022,random,0.022273,0.014705,0.088329,0.003185\r
+zero_shot,tranception (Medium),SERC_HUMAN_Xie_2023,random,0.528416,0.363947,0.166667,0.050000\r
+zero_shot,tranception (Medium),NCAP_I34A1_Doud_2015,random,0.373244,0.251981,0.252376,0.031579\r
+zero_shot,tranception (Medium),TRPC_SACS2_Chan_2017,random,0.555008,0.383618,0.355263,0.250000\r
+zero_shot,tranception (Medium),PABP_YEAST_Melamed_2013,random,0.636524,0.458544,0.270292,0.053050\r
+zero_shot,tranception (Medium),GFP_AEQVI_Sarkisyan_2016,random,0.183499,0.121762,0.092740,0.003868\r
+zero_shot,tranception (Medium),CCR5_HUMAN_Gill_2023,random,0.375729,0.250375,0.172638,0.000000\r
+zero_shot,tranception (Medium),GDIA_HUMAN_Silverstein_2021,random,0.393838,0.267207,0.103448,0.000000\r
+zero_shot,tranception (Medium),RL40A_YEAST_Mavor_2016,random,0.450832,0.307272,0.119048,0.000000\r
+zero_shot,tranception (Medium),OTC_HUMAN_Lo_2023,random,0.502167,0.353799,0.280255,0.000000\r
+zero_shot,tranception (Medium),TAT_HV1BR_Fernandes_2016,random,0.210529,0.140011,0.139241,0.062500\r
+zero_shot,tranception (Medium),IF1_ECOLI_Kelsic_2016,random,0.500748,0.333245,0.189781,0.000000\r
+zero_shot,tranception (Medium),RNC_ECOLI_Weeks_2023,random,0.539779,0.373651,0.172897,0.023256\r
+zero_shot,tranception (Medium),HMDH_HUMAN_Jiang_2019,random,0.246752,0.168876,0.109857,0.005917\r
+zero_shot,tranception (Medium),KCNH2_HUMAN_Kozek_2020,random,0.524520,0.358894,0.050000,0.000000\r
+zero_shot,tranception (Medium),A4GRB6_PSEAI_Chen_2020,random,0.552286,0.378818,0.204000,0.000000\r
+zero_shot,tranception (Medium),BRCA1_HUMAN_Findlay_2018,random,0.180874,0.122712,0.149171,0.000000\r
+zero_shot,tranception (Medium),Q53Z42_HUMAN_McShan_2019_expression,random,0.439594,0.297428,0.176119,0.029412\r
+zero_shot,tranception (Medium),GCN4_YEAST_Staller_2018,random,0.168927,0.113900,0.049242,0.000000\r
+zero_shot,tranception (Medium),SPG1_STRSG_Wu_2016,random,-0.052997,-0.059510,0.199786,0.027443\r
+zero_shot,tranception (Medium),PHOT_CHLRE_Chen_2023,random,0.510868,0.355183,0.317436,0.081742\r
+zero_shot,tranception (Medium),DLG4_RAT_McLaughlin_2012,random,0.391436,0.263775,0.132911,0.000000\r
+zero_shot,tranception (Medium),GRB2_HUMAN_Faure_2021,random,0.508298,0.348730,0.361685,0.085174\r
+zero_shot,tranception (Medium),MLAC_ECOLI_MacRae_2023,random,0.314496,0.212098,0.117207,0.000000\r
+zero_shot,tranception (Medium),SRC_HUMAN_Ahler_2019,random,0.411182,0.278745,0.071006,0.000000\r
+zero_shot,tranception (Medium),YAP1_HUMAN_Araya_2012,random,0.196684,0.129752,0.067460,0.000000\r
+zero_shot,tranception (Medium),TPMT_HUMAN_Matreyek_2018,random,0.471155,0.325647,0.200000,0.027027\r
+zero_shot,tranception (Medium),MSH2_HUMAN_Jia_2020,random,0.395877,0.239229,0.152330,0.029762\r
+zero_shot,tranception (Medium),SPG1_STRSG_Olson_2014,random,0.161988,0.120717,0.186979,0.041899\r
+zero_shot,tranception (Medium),HXK4_HUMAN_Gersing_2023_abundance,random,0.304171,0.204920,0.171429,0.011905\r
+zero_shot,tranception (Medium),NRAM_I33A0_Jiang_2016,random,0.532394,0.377534,0.533333,0.000000\r
+zero_shot,tranception (Medium),C6KNH7_9INFA_Lee_2018,random,0.374398,0.252320,0.268587,0.046296\r
+zero_shot,tranception (Medium),GAL4_YEAST_Kitzman_2015,random,0.331290,0.219465,0.150000,0.000000\r
+zero_shot,tranception (Medium),RL40A_YEAST_Roscoe_2013,random,0.521306,0.356402,0.150000,0.083333\r
+zero_shot,tranception (Medium),I6TAH8_I68A0_Doud_2015,random,0.332337,0.222568,0.251320,0.021053\r
+zero_shot,tranception (Medium),S22A1_HUMAN_Yee_2023_activity,random,0.576844,0.397489,0.205154,0.019802\r
+zero_shot,tranception (Medium),MTHR_HUMAN_Weile_2021,random,0.337875,0.205992,0.125100,0.008000\r
+zero_shot,tranception (Medium),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.562683,0.394958,0.281005,0.000000\r
+zero_shot,tranception (Medium),TRPC_THEMA_Chan_2017,random,0.459870,0.311952,0.348684,0.125000\r
+zero_shot,tranception (Medium),REV_HV1H2_Fernandes_2016,random,0.273464,0.181807,0.139535,0.000000\r
+zero_shot,tranception (Medium),SCN5A_HUMAN_Glazer_2019,random,0.069304,0.044822,0.130435,0.000000\r
+zero_shot,tranception (Medium),ENVZ_ECOLI_Ghose_2023,random,0.183493,0.121342,0.097345,0.000000\r
+zero_shot,tranception (Medium),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.364729,0.250218,0.196296,0.037037\r
+zero_shot,tranception (Medium),KCNE1_HUMAN_Muhammad_2023_expression,random,0.225025,0.159822,0.106838,0.000000\r
+zero_shot,tranception (Medium),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.155939,0.081163,0.252660,0.052632\r
+zero_shot,tranception (Medium),SYUA_HUMAN_Newberry_2020,random,0.196519,0.138163,0.036000,0.000000\r
+zero_shot,tranception (Medium),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.282763,0.178230,0.083582,0.000000\r
+zero_shot,tranception (Medium),Q8WTC7_9CNID_Somermeyer_2022,random,0.008966,0.006257,0.101016,0.014925\r
+zero_shot,tranception (Medium),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,tranception (Medium),A0A192B1T2_9HIV1_Haddox_2018,random,0.483275,0.328030,0.283784,0.023810\r
+zero_shot,tranception (Medium),A4D664_9INFA_Soh_2019,random,0.370834,0.250612,0.230929,0.034483\r
+zero_shot,tranception (Medium),ANCSZ_Hobbs_2022,random,0.503121,0.347081,0.126338,0.000000\r
+zero_shot,tranception (Medium),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,tranception (Medium),ENV_HV1B9_DuenasDecamp_2016,random,0.412248,0.251481,0.342105,0.000000\r
+zero_shot,tranception (Medium),ENV_HV1BR_Haddox_2016,random,0.360083,0.241480,0.216174,0.031008\r
+zero_shot,tranception (Medium),PA_I34A1_Wu_2015,random,0.474812,0.326129,0.280220,0.000000\r
+zero_shot,tranception (Medium),POLG_CXB3N_Mattenberger_2021,random,0.273167,0.183886,0.248883,0.012739\r
+zero_shot,tranception (Medium),POLG_DEN26_Suphatrakul_2023,random,0.116085,0.078769,0.159549,0.023669\r
+zero_shot,tranception (Medium),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,tranception (Medium),Q2N0S5_9HIV1_Haddox_2018,random,0.419009,0.283756,0.204242,0.015625\r
+zero_shot,tranception (Medium),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,tranception (Medium),Q837P5_ENTFA_Meier_2023,random,0.425116,0.290232,0.213333,0.000000\r
+zero_shot,tranception (Medium),RDRP_I33A0_Li_2023,random,0.424540,0.286801,0.359700,0.099174\r
+zero_shot,tranception (Medium),TPOR_HUMAN_Bridgford_2020,random,0.321121,0.221700,0.263158,0.333333\r
+zero_shot,tranception (Medium),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.556281,0.385287,0.245098,0.000000\r
+zero_shot,tranception (Medium),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.026239,0.018586,0.043860,0.000000\r
+zero_shot,tranception (Medium),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.324644,0.222441,0.083333,0.000000\r
+zero_shot,tranception (Medium),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.473187,0.328460,0.260274,0.000000\r
+zero_shot,tranception (Medium),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.515089,0.359279,0.346304,0.038462\r
+zero_shot,tranception (Medium),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.138837,-0.090716,0.093960,0.000000\r
+zero_shot,tranception (Medium),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.363750,0.257268,0.350746,0.000000\r
+zero_shot,tranception (Medium),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.168609,0.114061,0.096774,0.000000\r
+zero_shot,tranception (Medium),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.121775,0.082513,0.153439,0.000000\r
+zero_shot,tranception (Medium),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.419190,0.279537,0.142857,0.000000\r
+zero_shot,tranception (Medium),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.248804,0.166735,0.241026,0.050000\r
+zero_shot,tranception (Medium),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.619411,0.420333,0.169811,0.090909\r
+zero_shot,tranception (Medium),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.498320,0.341199,0.185567,0.000000\r
+zero_shot,tranception (Medium),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,-0.033110,-0.021508,0.093385,0.019231\r
+zero_shot,tranception (Medium),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.189541,0.127104,0.132075,0.125000\r
+zero_shot,tranception (Medium),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.565103,0.392680,0.293706,0.000000\r
+zero_shot,tranception (Medium),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.276046,0.180080,0.143885,0.000000\r
+zero_shot,tranception (Medium),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.455750,0.308454,0.178082,0.000000\r
+zero_shot,tranception (Medium),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.261259,0.171870,0.188406,0.047619\r
+zero_shot,tranception (Medium),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.641629,0.442366,0.289855,0.095238\r
+zero_shot,tranception (Medium),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.312746,0.206284,0.209459,0.000000\r
+zero_shot,tranception (Medium),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.321416,0.211587,0.075342,0.000000\r
+zero_shot,tranception (Medium),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.282209,0.195381,0.225564,0.214286\r
+zero_shot,tranception (Medium),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.127717,0.086547,0.140351,0.086957\r
+zero_shot,tranception (Medium),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.474076,0.330396,0.357576,0.181818\r
+zero_shot,tranception (Medium),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.531380,0.369597,0.245098,0.090909\r
+zero_shot,tranception (Medium),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.110208,0.071775,0.157025,0.027027\r
+zero_shot,tranception (Medium),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.776554,0.571741,0.264317,0.043478\r
+zero_shot,tranception (Medium),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,-0.022626,-0.015845,0.099010,0.000000\r
+zero_shot,tranception (Medium),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.625854,0.445220,0.246914,0.000000\r
+zero_shot,tranception (Medium),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.058871,0.039401,0.161905,0.090909\r
+zero_shot,tranception (Medium),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.101694,0.071637,0.168157,0.000000\r
+zero_shot,tranception (Medium),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.570092,0.395578,0.333333,0.090909\r
+zero_shot,tranception (Medium),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.738146,0.535850,0.294521,0.133333\r
+zero_shot,tranception (Medium),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.567423,0.395016,0.454545,0.041667\r
+zero_shot,tranception (Medium),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.460911,0.312578,0.121875,0.031250\r
+zero_shot,tranception (Medium),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.287297,0.192986,0.163462,0.000000\r
+zero_shot,tranception (Medium),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.403678,0.281018,0.335938,0.230769\r
+zero_shot,tranception (Medium),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.260495,0.171452,0.266187,0.178571\r
+zero_shot,tranception (Medium),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.505925,0.351614,0.331878,0.000000\r
+zero_shot,tranception (Medium),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.637240,0.437253,0.224359,0.000000\r
+zero_shot,tranception (Medium),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.332577,0.221372,0.139394,0.030303\r
+zero_shot,tranception (Medium),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.295016,0.193233,0.227848,0.000000\r
+zero_shot,tranception (Medium),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.308681,0.207589,0.166667,0.000000\r
+zero_shot,tranception (Medium),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.266590,0.184245,0.049505,0.000000\r
+zero_shot,tranception (Medium),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.565674,0.393814,0.381526,0.000000\r
+zero_shot,tranception (Medium),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.145966,0.096991,0.119497,0.000000\r
+zero_shot,tranception (Medium),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.224706,0.151027,0.125000,0.000000\r
+zero_shot,tranception (Medium),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.508275,0.344093,0.300546,0.052632\r
+zero_shot,tranception (Medium),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.278107,0.189908,0.190840,0.142857\r
+zero_shot,tranception (Medium),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.443841,0.308109,0.253521,0.250000\r
+zero_shot,tranception (Medium),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.603643,0.414453,0.299492,0.000000\r
+zero_shot,tranception (Medium),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.103776,0.070435,0.122951,0.000000\r
+zero_shot,tranception (Medium),MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.062866,0.053397,0.042453,0.000000\r
+zero_shot,tranception (Medium),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.409696,0.275593,0.088608,0.000000\r
+zero_shot,tranception (Medium),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.440462,0.290618,0.301370,0.000000\r
+zero_shot,tranception (Medium),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.395688,0.273259,0.131783,0.076923\r
+zero_shot,tranception (Medium),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.600959,0.421826,0.173913,0.100000\r
+zero_shot,tranception (Medium),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.522767,0.368227,0.149660,0.000000\r
+zero_shot,tranception (Medium),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.199881,0.135862,0.145631,0.000000\r
+zero_shot,tranception (Medium),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.102930,0.070231,0.082707,0.071429\r
+zero_shot,tranception (Medium),YAIA_ECO57_ROCKLIN_2023_substitutions,random,-0.063081,-0.042468,0.116402,0.000000\r
+zero_shot,tranception (Small),ERBB2_HUMAN_Elazar_2016,random,0.553374,0.383262,0.151515,0.000000\r
+zero_shot,tranception (Small),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.469932,0.319091,0.293843,0.083333\r
+zero_shot,tranception (Small),AICDA_HUMAN_Gajula_2014_3cycles,random,-0.048219,-0.025682,0.095238,0.000000\r
+zero_shot,tranception (Small),A0A1I9GEU1_NEIME_Kennouche_2019,random,0.037723,0.024657,0.086022,0.000000\r
+zero_shot,tranception (Small),CASP7_HUMAN_Roychowdhury_2020,random,0.103811,0.069642,0.083333,0.000000\r
+zero_shot,tranception (Small),HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.340984,0.231008,0.155556,0.000000\r
+zero_shot,tranception (Small),OXDA_RHOTO_Vanella_2023_activity,random,0.164288,0.108928,0.131455,0.000000\r
+zero_shot,tranception (Small),KKA2_KLEPN_Melnikov_2014,random,0.240374,0.162113,0.125000,0.000000\r
+zero_shot,tranception (Small),BLAT_ECOLX_Stiffler_2015,random,0.557729,0.389603,0.288000,0.020000\r
+zero_shot,tranception (Small),RASK_HUMAN_Weng_2022_abundance,random,0.197970,0.130910,0.132206,0.019157\r
+zero_shot,tranception (Small),LYAM1_HUMAN_Elazar_2016,random,0.353078,0.241019,0.277778,0.000000\r
+zero_shot,tranception (Small),NPC1_HUMAN_Erwood_2022_RPE1,random,0.465006,0.322069,0.285714,0.000000\r
+zero_shot,tranception (Small),NUD15_HUMAN_Suiter_2020,random,0.360026,0.242990,0.122807,0.000000\r
+zero_shot,tranception (Small),HXK4_HUMAN_Gersing_2022_activity,random,0.472477,0.319077,0.144691,0.034884\r
+zero_shot,tranception (Small),F7YBW8_MESOW_Ding_2023,random,0.484850,0.331340,0.257251,0.037500\r
+zero_shot,tranception (Small),RPC1_LAMBD_Li_2019_low-expression,random,0.133547,0.086631,0.200000,0.000000\r
+zero_shot,tranception (Small),AMIE_PSEAE_Wrenbeck_2017,random,0.596107,0.416606,0.187801,0.000000\r
+zero_shot,tranception (Small),S22A1_HUMAN_Yee_2023_abundance,random,0.521433,0.359928,0.223698,0.040816\r
+zero_shot,tranception (Small),GLPA_HUMAN_Elazar_2016,random,0.423084,0.290264,0.280000,0.000000\r
+zero_shot,tranception (Small),BLAT_ECOLX_Jacquier_2013,random,0.541636,0.392967,0.202020,0.000000\r
+zero_shot,tranception (Small),DYR_ECOLI_Nguyen_2023,random,0.486740,0.277911,0.089041,0.000000\r
+zero_shot,tranception (Small),RPC1_LAMBD_Li_2019_high-expression,random,0.149572,0.102022,0.142857,0.000000\r
+zero_shot,tranception (Small),TPK1_HUMAN_Weile_2017,random,0.115596,0.077358,0.094340,0.000000\r
+zero_shot,tranception (Small),CAR11_HUMAN_Meitlis_2020_lof,random,-0.004201,-0.002762,0.168067,0.000000\r
+zero_shot,tranception (Small),MK01_HUMAN_Brenan_2016,random,0.169038,0.114217,0.086637,0.014493\r
+zero_shot,tranception (Small),A0A247D711_LISMN_Stadelmann_2021,random,0.040867,0.027264,0.090361,0.000000\r
+zero_shot,tranception (Small),CALM1_HUMAN_Weile_2017,random,0.215703,0.145807,0.098901,0.052632\r
+zero_shot,tranception (Small),CAPSD_AAV2S_Sinai_2021,random,0.208672,0.136280,0.132416,0.009479\r
+zero_shot,tranception (Small),CAR11_HUMAN_Meitlis_2020_gof,random,0.004349,0.002849,0.152542,0.000000\r
+zero_shot,tranception (Small),KCNE1_HUMAN_Muhammad_2023_function,random,0.189197,0.128852,0.203463,0.083333\r
+zero_shot,tranception (Small),F7YBW8_MESOW_Aakre_2015,random,-0.040511,-0.024197,0.062024,0.000000\r
+zero_shot,tranception (Small),HSP82_YEAST_Flynn_2019,random,0.381264,0.258829,0.119639,0.007519\r
+zero_shot,tranception (Small),RAF1_HUMAN_Zinkus-Boltz_2019,random,0.279869,0.197861,0.166667,0.000000\r
+zero_shot,tranception (Small),SC6A4_HUMAN_Young_2021,random,0.512839,0.353123,0.256698,0.017241\r
+zero_shot,tranception (Small),SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.339127,0.224738,0.065934,0.000000\r
+zero_shot,tranception (Small),KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.326596,0.218255,0.159483,0.028571\r
+zero_shot,tranception (Small),LGK_LIPST_Klesmith_2015,random,0.312925,0.207157,0.170051,0.012658\r
+zero_shot,tranception (Small),D7PM05_CLYGR_Somermeyer_2022,random,0.095692,0.065887,0.080065,0.004082\r
+zero_shot,tranception (Small),SHOC2_HUMAN_Kwon_2022,random,0.255367,0.170512,0.120438,0.036364\r
+zero_shot,tranception (Small),SUMO1_HUMAN_Weile_2017,random,0.245281,0.164932,0.088235,0.000000\r
+zero_shot,tranception (Small),AACC1_PSEAI_Dandage_2018,random,0.259034,0.174427,0.194444,0.000000\r
+zero_shot,tranception (Small),CBS_HUMAN_Sun_2020,random,0.367312,0.250542,0.149792,0.027397\r
+zero_shot,tranception (Small),HSP82_YEAST_Mishra_2016,random,0.496377,0.344293,0.182870,0.000000\r
+zero_shot,tranception (Small),A4_HUMAN_Seuma_2022,random,0.387964,0.262255,0.076300,0.000000\r
+zero_shot,tranception (Small),B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.266490,0.184267,0.294118,0.000000\r
+zero_shot,tranception (Small),P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.239871,0.158518,0.117962,0.013333\r
+zero_shot,tranception (Small),P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.259426,0.170565,0.105898,0.000000\r
+zero_shot,tranception (Small),RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.514946,0.355261,0.239646,0.020080\r
+zero_shot,tranception (Small),OPSD_HUMAN_Wan_2019,random,0.502506,0.333038,0.352941,0.000000\r
+zero_shot,tranception (Small),PTEN_HUMAN_Mighell_2018,random,0.374504,0.253123,0.146207,0.000000\r
+zero_shot,tranception (Small),CASP3_HUMAN_Roychowdhury_2020,random,0.092912,0.062489,0.102564,0.000000\r
+zero_shot,tranception (Small),ADRB2_HUMAN_Jones_2020,random,0.528789,0.363742,0.185897,0.012821\r
+zero_shot,tranception (Small),SPIKE_SARS2_Starr_2020_binding,random,0.282409,0.226527,0.212598,0.051282\r
+zero_shot,tranception (Small),SRC_HUMAN_Nguyen_2022,random,0.347941,0.232912,0.089021,0.000000\r
+zero_shot,tranception (Small),P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.327533,0.215948,0.069705,0.000000\r
+zero_shot,tranception (Small),Q59976_STRSQ_Romero_2015,random,0.606050,0.424808,0.243333,0.066667\r
+zero_shot,tranception (Small),RL40A_YEAST_Roscoe_2014,random,0.389944,0.263705,0.173913,0.000000\r
+zero_shot,tranception (Small),SPIKE_SARS2_Starr_2020_expression,random,0.328473,0.229720,0.171053,0.052632\r
+zero_shot,tranception (Small),CAS9_STRP1_Spencer_2017_positive,random,0.034723,0.023093,0.092269,0.000000\r
+zero_shot,tranception (Small),MET_HUMAN_Estevam_2023,random,0.472057,0.317986,0.161410,0.037037\r
+zero_shot,tranception (Small),CP2C9_HUMAN_Amorosi_2021_activity,random,0.637484,0.457874,0.368078,0.129032\r
+zero_shot,tranception (Small),CCDB_ECOLI_Adkar_2012,random,0.003067,0.003579,0.067797,0.000000\r
+zero_shot,tranception (Small),DYR_ECOLI_Thompson_2019,random,0.355599,0.237235,0.084388,0.000000\r
+zero_shot,tranception (Small),KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.241956,0.161811,0.160405,0.000000\r
+zero_shot,tranception (Small),UBC9_HUMAN_Weile_2017,random,0.233267,0.157836,0.108949,0.000000\r
+zero_shot,tranception (Small),PPM1D_HUMAN_Miller_2022,random,0.426925,0.290197,0.162437,0.000000\r
+zero_shot,tranception (Small),NPC1_HUMAN_Erwood_2022_HEK293T,random,0.230900,0.154857,0.156250,0.000000\r
+zero_shot,tranception (Small),BLAT_ECOLX_Deng_2012,random,0.397908,0.266949,0.248000,0.020000\r
+zero_shot,tranception (Small),VKOR1_HUMAN_Chiasson_2020_activity,random,0.023235,0.013444,0.057143,0.000000\r
+zero_shot,tranception (Small),PRKN_HUMAN_Clausen_2023,random,0.242058,0.164917,0.155606,0.079545\r
+zero_shot,tranception (Small),RASH_HUMAN_Bandaru_2017,random,0.399310,0.277226,0.114650,0.000000\r
+zero_shot,tranception (Small),DLG4_HUMAN_Faure_2021,random,0.572767,0.400580,0.286533,0.042857\r
+zero_shot,tranception (Small),HEM3_HUMAN_Loggerenberg_2023,random,0.372774,0.262197,0.172232,0.035088\r
+zero_shot,tranception (Small),TADBP_HUMAN_Bolognesi_2019,random,0.225504,0.152591,0.200000,0.083333\r
+zero_shot,tranception (Small),MTH3_HAEAE_RockahShmuel_2015,random,0.351035,0.247833,0.179775,0.055556\r
+zero_shot,tranception (Small),PTEN_HUMAN_Matreyek_2021,random,0.274451,0.185002,0.120079,0.019608\r
+zero_shot,tranception (Small),CCDB_ECOLI_Tripathi_2016,random,0.014323,0.007102,0.071856,0.000000\r
+zero_shot,tranception (Small),ESTA_BACSU_Nutschel_2020,random,0.183899,0.124440,0.244240,0.000000\r
+zero_shot,tranception (Small),PAI1_HUMAN_Huttinger_2021,random,0.172533,0.115362,0.144465,0.000000\r
+zero_shot,tranception (Small),UBE4B_MOUSE_Starita_2013,random,0.032097,0.021403,0.111111,0.000000\r
+zero_shot,tranception (Small),A0A2Z5U3Z0_9INFA_Wu_2014,random,0.443359,0.299959,0.221277,0.000000\r
+zero_shot,tranception (Small),HIS7_YEAST_Pokusaeva_2019,random,0.378991,0.274557,0.211261,0.031042\r
+zero_shot,tranception (Small),PPARG_HUMAN_Majithia_2016,random,0.706051,0.508281,0.296761,0.020833\r
+zero_shot,tranception (Small),OXDA_RHOTO_Vanella_2023_expression,random,0.226950,0.151729,0.109467,0.000000\r
+zero_shot,tranception (Small),P53_HUMAN_Kotler_2018,random,0.396240,0.269244,0.161905,0.000000\r
+zero_shot,tranception (Small),R1AB_SARS2_Flynn_2022,random,0.156961,0.104391,0.111693,0.034483\r
+zero_shot,tranception (Small),ACE2_HUMAN_Chan_2020,random,0.043650,0.028535,0.108108,0.000000\r
+zero_shot,tranception (Small),BLAT_ECOLX_Firnberg_2014,random,0.547503,0.384187,0.269311,0.000000\r
+zero_shot,tranception (Small),P84126_THETH_Chan_2017,random,0.473762,0.320136,0.309211,0.000000\r
+zero_shot,tranception (Small),Q6WV12_9MAXI_Somermeyer_2022,random,0.031242,0.020631,0.094737,0.000000\r
+zero_shot,tranception (Small),SERC_HUMAN_Xie_2023,random,0.513237,0.353843,0.135417,0.050000\r
+zero_shot,tranception (Small),NCAP_I34A1_Doud_2015,random,0.356500,0.239950,0.249208,0.042105\r
+zero_shot,tranception (Small),TRPC_SACS2_Chan_2017,random,0.519499,0.358586,0.322368,0.187500\r
+zero_shot,tranception (Small),PABP_YEAST_Melamed_2013,random,0.624814,0.446897,0.243236,0.026525\r
+zero_shot,tranception (Small),GFP_AEQVI_Sarkisyan_2016,random,0.066006,0.043572,0.069159,0.000000\r
+zero_shot,tranception (Small),CCR5_HUMAN_Gill_2023,random,0.380392,0.251180,0.169381,0.000000\r
+zero_shot,tranception (Small),GDIA_HUMAN_Silverstein_2021,random,0.321472,0.219557,0.120690,0.000000\r
+zero_shot,tranception (Small),RL40A_YEAST_Mavor_2016,random,0.389698,0.261472,0.119048,0.000000\r
+zero_shot,tranception (Small),OTC_HUMAN_Lo_2023,random,0.419443,0.296481,0.267516,0.000000\r
+zero_shot,tranception (Small),TAT_HV1BR_Fernandes_2016,random,0.384922,0.256374,0.126582,0.000000\r
+zero_shot,tranception (Small),IF1_ECOLI_Kelsic_2016,random,0.479588,0.318007,0.211679,0.000000\r
+zero_shot,tranception (Small),RNC_ECOLI_Weeks_2023,random,0.537439,0.369758,0.161215,0.023256\r
+zero_shot,tranception (Small),HMDH_HUMAN_Jiang_2019,random,0.309991,0.206251,0.124926,0.000000\r
+zero_shot,tranception (Small),KCNH2_HUMAN_Kozek_2020,random,0.470853,0.316985,0.050000,0.000000\r
+zero_shot,tranception (Small),A4GRB6_PSEAI_Chen_2020,random,0.423638,0.289016,0.172000,0.020000\r
+zero_shot,tranception (Small),BRCA1_HUMAN_Findlay_2018,random,0.154816,0.104811,0.122222,0.000000\r
+zero_shot,tranception (Small),Q53Z42_HUMAN_McShan_2019_expression,random,0.414838,0.281052,0.226866,0.029412\r
+zero_shot,tranception (Small),GCN4_YEAST_Staller_2018,random,0.175531,0.118640,0.053030,0.000000\r
+zero_shot,tranception (Small),SPG1_STRSG_Wu_2016,random,0.032140,-0.000980,0.231990,0.037483\r
+zero_shot,tranception (Small),PHOT_CHLRE_Chen_2023,random,0.565199,0.395326,0.324678,0.071002\r
+zero_shot,tranception (Small),DLG4_RAT_McLaughlin_2012,random,0.366004,0.248699,0.113924,0.000000\r
+zero_shot,tranception (Small),GRB2_HUMAN_Faure_2021,random,0.537845,0.371688,0.376834,0.132492\r
+zero_shot,tranception (Small),MLAC_ECOLI_MacRae_2023,random,0.131517,0.088729,0.112219,0.000000\r
+zero_shot,tranception (Small),SRC_HUMAN_Ahler_2019,random,0.409904,0.278009,0.079882,0.000000\r
+zero_shot,tranception (Small),YAP1_HUMAN_Araya_2012,random,0.303028,0.203036,0.132937,0.000000\r
+zero_shot,tranception (Small),TPMT_HUMAN_Matreyek_2018,random,0.330985,0.223881,0.128767,0.027027\r
+zero_shot,tranception (Small),MSH2_HUMAN_Jia_2020,random,0.323034,0.186362,0.128220,0.023952\r
+zero_shot,tranception (Small),SPG1_STRSG_Olson_2014,random,,,,\r
+zero_shot,tranception (Small),HXK4_HUMAN_Gersing_2023_abundance,random,0.304961,0.206213,0.165673,0.011905\r
+zero_shot,tranception (Small),NRAM_I33A0_Jiang_2016,random,0.511592,0.359211,0.600000,0.000000\r
+zero_shot,tranception (Small),C6KNH7_9INFA_Lee_2018,random,0.354167,0.237458,0.243494,0.037037\r
+zero_shot,tranception (Small),GAL4_YEAST_Kitzman_2015,random,0.283521,0.184735,0.092437,0.000000\r
+zero_shot,tranception (Small),RL40A_YEAST_Roscoe_2013,random,0.436277,0.297488,0.191667,0.000000\r
+zero_shot,tranception (Small),I6TAH8_I68A0_Doud_2015,random,0.303655,0.203026,0.260824,0.052632\r
+zero_shot,tranception (Small),S22A1_HUMAN_Yee_2023_activity,random,0.504716,0.344249,0.166501,0.009901\r
+zero_shot,tranception (Small),MTHR_HUMAN_Weile_2021,random,0.491688,0.305722,0.127916,0.008000\r
+zero_shot,tranception (Small),CP2C9_HUMAN_Amorosi_2021_abundance,random,0.581216,0.409183,0.284144,0.046875\r
+zero_shot,tranception (Small),TRPC_THEMA_Chan_2017,random,0.328155,0.223851,0.276316,0.000000\r
+zero_shot,tranception (Small),REV_HV1H2_Fernandes_2016,random,0.230677,0.155535,0.130233,0.000000\r
+zero_shot,tranception (Small),SCN5A_HUMAN_Glazer_2019,random,0.076523,0.046664,0.086957,0.000000\r
+zero_shot,tranception (Small),ENVZ_ECOLI_Ghose_2023,random,0.178099,0.118179,0.098214,0.000000\r
+zero_shot,tranception (Small),VKOR1_HUMAN_Chiasson_2020_abundance,random,0.256531,0.173609,0.159259,0.074074\r
+zero_shot,tranception (Small),KCNE1_HUMAN_Muhammad_2023_expression,random,0.147373,0.101167,0.064103,0.000000\r
+zero_shot,tranception (Small),CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.110533,0.051394,0.242021,0.315789\r
+zero_shot,tranception (Small),SYUA_HUMAN_Newberry_2020,random,0.137566,0.094722,0.028000,0.000000\r
+zero_shot,tranception (Small),Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.250003,0.159525,0.119403,0.000000\r
+zero_shot,tranception (Small),Q8WTC7_9CNID_Somermeyer_2022,random,-0.025774,-0.016570,0.103675,0.017910\r
+zero_shot,tranception (Small),A0A140D2T1_ZIKV_Sourisseau_2019,random,,,,\r
+zero_shot,tranception (Small),A0A192B1T2_9HIV1_Haddox_2018,random,0.491721,0.335232,0.275040,0.023810\r
+zero_shot,tranception (Small),A4D664_9INFA_Soh_2019,random,0.347588,0.234295,0.202356,0.027586\r
+zero_shot,tranception (Small),ANCSZ_Hobbs_2022,random,0.484043,0.333478,0.164882,0.063830\r
+zero_shot,tranception (Small),BRCA2_HUMAN_Erwood_2022_HEK293T,random,,,,\r
+zero_shot,tranception (Small),ENV_HV1B9_DuenasDecamp_2016,random,0.405599,0.250095,0.342105,0.000000\r
+zero_shot,tranception (Small),ENV_HV1BR_Haddox_2016,random,0.343864,0.229850,0.199844,0.031008\r
+zero_shot,tranception (Small),PA_I34A1_Wu_2015,random,0.436464,0.298663,0.274725,0.000000\r
+zero_shot,tranception (Small),POLG_CXB3N_Mattenberger_2021,random,0.050914,0.033510,0.098392,0.006410\r
+zero_shot,tranception (Small),POLG_DEN26_Suphatrakul_2023,random,-0.063315,-0.042033,0.088902,0.000000\r
+zero_shot,tranception (Small),POLG_HCVJF_Qi_2014,random,,,,\r
+zero_shot,tranception (Small),Q2N0S5_9HIV1_Haddox_2018,random,0.493920,0.338157,0.231736,0.031250\r
+zero_shot,tranception (Small),Q837P4_ENTFA_Meier_2023,random,,,,\r
+zero_shot,tranception (Small),Q837P5_ENTFA_Meier_2023,random,0.396414,0.274693,0.226667,0.125000\r
+zero_shot,tranception (Small),RDRP_I33A0_Li_2023,random,0.378857,0.254730,0.338884,0.082645\r
+zero_shot,tranception (Small),TPOR_HUMAN_Bridgford_2020,random,0.372356,0.255848,0.245614,0.333333\r
+zero_shot,tranception (Small),A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.593260,0.409608,0.205882,0.000000\r
+zero_shot,tranception (Small),A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,-0.048222,-0.030691,0.166667,0.000000\r
+zero_shot,tranception (Small),A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.422762,0.296931,0.116667,0.083333\r
+zero_shot,tranception (Small),A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.307341,0.209342,0.191781,0.000000\r
+zero_shot,tranception (Small),A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.346522,0.238057,0.147860,0.000000\r
+zero_shot,tranception (Small),A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,-0.286999,-0.192461,0.057047,0.000000\r
+zero_shot,tranception (Small),A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.290472,0.201801,0.298507,0.000000\r
+zero_shot,tranception (Small),A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.094973,0.063563,0.048387,0.000000\r
+zero_shot,tranception (Small),A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.065648,0.045096,0.121693,0.000000\r
+zero_shot,tranception (Small),A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.366108,0.250632,0.162562,0.000000\r
+zero_shot,tranception (Small),A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.291585,0.195472,0.230769,0.100000\r
+zero_shot,tranception (Small),A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.485826,0.329506,0.141509,0.090909\r
+zero_shot,tranception (Small),A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.425013,0.282653,0.216495,0.100000\r
+zero_shot,tranception (Small),A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.004402,0.002765,0.105263,0.057692\r
+zero_shot,tranception (Small),A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.039360,0.020622,0.188679,0.062500\r
+zero_shot,tranception (Small),A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.330247,0.224773,0.230769,0.000000\r
+zero_shot,tranception (Small),A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.270441,0.180730,0.165468,0.000000\r
+zero_shot,tranception (Small),A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.303571,0.201796,0.184932,0.000000\r
+zero_shot,tranception (Small),A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.354743,0.236584,0.227053,0.047619\r
+zero_shot,tranception (Small),A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.509434,0.345615,0.236715,0.000000\r
+zero_shot,tranception (Small),A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.061315,0.042579,0.135135,0.000000\r
+zero_shot,tranception (Small),A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.202152,0.125607,0.075342,0.000000\r
+zero_shot,tranception (Small),A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.126555,0.083990,0.082707,0.000000\r
+zero_shot,tranception (Small),A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.177655,0.120494,0.219298,0.130435\r
+zero_shot,tranception (Small),A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.341014,0.233013,0.236364,0.060606\r
+zero_shot,tranception (Small),A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.288883,0.194285,0.127451,0.000000\r
+zero_shot,tranception (Small),A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.079986,0.049343,0.132231,0.000000\r
+zero_shot,tranception (Small),A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.780452,0.575058,0.286344,0.086957\r
+zero_shot,tranception (Small),A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,-0.013284,-0.009236,0.099010,0.000000\r
+zero_shot,tranception (Small),A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.538810,0.371814,0.320988,0.000000\r
+zero_shot,tranception (Small),A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.064665,0.041789,0.104762,0.090909\r
+zero_shot,tranception (Small),A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.135484,0.085549,0.198569,0.089286\r
+zero_shot,tranception (Small),A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.508332,0.346198,0.373832,0.030303\r
+zero_shot,tranception (Small),A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.632884,0.442029,0.184932,0.133333\r
+zero_shot,tranception (Small),A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.573744,0.402441,0.437229,0.125000\r
+zero_shot,tranception (Small),A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.262293,0.177415,0.168750,0.000000\r
+zero_shot,tranception (Small),A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.262389,0.175422,0.105769,0.000000\r
+zero_shot,tranception (Small),A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.003784,0.002806,0.117188,0.153846\r
+zero_shot,tranception (Small),A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.010335,0.002041,0.115108,0.071429\r
+zero_shot,tranception (Small),A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.425340,0.291668,0.301310,0.000000\r
+zero_shot,tranception (Small),B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.597700,0.409257,0.237179,0.000000\r
+zero_shot,tranception (Small),B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.419835,0.282020,0.209091,0.151515\r
+zero_shot,tranception (Small),BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.245691,0.160784,0.177215,0.062500\r
+zero_shot,tranception (Small),F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.292689,0.195865,0.230159,0.000000\r
+zero_shot,tranception (Small),G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.132646,0.087888,0.099010,0.000000\r
+zero_shot,tranception (Small),G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.494382,0.339871,0.389558,0.040000\r
+zero_shot,tranception (Small),H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.160169,0.107367,0.106918,0.062500\r
+zero_shot,tranception (Small),H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.167475,0.113774,0.140625,0.000000\r
+zero_shot,tranception (Small),H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.558869,0.379428,0.245902,0.052632\r
+zero_shot,tranception (Small),K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.335759,0.232538,0.215385,0.076923\r
+zero_shot,tranception (Small),L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.193557,0.133633,0.183099,0.000000\r
+zero_shot,tranception (Small),M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.612789,0.429934,0.355330,0.000000\r
+zero_shot,tranception (Small),M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.071842,0.048565,0.114754,0.000000\r
+zero_shot,tranception (Small),MBD11_ARATH_ROCKLIN_2023_substitutions,random,-0.282309,-0.188621,0.028302,0.000000\r
+zero_shot,tranception (Small),PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.328629,0.218064,0.120253,0.000000\r
+zero_shot,tranception (Small),Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.358043,0.233828,0.164384,0.000000\r
+zero_shot,tranception (Small),Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.394365,0.274068,0.178295,0.076923\r
+zero_shot,tranception (Small),RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.476853,0.329726,0.130435,0.000000\r
+zero_shot,tranception (Small),RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.481565,0.338848,0.136054,0.000000\r
+zero_shot,tranception (Small),SBI_STAA1_ROCKLIN_2023_substitutions,random,0.194762,0.135015,0.145631,0.000000\r
+zero_shot,tranception (Small),W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.009896,0.007415,0.203008,0.214286\r
+zero_shot,tranception (Small),YAIA_ECO57_ROCKLIN_2023_substitutions,random,-0.233416,-0.154461,0.047619,0.000000\r
+supervised,kermut,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.9498097811819323,,,\r
+supervised,pkermut,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.9339664941738202,,,\r
+supervised,pls,A0A093BRR6_CHAPE_ROCKLIN_2023_substitutions,random,0.8869646140544851,,,\r
+supervised,kermut,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.8834274233637831,,,\r
+supervised,pkermut,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.8657867280375375,,,\r
+supervised,pls,A0A0K9HP14_GEOSE_ROCKLIN_2023_0_substitutions,random,0.7692900944346359,,,\r
+supervised,kermut,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.9196046200907141,,,\r
+supervised,pkermut,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.8834112724587742,,,\r
+supervised,pls,A0A0K9HSR3_GEOSE_ROCKLIN_2023_substitutions,random,0.7060248915332561,,,\r
+supervised,kermut,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.9075978178647051,,,\r
+supervised,pkermut,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.8798797337129883,,,\r
+supervised,pls,A0A0N7CF95_BPP22_ROCKLIN_2023_substitutions,random,0.7048568102570488,,,\r
+supervised,kermut,A0A192B1T2_9HIV1_Haddox_2018,random,0.8428713051390775,,,\r
+supervised,pkermut,A0A192B1T2_9HIV1_Haddox_2018,random,0.8256477034229601,,,\r
+supervised,pls,A0A192B1T2_9HIV1_Haddox_2018,random,0.795616387859709,,,\r
+supervised,kermut,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.15391580231623794,,,\r
+supervised,pkermut,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.11221725196328418,,,\r
+supervised,pls,A0A1I9GEU1_NEIME_Kennouche_2019,random,0.14508926484188667,,,\r
+supervised,kermut,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.9719732324249994,,,\r
+supervised,pkermut,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.9484815360737053,,,\r
+supervised,pls,A0A226NN35_CALSU_ROCKLIN_2023_1_substitutions,random,0.8874618272432586,,,\r
+supervised,kermut,A0A247D711_LISMN_Stadelmann_2021,random,0.6752969571383195,,,\r
+supervised,pkermut,A0A247D711_LISMN_Stadelmann_2021,random,0.6552897542810736,,,\r
+supervised,pls,A0A247D711_LISMN_Stadelmann_2021,random,0.6188413223425736,,,\r
+supervised,kermut,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.9300525186375902,,,\r
+supervised,pkermut,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.9139407831424261,,,\r
+supervised,pls,A0A2D4PRR0_MICSU_ROCKLIN_2023_1_substitutions,random,0.8592650527318704,,,\r
+supervised,kermut,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.9088920036023824,,,\r
+supervised,pkermut,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.8847785998536475,,,\r
+supervised,pls,A0A2I3H9N2_NOMLE_ROCKLIN_2023_substitutions,random,0.7381420411491366,,,\r
+supervised,kermut,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.8511385447567544,,,\r
+supervised,pkermut,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.833076187759412,,,\r
+supervised,pls,A0A2K6KBK5_RHIBE_ROCKLIN_2023_substitutions,random,0.7374539009877635,,,\r
+supervised,kermut,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.9362710771082179,,,\r
+supervised,pkermut,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.9054408063938654,,,\r
+supervised,pls,A0A2W6R8Y9_ECOLX_ROCKLIN_2023_0_substitutions,random,0.791471684209123,,,\r
+supervised,kermut,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.8387706282504277,,,\r
+supervised,pkermut,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.8127741176634465,,,\r
+supervised,pls,A0A2Z5U3Z0_9INFA_Doud_2016,random,0.7398396119646029,,,\r
+supervised,kermut,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.5495371343360724,,,\r
+supervised,pkermut,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.493609856661653,,,\r
+supervised,pls,A0A2Z5U3Z0_9INFA_Wu_2014,random,0.3156225480923691,,,\r
+supervised,kermut,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.9731487795977042,,,\r
+supervised,pkermut,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.9514108751433443,,,\r
+supervised,pls,A0A377BYE5_ECOLX_ROCKLIN_2023_substitutions,random,0.8552001649229093,,,\r
+supervised,kermut,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.9388369529380809,,,\r
+supervised,pkermut,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.9106095268275473,,,\r
+supervised,pls,A0A380DU90_STAAU_ROCKLIN_2023_substitutions,random,0.8512506814376218,,,\r
+supervised,kermut,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.9507958589023751,,,\r
+supervised,pkermut,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.9219589558534562,,,\r
+supervised,pls,A0A480W6Z3_PIG_ROCKLIN_2023_4_substitutions,random,0.8607138623474873,,,\r
+supervised,kermut,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.8952146254942729,,,\r
+supervised,pkermut,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.8519650493743484,,,\r
+supervised,pls,A0A4U1EZI2_MONMO_ROCKLIN_2023_substitutions,random,0.7878769215937951,,,\r
+supervised,kermut,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.9708565788748432,,,\r
+supervised,pls,A0A513Q9I5_9CALI_ROCKLIN_2023_substitutions,random,0.9149971447659757,,,\r
+supervised,kermut,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.9698361214167874,,,\r
+supervised,pkermut,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.9472723658617506,,,\r
+supervised,pls,A0A5S9X8K6_ARATH_ROCKLIN_2023_substitutions,random,0.8821377510802684,,,\r
+supervised,kermut,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.9527743697524034,,,\r
+supervised,pkermut,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.9189820491359704,,,\r
+supervised,pls,A0A643C878_BALPH_ROCKLIN_2023_substitutions,random,0.834052850965862,,,\r
+supervised,kermut,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.9647466055838241,,,\r
+supervised,pkermut,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.9391652809978022,,,\r
+supervised,pls,A0A655FZI8_MYCTX_ROCKLIN_2023_substitutions,random,0.7643530091218728,,,\r
+supervised,kermut,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.922299419327115,,,\r
+supervised,pkermut,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.9002110422816407,,,\r
+supervised,pls,A0A673UKV9_SURSU_ROCKLIN_2023_substitutions,random,0.7916824575509004,,,\r
+supervised,kermut,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.9463975105661333,,,\r
+supervised,pkermut,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.913224407366666,,,\r
+supervised,pls,A0A6C1DW53_SACPS_ROCKLIN_2023_substitutions,random,0.8194265330463475,,,\r
+supervised,kermut,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.9607369387981468,,,\r
+supervised,pkermut,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.9463297845803638,,,\r
+supervised,pls,A0A6D2Y5V2_PANTR_ROCKLIN_2023_1_substitutions,random,0.8750156846911092,,,\r
+supervised,kermut,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.9542107873554315,,,\r
+supervised,pkermut,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.9221395350213035,,,\r
+supervised,pls,A0A7J8DSC2_MOLMO_ROCKLIN_2023_substitutions,random,0.7819937382890776,,,\r
+supervised,kermut,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.9033178447549475,,,\r
+supervised,pkermut,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.8803095340452568,,,\r
+supervised,pls,A0A7J8G714_ROUAE_ROCKLIN_2023_substitutions,random,0.8168721693639277,,,\r
+supervised,kermut,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.7544168320660962,,,\r
+supervised,pkermut,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.7285657163318031,,,\r
+supervised,pls,A0A7L1BZS3_9PASS_ROCKLIN_2023_substitutions,random,0.6041316782036418,,,\r
+supervised,kermut,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.9683319387670319,,,\r
+supervised,pkermut,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.9464519956996348,,,\r
+supervised,pls,A0A7Y6BRS6_9BACL_ROCKLIN_2023_substitutions,random,0.8742809294716908,,,\r
+supervised,kermut,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.9723149003474232,,,\r
+supervised,pkermut,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.9386472364227909,,,\r
+supervised,pls,A0A803W6N9_FICAL_ROCKLIN_2023_1_substitutions,random,0.8513338879751942,,,\r
+supervised,kermut,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.939909038219118,,,\r
+supervised,pkermut,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.9001202030142734,,,\r
+supervised,pls,A0A852ISA1_9PICI_ROCKLIN_2023_substitutions,random,0.7540691602181231,,,\r
+supervised,kermut,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.9241007805099024,,,\r
+supervised,pkermut,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.8959563925973836,,,\r
+supervised,pls,A0A8B7WC64_CASCN_ROCKLIN_2023_substitutions,random,0.8302551923269877,,,\r
+supervised,kermut,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.9711041278368782,,,\r
+supervised,pkermut,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.9466707126515324,,,\r
+supervised,pls,A0A8C9KVP8_PANTA_ROCKLIN_2023_1_substitutions,random,0.9087549232546117,,,\r
+supervised,kermut,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.9166749329002455,,,\r
+supervised,pkermut,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.8919187013767915,,,\r
+supervised,pls,A0A8F5C260_9CREN_ROCKLIN_2023_substitutions,random,0.6933182806109508,,,\r
+supervised,kermut,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.9250193428790976,,,\r
+supervised,pkermut,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.9005348004187533,,,\r
+supervised,pls,A0A8P0NJB0_CANLF_ROCKLIN_2023_3_substitutions,random,0.7999630886097806,,,\r
+supervised,kermut,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.9321301385070406,,,\r
+supervised,pkermut,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.8988578196560237,,,\r
+supervised,pls,A0A9E7NMZ1_9CAUD_ROCKLIN_2023_substitutions,random,0.7263126059084626,,,\r
+supervised,kermut,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.946353104988743,,,\r
+supervised,pkermut,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.9271894282561701,,,\r
+supervised,pls,A0A9X9M125_GULGU_ROCKLIN_2023_1_substitutions,random,0.855229628052059,,,\r
+supervised,kermut,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.9753244756125795,,,\r
+supervised,pkermut,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.9485164893297039,,,\r
+supervised,pls,A0AAJ7WKC1_PETMA_ROCKLIN_2023_1_substitutions,random,0.8805382737702943,,,\r
+supervised,kermut,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.9406375750183612,,,\r
+supervised,pkermut,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.9085692926808946,,,\r
+supervised,pls,A0AAP3EL22_ECOLX_ROCKLIN_2023_substitutions,random,0.8154560626281825,,,\r
+supervised,kermut,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.9379229157917466,,,\r
+supervised,pkermut,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.9110439339572254,,,\r
+supervised,pls,A0AAX3RNI1_BACIU_ROCKLIN_2023_substitutions,random,0.8747600812665535,,,\r
+supervised,kermut,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.9682918199997681,,,\r
+supervised,pkermut,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.9463933752761946,,,\r
+supervised,pls,A0ABB0H0G2_HUMAN_ROCKLIN_2023_substitutions,random,0.8955106523140574,,,\r
+supervised,kermut,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.9154531585881699,,,\r
+supervised,pkermut,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.896903554111792,,,\r
+supervised,pls,A0ABD7GNX0_9ENTR_ROCKLIN_2023_substitutions,random,0.7367003810432261,,,\r
+supervised,kermut,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.939962691190072,,,\r
+supervised,pkermut,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.9050354456332469,,,\r
+supervised,pls,A0ABN8VTV3_SACEU_ROCKLIN_2023_substitutions,random,0.8441282969963144,,,\r
+supervised,kermut,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.9803497578273326,,,\r
+supervised,pkermut,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.9675235560012313,,,\r
+supervised,pls,A0ACD3ZV28_9BACI_ROCKLIN_2023_substitutions,random,0.9170223848278383,,,\r
+supervised,kermut,A4D664_9INFA_Soh_2019,random,0.7868927653819873,,,\r
+supervised,pls,A4D664_9INFA_Soh_2019,random,0.7212195420497644,,,\r
+supervised,kermut,A4GRB6_PSEAI_Chen_2020,random,0.9017969528556357,,,\r
+supervised,pkermut,A4GRB6_PSEAI_Chen_2020,random,0.8835804666319638,,,\r
+supervised,pls,A4GRB6_PSEAI_Chen_2020,random,0.8092167322075152,,,\r
+supervised,kermut,A4_HUMAN_Seuma_2022,random,0.8864193455100988,,,\r
+supervised,pls,A4_HUMAN_Seuma_2022,random,0.8677652976142536,,,\r
+supervised,kermut,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.9494484009710511,,,\r
+supervised,pkermut,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.9317356544837502,,,\r
+supervised,pls,A6HL69_RAT_ROCKLIN_2023_substitutions,random,0.869687164719488,,,\r
+supervised,kermut,AACC1_PSEAI_Dandage_2018,random,0.6571423100725615,,,\r
+supervised,pkermut,AACC1_PSEAI_Dandage_2018,random,0.6158320477059589,,,\r
+supervised,pls,AACC1_PSEAI_Dandage_2018,random,0.586429030748281,,,\r
+supervised,kermut,ACE2_HUMAN_Chan_2020,random,0.7211478676987858,,,\r
+supervised,pkermut,ACE2_HUMAN_Chan_2020,random,0.7050912795065767,,,\r
+supervised,pls,ACE2_HUMAN_Chan_2020,random,0.6541363093643084,,,\r
+supervised,kermut,ADRB2_HUMAN_Jones_2020,random,0.6159133094014887,,,\r
+supervised,pkermut,ADRB2_HUMAN_Jones_2020,random,0.5453113554167178,,,\r
+supervised,pls,ADRB2_HUMAN_Jones_2020,random,0.5127303549043785,,,\r
+supervised,kermut,AICDA_HUMAN_Gajula_2014_3cycles,random,0.36520419674740084,,,\r
+supervised,pkermut,AICDA_HUMAN_Gajula_2014_3cycles,random,0.35481326447049455,,,\r
+supervised,pls,AICDA_HUMAN_Gajula_2014_3cycles,random,0.37424912064351423,,,\r
+supervised,kermut,AMIE_PSEAE_Wrenbeck_2017,random,0.8332016727875446,,,\r
+supervised,pkermut,AMIE_PSEAE_Wrenbeck_2017,random,0.8111849520881037,,,\r
+supervised,pls,AMIE_PSEAE_Wrenbeck_2017,random,0.7069486805941401,,,\r
+supervised,kermut,ANCSZ_Hobbs_2022,random,0.7913421614142829,,,\r
+supervised,pkermut,ANCSZ_Hobbs_2022,random,0.7709313462535642,,,\r
+supervised,pls,ANCSZ_Hobbs_2022,random,0.6797840187873945,,,\r
+supervised,kermut,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.8246600458365163,,,\r
+supervised,pkermut,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.8470893812070281,,,\r
+supervised,pls,B2L11_HUMAN_Dutta_2010_binding-Mcl-1,random,0.7288584396917045,,,\r
+supervised,kermut,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.9597613744543031,,,\r
+supervised,pkermut,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.9363670184843091,,,\r
+supervised,pls,B4DH45_HUMAN_ROCKLIN_2023_substitutions,random,0.8647639060275933,,,\r
+supervised,kermut,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.9495775983821056,,,\r
+supervised,pkermut,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.91810891722507,,,\r
+supervised,pls,B5VM31_YEAS6_ROCKLIN_2023_substitutions,random,0.8673387514646909,,,\r
+supervised,kermut,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.9499382992788072,,,\r
+supervised,pkermut,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.924729850125239,,,\r
+supervised,pls,BCHB_CHLTE_ROCKLIN_2023_substitutions,random,0.8614635850730344,,,\r
+supervised,kermut,BLAT_ECOLX_Deng_2012,random,0.848785248513814,,,\r
+supervised,pkermut,BLAT_ECOLX_Deng_2012,random,0.8261027551808728,,,\r
+supervised,pls,BLAT_ECOLX_Deng_2012,random,0.7413341407051135,,,\r
+supervised,kermut,BLAT_ECOLX_Firnberg_2014,random,0.9114899390550232,,,\r
+supervised,pkermut,BLAT_ECOLX_Firnberg_2014,random,0.8948190707874089,,,\r
+supervised,pls,BLAT_ECOLX_Firnberg_2014,random,0.7564812416515505,,,\r
+supervised,kermut,BLAT_ECOLX_Jacquier_2013,random,0.7823176482860489,,,\r
+supervised,pkermut,BLAT_ECOLX_Jacquier_2013,random,0.7308327523554015,,,\r
+supervised,pls,BLAT_ECOLX_Jacquier_2013,random,0.5175468672217328,,,\r
+supervised,kermut,BLAT_ECOLX_Stiffler_2015,random,0.911933669368539,,,\r
+supervised,pkermut,BLAT_ECOLX_Stiffler_2015,random,0.8965196792892183,,,\r
+supervised,pls,BLAT_ECOLX_Stiffler_2015,random,0.7584453464699626,,,\r
+supervised,kermut,BRCA1_HUMAN_Findlay_2018,random,0.6760334972751807,,,\r
+supervised,pkermut,BRCA1_HUMAN_Findlay_2018,random,0.5805144068029306,,,\r
+supervised,pls,BRCA1_HUMAN_Findlay_2018,random,0.5426841609615058,,,\r
+supervised,kermut,C6KNH7_9INFA_Lee_2018,random,0.8305792604757357,,,\r
+supervised,pkermut,C6KNH7_9INFA_Lee_2018,random,0.8126155712704506,,,\r
+supervised,pls,C6KNH7_9INFA_Lee_2018,random,0.7529936086395309,,,\r
+supervised,kermut,CALM1_HUMAN_Weile_2017,random,0.25601624899730646,,,\r
+supervised,pkermut,CALM1_HUMAN_Weile_2017,random,0.1781143719505695,,,\r
+supervised,pls,CALM1_HUMAN_Weile_2017,random,0.14981496283691018,,,\r
+supervised,pls,CAPSD_AAV2S_Sinai_2021,random,0.782937592166481,,,\r
+supervised,kermut,CAR11_HUMAN_Meitlis_2020_gof,random,0.62717192078804,,,\r
+supervised,pkermut,CAR11_HUMAN_Meitlis_2020_gof,random,0.5403055985073738,,,\r
+supervised,pls,CAR11_HUMAN_Meitlis_2020_gof,random,0.5938793085881708,,,\r
+supervised,kermut,CAR11_HUMAN_Meitlis_2020_lof,random,0.7991588997300862,,,\r
+supervised,pkermut,CAR11_HUMAN_Meitlis_2020_lof,random,0.7786898699347491,,,\r
+supervised,pls,CAR11_HUMAN_Meitlis_2020_lof,random,0.7311831801753805,,,\r
+supervised,kermut,CAS9_STRP1_Spencer_2017_positive,random,0.24515583608968328,,,\r
+supervised,pkermut,CAS9_STRP1_Spencer_2017_positive,random,0.16856941535326042,,,\r
+supervised,pls,CAS9_STRP1_Spencer_2017_positive,random,0.14751319302412438,,,\r
+supervised,kermut,CASP3_HUMAN_Roychowdhury_2020,random,0.7444306884584859,,,\r
+supervised,pkermut,CASP3_HUMAN_Roychowdhury_2020,random,0.6813213573291714,,,\r
+supervised,pls,CASP3_HUMAN_Roychowdhury_2020,random,0.5095805599079384,,,\r
+supervised,kermut,CASP7_HUMAN_Roychowdhury_2020,random,0.7028128539160916,,,\r
+supervised,pkermut,CASP7_HUMAN_Roychowdhury_2020,random,0.6569808861584405,,,\r
+supervised,pls,CASP7_HUMAN_Roychowdhury_2020,random,0.5344933519218322,,,\r
+supervised,kermut,CBS_HUMAN_Sun_2020,random,0.4699794977915883,,,\r
+supervised,pkermut,CBS_HUMAN_Sun_2020,random,0.36142862120012315,,,\r
+supervised,pls,CBS_HUMAN_Sun_2020,random,0.382596435103983,,,\r
+supervised,kermut,CCDB_ECOLI_Adkar_2012,random,0.9977011363721328,,,\r
+supervised,pkermut,CCDB_ECOLI_Adkar_2012,random,0.9937436407875422,,,\r
+supervised,pls,CCDB_ECOLI_Adkar_2012,random,0.9978031073926642,,,\r
+supervised,kermut,CCDB_ECOLI_Tripathi_2016,random,0.6231429187520217,,,\r
+supervised,pkermut,CCDB_ECOLI_Tripathi_2016,random,0.6168703272311754,,,\r
+supervised,pls,CCDB_ECOLI_Tripathi_2016,random,0.5203757983541151,,,\r
+supervised,kermut,CCR5_HUMAN_Gill_2023,random,0.5302239514443776,,,\r
+supervised,pkermut,CCR5_HUMAN_Gill_2023,random,0.4257792801408419,,,\r
+supervised,pls,CCR5_HUMAN_Gill_2023,random,0.4506347227934778,,,\r
+supervised,kermut,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.6336207735362945,,,\r
+supervised,pkermut,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.587021705851733,,,\r
+supervised,pls,CD19_HUMAN_Klesmith_2019_FMC_singles,random,0.5177793643630357,,,\r
+supervised,kermut,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.8257001010567985,,,\r
+supervised,pkermut,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.7919201387969534,,,\r
+supervised,pls,CP2C9_HUMAN_Amorosi_2021_abundance,random,0.639221069483068,,,\r
+supervised,kermut,CP2C9_HUMAN_Amorosi_2021_activity,random,0.8940349052874887,,,\r
+supervised,pkermut,CP2C9_HUMAN_Amorosi_2021_activity,random,0.8624572174563149,,,\r
+supervised,pls,CP2C9_HUMAN_Amorosi_2021_activity,random,0.7121999926572102,,,\r
+supervised,pls,D7PM05_CLYGR_Somermeyer_2022,random,0.8451874499817877,,,\r
+supervised,kermut,DLG4_HUMAN_Faure_2021,random,0.8524933552478082,,,\r
+supervised,pkermut,DLG4_HUMAN_Faure_2021,random,0.8373154404377654,,,\r
+supervised,pls,DLG4_HUMAN_Faure_2021,random,0.7944656799735756,,,\r
+supervised,kermut,DLG4_RAT_McLaughlin_2012,random,0.7627485058831558,,,\r
+supervised,pkermut,DLG4_RAT_McLaughlin_2012,random,0.7330167586052541,,,\r
+supervised,pls,DLG4_RAT_McLaughlin_2012,random,0.706794766232863,,,\r
+supervised,kermut,DYR_ECOLI_Nguyen_2023,random,0.695524891365931,,,\r
+supervised,pkermut,DYR_ECOLI_Nguyen_2023,random,0.7570813674087156,,,\r
+supervised,pls,DYR_ECOLI_Nguyen_2023,random,0.660395624501096,,,\r
+supervised,kermut,DYR_ECOLI_Thompson_2019,random,0.758311439291591,,,\r
+supervised,pkermut,DYR_ECOLI_Thompson_2019,random,0.7382217718323192,,,\r
+supervised,pls,DYR_ECOLI_Thompson_2019,random,0.6374471363482273,,,\r
+supervised,kermut,ENVZ_ECOLI_Ghose_2023,random,0.451050713716224,,,\r
+supervised,pkermut,ENVZ_ECOLI_Ghose_2023,random,0.44313795065689093,,,\r
+supervised,pls,ENVZ_ECOLI_Ghose_2023,random,0.3369310080853125,,,\r
+supervised,kermut,ENV_HV1B9_DuenasDecamp_2016,random,0.5522804443105421,,,\r
+supervised,pkermut,ENV_HV1B9_DuenasDecamp_2016,random,0.4465206655538788,,,\r
+supervised,pls,ENV_HV1B9_DuenasDecamp_2016,random,0.46074138723710084,,,\r
+supervised,kermut,ENV_HV1BR_Haddox_2016,random,0.3800710269843453,,,\r
+supervised,pls,ENV_HV1BR_Haddox_2016,random,0.04998466068874886,,,\r
+supervised,kermut,ERBB2_HUMAN_Elazar_2016,random,0.7282129915828389,,,\r
+supervised,pkermut,ERBB2_HUMAN_Elazar_2016,random,0.6019411765786888,,,\r
+supervised,pls,ERBB2_HUMAN_Elazar_2016,random,0.4336730627381636,,,\r
+supervised,kermut,ESTA_BACSU_Nutschel_2020,random,0.7583732873336839,,,\r
+supervised,pkermut,ESTA_BACSU_Nutschel_2020,random,0.7337541914932468,,,\r
+supervised,pls,ESTA_BACSU_Nutschel_2020,random,0.6637645625553017,,,\r
+supervised,kermut,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.9121163082085018,,,\r
+supervised,pkermut,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.8678036124989055,,,\r
+supervised,pls,F4ICM3_ARATH_ROCKLIN_2023_substitutions,random,0.7081019778886126,,,\r
+supervised,kermut,F7YBW8_MESOW_Aakre_2015,random,0.42434989060827777,,,\r
+supervised,pls,F7YBW8_MESOW_Aakre_2015,random,0.49444005417449644,,,\r
+supervised,kermut,F7YBW8_MESOW_Ding_2023,random,0.7713611056481455,,,\r
+supervised,pls,F7YBW8_MESOW_Ding_2023,random,0.7536438798730916,,,\r
+supervised,kermut,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.9098747107267154,,,\r
+supervised,pkermut,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.8883527055742115,,,\r
+supervised,pls,G3WWD3_SARHA_ROCKLIN_2023_substitutions,random,0.6602563341837138,,,\r
+supervised,kermut,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.9213823898953049,,,\r
+supervised,pkermut,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.8944660951000005,,,\r
+supervised,pls,G7PCW4_MACFA_ROCKLIN_2023_substitutions,random,0.8372862071386125,,,\r
+supervised,kermut,GAL4_YEAST_Kitzman_2015,random,0.7364653326092067,,,\r
+supervised,pkermut,GAL4_YEAST_Kitzman_2015,random,0.7003832196472636,,,\r
+supervised,pls,GAL4_YEAST_Kitzman_2015,random,0.6703282237875314,,,\r
+supervised,kermut,GCN4_YEAST_Staller_2018,random,0.5907266936028546,,,\r
+supervised,pls,GCN4_YEAST_Staller_2018,random,0.33090900536371626,,,\r
+supervised,kermut,GDIA_HUMAN_Silverstein_2021,random,0.5195288265034415,,,\r
+supervised,pkermut,GDIA_HUMAN_Silverstein_2021,random,0.4543047589188777,,,\r
+supervised,pls,GDIA_HUMAN_Silverstein_2021,random,0.179894498541312,,,\r
+supervised,pls,GFP_AEQVI_Sarkisyan_2016,random,0.8632411110235536,,,\r
+supervised,kermut,GLPA_HUMAN_Elazar_2016,random,0.7283469387755102,,,\r
+supervised,pkermut,GLPA_HUMAN_Elazar_2016,random,0.6164285714285713,,,\r
+supervised,pls,GLPA_HUMAN_Elazar_2016,random,0.31316945795637713,,,\r
+supervised,pls,GRB2_HUMAN_Faure_2021,random,0.855772484026512,,,\r
+supervised,kermut,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.9402745090772051,,,\r
+supervised,pkermut,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.9045851113252266,,,\r
+supervised,pls,H0GLG0_SACCK_ROCKLIN_2023_substitutions,random,0.8192505220264371,,,\r
+supervised,kermut,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.9055985189351331,,,\r
+supervised,pkermut,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.8728369891263592,,,\r
+supervised,pls,H0YN66_HUMAN_ROCKLIN_2023_substitutions,random,0.7094848637551697,,,\r
+supervised,kermut,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.9304038947971893,,,\r
+supervised,pkermut,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.9056819856127518,,,\r
+supervised,pls,H7CHY9_EPTBU_ROCKLIN_2023_1_substitutions,random,0.836930643160753,,,\r
+supervised,kermut,HEM3_HUMAN_Loggerenberg_2023,random,0.5242382723142319,,,\r
+supervised,pkermut,HEM3_HUMAN_Loggerenberg_2023,random,0.42501214054816333,,,\r
+supervised,pls,HEM3_HUMAN_Loggerenberg_2023,random,0.42536184785653697,,,\r
+supervised,pls,HIS7_YEAST_Pokusaeva_2019,random,0.7381181720021879,,,\r
+supervised,kermut,HMDH_HUMAN_Jiang_2019,random,0.7288279208139129,,,\r
+supervised,pls,HMDH_HUMAN_Jiang_2019,random,0.6935456103953801,,,\r
+supervised,kermut,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.6124602112533102,,,\r
+supervised,pkermut,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.5844382286399288,,,\r
+supervised,pls,HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2,random,0.5940827190007565,,,\r
+supervised,kermut,HSP82_YEAST_Flynn_2019,random,0.6622687965550255,,,\r
+supervised,pls,HSP82_YEAST_Flynn_2019,random,0.6195920364847364,,,\r
+supervised,kermut,HSP82_YEAST_Mishra_2016,random,0.7189131490786307,,,\r
+supervised,pkermut,HSP82_YEAST_Mishra_2016,random,0.7724692112073709,,,\r
+supervised,pls,HSP82_YEAST_Mishra_2016,random,0.7158227687438415,,,\r
+supervised,kermut,HXK4_HUMAN_Gersing_2022_activity,random,0.6993639540612048,,,\r
+supervised,pkermut,HXK4_HUMAN_Gersing_2022_activity,random,0.6588372772923822,,,\r
+supervised,pls,HXK4_HUMAN_Gersing_2022_activity,random,0.643400717880858,,,\r
+supervised,kermut,HXK4_HUMAN_Gersing_2023_abundance,random,0.6578113433258446,,,\r
+supervised,pkermut,HXK4_HUMAN_Gersing_2023_abundance,random,0.6104927920681258,,,\r
+supervised,pls,HXK4_HUMAN_Gersing_2023_abundance,random,0.5514752646337561,,,\r
+supervised,kermut,I6TAH8_I68A0_Doud_2015,random,0.7421250784116842,,,\r
+supervised,pkermut,I6TAH8_I68A0_Doud_2015,random,0.7309186257147278,,,\r
+supervised,pls,I6TAH8_I68A0_Doud_2015,random,0.6711892820633738,,,\r
+supervised,kermut,IF1_ECOLI_Kelsic_2016,random,0.7750245845292077,,,\r
+supervised,pkermut,IF1_ECOLI_Kelsic_2016,random,0.8164906471345738,,,\r
+supervised,pls,IF1_ECOLI_Kelsic_2016,random,0.7113074707086098,,,\r
+supervised,kermut,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.8687386733293551,,,\r
+supervised,pkermut,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.8197573629792634,,,\r
+supervised,pls,K7EKY9_HUMAN_ROCKLIN_2023_substitutions,random,0.6387450899046407,,,\r
+supervised,kermut,KCNE1_HUMAN_Muhammad_2023_expression,random,0.7993463269663258,,,\r
+supervised,pkermut,KCNE1_HUMAN_Muhammad_2023_expression,random,0.7443772362913138,,,\r
+supervised,pls,KCNE1_HUMAN_Muhammad_2023_expression,random,0.618462856733197,,,\r
+supervised,kermut,KCNE1_HUMAN_Muhammad_2023_function,random,0.7999532343726876,,,\r
+supervised,pkermut,KCNE1_HUMAN_Muhammad_2023_function,random,0.7583536854893077,,,\r
+supervised,pls,KCNE1_HUMAN_Muhammad_2023_function,random,0.6912035247364423,,,\r
+supervised,kermut,KCNH2_HUMAN_Kozek_2020,random,0.7073170731707319,,,\r
+supervised,pkermut,KCNH2_HUMAN_Kozek_2020,random,0.6483677298311445,,,\r
+supervised,pls,KCNH2_HUMAN_Kozek_2020,random,0.3798447014626905,,,\r
+supervised,kermut,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.4774857420204877,,,\r
+supervised,pls,KCNJ2_MOUSE_Coyote-Maestas_2022_function,random,0.4203231336795894,,,\r
+supervised,kermut,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.6514939218631115,,,\r
+supervised,pls,KCNJ2_MOUSE_Coyote-Maestas_2022_surface,random,0.5570089181494484,,,\r
+supervised,kermut,KKA2_KLEPN_Melnikov_2014,random,0.8117424848874712,,,\r
+supervised,pkermut,KKA2_KLEPN_Melnikov_2014,random,0.7916951562548047,,,\r
+supervised,pls,KKA2_KLEPN_Melnikov_2014,random,0.7106207713547027,,,\r
+supervised,kermut,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.928303707081052,,,\r
+supervised,pkermut,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.8885945519868205,,,\r
+supervised,pls,L5JY72_PTEAL_ROCKLIN_2023_substitutions,random,0.7707710446450142,,,\r
+supervised,kermut,LGK_LIPST_Klesmith_2015,random,0.7806235209404807,,,\r
+supervised,pls,LGK_LIPST_Klesmith_2015,random,0.5888350991344005,,,\r
+supervised,kermut,LYAM1_HUMAN_Elazar_2016,random,0.6921453837178321,,,\r
+supervised,pkermut,LYAM1_HUMAN_Elazar_2016,random,0.6294418566191671,,,\r
+supervised,pls,LYAM1_HUMAN_Elazar_2016,random,0.4920266599097352,,,\r
+supervised,kermut,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.9687453256105811,,,\r
+supervised,pkermut,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.9444576662360411,,,\r
+supervised,pls,M1EN32_MUSPF_ROCKLIN_2023_substitutions,random,0.8774821508262833,,,\r
+supervised,kermut,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.9186976078710922,,,\r
+supervised,pkermut,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.8967672463258209,,,\r
+supervised,pls,M9NSU6_9CAUD_ROCKLIN_2023_substitutions,random,0.7080524987268536,,,\r
+supervised,kermut,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.9669642887674312,,,\r
+supervised,pkermut,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.9490362498531884,,,\r
+supervised,pls,MBD11_ARATH_ROCKLIN_2023_substitutions,random,0.9031369522469677,,,\r
+supervised,kermut,MET_HUMAN_Estevam_2023,random,0.6973677053897498,,,\r
+supervised,pkermut,MET_HUMAN_Estevam_2023,random,0.6647748873456159,,,\r
+supervised,pls,MET_HUMAN_Estevam_2023,random,0.5971551164045807,,,\r
+supervised,kermut,MK01_HUMAN_Brenan_2016,random,0.6059370081904201,,,\r
+supervised,pls,MK01_HUMAN_Brenan_2016,random,0.4770024400157123,,,\r
+supervised,kermut,MLAC_ECOLI_MacRae_2023,random,0.7825517340016873,,,\r
+supervised,pkermut,MLAC_ECOLI_MacRae_2023,random,0.7635105822751482,,,\r
+supervised,pls,MLAC_ECOLI_MacRae_2023,random,0.7053590225873647,,,\r
+supervised,kermut,MSH2_HUMAN_Jia_2020,random,0.6698238851955287,,,\r
+supervised,pls,MSH2_HUMAN_Jia_2020,random,0.615328502499171,,,\r
+supervised,kermut,MTH3_HAEAE_RockahShmuel_2015,random,0.764203815203844,,,\r
+supervised,pkermut,MTH3_HAEAE_RockahShmuel_2015,random,0.7277850945037511,,,\r
+supervised,pls,MTH3_HAEAE_RockahShmuel_2015,random,0.5744197840211884,,,\r
+supervised,kermut,MTHR_HUMAN_Weile_2021,random,0.7071349806458898,,,\r
+supervised,pls,MTHR_HUMAN_Weile_2021,random,0.6513445004190639,,,\r
+supervised,kermut,NCAP_I34A1_Doud_2015,random,0.652673492903073,,,\r
+supervised,pls,NCAP_I34A1_Doud_2015,random,0.5257685876522407,,,\r
+supervised,kermut,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.8157675966376295,,,\r
+supervised,pkermut,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.7595429114238627,,,\r
+supervised,pls,NPC1_HUMAN_Erwood_2022_HEK293T,random,0.5586415997217433,,,\r
+supervised,kermut,NPC1_HUMAN_Erwood_2022_RPE1,random,0.7587412587412586,,,\r
+supervised,pkermut,NPC1_HUMAN_Erwood_2022_RPE1,random,0.6720279720279722,,,\r
+supervised,pls,NPC1_HUMAN_Erwood_2022_RPE1,random,0.5582899779567373,,,\r
+supervised,kermut,NRAM_I33A0_Jiang_2016,random,0.7373302928974524,,,\r
+supervised,pkermut,NRAM_I33A0_Jiang_2016,random,0.7368282377288711,,,\r
+supervised,pls,NRAM_I33A0_Jiang_2016,random,0.6667730260512414,,,\r
+supervised,kermut,NUD15_HUMAN_Suiter_2020,random,0.8320879324119244,,,\r
+supervised,pkermut,NUD15_HUMAN_Suiter_2020,random,0.8059018527034933,,,\r
+supervised,pls,NUD15_HUMAN_Suiter_2020,random,0.7248715195032771,,,\r
+supervised,kermut,OPSD_HUMAN_Wan_2019,random,0.7512032085561497,,,\r
+supervised,pkermut,OPSD_HUMAN_Wan_2019,random,0.7622326203208556,,,\r
+supervised,pls,OPSD_HUMAN_Wan_2019,random,0.502168311413372,,,\r
+supervised,kermut,OTC_HUMAN_Lo_2023,random,0.8662822725985414,,,\r
+supervised,pkermut,OTC_HUMAN_Lo_2023,random,0.8040060933373511,,,\r
+supervised,pls,OTC_HUMAN_Lo_2023,random,0.542316826372969,,,\r
+supervised,kermut,OXDA_RHOTO_Vanella_2023_activity,random,0.5868844118842034,,,\r
+supervised,pls,OXDA_RHOTO_Vanella_2023_activity,random,0.5225266507148156,,,\r
+supervised,kermut,OXDA_RHOTO_Vanella_2023_expression,random,0.6629991095772522,,,\r
+supervised,pls,OXDA_RHOTO_Vanella_2023_expression,random,0.590045219247729,,,\r
+supervised,kermut,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.7661676797697589,,,\r
+supervised,pls,P53_HUMAN_Giacomelli_2018_Null_Etoposide,random,0.7070837745027113,,,\r
+supervised,kermut,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.7410921552687941,,,\r
+supervised,pls,P53_HUMAN_Giacomelli_2018_Null_Nutlin,random,0.6836671373115845,,,\r
+supervised,kermut,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.8856612025709737,,,\r
+supervised,pls,P53_HUMAN_Giacomelli_2018_WT_Nutlin,random,0.8650702302999533,,,\r
+supervised,kermut,P53_HUMAN_Kotler_2018,random,0.793502786811592,,,\r
+supervised,pkermut,P53_HUMAN_Kotler_2018,random,0.7436397040225925,,,\r
+supervised,pls,P53_HUMAN_Kotler_2018,random,0.6037536177727962,,,\r
+supervised,kermut,P84126_THETH_Chan_2017,random,0.8576606524955454,,,\r
+supervised,pkermut,P84126_THETH_Chan_2017,random,0.7991276892813681,,,\r
+supervised,pls,P84126_THETH_Chan_2017,random,0.6513319960669574,,,\r
+supervised,pls,PABP_YEAST_Melamed_2013,random,0.8868999459871238,,,\r
+supervised,kermut,PAI1_HUMAN_Huttinger_2021,random,0.6073038901780768,,,\r
+supervised,pkermut,PAI1_HUMAN_Huttinger_2021,random,0.5454876348529915,,,\r
+supervised,pls,PAI1_HUMAN_Huttinger_2021,random,0.4403356832236245,,,\r
+supervised,kermut,PA_I34A1_Wu_2015,random,0.5372172037178263,,,\r
+supervised,pkermut,PA_I34A1_Wu_2015,random,0.5702910787842295,,,\r
+supervised,pls,PA_I34A1_Wu_2015,random,0.41681893604052417,,,\r
+supervised,kermut,POLG_CXB3N_Mattenberger_2021,random,0.7355441963815725,,,\r
+supervised,pls,POLG_CXB3N_Mattenberger_2021,random,0.628266553172313,,,\r
+supervised,kermut,POLG_DEN26_Suphatrakul_2023,random,0.8321421023417426,,,\r
+supervised,pls,POLG_DEN26_Suphatrakul_2023,random,0.7124963742013384,,,\r
+supervised,kermut,PPARG_HUMAN_Majithia_2016,random,0.9594783026134059,,,\r
+supervised,pls,PPARG_HUMAN_Majithia_2016,random,0.9547651423353919,,,\r
+supervised,kermut,PPM1D_HUMAN_Miller_2022,random,0.6864855379116512,,,\r
+supervised,pls,PPM1D_HUMAN_Miller_2022,random,0.6346987482018501,,,\r
+supervised,kermut,PRKN_HUMAN_Clausen_2023,random,0.8876376060069255,,,\r
+supervised,pls,PRKN_HUMAN_Clausen_2023,random,0.7919776905497842,,,\r
+supervised,kermut,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.9193966680129808,,,\r
+supervised,pkermut,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.890747784583656,,,\r
+supervised,pls,PSAE_PICP2_ROCKLIN_2023_substitutions,random,0.8187072526595355,,,\r
+supervised,kermut,PTEN_HUMAN_Matreyek_2021,random,0.7025201534965289,,,\r
+supervised,pkermut,PTEN_HUMAN_Matreyek_2021,random,0.6723498339802485,,,\r
+supervised,pls,PTEN_HUMAN_Matreyek_2021,random,0.6295406646221489,,,\r
+supervised,kermut,PTEN_HUMAN_Mighell_2018,random,0.651791786322683,,,\r
+supervised,pls,PTEN_HUMAN_Mighell_2018,random,0.5774480533817279,,,\r
+supervised,kermut,Q2N0S5_9HIV1_Haddox_2018,random,0.8497690050917541,,,\r
+supervised,pls,Q2N0S5_9HIV1_Haddox_2018,random,0.7839349816753939,,,\r
+supervised,kermut,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.7865910705680424,,,\r
+supervised,pkermut,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.7501581480364707,,,\r
+supervised,pls,Q53Z42_HUMAN_McShan_2019_binding-TAPBPR,random,0.6778457578504092,,,\r
+supervised,kermut,Q53Z42_HUMAN_McShan_2019_expression,random,0.7796388112882029,,,\r
+supervised,pkermut,Q53Z42_HUMAN_McShan_2019_expression,random,0.7316124777398005,,,\r
+supervised,pls,Q53Z42_HUMAN_McShan_2019_expression,random,0.6283244425729256,,,\r
+supervised,kermut,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.9578299775359909,,,\r
+supervised,pkermut,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.9339487872710093,,,\r
+supervised,pls,Q54181_STRSG_ROCKLIN_2023_3_substitutions,random,0.820452198222202,,,\r
+supervised,kermut,Q59976_STRSQ_Romero_2015,random,0.7589554744344572,,,\r
+supervised,pkermut,Q59976_STRSQ_Romero_2015,random,0.733295796833295,,,\r
+supervised,pls,Q59976_STRSQ_Romero_2015,random,0.5574780295289704,,,\r
+supervised,pls,Q6WV12_9MAXI_Somermeyer_2022,random,0.8665543227756096,,,\r
+supervised,kermut,Q837P5_ENTFA_Meier_2023,random,0.7945737552299621,,,\r
+supervised,pls,Q837P5_ENTFA_Meier_2023,random,0.5985998786594726,,,\r
+supervised,pls,Q8WTC7_9CNID_Somermeyer_2022,random,0.7976280933225078,,,\r
+supervised,kermut,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.8874520633582315,,,\r
+supervised,pkermut,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.8781770953614847,,,\r
+supervised,pls,Q9EU68_ECOLX_ROCKLIN_2023_substitutions,random,0.6930458097960314,,,\r
+supervised,kermut,R1AB_SARS2_Flynn_2022,random,0.8349150291853601,,,\r
+supervised,pkermut,R1AB_SARS2_Flynn_2022,random,0.8496330378051498,,,\r
+supervised,pls,R1AB_SARS2_Flynn_2022,random,0.7820842887666095,,,\r
+supervised,kermut,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.9191260175153912,,,\r
+supervised,pkermut,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.8834443663279836,,,\r
+supervised,pls,RAD_ANTMA_ROCKLIN_2023_substitutions,random,0.8057101872517073,,,\r
+supervised,kermut,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.4438485357130226,,,\r
+supervised,pkermut,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.26955394247404196,,,\r
+supervised,pls,RAF1_HUMAN_Zinkus-Boltz_2019,random,0.26949304710002503,,,\r
+supervised,kermut,RASH_HUMAN_Bandaru_2017,random,0.8398003144900199,,,\r
+supervised,pkermut,RASH_HUMAN_Bandaru_2017,random,0.8058392344575502,,,\r
+supervised,pls,RASH_HUMAN_Bandaru_2017,random,0.6955827579204541,,,\r
+supervised,pls,RASK_HUMAN_Weng_2022_abundance,random,0.8296978888492619,,,\r
+supervised,pls,RASK_HUMAN_Weng_2022_binding-DARPin_K55,random,0.9002811534340175,,,\r
+supervised,kermut,RDRP_I33A0_Li_2023,random,0.6549162022705431,,,\r
+supervised,pls,RDRP_I33A0_Li_2023,random,0.47564756208316494,,,\r
+supervised,kermut,REV_HV1H2_Fernandes_2016,random,0.5731595218230475,,,\r
+supervised,pkermut,REV_HV1H2_Fernandes_2016,random,0.5323362695263487,,,\r
+supervised,pls,REV_HV1H2_Fernandes_2016,random,0.47149115983935286,,,\r
+supervised,kermut,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.9079668217948222,,,\r
+supervised,pkermut,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.9087645902654214,,,\r
+supervised,pls,RL20_AQUAE_ROCKLIN_2023_substitutions,random,0.8564347025417742,,,\r
+supervised,kermut,RL40A_YEAST_Mavor_2016,random,0.7444927722928748,,,\r
+supervised,pkermut,RL40A_YEAST_Mavor_2016,random,0.7228396365301634,,,\r
+supervised,pls,RL40A_YEAST_Mavor_2016,random,0.635107045991935,,,\r
+supervised,kermut,RL40A_YEAST_Roscoe_2013,random,0.8438040153299813,,,\r
+supervised,pkermut,RL40A_YEAST_Roscoe_2013,random,0.842810027776801,,,\r
+supervised,pls,RL40A_YEAST_Roscoe_2013,random,0.725409393174332,,,\r
+supervised,kermut,RL40A_YEAST_Roscoe_2014,random,0.7593615387908279,,,\r
+supervised,pkermut,RL40A_YEAST_Roscoe_2014,random,0.7942094433583995,,,\r
+supervised,pls,RL40A_YEAST_Roscoe_2014,random,0.7245690491756301,,,\r
+supervised,kermut,RNC_ECOLI_Weeks_2023,random,0.722000054146718,,,\r
+supervised,pkermut,RNC_ECOLI_Weeks_2023,random,0.7545068729454456,,,\r
+supervised,pls,RNC_ECOLI_Weeks_2023,random,0.6638114372106007,,,\r
+supervised,kermut,RPC1_LAMBD_Li_2019_high-expression,random,0.5848350975417723,,,\r
+supervised,pkermut,RPC1_LAMBD_Li_2019_high-expression,random,0.5401186831131717,,,\r
+supervised,pls,RPC1_LAMBD_Li_2019_high-expression,random,0.34063476547909977,,,\r
+supervised,kermut,RPC1_LAMBD_Li_2019_low-expression,random,0.6879584754906249,,,\r
+supervised,pkermut,RPC1_LAMBD_Li_2019_low-expression,random,0.6304893126877205,,,\r
+supervised,pls,RPC1_LAMBD_Li_2019_low-expression,random,0.5228826711821396,,,\r
+supervised,kermut,S22A1_HUMAN_Yee_2023_abundance,random,0.8362182949061975,,,\r
+supervised,pls,S22A1_HUMAN_Yee_2023_abundance,random,0.6342225044422934,,,\r
+supervised,kermut,S22A1_HUMAN_Yee_2023_activity,random,0.7917507710637113,,,\r
+supervised,pls,S22A1_HUMAN_Yee_2023_activity,random,0.6434043292831431,,,\r
+supervised,kermut,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.8951484169324846,,,\r
+supervised,pkermut,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.864919000988982,,,\r
+supervised,pls,SBI_STAA1_ROCKLIN_2023_substitutions,random,0.7351303732579473,,,\r
+supervised,kermut,SC6A4_HUMAN_Young_2021,random,0.7349102768951651,,,\r
+supervised,pls,SC6A4_HUMAN_Young_2021,random,0.5807603563974588,,,\r
+supervised,kermut,SCN5A_HUMAN_Glazer_2019,random,0.11687578193755499,,,\r
+supervised,pkermut,SCN5A_HUMAN_Glazer_2019,random,-0.05183839744915527,,,\r
+supervised,pls,SCN5A_HUMAN_Glazer_2019,random,0.11886751429765985,,,\r
+supervised,kermut,SERC_HUMAN_Xie_2023,random,0.668137263357319,,,\r
+supervised,pkermut,SERC_HUMAN_Xie_2023,random,0.647695372999918,,,\r
+supervised,pls,SERC_HUMAN_Xie_2023,random,0.49810911329833524,,,\r
+supervised,kermut,SHOC2_HUMAN_Kwon_2022,random,0.6462501394267383,,,\r
+supervised,pls,SHOC2_HUMAN_Kwon_2022,random,0.5658137416000985,,,\r
+supervised,pls,SPG1_STRSG_Olson_2014,random,0.960814240002545,,,\r
+supervised,kermut,SPIKE_SARS2_Starr_2020_binding,random,0.8423373562989589,,,\r
+supervised,pkermut,SPIKE_SARS2_Starr_2020_binding,random,0.8899460724069398,,,\r
+supervised,pls,SPIKE_SARS2_Starr_2020_binding,random,0.8172651102288448,,,\r
+supervised,kermut,SPIKE_SARS2_Starr_2020_expression,random,0.9005413587906919,,,\r
+supervised,pkermut,SPIKE_SARS2_Starr_2020_expression,random,0.8895389088441903,,,\r
+supervised,pls,SPIKE_SARS2_Starr_2020_expression,random,0.8187532740267691,,,\r
+supervised,kermut,SRC_HUMAN_Ahler_2019,random,0.8266610095946707,,,\r
+supervised,pkermut,SRC_HUMAN_Ahler_2019,random,0.7810905961605228,,,\r
+supervised,pls,SRC_HUMAN_Ahler_2019,random,0.7401946739476756,,,\r
+supervised,kermut,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.739201931369133,,,\r
+supervised,pkermut,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.7138063963442924,,,\r
+supervised,pls,SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM,random,0.6903295580329885,,,\r
+supervised,kermut,SRC_HUMAN_Nguyen_2022,random,0.7359143008943649,,,\r
+supervised,pkermut,SRC_HUMAN_Nguyen_2022,random,0.6906141970623432,,,\r
+supervised,pls,SRC_HUMAN_Nguyen_2022,random,0.6628213571382883,,,\r
+supervised,kermut,SUMO1_HUMAN_Weile_2017,random,0.6752441070373599,,,\r
+supervised,pkermut,SUMO1_HUMAN_Weile_2017,random,0.6214809307835454,,,\r
+supervised,pls,SUMO1_HUMAN_Weile_2017,random,0.5695856672234709,,,\r
+supervised,kermut,SYUA_HUMAN_Newberry_2020,random,0.6231112520401888,,,\r
+supervised,pkermut,SYUA_HUMAN_Newberry_2020,random,0.6141496988927713,,,\r
+supervised,pls,SYUA_HUMAN_Newberry_2020,random,0.32217131694962703,,,\r
+supervised,kermut,TADBP_HUMAN_Bolognesi_2019,random,0.7839550275222156,,,\r
+supervised,pkermut,TADBP_HUMAN_Bolognesi_2019,random,0.7491041445484944,,,\r
+supervised,pls,TADBP_HUMAN_Bolognesi_2019,random,0.2768855955876302,,,\r
+supervised,kermut,TAT_HV1BR_Fernandes_2016,random,0.588314213716799,,,\r
+supervised,pkermut,TAT_HV1BR_Fernandes_2016,random,0.5654174859278438,,,\r
+supervised,pls,TAT_HV1BR_Fernandes_2016,random,0.5415368594700396,,,\r
+supervised,kermut,TPK1_HUMAN_Weile_2017,random,0.42987444191869295,,,\r
+supervised,pkermut,TPK1_HUMAN_Weile_2017,random,0.26210786813222986,,,\r
+supervised,pls,TPK1_HUMAN_Weile_2017,random,0.2409046652291879,,,\r
+supervised,kermut,TPMT_HUMAN_Matreyek_2018,random,0.6260435746169307,,,\r
+supervised,pkermut,TPMT_HUMAN_Matreyek_2018,random,0.5639627739155293,,,\r
+supervised,pls,TPMT_HUMAN_Matreyek_2018,random,0.5131033036112288,,,\r
+supervised,kermut,TPOR_HUMAN_Bridgford_2020,random,0.6352752696138817,,,\r
+supervised,pkermut,TPOR_HUMAN_Bridgford_2020,random,0.5767691022581568,,,\r
+supervised,pls,TPOR_HUMAN_Bridgford_2020,random,0.3637922699362577,,,\r
+supervised,kermut,TRPC_SACS2_Chan_2017,random,0.7981037914896068,,,\r
+supervised,pkermut,TRPC_SACS2_Chan_2017,random,0.7550699804674346,,,\r
+supervised,pls,TRPC_SACS2_Chan_2017,random,0.5942672530230395,,,\r
+supervised,kermut,TRPC_THEMA_Chan_2017,random,0.7819909920548376,,,\r
+supervised,pkermut,TRPC_THEMA_Chan_2017,random,0.7698476591215554,,,\r
+supervised,pls,TRPC_THEMA_Chan_2017,random,0.6628257107364075,,,\r
+supervised,kermut,UBC9_HUMAN_Weile_2017,random,0.7368836102229661,,,\r
+supervised,pkermut,UBC9_HUMAN_Weile_2017,random,0.7073397521087268,,,\r
+supervised,pls,UBC9_HUMAN_Weile_2017,random,0.6386341692040162,,,\r
+supervised,kermut,UBE4B_MOUSE_Starita_2013,random,0.5780046139638285,,,\r
+supervised,pkermut,UBE4B_MOUSE_Starita_2013,random,0.4707025999504915,,,\r
+supervised,pls,UBE4B_MOUSE_Starita_2013,random,0.48788591348192095,,,\r
+supervised,kermut,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.8284379490221232,,,\r
+supervised,pkermut,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.791808533709755,,,\r
+supervised,pls,VKOR1_HUMAN_Chiasson_2020_abundance,random,0.5476258069347752,,,\r
+supervised,kermut,VKOR1_HUMAN_Chiasson_2020_activity,random,0.43844674132263284,,,\r
+supervised,pkermut,VKOR1_HUMAN_Chiasson_2020_activity,random,0.3532497637231993,,,\r
+supervised,pls,VKOR1_HUMAN_Chiasson_2020_activity,random,0.24877865053619247,,,\r
+supervised,kermut,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.871570095508677,,,\r
+supervised,pkermut,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.8311202050034137,,,\r
+supervised,pls,W1XCI4_ECOLX_ROCKLIN_2023_substitutions,random,0.6906142754270184,,,\r
+supervised,kermut,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.9602982634151299,,,\r
+supervised,pkermut,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.9253986182377691,,,\r
+supervised,pls,YAIA_ECO57_ROCKLIN_2023_substitutions,random,0.8757008264142824,,,\r
+supervised,kermut,YAP1_HUMAN_Araya_2012,random,0.8097144659330736,,,\r
+supervised,pkermut,YAP1_HUMAN_Araya_2012,random,0.8135659632937609,,,\r
+supervised,pls,YAP1_HUMAN_Araya_2012,random,0.7750079578563451,,,\r
+`;export{_ as default};
