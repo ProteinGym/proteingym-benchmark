@@ -59,7 +59,7 @@ jobs:
 
           pip install -r requirements.txt
           # Fails the run, rather than the pin, on a card the new zoo broke: no
-          # name, no game tag, or an id another card already uses.
+          # name, no setting tag, or an id another card already uses.
           python -m scripts.generate_models_list
 
           git config user.name "github-actions[bot]"

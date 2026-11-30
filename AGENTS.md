@@ -25,10 +25,10 @@ ProteinGym2 benchmark: DVC pipelines that benchmark the model zoo, and a website
   [proteingym-base](https://github.com/ProteinGym/proteingym-base), pinned to an exact
   PyPI release in `requirements.txt` (the models pin the same one).
 - Pipelines: `benchmark/{supervised,zero_shot}/dvc.yaml`, configured by `default.yaml`,
-  `datasets.json` and `models.json`. Run with `dvc repro benchmark/<game>/dvc.yaml --single-item`.
+  `datasets.json` and `models.json`. Run with `dvc repro benchmark/<setting>/dvc.yaml --single-item`.
 - `models.json` is **generated from the model cards** by
   `scripts/generate_models_list.py` — don't hand-edit it. A card's `name` is the model id
-  and its `tags` pick the game. Regenerate after bumping the `models` submodule; CI
+  and its `tags` pick the setting. Regenerate after bumping the `models` submodule; CI
   synthesises an ephemeral list limited to the models a pull request touched, which is why
   a model submission needs no change here.
 - CI is `.github/workflows/validate-model.yml`, a reusable workflow. proteingym-models

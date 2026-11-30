@@ -84,7 +84,7 @@ stages:
       PYTHONPATH=$(dvc root) python -m scripts.utils generate-csv
       --metric-dir ${output.metric}
       --output-path $(dvc root)/benchmark/metrics.csv
-      --game supervised
+      --setting supervised
     deps:
       - ../../scripts/utils.py
       - ${output.metric}

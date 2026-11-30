@@ -83,7 +83,7 @@ stages:
       PYTHONPATH=$(dvc root) python -m scripts.utils generate-csv
       --metric-dir ${output.metric}
       --output-path $(dvc root)/benchmark/metrics.csv
-      --game zero_shot
+      --setting zero_shot
     deps:
       - ../../scripts/utils.py
       - ${output.metric}

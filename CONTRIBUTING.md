@@ -94,7 +94,7 @@ Concretely:
 
 The benchmark uses [DVC](https://dvc.org/) to orchestrate reproducible pipelines.
 Each model is a Docker image, and DVC runs it on every dataset of the supervised
-or zero-shot game, then calculates metrics. The same pipelines run locally and in
+or zero-shot setting, then calculates metrics. The same pipelines run locally and in
 CI (GitHub Actions).
 
 ### Installation
@@ -108,7 +108,7 @@ $ pip install -r requirements.txt
 This installs DVC and [proteingym-base](https://github.com/ProteinGym/proteingym-base),
 which provides the dataset format and the `proteingym-base` CLI used for metrics.
 
-Relative paths are resolved from the game folder.
+Relative paths are resolved from the setting folder.
 
 **models.json** – the model `name` and the local Docker `image`, tagged
 `<model-folder>:latest`:
@@ -187,20 +187,20 @@ Use `benchmark/supervised/` for a supervised model. Don't commit the modified
 - Check that `output/Dummy_test_P0DX94_predictions.pgdata` was written.
 
 **Metric calculation failures**
-- Inspect the predictions under `benchmark/<game>/prediction/` and check that the
+- Inspect the predictions under `benchmark/<setting>/prediction/` and check that the
   model scored every variant of the requested target.
 
 #### Checklist
 
 Before pushing:
 - [ ] The image builds: `docker build -t <model-folder>:latest models/models/<model-folder>`
-- [ ] The local pipeline completes: `dvc repro benchmark/<game>/dvc.yaml --single-item`
-- [ ] Metric files exist: `ls benchmark/<game>/metric/`
+- [ ] The local pipeline completes: `dvc repro benchmark/<setting>/dvc.yaml --single-item`
+- [ ] Metric files exist: `ls benchmark/<setting>/metric/`
 - [ ] The model card has `name`, `model_class` and the right `tags` (`zero-shot` or `supervised`)
 - [ ] The model card sets `device: "cpu"` — CI has no GPU
 - [ ] `ENTRYPOINT` is `["uv", "run", "evedesign-proteingym"]`; no `__main__.py` is vendored
 
-You do **not** need to touch `benchmark/<game>/models.json`; CI derives it from
+You do **not** need to touch `benchmark/<setting>/models.json`; CI derives it from
 your model card.
 
 ## Static website

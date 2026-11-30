@@ -110,7 +110,7 @@ def aggregate_metrics(
     output_path.write_text(json.dumps(result, indent=2))
 
 
-def generate_metrics_csv(metric_dir: Path, output_path: Path, game: str) -> None:
+def generate_metrics_csv(metric_dir: Path, output_path: Path, setting: str) -> None:
     """Generate metrics CSV from aggregated JSON files.
 
     Reads aggregated JSON files with structure:
@@ -122,7 +122,7 @@ def generate_metrics_csv(metric_dir: Path, output_path: Path, game: str) -> None
         }
 
     And creates CSV with columns:
-        game, model, dataset, split, target, test_spearman, test_spearman_std,
+        setting, model, dataset, split, target, test_spearman, test_spearman_std,
         train_available_spearman, train_available_spearman_std,
         full_dataset_spearman, ...
     """
@@ -135,7 +135,7 @@ def generate_metrics_csv(metric_dir: Path, output_path: Path, game: str) -> None
             continue
         metadata = data["metadata"]
         row = {
-            "game": game,
+            "setting": setting,
             "model": metadata.get("model", "unknown"),
             "dataset": metadata.get("dataset", "unknown"),
             "split": metadata.get("split", "unknown"),
@@ -156,7 +156,7 @@ def generate_metrics_csv(metric_dir: Path, output_path: Path, game: str) -> None
 
         rows.append(row)
 
-    key_cols = ["game", "model", "dataset", "split", "target"]
+    key_cols = ["setting", "model", "dataset", "split", "target"]
     new_df = pl.DataFrame(rows)
 
     if output_path.exists():
@@ -188,10 +188,10 @@ def aggregate(
 def generate_csv(
     metric_dir: Annotated[Path, typer.Option()],
     output_path: Annotated[Path, typer.Option()],
-    game: Annotated[str, typer.Option()],
+    setting: Annotated[str, typer.Option()],
 ) -> None:
     """Generate metrics CSV."""
-    generate_metrics_csv(metric_dir, output_path, game)
+    generate_metrics_csv(metric_dir, output_path, setting)
 
 
 if __name__ == "__main__":

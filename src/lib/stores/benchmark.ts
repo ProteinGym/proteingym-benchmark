@@ -3,7 +3,7 @@ import Papa from "papaparse";
 
 /** One metrics.csv row: the key columns plus one column per metric (spearman, ...). */
 export type MetricRow = Record<string, string> & {
-  game: string;
+  setting: string;
   model: string;
   dataset: string;
   split: string;

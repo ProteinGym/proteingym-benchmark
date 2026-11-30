@@ -53,7 +53,7 @@ nobody mistakes the branch for someone's work. It deliberately does **not**
 push to `main`: as a pull request the bump touches the submodule path, which makes
 `validate-model.yml` build and run the representative pair against the new zoo
 before it lands — and before [deploy.yml](.github/workflows/deploy.yml)
-republishes the website from it. A card the bump would break (no `name`, no game
+republishes the website from it. A card the bump would break (no `name`, no setting
 tag, an id another card already uses) fails the run and opens nothing.
 
 It runs daily at 07:00 UTC, on `workflow_dispatch`, and on a

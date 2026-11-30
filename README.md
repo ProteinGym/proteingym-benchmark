@@ -105,13 +105,13 @@ python -m scripts.generate_models_list --only pls   # just one, for a quick run
 ```
 
 Each card's `name` becomes the model id and its `tags` (`zero-shot` /
-`supervised`) decide which game it lands in; the image is always
+`supervised`) decide which setting it lands in; the image is always
 `<model-folder>:latest`. Regenerate after bumping the `models` submodule;
 `--check` exits non-zero when the committed lists have drifted from the cards.
 
 ### Running
 
-With `datasets.json` and `models.json` in the game folder and Docker running:
+With `datasets.json` and `models.json` in the setting folder and Docker running:
 
 ```shell
 dvc repro benchmark/supervised/dvc.yaml --single-item
@@ -120,7 +120,7 @@ dvc repro benchmark/zero_shot/dvc.yaml --single-item
 
 > [!NOTE]
 > By default `dvc repro` checks every `dvc.yaml` in the repository, so a missing
-> `datasets.json` or `models.json` in the other game would raise an error.
+> `datasets.json` or `models.json` in the other setting would raise an error.
 > `--single-item` (`-s`) restricts it to the given pipeline.
 
 > [!TIP]
@@ -142,7 +142,7 @@ It runs in two situations, plus by hand:
   and the PR head is overlaid at `models/`, so only the models that PR touched
   are built and run.
 - **a pull request here**, which validates a small representative pair
-  (`blosum62` + `pls`, one per game) whenever `benchmark/`, `scripts/`,
+  (`blosum62` + `pls`, one per setting) whenever `benchmark/`, `scripts/`,
   `requirements.txt` or the `models` submodule pin changes. To validate
   other models, run the workflow by hand and name them in the `models`
   input (comma-separated folder names).

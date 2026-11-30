@@ -57,7 +57,7 @@ dvc metrics show
 ## Output
 
 Each `calculate_metric` stage writes a JSON file under
-`benchmark/<game>/metric/<dataset>/<model>/<target>/<split>[/fold<k>].json`.
+`benchmark/<setting>/metric/<dataset>/<model>/<target>/<split>[/fold<k>].json`.
 `aggregate_metrics` then combines the folds into
 `<dataset>_<model>_<split>_<target>_aggregated.json` (mean and `_std` per metric
 and score mode), and `generate_metrics_csv` merges those into

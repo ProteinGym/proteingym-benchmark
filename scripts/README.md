@@ -11,7 +11,7 @@ pip install -r requirements.txt
 
 Builds `benchmark/supervised/models.json` and `benchmark/zero_shot/models.json`
 from the model cards in `models/models/`. The card is the single source of truth: its
-`name` is the model id used in results, its `tags` decide the game (`zero-shot`
+`name` is the model id used in results, its `tags` decide the setting (`zero-shot`
 or `supervised`), and the image is always `<model-folder>:latest`.
 
 ```shell
@@ -69,7 +69,7 @@ Typer CLI used by the DVC pipelines after metrics are calculated (see
 PYTHONPATH=. python -m scripts.utils generate-csv \
   --metric-dir benchmark/zero_shot/metric \
   --output-path benchmark/metrics.csv \
-  --game zero_shot
+  --setting zero_shot
 ```
 
 ## Website tests
