@@ -4,7 +4,7 @@ import sys
 
 import pytest
 
-from scripts.generate_models_list import ModelCardError, collect, main
+from scripts.generate_models_list import REPO_ROOT, ModelCardError, collect, main
 
 CARD = "---\nname: {name}\ntags: {tags}\n{extra}---\n\nbody\n"
 
@@ -126,3 +126,10 @@ def test_a_known_family_is_accepted(tmp_path):
     card(tmp_path, "a", "a", '["zero-shot"]', extra="family: pLM\n")
 
     assert collect(None, tmp_path)["zero_shot"] == [{"name": "a", "image": "a:latest"}]
+
+
+def test_metrics_csv_carries_the_columns_the_website_filters_on():
+    # a rename on one side only empties the leaderboard instead of erroring
+    header = (REPO_ROOT / "benchmark" / "metrics.csv").read_text().splitlines()[0]
+    columns = header.lstrip("\ufeff").split(",")
+    assert {"setting", "model", "dataset", "split"} <= set(columns), columns

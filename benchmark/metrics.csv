@@ -1,4 +1,4 @@
-game,model,dataset,split,spearman,kendall,top10_recall,top1_recall
+setting,model,dataset,split,spearman,kendall,top10_recall,top1_recall
 zero_shot,esm2 (150M),ERBB2_HUMAN_Elazar_2016,random,,,,
 zero_shot,esm2 (150M),A0A2Z5U3Z0_9INFA_Doud_2016,random,0.063582,0.043609,0.104478,0.018519
 zero_shot,esm2 (150M),AICDA_HUMAN_Gajula_2014_3cycles,random,0.183192,0.124331,0.142857,0.000000

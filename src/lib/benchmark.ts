@@ -4,7 +4,7 @@ import { normalizationWeights, type DatasetKeys } from "$lib/normalize";
 import type { MetricRow } from "$lib/stores/benchmark";
 import type { Dataset } from "$lib/types/dataset";
 
-/** URL segment -> setting value in the metrics.csv `game` column. */
+/** URL segment -> value in the metrics.csv `setting` column. */
 export const SETTINGS: Record<string, string> = {
   "zero-shot": "zero_shot",
   supervised: "supervised",
@@ -50,7 +50,7 @@ export const normalizationKeys =
     paper: meta.get(dataset)?.paper ?? dataset,
   });
 
-const KEY_COLUMNS = ["game", "model", "dataset", "split", "target"];
+const KEY_COLUMNS = ["setting", "model", "dataset", "split", "target"];
 
 /** metrics.csv names a metric `<stage>_<metric>`, e.g. test_spearman. */
 const STAGE = /^(test|train_available|full_dataset)_/;
@@ -93,7 +93,7 @@ export function scoresByModel(
 ): Map<string, Map<string, number>> {
   const byModel = new Map<string, Map<string, number>>();
   for (const row of rows) {
-    if (row.game !== setting || row.split !== split) continue;
+    if (row.setting !== setting || row.split !== split) continue;
     const score = parseFloat(row[metric]);
     if (!Number.isFinite(score)) continue;
     if (!byModel.has(row.model)) byModel.set(row.model, new Map());

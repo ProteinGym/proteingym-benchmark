@@ -76,7 +76,7 @@ jobs:
       - name: Install requirements
         run: pip install -r requirements.txt
 
-      # `--only` reads one card, so a clashing name or a missing game tag hides
+      # `--only` reads one card, so a clashing name or a missing setting tag hides
       # from it and surfaces in bump-models-pin.yml, where it stops the pin.
       - name: Check every model card
         run: python -m scripts.generate_models_list --validate
@@ -264,11 +264,11 @@ jobs:
               continue
             fi
 
-            for game in supervised zero_shot; do
-              if [ "$(jq '.models | length' benchmark/$game/models.json)" -gt 0 ]; then
-                if ! dvc repro benchmark/$game/dvc.yaml --single-item; then
-                  echo "::error title=${model_name}::failed the ${game} pipeline"
-                  failed="${failed} ${model_name}(${game})"
+            for setting in supervised zero_shot; do
+              if [ "$(jq '.models | length' benchmark/$setting/models.json)" -gt 0 ]; then
+                if ! dvc repro benchmark/$setting/dvc.yaml --single-item; then
+                  echo "::error title=${model_name}::failed the ${setting} pipeline"
+                  failed="${failed} ${model_name}(${setting})"
                 fi
               fi
             done
@@ -312,7 +312,7 @@ jobs:
               print("_No metrics were produced._")
               raise SystemExit
 
-          keys = ["game", "model", "split"]
+          keys = ["setting", "model", "split"]
           metrics = [c for c, t in df.schema.items() if c not in keys and t.is_numeric()]
           summary = (
               df.group_by(keys)

@@ -66,7 +66,7 @@
     if (!metaOf.size) return [];
     // eslint-disable-next-line svelte/prefer-svelte-reactivity
     const counts = new Map<string, number>();
-    const inView = rawData.filter((r) => r.game === setting && r.split === activeSplit);
+    const inView = rawData.filter((r) => r.setting === setting && r.split === activeSplit);
     for (const d of new Set(inView.map((r) => r.dataset))) counts.set(phenotype(d), (counts.get(phenotype(d)) ?? 0) + 1);
     return [...counts].sort(([a], [b]) => (a === 'unknown' ? 1 : b === 'unknown' ? -1 : a.localeCompare(b)));
   });
