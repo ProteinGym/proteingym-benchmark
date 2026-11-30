@@ -93,3 +93,41 @@ git add models benchmark/*/models.json
 > A plain `git pull` does not move submodule work trees. After a merge that
 > bumped the pin, run `git submodule update --init models`, or pull with
 > `git pull --recurse-submodules`.
+
+## Publishing the model images
+
+A model folder ships a Dockerfile; the built image exists only in the registry.
+[publish-model-images.yml](.github/workflows/publish-model-images.yml) builds
+every model at the pinned submodule commit and pushes it to
+`ghcr.io/proteingym/<model-folder>`, tagged `latest` and with the content hash
+`validate-model.yml` uses as its cache key — so publishing warms CI's cache as a
+side effect. It runs on a push to `main` that moves the `models` pin (what
+merging a bump pull request does) and on `workflow_dispatch`, whose `models`
+input narrows it to the folders it names.
+
+One job per model, rather than `validate-model.yml`'s sequential loop: a fresh
+runner per image is the only way past the 6-hour job limit, and it makes the
+prune-between-models dance unnecessary. `fail-fast: false`, so one unbuildable
+model does not cancel the other 33. A model whose image does not fit a runner's
+disk fails here and needs a self-hosted runner.
+
+### Which repository a package belongs to
+
+A GHCR package belongs to the **organization**, not a repository, so
+`ghcr.io/proteingym/esm2` is one package however many repositories push to it.
+The repository it is *listed* under is a link GitHub sets from the
+`org.opencontainers.image.source` label on the package's **first** push, and
+that link never moves on its own. Both workflows pass the label pointing at
+proteingym-models, where the Dockerfiles actually are.
+
+A package that already exists keeps whatever link it has. Either unlink it in
+its own settings (*Repository source*, trash icon) and re-link it from the
+organization's Packages tab (*Connect repository*), or delete it and let the
+next publish recreate it. Only deleting restores inherited access permissions,
+which GitHub grants a package only when the link predates its first push.
+
+New packages are **private**, and making one public is per-package, UI-only and
+**irreversible**: organization Packages tab → the package → Package settings →
+Danger Zone → Change visibility. There is no REST endpoint for it. A public
+package can be pulled anonymously, which also lets a fork's pull request reuse
+the cache instead of always rebuilding.
