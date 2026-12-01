@@ -81,4 +81,8 @@ for setting, datasets in (
     print(f"wrote {path} ({len(datasets)} entries)")
 
 if unreadable:
-    raise SystemExit(f"skipped {len(unreadable)} unreadable dataset(s): {unreadable}")
+    message = f"skipped {len(unreadable)} unreadable dataset(s): {unreadable}"
+    if all_datasets:
+        print(f"WARNING: {message}", file=sys.stderr)
+    else:
+        raise SystemExit(message)

@@ -83,8 +83,7 @@ This writes `datasets.json` in both `benchmark/supervised` and `benchmark/zero_s
 reading `datasets/splits/*.splits.pgdata`. Supervised gets one entry per dataset,
 split and target; zero-shot gets one per dataset and target, since its scores do
 not depend on the split. Paths are relative to the setting folder. An archive that
-cannot be read is skipped with a warning and makes the run exit non-zero, so a
-dataset never disappears from the matrix unnoticed.
+cannot be read is skipped with a warning on stderr.
 
 Narrow the matrix with `jq`, for example to one split:
 

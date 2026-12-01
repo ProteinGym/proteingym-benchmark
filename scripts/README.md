@@ -47,9 +47,10 @@ python scripts/generate_datasets_list.py
 ```
 
 > [!NOTE]
-> An unreadable archive is skipped with a warning, and the run then exits
-> non-zero: the lists are still written, but a dataset silently vanishing from
-> the benchmark matrix is worse than a loud failure.
+> An unreadable archive is skipped with a `WARNING:` line on stderr and the
+> lists are still written. A partial run exits zero; the run fails only when no
+> dataset could be read at all, so check the warnings when a dataset goes
+> missing from the benchmark matrix.
 
 ## histograms.py
 
