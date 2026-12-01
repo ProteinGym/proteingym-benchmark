@@ -10,10 +10,8 @@ stages:
       dataset: ${datasets}
       model: ${models}
 
-    # Zero-shot models score all variants once; predictions do not depend on the
-    # training fold, so there is no fold dimension. The model still requires a
-    # --test-fold argument, so a fixed 0 is passed (it is ignored by the model).
-    # Fix this in another PR for zero shot models.
+    # evedesign reads the card's zero-shot tag and scores the whole dataset, so
+    # neither --split nor --test-fold applies.
     cmd: >-
       mkdir -p ${output.prediction}/${item.dataset.name}/${item.model.name}/${item.dataset.target}/${item.dataset.split} &&
       docker run --rm
@@ -22,8 +20,6 @@ stages:
       ${item.model.image}
       train
       --dataset-file /$(basename ${item.dataset.input_filename})
-      --split ${item.dataset.split}
-      --test-fold 0
       --target ${item.dataset.target}
 
     deps:
@@ -82,7 +78,7 @@ stages:
     cmd: >
       PYTHONPATH=$(dvc root) python -m scripts.utils generate-csv
       --metric-dir ${output.metric}
-      --output-path $(dvc root)/benchmark/metrics.csv
+      --output-path metrics.csv
       --setting zero_shot
     deps:
       - ../../scripts/utils.py

@@ -14,7 +14,7 @@ name: validate-model
 #
 # models.json is never edited by a contributor: it is synthesised from the model
 # cards by scripts/generate_models_list.py, so a new model folder is picked up
-# automatically. The committed lists stay the published set.
+# automatically. The committed lists are only the pipelines' demo.
 
 on:
   workflow_call:
@@ -122,8 +122,7 @@ jobs:
             [ -z "$changed" ] && changed=NONE
           else
             # Our own pull request: a change to the pipelines, the scripts or the
-            # models pin is validated against a small representative pair -- one
-            # zero-shot and one supervised model, both fast and dependency-light.
+            # models pin is validated against a small representative pair
             # Building more of them on one runner exhausts its disk, so a wider
             # run is opt-in: dispatch the workflow by hand with a models list.
             git fetch --no-tags origin "$BASE_REF"
@@ -155,8 +154,7 @@ jobs:
           fi
 
       # kermut and pkermut vendor their upstream sources as LFS zips, and a
-      # pointer reaches the build as "not a zip file". Only the models being
-      # built are pulled: the whole zoo is ~88 MB of LFS per run.
+      # pointer reaches the build as "not a zip file".
       - name: Fetch the LFS objects of the models being validated
         if: steps.scope.outputs.changed_models != 'NONE'
         env:
@@ -192,8 +190,8 @@ jobs:
         run: |
           cp .github/workflows/ci_datasets.json benchmark/supervised/datasets.json
           cp .github/workflows/ci_datasets.json benchmark/zero_shot/datasets.json
-          # Start from an empty metrics.csv so the report covers only this run.
-          rm -f benchmark/metrics.csv
+          # Start from empty metric CSVs so the report covers only this run.
+          rm -f benchmark/*/metrics.csv
 
       - name: Log in to GitHub Container Registry
         if: steps.scope.outputs.changed_models != 'NONE'
@@ -237,8 +235,8 @@ jobs:
             hash=${hash:0:12}
             remote="${REGISTRY}/${OWNER}/${model_name}:${hash}"
 
-            # The generated models.json always names <folder>:latest, so tag
-            # whatever we end up with as that and no JSON rewriting is needed.
+            # The generated models.json always names <folder>:latest, so
+            # tagging the image we end up with as that saves rewriting the JSON.
             if [ "$CAN_USE_CACHE" = "true" ] && docker manifest inspect "$remote" > /dev/null 2>&1 \
                  && docker pull -q "$remote" && docker tag "$remote" "${model_name}:latest"; then
               echo "Reused the cached image for ${model_name}"
@@ -305,13 +303,14 @@ jobs:
 
           import polars as pl
 
-          path = Path("benchmark/metrics.csv")
-          # A run that failed before scoring leaves no file.
-          if not path.exists() or path.stat().st_size == 0:
+          # A run that failed before scoring leaves no file. The two settings
+          # report different score modes, hence diagonal.
+          paths = [p for p in sorted(Path("benchmark").glob("*/metrics.csv")) if p.stat().st_size]
+          if not paths:
               print("_No metrics were produced._")
               raise SystemExit
 
-          df = pl.read_csv(path)
+          df = pl.concat([pl.read_csv(p) for p in paths], how="diagonal_relaxed")
           if df.height == 0:
               print("_No metrics were produced._")
               raise SystemExit

@@ -1,72 +1,50 @@
+"""Derive `benchmark/<setting>/datasets.json` from `datasets/splits/*.splits.pgdata`.
+
+Run from the repository root. Paths are written relative to the setting folder,
+which is where DVC resolves them.
+"""
+
 import json
 import re
-import shutil
-import subprocess
+import sys
 from pathlib import Path
+
 from proteingym.base import Subsets
 
-# Binarized restatements of the continuous score. They are 42% of the target
-# entries and nothing reads them, so scoring them near-doubles the pipeline.
-# The boundary keeps a real target like "binding" out of this.
 BINARIZED = re.compile(r"(?<![a-z])bin(?![a-z])", re.I)
 
 datasets_splits_dir = Path("datasets/splits")
-static_dir = Path("static")
-temp_dir = Path(".temp-datasets")
-
-temp_dir.mkdir(parents=True, exist_ok=True)
-(static_dir / "datasets").mkdir(parents=True, exist_ok=True)
 
 splits_files = (
-    list(datasets_splits_dir.glob("*.splits.pgdata"))
+    sorted(datasets_splits_dir.glob("*.splits.pgdata"))
     if datasets_splits_dir.exists()
     else []
 )
 
-slugs = []
 all_datasets = []
+# dataset -> the one split zero-shot scores it on
+representative: dict[str, str] = {}
+unreadable = []
 
 for splits_file in splits_files:
     base_name = splits_file.stem.replace(".splits", "")
-    extract_dir = temp_dir / base_name
-    extract_dir.mkdir(parents=True, exist_ok=True)
 
-    subsets = Subsets.from_path(splits_file)
+    try:
+        subsets = Subsets.from_path(splits_file)
+    except Exception as exc:
+        print(f"  {base_name}: unreadable, skipping ({type(exc).__name__})", file=sys.stderr)
+        unreadable.append(base_name)
+        continue
+
     splits = list(subsets.slices.keys())
+    if not splits:
+        print(f"  {base_name}: no splits, skipping", file=sys.stderr)
+        unreadable.append(base_name)
+        continue
 
-    dataset = subsets[splits[0]].dataset
-    dataset_name = dataset.name
+    representative[base_name] = "random" if "random" in splits else splits[0]
 
-    subprocess.run(
-        [
-            "unzip",
-            "-q",
-            "-o",
-            str(splits_file),
-            "dataset.pgdata",
-            "-d",
-            str(extract_dir),
-        ],
-        check=True,
-    )
-    subprocess.run(
-        [
-            "unzip",
-            "-q",
-            "-o",
-            str(extract_dir / "dataset.pgdata"),
-            "manifest.lock",
-            "-d",
-            str(extract_dir),
-        ],
-        check=True,
-    )
-
-    manifest_path = extract_dir / "manifest.lock"
-    if manifest_path.exists():
-        shutil.copy(manifest_path, static_dir / "datasets" / f"{dataset_name}.lock")
-        slugs.append(dataset_name)
-
+    n_targets = 0
     for split in splits:
         dataset = subsets[split].dataset
         declared = [target.name for target in dataset.assay_targets]
@@ -77,28 +55,34 @@ for splits_file in splits_files:
         if skipped:
             print(f"  {base_name}/{split}: skipping binarized {skipped}")
 
+        n_targets += len(targets)
         for target in targets:
             all_datasets.append(
                 {
                     "name": base_name,
-                    "input_filename": str(splits_file.absolute()),
+                    "input_filename": f"../../{splits_file.as_posix()}",
                     "split": split,
                     "target": target,
                 }
             )
 
-    print(f"Processed {base_name}: {len(splits)} splits, {len(targets)} targets")
+    print(f"Processed {base_name}: {len(splits)} splits, {n_targets} targets")
 
-shutil.rmtree(temp_dir, ignore_errors=True)
+zero_shot_datasets = [
+    entry for entry in all_datasets if entry["split"] == representative[entry["name"]]
+]
 
-with open(static_dir / "datasets-list.json", "w") as f:
-    json.dump({"slugs": slugs}, f, indent=2)
+for setting, datasets in (
+    ("supervised", all_datasets),
+    ("zero_shot", zero_shot_datasets),
+):
+    path = Path("benchmark") / setting / "datasets.json"
+    path.write_text(json.dumps({"datasets": datasets}, indent=2) + "\n")
+    print(f"wrote {path} ({len(datasets)} entries)")
 
-with open("benchmark/supervised/datasets.json", "w") as f:
-    json.dump({"datasets": all_datasets}, f, indent=2)
-
-with open("benchmark/zero_shot/datasets.json", "w") as f:
-    json.dump({"datasets": all_datasets}, f, indent=2)
-
-print(f"Generated datasets-list.json with {len(slugs)} datasets")
-print(f"Generated datasets.json with {len(all_datasets)} entries")
+if unreadable:
+    message = f"skipped {len(unreadable)} unreadable dataset(s): {unreadable}"
+    if all_datasets:
+        print(f"WARNING: {message}", file=sys.stderr)
+    else:
+        raise SystemExit(message)

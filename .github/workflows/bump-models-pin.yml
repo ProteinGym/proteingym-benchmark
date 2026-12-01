@@ -58,14 +58,12 @@ jobs:
           fi
 
           pip install -r requirements.txt
-          # Fails the run, rather than the pin, on a card the new zoo broke: no
-          # name, no setting tag, or an id another card already uses.
-          python -m scripts.generate_models_list
+          python -m scripts.generate_models_list --validate
 
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add models benchmark/*/models.json
+          git add models
           git commit -m "chore: bump the models submodule to ${after:0:7}"
           # Force: the branch is this workflow's alone, so an older bump nobody
           # merged is superseded rather than merged into.

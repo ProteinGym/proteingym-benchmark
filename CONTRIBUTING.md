@@ -44,8 +44,8 @@ produces one, so that reviewers and CI can run an end-to-end sanity
 check without depending on the contributor's original training run or
 infrastructure. Large pretrained backbones (ESM, MSA Transformer,
 etc.) are fine to depend on, but the *model-specific* weights (the
-part you trained) should be small enough to check into the repo (via
-[DVC](https://dvc.org/)) or to reproduce quickly during the build.
+part you trained) should be small enough to check into your model folder
+or to reproduce quickly during the build.
 
 ### 3. No external network access
 
@@ -94,10 +94,10 @@ Concretely:
 
 The benchmark uses [DVC](https://dvc.org/) to orchestrate reproducible pipelines.
 Each model is a Docker image, and DVC runs it on every dataset of the supervised
-or zero-shot setting, then calculates metrics. The same pipelines run locally and in
-CI (GitHub Actions).
+or zero-shot setting, then calculates metrics. The same pipelines run locally
+and in CI (GitHub Actions).
 
-### Installation
+### Installing the pipeline environment
 
 ```shell
 $ python -m venv .venv
@@ -105,12 +105,16 @@ $ source .venv/bin/activate
 $ pip install -r requirements.txt
 ```
 
-This installs DVC and [proteingym-base](https://github.com/ProteinGym/proteingym-base),
-which provides the dataset format and the `proteingym-base` CLI used for metrics.
+This installs DVC and
+[proteingym-base](https://github.com/ProteinGym/proteingym-base), which provides
+the dataset format and the `proteingym-base` CLI used for metrics.
 
-Relative paths are resolved from the setting folder.
+### Pipeline configuration
 
-**models.json** – the model `name` and the local Docker `image`, tagged
+Each setting folder holds a `default.yaml`, a `datasets.json` and a
+`models.json`. Relative paths in them are resolved from the setting folder.
+
+`models.json` gives each model's `name` and its local Docker `image`, tagged
 `<model-folder>:latest`:
 
 ```json
@@ -127,7 +131,7 @@ Relative paths are resolved from the setting folder.
 You never write this by hand: it is generated from the model cards.
 
 ```shell
-python -m scripts.generate_models_list              # every model, both games
+python -m scripts.generate_models_list              # every model, both settings
 python -m scripts.generate_models_list --only pls   # restrict to one folder
 ```
 
@@ -200,8 +204,8 @@ Before pushing:
 - [ ] The model card sets `device: "cpu"` — CI has no GPU
 - [ ] `ENTRYPOINT` is `["uv", "run", "evedesign-proteingym"]`; no `__main__.py` is vendored
 
-You do **not** need to touch `benchmark/<setting>/models.json`; CI derives it from
-your model card.
+You do **not** need to touch `benchmark/<setting>/models.json`; CI derives it
+from your model card, and the committed list is only the pipelines' demo.
 
 ## Static website
 

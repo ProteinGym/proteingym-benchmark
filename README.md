@@ -62,16 +62,20 @@ for dataset in datasets:
             calculate_metric()          # proteingym-base evaluate-subset / evaluate-zero-shot
         aggregate_metrics()             # scripts/utils.py aggregate
 
-generate_metrics_csv()                  # scripts/utils.py generate-csv -> benchmark/metrics.csv
+generate_metrics_csv()                  # scripts/utils.py generate-csv -> <setting>/metrics.csv
 ```
 
 ### Prerequisites
 
-1. Install the Python environment (see [CONTRIBUTING.md](CONTRIBUTING.md#installation)).
+1. Install the Python environment (see
+   [CONTRIBUTING.md](CONTRIBUTING.md#installing-the-pipeline-environment)).
 2. Check out the models submodule: `git submodule update --init models`.
 3. Generate `datasets.json`.
 4. Generate `models.json` from the model cards.
 5. Have the model Docker images locally.
+
+Steps 3 and 4 are optional for a first run: the committed `datasets.json` and
+`models.json` already hold a demo, the dummy dataset and one model per setting.
 
 #### Generate `datasets.json`
 
@@ -79,9 +83,13 @@ generate_metrics_csv()                  # scripts/utils.py generate-csv -> bench
 python scripts/generate_datasets_list.py
 ```
 
-This writes `datasets.json` in both `benchmark/supervised` and `benchmark/zero_shot`,
-with one entry per dataset, split and target in `datasets/splits/`. Use `jq` to
-filter it, for example to the `random` split:
+This reads `datasets/splits/*.splits.pgdata` and writes `datasets.json` in both
+`benchmark/supervised` and `benchmark/zero_shot`. Supervised gets one entry per
+dataset, split and target; zero-shot gets one per dataset and target, since its
+scores do not depend on the split. Paths are relative to the setting folder, and
+an archive that cannot be read is skipped with a warning on stderr.
+
+Narrow the matrix with `jq`, for example to one split:
 
 ```shell
 jq '{datasets: [.datasets[] | select(.split == "random")]}' benchmark/supervised/datasets.json
@@ -97,17 +105,21 @@ docker build -t pls:latest models/models/pls
 
 #### Generate `models.json`
 
-`models.json` is derived from the model cards, never hand-edited:
+`models.json` is derived from the model cards, never hand-edited. The committed
+lists are the demo the pipelines ship with (`blosum62` zero-shot, `pls`
+supervised), so `dvc repro` out of the box builds two images rather than 34:
 
 ```shell
-python -m scripts.generate_models_list              # both games, every model
-python -m scripts.generate_models_list --only pls   # just one, for a quick run
+python -m scripts.generate_models_list --only blosum62,pls   # the committed demo
+python -m scripts.generate_models_list --only esm2,kermut    # your own selection
+python -m scripts.generate_models_list                       # every model, every setting
 ```
 
 Each card's `name` becomes the model id and its `tags` (`zero-shot` /
 `supervised`) decide which setting it lands in; the image is always
-`<model-folder>:latest`. Regenerate after bumping the `models` submodule;
-`--check` exits non-zero when the committed lists have drifted from the cards.
+`<model-folder>:latest`. `--check --only <folders>` exits non-zero when those
+entries have drifted from the cards, and `--validate` parses every card in the
+zoo without writing anything.
 
 ### Running
 
@@ -124,7 +136,8 @@ dvc repro benchmark/zero_shot/dvc.yaml --single-item
 > `--single-item` (`-s`) restricts it to the given pipeline.
 
 > [!TIP]
-> - Run part of a pipeline: `dvc repro --downstream <stage_name>`, e.g. `dvc repro --downstream calculate_metric`.
+> - Run part of a pipeline: `dvc repro --downstream <stage_name>`, for example
+>   `dvc repro --downstream calculate_metric`.
 > - Ignore the cache and rerun: `dvc repro --force`.
 > - Keep going when one dataset/model pair fails: `dvc repro --keep-going`.
 
@@ -163,11 +176,11 @@ folder's content hash is unchanged (fork PRs always build).
 The [bump-models-pin.yml](.github/workflows/bump-models-pin.yml) workflow keeps
 the `models` submodule pin in step with proteingym-models' `main`. A submodule
 records an exact commit, so a merge there does not reach this repository on its
-own; the workflow fast-forwards the pin, regenerates `models.json`, and opens a
-pull request so the bump is validated before it lands on `main` and reaches the
-website. It polls daily, and proteingym-models can dispatch it on merge for an
-immediate bump instead. Both opening that pull request and dispatching it need a
-token — see
+own; the workflow fast-forwards the pin, checks that every card still parses,
+and opens a pull request so the bump is validated before it lands on `main` and
+reaches the website. It polls daily, and proteingym-models can dispatch it on
+merge for an immediate bump instead. Both opening that pull request and
+dispatching it need a token — see
 [CI.md](CI.md#keeping-the-models-pin-up-to-date).
 
 > [!NOTE]
@@ -175,13 +188,14 @@ token — see
 > `models.json` from the model cards with
 > [scripts/generate_models_list.py](scripts/generate_models_list.py), so a new
 > model folder is picked up automatically. The committed `models.json` files are
-> the published set and are regenerated from the cards after the submodule is
-> bumped.
+> only the demo, so the bump leaves them alone.
 
 Scores on the dummy dataset are meaningless; CI only checks that each model
 builds, runs and produces a scorable prediction set.
 
-[benchmark/metrics.csv](benchmark/metrics.csv) holds the benchmark results shown on the website.
+[benchmark/metrics.csv](benchmark/metrics.csv) holds the benchmark results the
+website shows. No pipeline writes it: a run reports into
+`benchmark/<setting>/metrics.csv`, which is git-ignored.
 
 [publish-model-images.yml](.github/workflows/publish-model-images.yml) publishes
 those images to the GitHub Container Registry. On a push to `main` that moves

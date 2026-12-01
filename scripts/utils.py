@@ -68,7 +68,8 @@ def aggregate_metrics(
         metric_files.append(single_file)
 
     if not metric_files:
-        print( #print to log to stderr in dvc
+        # stderr, so the warning shows up in the dvc stage log
+        print(
             f"Warning: No metric files found for "
             f"{dataset_name}/{model_name}/{target}/{split}",
             file=sys.stderr,
@@ -111,7 +112,7 @@ def aggregate_metrics(
 
 
 def generate_metrics_csv(metric_dir: Path, output_path: Path, setting: str) -> None:
-    """Generate metrics CSV from aggregated JSON files.
+    """Merge the aggregated metric files in ``metric_dir`` into one CSV.
 
     Reads aggregated JSON files with structure:
         {
@@ -121,10 +122,13 @@ def generate_metrics_csv(metric_dir: Path, output_path: Path, setting: str) -> N
             "metadata": {...}
         }
 
-    And creates CSV with columns:
+    Writes one row per file, with columns:
         setting, model, dataset, split, target, test_spearman, test_spearman_std,
         train_available_spearman, train_available_spearman_std,
         full_dataset_spearman, ...
+
+    An existing CSV at ``output_path`` is merged with the new rows; where both
+    carry the same setting/model/dataset/split/target, the new row wins.
     """
     rows = []
     for metric_file in sorted(metric_dir.glob("*_aggregated.json")):
@@ -178,7 +182,7 @@ def aggregate(
     target: Annotated[str, typer.Option()],
     output_path: Annotated[Path, typer.Option()],
 ) -> None:
-    """Aggregate metrics from folds."""
+    """Combine one dataset/model/split/target's per-fold metrics into a file."""
     aggregate_metrics(
         metric_dir, dataset_name, model_name, split, target, output_path
     )
@@ -190,7 +194,7 @@ def generate_csv(
     output_path: Annotated[Path, typer.Option()],
     setting: Annotated[str, typer.Option()],
 ) -> None:
-    """Generate metrics CSV."""
+    """Merge the aggregated metric files into one CSV."""
     generate_metrics_csv(metric_dir, output_path, setting)
 
 

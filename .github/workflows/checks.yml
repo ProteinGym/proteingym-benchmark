@@ -33,8 +33,11 @@ jobs:
       - name: Tests
         run: pytest scripts/
 
-      - name: models.json still matches the model cards
-        run: python -m scripts.generate_models_list --check
+      - name: every model card is usable
+        run: python -m scripts.generate_models_list --validate
+
+      - name: the committed demo still matches its cards
+        run: python -m scripts.generate_models_list --check --only blosum62,pls
 
   website:
     runs-on: ubuntu-latest

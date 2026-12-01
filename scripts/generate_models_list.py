@@ -2,10 +2,12 @@
 
 The card is the single source of truth: its `name` is the model id used in
 results, its `tags` pick the setting, and the image is always `<folder>:latest`.
-Submitting a model therefore needs no edit in this repository — CI runs this
-with `--only` to synthesise a list covering just the models a pull request
-touched. `--check` exits non-zero when the committed lists have drifted, and
-`--validate` parses every card without writing anything.
+Submitting a model therefore needs no edit in this repository, because CI runs
+this with `--only` to synthesise a list covering just the models a pull request
+touched. The committed lists are the demo the pipelines ship with, not the
+published set: regenerate them without `--only` to run the whole set of models.
+`--check --only <folders>` exits non-zero when those entries have drifted from
+the cards, and `--validate` parses every card without writing anything.
 """
 
 import argparse
@@ -94,7 +96,8 @@ def main() -> int:
     ap.add_argument(
         "--check",
         action="store_true",
-        help="exit non-zero if the committed lists differ from the cards",
+        help="exit non-zero if the committed lists differ from the cards; "
+        "pair it with --only to check the committed demo",
     )
     ap.add_argument(
         "--validate",
@@ -104,8 +107,6 @@ def main() -> int:
     args = ap.parse_args()
 
     only = {s.strip() for s in args.only.split(",") if s.strip()} if args.only else None
-    if args.check and only:
-        ap.error("--check cannot be combined with --only")
     if args.validate and (args.check or only):
         ap.error("--validate cannot be combined with --check or --only")
 
