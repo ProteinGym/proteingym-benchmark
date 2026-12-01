@@ -1,6 +1,6 @@
 # Metric
 
-The metric defines the evaluation result for a model.
+A metric turns a model's predictions for one dataset into a score.
 
 ## Overview
 
@@ -8,22 +8,24 @@ Metrics are implemented in [proteingym-base](https://github.com/ProteinGym/prote
 in `src/proteingym/base/metrics.py`. The DVC pipelines call them through the
 `proteingym-base` CLI:
 
-- `proteingym-base evaluate-subset` for the supervised benchmark (one call per fold),
+- `proteingym-base evaluate-subset` for the supervised benchmark (one call per
+  fold),
 - `proteingym-base evaluate-zero-shot` for the zero-shot benchmark.
 
-Which metrics are computed is set by `metrics` in each benchmark's `default.yaml`
-([supervised](../benchmark/supervised/default.yaml), [zero-shot](../benchmark/zero_shot/default.yaml)).
-The supervised benchmark also sets `score_modes` (`test`, `train_available`, `per_fold`).
+Which metrics are computed is set by `metrics` in each benchmark's
+`default.yaml` ([supervised](../benchmark/supervised/default.yaml),
+[zero-shot](../benchmark/zero_shot/default.yaml)). The supervised benchmark also
+sets `score_modes` (`test`, `train_available`, `per_fold`).
 
 ## How to add a metric
 
 ### Step 1: Add a `metric_<name>` function to proteingym-base
 
 Any function in `proteingym/base/metrics.py` whose name starts with `metric_` is
-discovered automatically; the part after `metric_` is the metric name. It takes a
-`DatasetScoringContext`, whose `scoring_df` holds the ground truth (`<target>`)
-and predictions (`<target>_pred`) aligned row by row. Use `metric_spearman` as the
-example:
+discovered automatically; the part after `metric_` is the metric name. It takes
+a `DatasetScoringContext`, whose `scoring_df` holds the ground truth
+(`<target>`) and predictions (`<target>_pred`) aligned row by row. Use
+`metric_spearman` as the example:
 
 ```python
 def metric_<name>(context: DatasetScoringContext) -> float:
@@ -62,5 +64,5 @@ Each `calculate_metric` stage writes a JSON file under
 `<dataset>_<model>_<split>_<target>_aggregated.json` (mean and `_std` per metric
 and score mode), and `generate_metrics_csv` merges those into
 `benchmark/<setting>/metrics.csv`, which is git-ignored. The published
-[benchmark/metrics.csv](../benchmark/metrics.csv) that the website reads is
-committed separately; no run overwrites it.
+[benchmark/metrics.csv](../benchmark/metrics.csv) that the website reads is a
+separate, committed file.

@@ -79,7 +79,7 @@ def test_an_unchecked_out_submodule_fails_loudly(tmp_path):
 
 
 def test_the_committed_demo_is_one_model_per_setting():
-    # the default `dvc repro` has to run on a laptop, not pull 28 images
+    # the default `dvc repro` has to run on a laptop, not pull all 34 images
     for setting, expected in (("zero_shot", "blosum62"), ("supervised", "pls")):
         path = REPO_ROOT / "benchmark" / setting / "models.json"
         models = json.loads(path.read_text())["models"]

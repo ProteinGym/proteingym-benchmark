@@ -2,12 +2,12 @@
 
 The card is the single source of truth: its `name` is the model id used in
 results, its `tags` pick the setting, and the image is always `<folder>:latest`.
-Submitting a model therefore needs no edit in this repository — CI runs this
-with `--only` to synthesise a list covering just the models a pull request
+Submitting a model therefore needs no edit in this repository, because CI runs
+this with `--only` to synthesise a list covering just the models a pull request
 touched. The committed lists are the demo the pipelines ship with, not the
-published set: regenerate them without `--only` to run the whole zoo. `--check`
-exits non-zero when a list has drifted from the cards, and `--validate` parses
-every card without writing anything.
+published set: regenerate them without `--only` to run the whole set of models.
+`--check --only <folders>` exits non-zero when those entries have drifted from
+the cards, and `--validate` parses every card without writing anything.
 """
 
 import argparse

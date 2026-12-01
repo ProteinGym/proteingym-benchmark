@@ -8,7 +8,8 @@ __pycache__/
 # Node
 node_modules
 
-# DVC: a pipeline run is local. Not dvc.lock -- dvc rejects a git-ignored lockfile.
+# DVC: a pipeline run is local, so its outputs stay out of git. dvc.lock is not
+# listed here, because dvc refuses to load a git-ignored lockfile.
 benchmark/*/metrics.csv
 benchmark/*/metric/
 

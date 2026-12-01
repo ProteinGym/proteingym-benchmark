@@ -10,9 +10,9 @@ pip install -r requirements.txt
 ## generate_models_list.py
 
 Builds `benchmark/supervised/models.json` and `benchmark/zero_shot/models.json`
-from the model cards in `models/models/`. The card is the single source of truth: its
-`name` is the model id used in results, its `tags` decide the setting (`zero-shot`
-or `supervised`), and the image is always `<model-folder>:latest`.
+from the model cards in `models/models/`. The card is the single source of
+truth: its `name` is the model id used in results, its `tags` decide the setting
+(`zero-shot` or `supervised`), and the image is always `<model-folder>:latest`.
 
 ```shell
 python -m scripts.generate_models_list                      # both settings, every model
@@ -22,11 +22,10 @@ python -m scripts.generate_models_list --validate           # parse every card, 
 ```
 
 The committed lists are the demo the pipelines ship with (`blosum62` zero-shot,
-`pls` supervised), not the published set — regenerate them with the `--only` you
-want to benchmark. `--only` is what
-[validate-model.yml](../.github/workflows/validate-model.yml) uses to synthesise
-an ephemeral list covering just the models a pull request touched -- which is why
-submitting a model to
+`pls` supervised), not the published set: regenerate them with the `--only` you
+want to benchmark. [validate-model.yml](../.github/workflows/validate-model.yml)
+uses the same flag to synthesise an ephemeral list covering just the models a
+pull request touched, which is why submitting a model to
 [proteingym-models](https://github.com/ProteinGym/proteingym-models) needs no
 change in this repository.
 
@@ -36,11 +35,11 @@ covers the derivation.
 
 ## generate_datasets_list.py
 
-Builds `benchmark/supervised/datasets.json` and `benchmark/zero_shot/datasets.json`
-from `datasets/splits/*.splits.pgdata`, with paths relative to the setting folder.
-Supervised gets one entry per dataset, split and target; zero-shot gets one per
-dataset and target, because its scores ignore the split. Run it from the
-repository root:
+Builds `benchmark/supervised/datasets.json` and
+`benchmark/zero_shot/datasets.json` from `datasets/splits/*.splits.pgdata`, with
+paths relative to the setting folder. Supervised gets one entry per dataset,
+split and target; zero-shot gets one per dataset and target, because its scores
+ignore the split. Run it from the repository root:
 
 ```shell
 python scripts/generate_datasets_list.py
@@ -64,10 +63,11 @@ this belongs and why it is here. `scripts/test_histograms.py` covers it.
 Typer CLI used by the DVC pipelines after metrics are calculated (see
 [docs/metric.md](../docs/metric.md)):
 
-- `aggregate` – combines the per-fold metric JSON files of one dataset/model/split/target
-  into a single `*_aggregated.json` (mean and standard deviation per score mode).
+- `aggregate` – combines the per-fold metric JSON files of one
+  dataset/model/split/target into a single `*_aggregated.json` (mean and
+  standard deviation per score mode).
 - `generate-csv` – merges all `*_aggregated.json` files into
-  `benchmark/<setting>/metrics.csv`. Not the published
+  `benchmark/<setting>/metrics.csv`, which is not the published
   [benchmark/metrics.csv](../benchmark/metrics.csv) the website reads.
 
 ```shell

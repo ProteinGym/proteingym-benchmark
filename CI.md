@@ -27,9 +27,9 @@ it also runs on pull requests here. It:
    card** with [scripts/generate_models_list.py](scripts/generate_models_list.py),
    runs `dvc repro`, and deletes the image before the next model. Building every
    image before running anything exhausts the runner's disk,
-5. writes the run's `benchmark/<setting>/metrics.csv` to the job summary and, when the token can
-   write (so not for a fork's pull request), also posts it as a PR comment.
-   It reports either way, and fails the run if any model failed.
+5. writes the run's `benchmark/<setting>/metrics.csv` to the job summary and,
+   when the token can write (so not for a fork's pull request), also posts it as
+   a PR comment. It reports either way, and fails the run if any model failed.
 
 Because step 4 reads the card rather than a checked-in list, a new model is
 picked up automatically — you do not add it to `models.json` anywhere. The card
@@ -45,16 +45,16 @@ runs and produces a prediction set the metric step can score.
 proteingym-models — a submodule cannot point at a branch. A merge there
 therefore never reaches this repository on its own.
 
-[bump-models-pin.yml](.github/workflows/bump-models-pin.yml) closes that gap. It
-fast-forwards the pin to proteingym-models' `main`, regenerates
-checks every card in the new zoo still parses, and opens (or updates) a single
-pull request on `__ci_bump_models_pin__` — a deliberately unlovely name, so
-nobody mistakes the branch for someone's work. It deliberately does **not**
-push to `main`: as a pull request the bump touches the submodule path, which makes
+[bump-models-pin.yml](.github/workflows/bump-models-pin.yml)
+fast-forwards the pin to proteingym-models' `main`, checks that every card in
+the new zoo still parses, and opens (or updates) a single pull request on
+`__ci_bump_models_pin__` — a deliberately unlovely name, so nobody mistakes the
+branch for someone's work. It deliberately does **not** push to `main`: as a
+pull request the bump touches the submodule path, which makes
 `validate-model.yml` build and run the representative pair against the new zoo
 before it lands — and before [deploy.yml](.github/workflows/deploy.yml)
-republishes the website from it. A card the bump would break (no `name`, no setting
-tag, an id another card already uses) fails the run and opens nothing.
+republishes the website from it. A card the bump would break (no `name`, no
+setting tag, an id another card already uses) fails the run and opens nothing.
 
 It runs daily at 07:00 UTC, on `workflow_dispatch`, and on a
 `models-main-updated` [`repository_dispatch`](https://docs.github.com/en/actions/reference/events-that-trigger-workflows#repository_dispatch)
