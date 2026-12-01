@@ -11,6 +11,13 @@ name: publish-model-images
 # Making a package public is a separate, one-way switch in its own settings;
 # CI.md, "Publishing the model images", has the steps.
 #
+# A model is only built when its content hash is not in the registry yet. Most
+# of the zoo is untouched by any one pin bump, and the models that did change
+# were already built by validate-model.yml in the proteingym-models pull
+# request, so the common case is a tag move. Nothing here ever rebuilds an image
+# whose source is unchanged, so a base-image or unpinned-dependency update needs
+# a manual dispatch after deleting the stale hash tag.
+#
 # A pin bump shows up as a change to the `models` path -- that is how
 # validate-model.yml's scope step detects one -- but GitHub does not document
 # whether a `paths:` filter matches a submodule, so check the Actions tab after
@@ -126,12 +133,32 @@ jobs:
           # The same key validate-model.yml looks up as its build cache, so
           # publishing warms CI as well. Change it in one and CI stops hitting.
           hash=$(git -C models ls-files -s "models/$MODEL" | git hash-object --stdin)
+          hash=${hash:0:12}
 
-          docker build -f "models/models/$MODEL/Dockerfile" \
-            --label "org.opencontainers.image.source=https://github.com/ProteinGym/proteingym-models" \
-            -t "${image}:latest" -t "${image}:${hash:0:12}" \
-            "models/models/$MODEL"
+          # Empty for a tag that is absent -- and for a registry hiccup, which
+          # then rebuilds rather than wrongly skipping.
+          digest() { docker buildx imagetools inspect "$1" --format '{{.Manifest.Digest}}' 2>/dev/null || true; }
+          built=$(digest "${image}:${hash}")
+          live=$(digest "${image}:latest")
 
-          docker push "${image}:latest"
-          docker push "${image}:${hash:0:12}"
+          if [ -n "$built" ] && [ "$built" = "$live" ]; then
+            echo "${MODEL}: ${hash} is already latest -- nothing to do"
+          elif [ -n "$built" ]; then
+            # validate-model.yml pushes the hash tag but never latest, so a model
+            # validated in a proteingym-models pull request is already built by
+            # the time the pin bump lands here. Moving the tag beats rebuilding
+            # the same source. Both tags are rewritten because imagetools wraps
+            # the source in an index: retagging latest alone would leave the two
+            # digests unequal and retag again on every later run.
+            echo "${MODEL}: ${hash} already published -- retagging latest"
+            docker buildx imagetools create -t "${image}:latest" -t "${image}:${hash}" "${image}:${hash}"
+          else
+            docker build -f "models/models/$MODEL/Dockerfile" \
+              --label "org.opencontainers.image.source=https://github.com/ProteinGym/proteingym-models" \
+              -t "${image}:latest" -t "${image}:${hash}" \
+              "models/models/$MODEL"
+
+            docker push "${image}:latest"
+            docker push "${image}:${hash}"
+          fi
           df -h / | tail -1

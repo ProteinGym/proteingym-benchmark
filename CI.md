@@ -97,13 +97,21 @@ git add models benchmark/*/models.json
 ## Publishing the model images
 
 A model folder ships a Dockerfile; the built image exists only in the registry.
-[publish-model-images.yml](.github/workflows/publish-model-images.yml) builds
-every model at the pinned submodule commit and pushes it to
-`ghcr.io/proteingym/<model-folder>`, tagged `latest` and with the content hash
-`validate-model.yml` uses as its cache key — so publishing warms CI's cache as a
-side effect. It runs on a push to `main` that moves the `models` pin (what
-merging a bump pull request does) and on `workflow_dispatch`, whose `models`
-input narrows it to the folders it names.
+[publish-model-images.yml](.github/workflows/publish-model-images.yml) pushes
+each model at the pinned submodule commit to `ghcr.io/proteingym/<model-folder>`,
+tagged `latest` and with the content hash `validate-model.yml` uses as its cache
+key. It runs on a push to `main` that moves the `models` pin (what merging a bump 
+pull request does) and on `workflow_dispatch`, whose `models` input narrows it to 
+the folders it names.
+
+It does not rebuild what it already has. Per model it compares the content hash
+tag against `latest`:
+
+| In the registry | What happens |
+| --- | --- |
+| no hash tag | build, push `latest` and the hash tag |
+| hash tag is already `latest` | nothing |
+| hash tag exists, `latest` differs | retag `latest` from it, no build |
 
 ### Which repository a package belongs to
 
