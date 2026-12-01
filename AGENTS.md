@@ -43,14 +43,12 @@ ProteinGym2 benchmark: DVC pipelines that benchmark the model zoo, and a website
   regenerates `models.json` and opens a pull request — never a push to `main`, so the new
   zoo is validated before the website is rebuilt from it. `.gitmodules` carries
   `branch = main` for `git submodule update --remote`.
-- `.github/workflows/publish-model-images.yml` publishes the built images: a push to
-  `main` that moves the pin publishes each model on its own runner as
-  `ghcr.io/proteingym/<model-folder>:latest` plus the content hash CI caches on,
-  building only the models whose hash tag is not in the registry yet and
-  retagging the rest.
-  The `org.opencontainers.image.source` label is what lists those packages under
-  proteingym-models rather than here, and it only counts on a package's first push;
-  making one public is a manual, one-way switch. See [CI.md](CI.md).
+- `.github/workflows/publish-model-images.yml` publishes the built images. A
+  push to `main` that moves the pin runs one job per model and pushes
+  `ghcr.io/proteingym/<model-folder>:latest`, plus the content hash tag CI
+  caches on; it builds only the models whose hash tag is not in the registry
+  yet and retags the rest. The `org.opencontainers.image.source` label lists
+  those packages under proteingym-models rather than here.
 - Images are tagged `<model-folder>:latest`; the model card is baked into the image at
   `/opt/program/README.md` and predictions are written to `/opt/program/output`.
 - Models must run offline: weights are downloaded at Docker build time.

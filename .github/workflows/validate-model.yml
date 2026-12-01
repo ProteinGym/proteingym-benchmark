@@ -242,8 +242,8 @@ jobs:
             if [ "$CAN_USE_CACHE" = "true" ] && docker manifest inspect "$remote" > /dev/null 2>&1 \
                  && docker pull -q "$remote" && docker tag "$remote" "${model_name}:latest"; then
               echo "Reused the cached image for ${model_name}"
-            # The label is what links the package to proteingym-models; a build
-            # here would otherwise claim it for this repository on first push.
+            # The label links the package to proteingym-models. Without it, a
+            # build here claims the package for this repository on first push.
             elif docker build -f "${model_folder}Dockerfile" \
                    --label "org.opencontainers.image.source=https://github.com/ProteinGym/proteingym-models" \
                    -t "${model_name}:latest" "$model_folder"; then
