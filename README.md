@@ -185,10 +185,7 @@ builds, runs and produces a scorable prediction set.
 
 [publish-model-images.yml](.github/workflows/publish-model-images.yml) publishes
 the images themselves. On a push to `main` that moves the `models` pin it builds
-each model on its own runner — 34 of them do not fit in one job — and pushes
-`ghcr.io/proteingym/<model-folder>:latest`. New packages are private until someone
-flips them, one at a time, in the package's settings: see
-[CI.md](CI.md#publishing-the-model-images).
+each model on its own runner and pushes `ghcr.io/proteingym/<model-folder>:latest`. 
 
 ## Website
 

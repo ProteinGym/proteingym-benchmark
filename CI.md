@@ -105,12 +105,6 @@ side effect. It runs on a push to `main` that moves the `models` pin (what
 merging a bump pull request does) and on `workflow_dispatch`, whose `models`
 input narrows it to the folders it names.
 
-One job per model, rather than `validate-model.yml`'s sequential loop: a fresh
-runner per image is the only way past the 6-hour job limit, and it makes the
-prune-between-models dance unnecessary. `fail-fast: false`, so one unbuildable
-model does not cancel the other 33. A model whose image does not fit a runner's
-disk fails here and needs a self-hosted runner.
-
 ### Which repository a package belongs to
 
 A GHCR package belongs to the **organization**, not a repository, so
