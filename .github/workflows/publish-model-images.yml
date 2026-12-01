@@ -1,0 +1,146 @@
+name: publish-model-images
+
+# A model folder ships a Dockerfile, so the registry is the only place to get
+# the built container. 
+#
+# The packages land under proteingym-models. GitHub reads
+# org.opencontainers.image.source on a package's first push to decide which
+# repository it belongs to, so the label below sends them there. 
+#
+# A model is built only when its content hash is not in the registry yet. Most
+# of the zoo comes out of any one pin bump untouched, and the models that did
+# change were already built by validate-model.yml on the proteingym-models pull
+# request, so the common case is a tag move. Nothing here rebuilds an image
+# whose source is unchanged.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - models
+  workflow_dispatch:
+    inputs:
+      models:
+        description: comma-separated model folders, or empty for every model
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  packages: write
+
+# A second pin bump must not race 34 builds against the first.
+concurrency:
+  group: publish-model-images
+  cancel-in-progress: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      models: ${{ steps.list.outputs.models }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Work out which models to publish
+        id: list
+        env:
+          WANT: ${{ inputs.models }}
+        run: |
+          set -euo pipefail
+          cd models/models
+
+          if [ -n "$WANT" ]; then
+            names=${WANT//,/ }
+          else
+            names=""
+            for folder in */; do
+              if [ -f "${folder}Dockerfile" ]; then
+                names="$names ${folder%/}"
+              fi
+            done
+          fi
+
+          missing=""
+          for name in $names; do
+            if [ ! -f "$name/Dockerfile" ]; then
+              missing="$missing $name"
+            fi
+          done
+          if [ -n "$missing" ]; then
+            echo "::error::no Dockerfile for:$missing"
+            exit 1
+          fi
+
+          json=$(printf '%s\n' $names | jq -Rsc 'split("\n") | map(select(length > 0))')
+          if [ "$json" = "[]" ]; then
+            echo "::error::no model folders with a Dockerfile: is models/ checked out?"
+            exit 1
+          fi
+          echo "publishing $json"
+          echo "models=$json" >> "$GITHUB_OUTPUT"
+
+  publish:
+    needs: list
+    runs-on: ubuntu-latest
+    # One unbuildable model must not cancel the other 33.
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ${{ fromJson(needs.list.outputs.models) }}
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Reclaim disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+                      /usr/local/share/boost /usr/local/share/powershell || true
+          df -h / | tail -1
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push
+        env:
+          MODEL: ${{ matrix.model }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          owner=$(echo "$OWNER" | tr '[:upper:]' '[:lower:]')
+          image="ghcr.io/${owner}/${MODEL}"
+
+          hash=$(git -C models ls-files -s "models/$MODEL" | git hash-object --stdin)
+          hash=${hash:0:12}
+
+          digest() { docker buildx imagetools inspect "$1" --format '{{.Manifest.Digest}}' 2>/dev/null || true; }
+          built=$(digest "${image}:${hash}")
+          live=$(digest "${image}:latest")
+
+          if [ -n "$built" ] && [ "$built" = "$live" ]; then
+            echo "${MODEL}: ${hash} is already latest, nothing to do"
+          elif [ -n "$built" ]; then
+            # validate-model.yml pushes the hash tag but never latest, so a model
+            # validated in a proteingym-models pull request is already built by
+            # the time the pin bump lands here. Moving the tag beats rebuilding
+            # the same source. 
+            echo "${MODEL}: ${hash} already published, retagging latest"
+            docker buildx imagetools create -t "${image}:latest" -t "${image}:${hash}" "${image}:${hash}"
+          else
+            docker build -f "models/models/$MODEL/Dockerfile" \
+              --label "org.opencontainers.image.source=https://github.com/ProteinGym/proteingym-models" \
+              -t "${image}:latest" -t "${image}:${hash}" \
+              "models/models/$MODEL"
+
+            docker push "${image}:latest"
+            docker push "${image}:${hash}"
+          fi
+          df -h / | tail -1

@@ -183,6 +183,12 @@ builds, runs and produces a scorable prediction set.
 
 [benchmark/metrics.csv](benchmark/metrics.csv) holds the benchmark results shown on the website.
 
+[publish-model-images.yml](.github/workflows/publish-model-images.yml) publishes
+those images to the GitHub Container Registry. On a push to `main` that moves
+the `models` pin it builds each model on its own runner and pushes
+`ghcr.io/proteingym/<model-folder>:latest`. See
+[CI.md](CI.md#publishing-the-model-images).
+
 ## Website
 
 The SvelteKit website in [src/](src/) is deployed to GitHub Pages on every push to
