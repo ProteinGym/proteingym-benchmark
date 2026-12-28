@@ -1,4 +1,4 @@
-import{aL as D}from"./CnqFqMBL.js";import{b as G}from"./C0TO5vwi.js";/*!
+import{aL as D}from"./CnqFqMBL.js";import{b as G}from"./BYNhWJZY.js";/*!
  * Copyright (c) Squirrel Chat et al., All rights reserved.
  * SPDX-License-Identifier: BSD-3-Clause
  *
